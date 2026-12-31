@@ -2,6 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { validateCard } from '../src/lib/cards';
 import { TABLE_CLASSES, parseCardTable } from '../src/lib/cardTable';
+import { bandName, pointColumn } from '../src/lib/monospace';
 import { markRow, stacksWhenNarrow, tableText } from '../src/lib/tableMarkup';
 import { readTable, tableRows, tablesDir } from './cardTables';
 
@@ -118,6 +119,33 @@ describe('table markup', () => {
     expect(two).toContain('data-label="B"><span><em>y</em></span></td>');
     expect(terms(head('A') + head('B'), '<td class="text" colspan="2">x</td>')).not.toContain('data-label');
     expect(terms(head('A'), '<td class="text">x</td>')).not.toContain('data-label');
+  });
+
+  it('lines up the decimal points and units of a mono table', () => {
+    const row = (name: string, low: string) => `<tr><th class="name" scope="row">${name}</th><td class="lo hang-1">${low}</td><td class="note">1.8</td></tr>`;
+    const mono = (rows: string) => parse(`<table class="mono"><caption>c</caption><tbody>${rows}</tbody></table>`).html;
+    const cells = [...mono(row('60 m', '5.3515') + row('2 m', '144') + row('70 cm', '420.5')).matchAll(/<(?:th|td class="lo)[^>]*>([^<]*)</g)].map((m) => m[1]!.replace(/\u00a0/g, '_'));
+    expect(cells).toEqual(['60_m_', '__5.3515', '2_m_', '144_____', '70_cm', '420.5___']);
+    expect(() => mono(row('60 m', 'about 5'))).toThrow(/not a number/);
+    expect(parse(`<table><caption>c</caption><tbody>${row('60 m', '5.35')}</tbody></table>`).html).toContain('>5.35<');
+  });
+
+  it('keeps every decimal point of the band table in one column', () => {
+    const { html } = readTable('us-amateur-bands');
+    for (const column of ['lo', 'hi', 'seg-lo', 'seg-hi']) {
+      const cells = [...html.matchAll(new RegExp(`<td class="${column}[ "][^>]*>([^<]*)<`, 'g'))].map((m) => m[1]!);
+      expect(cells.length, column).toBeGreaterThan(8);
+      expect(new Set(cells.map((c) => c.length)).size, column).toBe(1);
+      expect(new Set(cells.filter((c) => c.includes('.')).map((c) => c.indexOf('.'))).size, column).toBe(1);
+    }
+  });
+
+  it('pads without changing the number', () => {
+    const values = ['135.7', '1800', '5.3515'];
+    const point = pointColumn(values);
+    for (const v of values) expect(point(v)).toHaveLength(9);
+    expect(values.map((v) => point(v).trim())).toEqual(values);
+    expect([bandName('20 m'), bandName('70 cm')].map((n) => n.length)).toEqual([5, 5]);
   });
 
   it('labels notes whose heading says more than "Notes"', () => {

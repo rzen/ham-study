@@ -119,7 +119,7 @@ describe('US amateur band card against Part 97', () => {
   let carried: Record<string, string> = {};
   for (const [, key, body] of readTable('us-amateur-bands').html.matchAll(/<tr data-row="([^"]*)"[^>]*>(.*?)<\/tr>/g)) {
     const cells = Object.fromEntries(
-      [...body!.matchAll(/<t[hd] class="([\w-]+)[^>]*>(.*?)<\/t[hd]>/g)].map(([, name, html]) => [name, html!.replace(/<[^>]*>/g, '')]),
+      [...body!.matchAll(/<t[hd] class="([\w-]+)[^>]*>(.*?)<\/t[hd]>/g)].map(([, name, html]) => [name, html!.replace(/<[^>]*>/g, '').replace(/\u00a0(?=c?m)/, ' ').replace(/\u00a0/g, '')]),
     );
     carried = { spine: cells.spine ?? carried.spine!, name: cells.name ?? carried.name! };
     lines.push({ ...carried, ...cells, key: key! });

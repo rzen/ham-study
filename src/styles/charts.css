@@ -14,8 +14,9 @@
   --accent: #8f4700;
   --data: #eab667;
   --phone: #8f4700;
+  --cw: #4697a5; /* halfway between the other two in lightness, for greyscale */
   --sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  --mono: Menlo, Consolas, monospace;
+  --mono: Menlo, Consolas, 'DejaVu Sans Mono', monospace;
 }
 *, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; }
 body { background: #e4dfd4; color: var(--ink); font-family: var(--sans); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -76,10 +77,10 @@ td.hi::before { content: '–'; position: absolute; left: -3.5pt; color: var(--m
 
 /* Band map */
 .band-map .c-spine { width: 49pt; }
-.band-map .c-band { width: 40pt; }
-.band-map .c-edge { width: 44pt; }
-.band-map .c-ssb { width: 92pt; }
-.band-map .c-power { width: 66pt; }
+.band-map .c-band { width: 50pt; }
+.band-map .c-edge { width: 52pt; }
+.band-map .c-ssb { width: 88pt; }
+.band-map .c-power { width: 65pt; }
 .band-map .license { padding-bottom: 1pt; text-align: center; font-size: 11pt; font-weight: 700; color: var(--ink); }
 .band-map thead .seg { font-size: 7pt; white-space: nowrap; }
 .band-map .seg { text-align: center; white-space: nowrap; }
@@ -89,10 +90,13 @@ td.hi::before { content: '–'; position: absolute; left: -3.5pt; color: var(--m
 .band-map .license em { font-size: 7.5pt; font-weight: 400; color: var(--muted); }
 .band-map .hf { font-size: 10.4pt; }
 .band-map .hf .line > * { height: 14pt; }
-.band-map .hf .band { font-size: 12pt; }
-.band-map .hf .seg { font-weight: 600; }
-.band-map .seg em { font-size: 7.5pt; font-weight: 400; }
-.band-map .seg.none { font-size: 8pt; font-weight: 400; color: var(--muted); }
+.band-map .hf .band { font-size: 10.5pt; }
+.band-map tbody .lo { padding-right: 5pt; font-size: 8.5pt; }
+.band-map tbody .hi { padding-right: 2pt; font-size: 8.5pt; }
+.band-map td.hi::before { left: -2.8pt; }
+.band-map .hf .seg { font-size: 8.6pt; font-weight: 700; }
+.band-map .seg em { font: 400 7.5pt var(--sans); }
+.band-map tbody .seg.none { font: 400 8pt var(--sans); color: var(--muted); }
 .band-map .power { padding-left: 6pt; font-size: 8pt; line-height: 1.1; border-left: 1pt solid var(--muted); }
 .band-map thead .power { font-size: 8pt; }
 .band-map .words { padding-left: 7pt; font-size: 9pt; }
@@ -105,12 +109,54 @@ td.hi::before { content: '–'; position: absolute; left: -3.5pt; color: var(--m
 .bar i { position: absolute; top: 0; bottom: 0; }
 i.data { background: var(--data); }
 i.phone, i.ssb { background: var(--phone); }
-i.cw { background: repeating-linear-gradient(90deg, var(--ink) 0 0.9pt, #fff 0.9pt 2.7pt); }
+i.cw { background: var(--cw); }
 .key { display: inline-block; width: 10pt; height: 5.5pt; margin-right: 3pt; border: 0.5pt solid var(--muted); vertical-align: 0.5pt; }
 .higher { display: flex; flex-wrap: wrap; column-gap: 9pt; padding: 3pt 0; border-top: 1pt solid var(--ink); border-bottom: 0.5pt solid var(--line); font-size: 8.5pt; line-height: 1.35; }
 .higher span { white-space: nowrap; }
 .band-map .legend { padding: 3pt 0; }
 .band-map .legend span { margin-right: 6pt; white-space: nowrap; }
+
+/* Band map of one class: fewer rows, so larger type; each class fills its sheet */
+.class-map { --type: 11.5pt; --row: 16.3pt; --small: 8.2pt; }
+.class-map.technician { --type: 16pt; --row: 23.8pt; --small: 11pt; }
+.class-map .c-spine { width: 54pt; }
+.class-map .c-band { width: 57pt; }
+.class-map .c-first { width: 147pt; }
+.class-map .c-second { width: 125pt; }
+.class-map .c-mode { width: 86pt; }
+.class-map .c-power { width: 73pt; }
+.class-map.technician .c-band { width: 79pt; }
+.class-map.technician .c-first { width: 190pt; }
+.class-map.technician .c-mode { width: 112pt; }
+.class-map.technician .c-power { width: 90pt; }
+.class-map thead th { font-size: 9.5pt; }
+.class-map tbody { font-size: var(--type); }
+.class-map .line > * { height: var(--row); }
+.class-map .start { border-left: 1pt solid var(--muted); }
+.class-map .seg { padding-left: 7pt; white-space: nowrap; }
+.class-map tbody .seg { font-weight: 700; }
+.class-map .none { font: 400 var(--small) var(--sans); color: var(--muted); }
+.class-map tbody .mode { padding-right: 9pt; font-size: var(--small); line-height: 1.1; }
+.class-map .mode .bar { height: 7pt; }
+.class-map .mode .key { width: 14pt; height: 9pt; margin-right: 5pt; vertical-align: -0.5pt; }
+.class-map .mode .key:is(.all, .dataonly) { visibility: hidden; }
+.class-map .power { padding-left: 7pt; border-left: 1pt solid var(--muted); white-space: nowrap; }
+.class-map tbody .power { font-size: calc(var(--type) - 1pt); }
+.class-map.technician tbody .power { font-size: 14pt; }
+.class-map tbody .notes { font-size: var(--small); line-height: 1.12; }
+.class-map .cont > * { border-top: 0; }
+.class-map .higher { padding: 4pt 0; font-size: 9.5pt; }
+.class-map .legend { padding: 4pt 0; font-size: 8.5pt; }
+.class-map .legend span { margin-right: 6pt; white-space: nowrap; }
+.class-map.technician .higher { font-size: 11.5pt; }
+.class-map.technician .legend { font-size: 9.5pt; }
+
+/* Both kinds of band map: band names and frequencies in fixed width, padded in
+   src/lib/monospace.ts so that the decimal points line up */
+:is(.band-map, .class-map) :is(tbody :is(.band, .lo, .hi, .seg), code) { font-family: var(--mono); }
+.class-map .dash, .words .dash { margin: 0 0.25em; }
+.dash { font-style: normal; }
+:is(.band-map, .class-map) code { font-size: 0.92em; }
 
 /* Exam charts */
 .exam .c-spine { width: 50pt; }

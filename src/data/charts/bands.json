@@ -17,7 +17,10 @@
     "technician": []
    },
    "power": "1 W EIRP",
-   "note": "Fixed stations only; notify UTC 30 days before."
+   "note": "Fixed stations only; notify UTC 30 days before.",
+   "classNotes": [
+    {"text": "Secondary."}
+   ]
   },
   {
    "band": "630 m",
@@ -35,7 +38,10 @@
     "technician": []
    },
    "power": "5 W EIRP",
-   "note": "Fixed stations only; notify UTC 30 days before. Transmitter 500 W PEP at most; 1 W EIRP in Alaska within 800 km of Russia."
+   "note": "Fixed stations only; notify UTC 30 days before. Transmitter 500 W PEP at most; 1 W EIRP in Alaska within 800 km of Russia.",
+   "classNotes": [
+    {"text": "Secondary."}
+   ]
   },
   {
    "band": "160 m",
@@ -71,7 +77,8 @@
      {"kind": "cw", "low": "3.525", "high": "3.600"}
     ]
    },
-   "power": "1.5 kW PEP"
+   "power": "1.5 kW PEP",
+   "classPower": {"technician": "200 W PEP"}
   },
   {
    "band": "75 m",
@@ -105,9 +112,15 @@
     ],
     "technician": []
    },
-   "power": "9.15 W ERP; channels 100 W",
+   "power": "9.15 W ERP",
+   "channelPower": "100 W ERP",
    "channels": ["5.332", "5.348", "5.373", "5.405"],
-   "note": "Channel centers shown. Up to 2.8 kHz wide."
+   "note": "Centers shown. Up to 2.8 kHz wide.",
+   "classNotes": [
+    {"text": "Secondary."},
+    {"text": "Up to 2.8 kHz wide, channels too."}
+   ],
+   "channelNote": "A phone, data or RTTY carrier may be 1.5 kHz below the center; CW is on the center."
   },
   {
    "band": "40 m",
@@ -128,7 +141,12 @@
      {"kind": "cw", "low": "7.025", "high": "7.125"}
     ]
    },
-   "power": "1.5 kW PEP"
+   "power": "1.5 kW PEP",
+   "classPower": {"technician": "200 W PEP"},
+   "classNotes": [
+    {"for": ["extra", "general"], "text": "Secondary in 7.200–7.300."},
+    {"for": ["extra", "general"], "text": "Phone and image also in 7.075–7.100 west of 130° W or south of 20° N."}
+   ]
   },
   {
    "band": "30 m",
@@ -145,7 +163,10 @@
     ],
     "technician": []
    },
-   "power": "200 W PEP"
+   "power": "200 W PEP",
+   "classNotes": [
+    {"text": "Secondary."}
+   ]
   },
   {
    "band": "20 m",
@@ -204,7 +225,8 @@
      {"kind": "cw", "low": "21.025", "high": "21.200"}
     ]
    },
-   "power": "1.5 kW PEP"
+   "power": "1.5 kW PEP",
+   "classPower": {"technician": "200 W PEP"}
   },
   {
    "band": "12 m",
@@ -245,7 +267,8 @@
      {"kind": "ssb", "low": "28.300", "high": "28.500"}
     ]
    },
-   "power": "1.5 kW PEP"
+   "power": "1.5 kW PEP",
+   "classPower": {"technician": "200 W PEP"}
   },
   {
    "band": "6 m",
@@ -309,7 +332,10 @@
     ]
    },
    "power": "50 W PEP",
-   "note": "Fixed message-forwarding stations only; give notice 30 days before."
+   "note": "Fixed message-forwarding stations only; give notice 30 days before.",
+   "classNotes": [
+    {"text": "Secondary."}
+   ]
   },
   {
    "band": "1.25 m",
@@ -348,7 +374,10 @@
     ]
    },
    "power": "1.5 kW PEP",
-   "note": "No transmitting in 420–430 north of Line A. 50 W PEP near some military bases."
+   "note": "No transmitting in 420–430 north of Line A. 50 W PEP near some military bases.",
+   "classNotes": [
+    {"text": "Secondary."}
+   ]
   },
   {
    "band": "33 cm",
@@ -368,7 +397,10 @@
     ]
    },
    "power": "1.5 kW PEP",
-   "note": "Closed in parts of TX, NM, CO and WY. 50 W PEP near White Sands."
+   "note": "Closed in parts of TX, NM, CO and WY. 50 W PEP near White Sands.",
+   "classNotes": [
+    {"text": "Secondary."}
+   ]
   },
   {
    "band": "23 cm",
@@ -387,7 +419,10 @@
      {"kind": "all", "low": "1240", "high": "1300"}
     ]
    },
-   "power": "1.5 kW PEP"
+   "power": "1.5 kW PEP",
+   "classNotes": [
+    {"text": "Secondary."}
+   ]
   },
   {
    "band": "13 cm",
@@ -406,7 +441,10 @@
      {"kind": "all", "low": "2300", "high": "2310"}
     ]
    },
-   "power": "1.5 kW PEP"
+   "power": "1.5 kW PEP",
+   "classNotes": [
+    {"text": "Secondary."}
+   ]
   },
   {
    "band": "13 cm",
@@ -425,7 +463,10 @@
      {"kind": "all", "low": "2390", "high": "2450"}
     ]
    },
-   "power": "1.5 kW PEP"
+   "power": "1.5 kW PEP",
+   "classNotes": [
+    {"text": "Secondary."}
+   ]
   }
  ],
  "higher": {

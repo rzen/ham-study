@@ -2,7 +2,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import part97 from '../src/data/rules/part97.json';
 import { CHARTS } from '../src/lib/chartList';
-import { bandChart, partOf, position, type Band, type ExamChart, type Kind, type License, type Segment } from '../src/lib/charts';
+import { bandChart, classRows, partOf, position, type Band, type ExamChart, type Kind, type License, type Segment } from '../src/lib/charts';
 import type { CardFile } from '../src/lib/cards';
 import { readCaption, readCodes, readSignals } from '../src/lib/codeCharts';
 import { tableText } from '../src/lib/tableMarkup';
@@ -146,12 +146,72 @@ describe('band map against Part 97', () => {
     expect(said('97.313', '(l)')).toMatch(/500 W PEP or a radiated power exceeding 5 W EIRP.*800 kilometers.*1 W EIRP/);
     expect(said('97.313', '(m)')).toMatch(/316 W in the 76-81 GHz/);
     const special: Record<string, string[]> = {
-      '2200 m': ['1 W EIRP'], '630 m': ['5 W EIRP'], '60 m': ['9.15 W ERP; channels 100 W'], '30 m': ['200 W PEP'], '1.25 m': ['50 W PEP', '1.5 kW PEP'],
+      '2200 m': ['1 W EIRP'], '630 m': ['5 W EIRP'], '60 m': ['9.15 W ERP'], '30 m': ['200 W PEP'], '1.25 m': ['50 W PEP', '1.5 kW PEP'],
     };
     for (const b of bandChart.bands) expect(special[b.band] ?? ['1.5 kW PEP'], b.band).toEqual(expect.arrayContaining(power(b.band)));
     expect(power('1.25 m')).toEqual(special['1.25 m']);
     expect(bandChart.higher.bands.filter((b) => b.power).map((b) => [b.band, b.power])).toEqual([['4 mm', '316 W EIRP']]);
+    expect(bandChart.bands.filter((b) => b.channelPower).map((b) => [b.band, b.channelPower])).toEqual([['60 m', '100 W ERP']]);
     expect(sections.get('97.313')).toBeDefined();
+  });
+
+  describe.each(['extra', 'general', 'technician'] as const)('the %s map', (license) => {
+    const rows = classRows(license);
+
+    it('has every band and edge 97.301 gives the class, and no other', () => {
+      const mine: Record<string, Range[]> = {};
+      for (const { band, segments } of rows) {
+        const ranges = (mine[band] ??= []);
+        for (const [, low, high] of plain(segments) as [Kind, number, number][]) {
+          const before = ranges.at(-1);
+          if (before && before[1] === low) before[1] = high;
+          else ranges.push([low, high]);
+        }
+      }
+      const higher = new Set(bandChart.higher.bands.map((b) => b.band));
+      const names = new Set(PARAGRAPHS[license].flatMap((p) => [...allowed.get(p)!.keys()]).filter((b) => !higher.has(b)));
+      expect(mine).toEqual(Object.fromEntries([...names].map((b) => [b, rangesOf(license, b)])));
+    });
+
+    it('gives the power limit of the class', () => {
+      // 97.313(c): 200 W on 30 m for everyone, and on the segments listed in (2) for Technicians
+      const limited = [...said('97.313', '(c)(2)').matchAll(/([\d.]+)-([\d.]+)/g)].map((m) => [Number(m[1]), Number(m[2])] as Range);
+      expect(limited).toHaveLength(4);
+      const everyone: Record<string, string> = { '2200 m': '1 W EIRP', '630 m': '5 W EIRP', '60 m': '9.15 W ERP', '30 m': '200 W PEP' };
+      for (const { band, segments, channels, power } of rows) {
+        if (channels) {
+          expect([band, power]).toEqual(['60 m', '100 W ERP']);
+          continue;
+        }
+        const inside = segments.filter((s) => limited.some(([lo, hi]) => Number(s.low) >= lo && Number(s.high) <= hi));
+        const low = license === 'technician' && inside.length > 0;
+        if (low) expect(inside, band).toHaveLength(segments.length);
+        const usual = segments[0]!.low === '219' ? '50 W PEP' : everyone[band] ?? '1.5 kW PEP';
+        expect(power, band).toBe(low ? '200 W PEP' : usual);
+      }
+    });
+
+    it('marks the secondary bands', () => {
+      const noted = rows.filter((r) => r.notes.includes('Secondary.')).map((r) => `${r.band} ${r.segments[0]!.low}`);
+      const all = ['2200 m 135.7', '630 m 472', '60 m 5.3515', '30 m 10.100', '1.25 m 219', '70 cm 420', '33 cm 902', '23 cm 1240', '13 cm 2300', '13 cm 2390'];
+      expect(noted).toEqual(license === 'technician' ? all.slice(4) : all);
+      expect(rows.find((r) => r.band === '40 m')!.notes.join(' ').includes('Secondary in 7.200–7.300')).toBe(license !== 'technician');
+    });
+  });
+
+  it('has the sharing rules the notes of the class maps rest on', () => {
+    const yields = /must not cause harmful interference to, and must accept interference from|shall not cause harmful interference to, and shall accept interference from/;
+    const shared: [string, RegExp][] = [
+      ['(b)', /70 cm band, the 33 cm band, the 23 cm band/], ['(d)', /13 cm band/], ['(g)(3)', /2200 m/], ['(g)(4)', /630 m/],
+      ['(h)', /60 m band/], ['(i)', /7\.2-7\.3 MHz/], ['(j)', /30 m band/], ['(l)(2)', /Amateur stations/],
+    ];
+    for (const [path, band] of shared) {
+      expect(said('97.303', path)).toMatch(yields);
+      expect(said('97.303', path)).toMatch(band);
+    }
+    expect(said('97.303', '(h)(3)')).toMatch(/phone, data, and RTTY.* 1\.5 kHz below the center frequency.*For CW emissions.*set to the center frequency/);
+    const far = emissions.filter((e) => e.standards.includes('11'));
+    expect(far.map((e) => [e.band, e.list, e.types])).toEqual([['40 m', ['7.075-7.100'], 'phone, image']]);
   });
 });
 

@@ -35,6 +35,7 @@ They are the only way to style a table, are defined under "Card tables" in [glob
 | `range`, `seg` | `th`, `td` | one cell across the first or second pair, with `colspan="2"`: a heading, or a statement such as "Entire band" |
 | `note` | `th`, `td` | last column, half the width; leave the cell empty if there is nothing to say |
 | `hang-1`, `hang-d1` | number cells | the number has one more digit, or a point and a digit, than the rest of its column; it hangs out so the decimal points line up |
+| `mono` | `table` | band names and the numbers in `lo`, `hi`, `seg-lo` and `seg-hi` in a fixed-width font. The build pads them with spaces so that the decimal points, and the units of the bands, line up; those cells may hold only a number, and `hang-…` is not needed |
 | `cont` | `tr` | second line of the row above, for a band in two pieces |
 | `divider` | `tbody` | a line across the table with its label: one `td` over all columns, holding a `span` with the key part in `strong` |
 | `terms` | `table` | named rules or terms in groups: `spine` (a plain label), a left-aligned `name`, then one to three `text` columns. See [Grouped terms](#grouped-terms) |

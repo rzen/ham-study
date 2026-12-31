@@ -1,5 +1,7 @@
 **December 2026**
 
+New printable band maps for Technician, General and Amateur Extra show only your own frequencies in larger type.
+
 Reference card tables now fit the screen on phones instead of running off the edge, and several cards group related rows into one table.
 
 Fourteen reference cards were reorganized for easier reading, and seventeen more gained drawings.

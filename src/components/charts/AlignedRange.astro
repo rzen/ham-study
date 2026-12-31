@@ -1,0 +1,6 @@
+---
+// A range in a fixed-width column; `point` comes from pointColumn().
+interface Props { range: { low: string; high: string }; point: (value: string) => string }
+const { range, point } = Astro.props;
+---
+{point(range.low)}<i class="dash">–</i>{point(range.high)}

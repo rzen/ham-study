@@ -1,6 +1,7 @@
 ---
 import type { GetStaticPaths } from 'astro';
 import BandMap from '../../components/charts/BandMap.astro';
+import ClassBandMap from '../../components/charts/ClassBandMap.astro';
 import Codes from '../../components/charts/Codes.astro';
 import Exam from '../../components/charts/Exam.astro';
 import QSignals from '../../components/charts/QSignals.astro';
@@ -17,6 +18,7 @@ const shows = (slug: string) => chart.slug === slug || chart.slug === 'all';
 
 <Chart chart={chart}>
   {shows('bands') && <BandMap />}
+  {POOL_IDS.filter((id) => shows(`bands-${id}`)).map((id) => <ClassBandMap license={id} />)}
   {POOL_IDS.filter(shows).map((pool) => <Exam pool={pool} />)}
   {shows('q-signals') && <QSignals />}
   {shows('codes') && <Codes />}

@@ -2,15 +2,19 @@
 // built. The output is re-written from the parsed tree, so nothing that is not
 // named here can reach a page. The guide is docs/card-tables.md.
 import { DOMParser } from '@xmldom/xmldom';
+import { bandName, pointColumn } from './monospace';
 
 /** The only way a table gets a look: see "Card tables" in src/styles/global.css. */
 export const TABLE_CLASSES: ReadonlySet<string> = new Set([
   'spine', 'name', 'lo', 'hi', 'seg-lo', 'seg-hi', 'range', 'seg', 'note',
-  'hang-1', 'hang-d1',
+  'hang-1', 'hang-d1', 'mono',
   'cont', 'divider',
   'terms', 'text', 'quiet',
   'codes', 'ask', 'say', 'exam', 'common',
 ]);
+
+/** the columns of numbers */
+const NUMBERS = ['lo', 'hi', 'seg-lo', 'seg-hi'];
 
 const INLINE = ['span', 'strong', 'em', 'abbr', 'sub', 'sup', 'br'];
 const TEXT = ['#text', ...INLINE];
@@ -87,6 +91,8 @@ export function parseCardTable(source: string, name: string): CardTable {
   /** headings of the text columns of a `terms` table */
   const headings: string[] = [];
   let terms = false;
+  /** in a `mono` table, how to pad the numbers of each column */
+  const points = new Map<string, (value: string) => string>();
   /** what the note column holds, when its heading says more than "Notes" */
   let noteHeading = '';
 
@@ -108,7 +114,16 @@ export function parseCardTable(source: string, name: string): CardTable {
     if (role) attributes += ` role="${role}"`;
 
     const classes = given.get('class')?.split(/\s+/) ?? [];
-    if (tag === 'table') terms = classes.includes('terms');
+    if (tag === 'table') {
+      terms = classes.includes('terms');
+      if (classes.includes('mono')) {
+        const found = Array.from((node as unknown as { getElementsByTagName(n: string): ArrayLike<XmlNode & { textContent: string }> }).getElementsByTagName('td'));
+        for (const column of NUMBERS) {
+          const own = found.filter((td) => Array.from(td.attributes ?? []).some((a) => a.name === 'class' && a.value.split(/\s+/).includes(column)));
+          points.set(column, pointColumn(own.map((td) => td.textContent.trim())));
+        }
+      }
+    }
 
     const key = given.get('data-row');
     if (key && key !== rows.at(-1)) {
@@ -141,6 +156,14 @@ export function parseCardTable(source: string, name: string): CardTable {
     }
     if (tag === 'col' || tag === 'br') return `<${tag}${attributes}>`;
     if (tag === 'th' || tag === 'td') inner = inner.trim();
+    if (points.size && tag === 'td') {
+      const column = NUMBERS.find((c) => classes.includes(c));
+      if (column) {
+        if (!/^\d+(\.\d+)?$/.test(inner)) fail(`"${inner}" in a ${column} cell of a mono table is not a number`);
+        inner = points.get(column)!(inner);
+      }
+    }
+    if (points.size && tag === 'th' && scope === 'row') inner = bandName(inner);
     if (tag === 'th' && scope === 'col') {
       const heading = (node as XmlNode & { textContent: string }).textContent.replace(/\s+/g, ' ').trim();
       if (classes.includes('text')) headings.push(heading);

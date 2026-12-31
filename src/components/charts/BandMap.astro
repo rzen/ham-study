@@ -1,6 +1,8 @@
 ---
 import part97 from '../../data/rules/part97.json';
 import { PARTS, bandChart, runs, type Band, type License, type Segment } from '../../lib/charts';
+import { bandName, pointColumn } from '../../lib/monospace';
+import AlignedRange from './AlignedRange.astro';
 import SheetFooter from './SheetFooter.astro';
 
 const LICENSES: { id: License; title: string }[] = [
@@ -23,6 +25,12 @@ const continues = (list: Band[], i: number) => list[i - 1]?.band === list[i]!.ba
 /** Percent along the band. */
 const at = (b: Band, mhz: string) => ((Number(mhz) - Number(b.low)) / (Number(b.high) - Number(b.low))) * 100;
 const bar = (b: Band, s: Segment) => `left:${at(b, s.low).toFixed(3)}%;width:${(at(b, s.high) - at(b, s.low)).toFixed(3)}%`;
+/** Decimal points line up down every column, across the kHz and MHz parts. */
+const edge = pointColumn(bands.flatMap((b) => [b.low, b.high]));
+const ends = (segments: (Segment | undefined)[]) => segments.flatMap((s) => (s ? [s.low, s.high] : []));
+const inHf = bands.filter(detailed);
+const hf = pointColumn(ends(inHf.flatMap((b) => LICENSES.flatMap(({ id }) => b.use[id]))));
+const spoken = [0, 1].map((i) => pointColumn(ends(bands.filter((b) => b.use.technician.length && !detailed(b)).map((b) => b.use.extra[i]))));
 const first = (list: Band[], i: number) => i === 0;
 ---
 
@@ -64,9 +72,9 @@ const first = (list: Band[], i: number) => i === 0;
                     <b>{group.part}</b><small>{group.range}</small>
                   </th>
                 )}
-                <th class="band" rowspan={rowsOf(b)}>{continues(group.bands, i) ? '' : b.band}</th>
-                <td class="lo" rowspan={rowsOf(b)}>{b.low}</td>
-                <td class="hi" rowspan={rowsOf(b)}>{b.high}</td>
+                <th class="band" rowspan={rowsOf(b)}>{continues(group.bands, i) ? '' : bandName(b.band)}</th>
+                <td class="lo" rowspan={rowsOf(b)}>{edge(b.low)}</td>
+                <td class="hi" rowspan={rowsOf(b)}>{edge(b.high)}</td>
                 {detailed(b) ? (
                   LICENSES.map(({ id }) => {
                     const low = find(b, id, 'data', 'cw');
@@ -75,9 +83,9 @@ const first = (list: Band[], i: number) => i === 0;
                       <td colspan="2" rowspan="2" class="seg start none">not available</td>
                     ) : (
                       <>
-                        <td class="seg start">{low ? range(low) : '—'}</td>
+                        <td class="seg start">{low ? <AlignedRange range={low} point={hf} /> : '—'}</td>
                         <td class="seg">
-                          {low?.kind === 'cw' ? <em>CW only</em> : high ? <>{range(high)}{high.kind === 'ssb' && <em> SSB</em>}</> : '—'}
+                          {low?.kind === 'cw' ? <em>CW only</em> : high ? <><AlignedRange range={high} point={hf} />{high.kind === 'ssb' && <em> SSB</em>}</> : '—'}
                         </td>
                       </>
                     );
@@ -85,20 +93,20 @@ const first = (list: Band[], i: number) => i === 0;
                 ) : b.use.technician.length ? (
                   <td colspan="6" class="words start">
                     <b>All classes</b>
-                    {b.use.extra.map((s) => <span>{range(s)} <em>{mode[s.kind]}</em></span>)}
+                    {b.use.extra.map((s, k) => <span><code><AlignedRange range={s} point={spoken[k]!} /></code> <em>{mode[s.kind]}</em></span>)}
                     {b.note && <small>{b.note}</small>}
                   </td>
                 ) : (
                   <>
                     <td colspan="4" class="words start">
-                      {b.channels && <b>{range(b)} and channels {b.channels.join(', ')}</b>}
+                      {b.channels && <b><code>{range(b)}</code> and channels <code>{b.channels.join(', ')}</code></b>}
                       {b.use.extra.map((s) => <span>{!b.channels && 'Entire band, '}<em>{mode[s.kind]}</em></span>)}
                       {b.note && <small>{b.note}</small>}
                     </td>
                     <td colspan="2" class="seg start none">not available</td>
                   </>
                 )}
-                <td class="power" rowspan={rowsOf(b)}>{b.power}</td>
+                <td class="power" rowspan={rowsOf(b)}>{b.power}{b.channelPower && `; channels ${b.channelPower.replace(' ERP', '')}`}</td>
               </tr>
               {detailed(b) && (
                 <tr class="bars">
@@ -115,7 +123,7 @@ const first = (list: Band[], i: number) => i === 0;
   </table>
   <p class="higher">
     <strong>Higher bands (GHz), all classes, all modes:</strong>
-    {higher.bands.map((b) => <span><b>{b.band}</b> {range(b)}{b.power && ` (${b.power})`}</span>)}
+    {higher.bands.map((b) => <span><b>{b.band}</b> <code>{range(b)}</code>{b.power && ` (${b.power})`}</span>)}
     <span>and everything above {higher.above}</span>
   </p>
   <div class="legend">

@@ -642,6 +642,11 @@
   /* digits past the column's usual precision hang out, so the points line up */
   .card-html .hang-1 { padding-right: calc(var(--pad) - 1ch); }
   .card-html .hang-d1 { padding-right: calc(var(--pad) - 1.45ch); }
+  /* fixed width: the build pads the numbers, so the points line up without hanging */
+  .card-html .mono tbody :is(.name, .lo, .hi, .seg-lo, .seg-hi) { font-family: var(--font-mono); font-size: 0.875em; }
+  .card-html .mono :is(.hang-1, .hang-d1) { padding-right: var(--pad); }
+  .card-html .mono :is(.lo, .seg-lo) { --pad: 1.1em; }
+  .card-html .mono :is(.hi, .seg-hi) { --pad: 0.5em; }
   .card-html .note { width: 50%; }
   .card-html tbody .note { font-size: 0.9333em; }
   .card-html tbody:last-child { border-bottom: 1px solid var(--muted); }
@@ -699,6 +704,9 @@
     .card-html :is(.hi, .seg-hi) { --pad: 0.65em; padding-left: 0; }
     .card-html td:is(.hi, .seg-hi)::before { left: -0.65em; }
     .card-html .seg { padding-left: 0.6em; white-space: normal; }
+    .card-html .mono tbody :is(.name, .lo, .hi, .seg-lo, .seg-hi) { font-size: 0.8125em; }
+    .card-html .mono :is(.lo, .seg-lo) { --pad: 1.2em; }
+    .card-html .mono :is(.hi, .seg-hi) { --pad: 0.3em; }
     .card-html thead :is(.name, .range, .seg) { align-self: end; padding-bottom: 0; }
     .card-html tbody .spine { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 0.6rem; padding: 0.7rem 0 0.2rem; border: 0; }
     .card-html tbody .note { grid-column: 1 / -1; padding: 0 0.5rem 0.4rem 1.1em; border: 0; font-size: 1em; color: var(--muted); }

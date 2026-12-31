@@ -4,6 +4,7 @@ import type { PoolId } from './types';
 
 export type Part = 'LF' | 'MF' | 'HF' | 'VHF' | 'UHF' | 'SHF';
 export type License = 'extra' | 'general' | 'technician';
+export const LICENSE_NAMES: Record<License, string> = { technician: 'Technician', general: 'General', extra: 'Amateur Extra' };
 
 /** What may be sent on a segment. CW is allowed in all of them but `dataonly`. */
 export type Kind = 'cw' | 'data' | 'phone' | 'ssb' | 'noimage' | 'dataonly' | 'all';
@@ -20,7 +21,16 @@ export interface Band {
   /** 60 m: center frequencies of the channels outside the segment */
   channels?: string[];
   power: string;
+  /** 60 m: the limit on the channels */
+  channelPower?: string;
+  /** a class with a lower limit than `power` */
+  classPower?: Partial<Record<License, string>>;
+  /** on every chart, but for 60 m only on the full map, which has the channels on the same line */
   note?: string;
+  /** only on the charts of one class, which have more room; `for` when not every class needs it */
+  classNotes?: { text: string; for?: License[] }[];
+  /** 60 m: goes with the channels, on the charts of one class */
+  channelNote?: string;
 }
 
 export interface BandChart {
@@ -30,6 +40,29 @@ export interface BandChart {
 }
 
 export const bandChart = bandsJson as BandChart;
+
+/** A line on the band map of one class. */
+export interface ClassRow {
+  band: string;
+  part: Part;
+  /** empty on the line of the 60 m channels */
+  segments: Segment[];
+  channels?: string[];
+  power: string;
+  notes: string[];
+}
+
+/** What one class may use: its own segments and limits, without the bands it has no part of. */
+export function classRows(license: License): ClassRow[] {
+  return bandChart.bands.filter((b) => b.use[license].length).flatMap((b) => {
+    const { band, part } = b;
+    const notes = (b.classNotes ?? []).filter((n) => !n.for || n.for.includes(license)).map((n) => n.text);
+    if (b.note && !b.channels) notes.push(b.note);
+    const row: ClassRow = { band, part, segments: b.use[license], power: b.classPower?.[license] ?? b.power, notes };
+    if (!b.channels) return [row];
+    return [row, { band, part, segments: [], channels: b.channels, power: b.channelPower!, notes: b.channelNote ? [b.channelNote] : [] }];
+  });
+}
 
 /** A tested fact about one place in the spectrum; neither range nor `freq` means the whole band. */
 export interface ExamRow {

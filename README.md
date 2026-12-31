@@ -43,7 +43,7 @@ Reference cards (117) are attached to questions in all three pools: 393 Technici
 - **Progress chart**: a slim column per subelement showing how much you know and how much needs follow-up, in the study screen and on each license card on the home page, with when you started and how your last practice run went.
 - **Reference cards** (`/reference/`): band plan, formulas, decibels and other background shown under an explanation, with the row the question is about highlighted. Some carry openly licensed photographs, credited under each one. Hidden in practice mode until you commit an answer. The list of cards can be searched by any word on a card and filtered by illustration (drawings, photos, or still wanted), and both are kept in the URL.
 - **Reference cards** below the question and explanation at full width, or beside the question in the explanation pane: choose with **Reference** in the rail.
-- **Wall charts** (`/charts/`): the US amateur band map with what each license class may use, one chart per license of the frequencies its questions ask about, the Q signals, and CW codes with phonetics, each a one-page PDF.
+- **Wall charts** (`/charts/`): the US amateur band map with what each license class may use, a larger-type band map for each license with only its own frequencies, one chart per license of the frequencies its questions ask about, the Q signals, and CW codes with phonetics, each a one-page PDF.
 - **Question list** (`/<pool>/questions/`): search, filter and sort every question, see your status and last practice result, expand a row for answers and explanation, flag it there, or open it in study. The view is kept in the URL.
 - **Buttons stay put**: Back, Next and the two flag buttons sit above the question and stick to the top; the set flag shows as pressed (press it again to clear).
 - **Changelog** (`/changelog/`), generated from [CHANGELOG.md](CHANGELOG.md).
@@ -195,17 +195,17 @@ A card can carry drawings: hand-written SVG files in `src/data/cards/figures/`, 
 
 ## Wall charts
 
-Six US Letter pages at `/charts/`, meant to be printed: a band map, the frequencies on each exam, the Q signals, and CW codes with phonetics. The PDFs are in `public/charts/` and **are committed**, because the deploy workflow has no Chrome.
+Nine US Letter pages at `/charts/`, meant to be printed: the full band map, a band map for each license class, the frequencies on each exam, the Q signals, and CW codes with phonetics. The PDFs are in `public/charts/` and **are committed**, because the deploy workflow has no Chrome.
 
 | What | Where |
 |---|---|
-| Data | `src/data/charts/bands.json` and `<pool>.json`; the last two charts read the cards `q-signals-full` and `cw-codes-and-phonetics` through `src/lib/codeCharts.ts` |
+| Data | `src/data/charts/bands.json` (all four band maps) and `<pool>.json`; the last two charts read the cards `q-signals-full` and `cw-codes-and-phonetics` through `src/lib/codeCharts.ts` |
 | Pages | `src/pages/charts/`, `src/components/charts/`, the list in `src/lib/chartList.ts` |
 | Print styles | `src/styles/charts.css`, separate from the site's |
 
 After changing any of these, or the rules, pools or cards behind them, run `npm run charts:pdf` and commit the PDFs. It builds the site, prints each chart with the local Chrome (set `CHROME` if it is not found), and fails if something does not fit or a page count is wrong.
 
-`npm test` works out the band map again from Part 97. For the exam charts it checks that every number appears in the questions cited; whether a fact matches the keyed answer is for you to read. `npm run charts:candidates -- <pool>` lists every question that mentions a frequency or a band, the starting point for a new pool edition.
+`npm test` works out the band maps again from Part 97. For the exam charts it checks that every number appears in the questions cited; whether a fact matches the keyed answer is for you to read. `npm run charts:candidates -- <pool>` lists every question that mentions a frequency or a band, the starting point for a new pool edition.
 
 ## Licensing
 
