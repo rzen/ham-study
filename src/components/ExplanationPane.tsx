@@ -6,7 +6,8 @@ import { RichText } from './RichText';
 
 interface Props {
   question: Question;
-  group: Group | undefined;
+  /** named in the footer; unset where the question's header already names it */
+  group?: Group | undefined;
   entry: Explanation | undefined;
   /** false in practice mode until the answer is committed, and in study mode while delayed */
   revealed: boolean;
@@ -57,24 +58,26 @@ export function ExplanationPane({ question: q, group, entry, revealed, delayed, 
           )}
           {entry?.rules?.map((rule) => <Regulation key={rule.cite} rule={rule} />)}
           <ReferenceSection cards={cards} />
-          <p class="mt-5 border-t border-line pt-3 text-sm text-muted">
-            {group ? label(group) : q.group}
-            {refLinks.length > 0 && (
-              <span class="mt-1 block font-mono text-xs">
-                FCC rule:{' '}
-                {refLinks.map((r, i) => {
-                  const href = r.href ?? r.officialUrl;
-                  return (
-                    <span key={r.cite}>
-                      {i > 0 && ', '}
-                      <a class="link" href={href}>§ {r.cite}</a>
-                    </span>
-                  );
-                })}
-              </span>
-            )}
-            {q.otherRefs && <span class="mt-1 block font-mono text-xs">Also cited: {q.otherRefs.join(', ')}</span>}
-          </p>
+          {(group || refLinks.length > 0 || q.otherRefs) && (
+            <p class="mt-5 border-t border-line pt-3 text-sm text-muted">
+              {group && <span class="mb-1 block">{label(group)}</span>}
+              {refLinks.length > 0 && (
+                <span class="block font-mono text-xs">
+                  FCC rule:{' '}
+                  {refLinks.map((r, i) => {
+                    const href = r.href ?? r.officialUrl;
+                    return (
+                      <span key={r.cite}>
+                        {i > 0 && ', '}
+                        <a class="link" href={href}>§ {r.cite}</a>
+                      </span>
+                    );
+                  })}
+                </span>
+              )}
+              {q.otherRefs && <span class={`block font-mono text-xs ${refLinks.length > 0 ? 'mt-1' : ''}`}>Also cited: {q.otherRefs.join(', ')}</span>}
+            </p>
+          )}
         </div>
       )}
     </aside>

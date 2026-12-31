@@ -65,8 +65,7 @@ export function QuestionCard(p: Props) {
             <div class="place">
               <p>{p.place.subelement.id} · {p.place.subelement.title}</p>
               {p.place.group.title && (
-                // Cut to two lines; the explanation's footer has all of it.
-                <p class="place-group" title={p.place.group.title}>{p.place.group.id} · {p.place.group.title}</p>
+                <p class="place-group">{p.place.group.id} · {p.place.group.title}</p>
               )}
             </div>
           )}

@@ -309,7 +309,6 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
               />
               <ExplanationPane
                 question={peeked}
-                group={place?.group}
                 entry={data.explanations[peeked.id]}
                 revealed={revealed}
                 delayed={delayed}
@@ -337,7 +336,6 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
             />
             <ExplanationPane
               question={question}
-              group={place?.group}
               entry={data.explanations[question.id]}
               revealed={revealed}
               delayed={delayed}

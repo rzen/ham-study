@@ -473,7 +473,7 @@
   }
   /* Subelement and group above the question id: context, kept quiet. */
   .place { margin-bottom: 0.6rem; color: var(--muted); font-size: 0.8125rem; line-height: 1.4; }
-  .place-group { font-size: 0.75rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  .place-group { font-size: 0.75rem; }
   .question {
     margin-top: 0.6rem;
     font-size: clamp(1.2rem, 1rem + 1.2vw, 1.45rem);
