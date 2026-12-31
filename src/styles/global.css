@@ -931,3 +931,14 @@
 @media (min-width: 1280px) {
   main:has(.rail-layout) { max-width: 1540px; }
 }
+
+/* Typeset formulas (KaTeX, see src/pages/math.css.ts). Unlayered, and one class
+   more specific than KaTeX's own rules, so that these win. */
+.math .katex, .math-display .katex { font-size: 1.12em; }
+.math-display { margin-top: 0.75rem; padding-block: 0.2rem; overflow: auto hidden; }
+.math-display .katex-display { margin: 0; }
+/* At the left like the text, breaking after "=" where it must; what still does not fit scrolls. */
+.math-display .katex-display > .katex { text-align: left; white-space: normal; }
+.math-display .katex-display .katex-base { margin-block: 0.15em; }
+.card-formulas dt.math-display { margin-top: 0; }
+.card-formulas:has(.math-display) { row-gap: 0.7rem; }

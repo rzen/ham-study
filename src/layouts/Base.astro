@@ -2,14 +2,17 @@
 import { withBase } from '../lib/url';
 import SiteFooter from '../components/SiteFooter.astro';
 import '../styles/global.css';
+import { version as katexVersion } from 'katex';
 import { THEME_KEY } from '../lib/theme';
 
 interface Props {
   title: string;
   /** room for two panes on the study screen */
   wide?: boolean;
+  /** the page can show typeset formulas */
+  math?: boolean;
 }
-const { title, wide = false } = Astro.props;
+const { title, wide = false, math = false } = Astro.props;
 ---
 
 <!doctype html>
@@ -20,6 +23,7 @@ const { title, wide = false } = Astro.props;
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
     <title>{title}</title>
+    {math && <link rel="stylesheet" href={withBase(`/math.css?v=${katexVersion}`)} />}
     {/* Inline and first, so a chosen theme is on the page before it paints. */}
     <script is:inline define:vars={{ key: THEME_KEY }}>
       const apply = () => {

@@ -1,5 +1,6 @@
-import type { CardBlock, CardFile, CardRef, PhotoItem } from './cards';
+import type { CardBlock, CardFile, CardRef, FormulaItem, PhotoItem } from './cards';
 import type { PhotoCredit } from './photos';
+import type { MathHtml } from './richtext';
 
 export type PoolId = 'technician' | 'general' | 'extra';
 export const POOL_IDS: readonly PoolId[] = ['technician', 'general', 'extra'];
@@ -52,7 +53,9 @@ export type ServedPhoto = PhotoItem &
 
 /** A reference card as served: source links already resolved. */
 export type ServedBlock =
-  | Exclude<CardBlock, { type: 'figure' | 'photos' | 'html' }>
+  | Exclude<CardBlock, { type: 'figure' | 'photos' | 'html' | 'formulas' }>
+  /** html: the item's `tex`, typeset; math: the formulas in its label */
+  | (Omit<Extract<CardBlock, { type: 'formulas' }>, 'items'> & { items: (FormulaItem & { html?: string; math?: MathHtml })[] })
   /** each item with its file's URL (base path included) and credit */
   | (Omit<Extract<CardBlock, { type: 'photos' }>, 'items'> & { items: ServedPhoto[] })
   /** html: the sanitized table, to be inlined */
@@ -66,7 +69,13 @@ export interface CardData extends Omit<CardFile, 'sources' | 'blocks'> {
   sources: { label: string; href: string; external: boolean }[];
 }
 
-export interface Explanation { why: string; tip?: string; rules?: RuleQuote[] }
+export interface Explanation {
+  why: string;
+  tip?: string;
+  rules?: RuleQuote[];
+  /** the formulas in `why` and `tip`, typeset; unset if there are none */
+  math?: MathHtml;
+}
 
 /** Shape served at /data/<pool>.json */
 export interface PoolData extends Pool {

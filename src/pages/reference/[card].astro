@@ -14,9 +14,10 @@ const users = cardUsers(card.id);
 const wanted = wantedLine(card.wanted);
 // Only photos need the script here: it enlarges them in place.
 const live = card.blocks.some((b) => b.type === 'photos');
+const math = card.blocks.some((b) => b.type === 'formulas' && b.items.some((i) => i.html || i.math));
 ---
 
-<Base title={`${card.title} · Ham Study`} wide>
+<Base title={`${card.title} · Ham Study`} wide math={math}>
   <header>
     <a class="callsign hover:underline" href={withBase('/reference/')}>&larr; Reference cards</a>
     <h1 class="mt-2 text-2xl font-semibold tracking-tight">{card.title}</h1>

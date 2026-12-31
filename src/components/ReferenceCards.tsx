@@ -2,7 +2,7 @@ import { useId, useRef } from 'preact/hooks';
 import { fullRows } from '../lib/referenceLayout';
 import { markRow, plainCell, stacksWhenNarrow } from '../lib/tableMarkup';
 import { withBase } from '../lib/url';
-import type { Inline } from '../lib/richtext';
+import type { Inline, MathHtml } from '../lib/richtext';
 import { parseRichText } from '../lib/richtext';
 import type { CardData, PoolData, ServedBlock, ServedPhoto } from '../lib/types';
 import { RichText, render } from './RichText';
@@ -13,8 +13,8 @@ export interface ShownCard { card: CardData; row?: string | undefined }
 export const cardsFor = (data: PoolData, questionId: string): ShownCard[] =>
   (data.attachments[questionId] ?? []).map((ref) => ({ card: data.cards[ref.card]!, row: ref.row }));
 
-const inline = (source: string) =>
-  parseRichText(source).flatMap((p: Inline[], i) => (i ? [' ', ...render(p)] : render(p)));
+const inline = (source: string, math?: MathHtml) =>
+  parseRichText(source, math !== undefined).flatMap((p: Inline[], i) => (i ? [' ', ...render(p, math)] : render(p, math)));
 
 function CardFigure({ block }: { block: Extract<ServedBlock, { type: 'figure' }> }) {
   // The same card can be on the page twice; each copy needs its own ids.
@@ -126,8 +126,13 @@ export function CardBody({ card, row }: ShownCard) {
               <dl key={i} class="card-formulas">
                 {block.items.map((f) => (
                   <div key={f.expr}>
-                    <dt><code>{f.expr}</code></dt>
-                    <dd>{inline(f.label)}</dd>
+                    {f.html ? (
+                      // Markup from src/lib/math.ts, made at build time.
+                      <dt class="math-display" dangerouslySetInnerHTML={{ __html: f.html }} />
+                    ) : (
+                      <dt><code>{f.expr}</code></dt>
+                    )}
+                    <dd>{inline(f.label, f.math)}</dd>
                   </div>
                 ))}
               </dl>

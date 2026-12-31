@@ -3,7 +3,7 @@
 
 export type CardBlock =
   | { type: 'table'; columns: string[]; rows: { key?: string; cells: string[] }[] }
-  | { type: 'formulas'; items: { expr: string; label: string }[] }
+  | { type: 'formulas'; items: FormulaItem[] }
   | { type: 'list'; items: { term: string; text: string }[] }
   | { type: 'text'; text: string }
   /** a drawing, src/data/cards/figures/<name>.svg; see docs/card-figures.md */
@@ -12,6 +12,9 @@ export type CardBlock =
   | { type: 'html'; name: string }
   /** photographs, src/data/cards/photos/; see docs/card-photos.md */
   | { type: 'photos'; items: PhotoItem[]; caption?: string };
+
+/** `tex` is `expr` in LaTeX and is shown in its place; `expr` stays, for searching. `label` may hold $maths$. See docs/explanation-math.md */
+export interface FormulaItem { expr: string; label: string; tex?: string }
 
 /** `image` names an entry in photos/credits.json; `row` is a table row of the same card */
 export interface PhotoItem { image: string; label: string; row?: string }
@@ -99,6 +102,7 @@ export function validateCard(value: unknown, path: string, tableRows?: TableRows
         list(b.items, `${at}.items`).forEach((item) => {
           const o = object(item, `${at} item`);
           for (const field of fields) string(o[field], `${at}.${field}`);
+          if (b.type === 'formulas' && o.tex !== undefined) string(o.tex, `${at}.tex`);
         });
         break;
       }

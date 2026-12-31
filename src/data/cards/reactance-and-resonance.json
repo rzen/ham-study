@@ -5,9 +5,9 @@
  "blocks": [
   {"type": "figure", "name": "reactance-and-resonance", "alt": "Reactance against frequency: inductive reactance X_L rises in a straight line, capacitive reactance X_C falls, and they are equal at the resonant frequency f₀. Below f₀ a series circuit looks capacitive and a parallel circuit inductive; above f₀ the series circuit looks inductive and the parallel circuit capacitive.", "caption": "Resonance is where the two reactances are equal."},
   { "type": "formulas", "items": [
-    { "expr": "X_L = 2πfL", "label": "inductive reactance, rises with frequency" },
-    { "expr": "X_C = 1 / (2πfC)", "label": "capacitive reactance, falls with frequency" },
-    { "expr": "f₀ = 1 / (2π√(LC))", "label": "resonant frequency, where X_L = X_C" }
+    { "expr": "X_L = 2πfL", "tex": "X_\\text{L} = 2\\pi f L", "label": "inductive reactance, rises with frequency" },
+    { "expr": "X_C = 1 / (2πfC)", "tex": "X_\\text{C} = \\frac{1}{2\\pi f C}", "label": "capacitive reactance, falls with frequency" },
+    { "expr": "f₀ = 1 / (2π√(LC))", "tex": "f_0 = \\frac{1}{2\\pi\\sqrt{LC}}", "label": "resonant frequency, where $X_\\text{L} = X_\\text{C}$" }
   ] },
   { "type": "table", "columns": ["At resonance", "Series", "Parallel"], "rows": [
     { "key": "impedance", "cells": ["Impedance", "**Minimum**, about R", "**Maximum**, about R"] },

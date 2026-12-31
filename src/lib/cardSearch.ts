@@ -6,7 +6,7 @@ import { tableText } from './tableMarkup';
 import type { ServedBlock } from './types';
 
 const plain = (nodes: Inline[]): string =>
-  nodes.map((n) => (n.type === 'bold' ? plain(n.children) : n.text)).join('');
+  nodes.map((n) => (n.type === 'bold' ? plain(n.children) : n.type === 'math' ? n.tex : n.text)).join('');
 
 /** The parts of a served block that carry words: photos need no file or credit here. */
 type SearchBlock =

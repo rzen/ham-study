@@ -3,6 +3,7 @@ import { toRef, validateCard, type AttachFile, type PhotoItem } from '../lib/car
 import { parseCardTable, type CardTable } from '../lib/cardTable';
 import { sanitizeFigure } from '../lib/figure';
 import { validateCredit } from '../lib/photos';
+import { renderMath, renderTex } from '../lib/math';
 import { mergeExplanations } from '../lib/pool';
 import { withBase } from '../lib/url';
 import { ruleLink, ruleQuote, type Rules } from '../lib/rules';
@@ -71,6 +72,18 @@ function photo(item: PhotoItem, card: string): ServedPhoto[] {
   }
 }
 
+/** Typeset formulas. A broken one fails the build; dev shows its source instead. */
+function typeset<T>(where: string, make: () => T, otherwise: T): T {
+  try {
+    return make();
+  } catch (e) {
+    const error = new Error(`${where}: ${(e as Error).message}`);
+    if (!import.meta.env.DEV) throw error;
+    console.warn(error.message);
+    return otherwise;
+  }
+}
+
 /** Every written reference card, by title. */
 export const cards: CardData[] = Object.entries(cardFiles)
   .map(([path, file]) => {
@@ -86,6 +99,16 @@ export const cards: CardData[] = Object.entries(cardFiles)
       if (b.type === 'figure') return { ...b, svg: figure(b.name, path) };
       if (b.type === 'html') return { ...b, html: table(b.name).html };
       if (b.type === 'photos') return { ...b, items: b.items.flatMap((item) => photo(item, path)) };
+      if (b.type === 'formulas') {
+        return {
+          ...b,
+          items: b.items.map((item) => {
+            const html = item.tex && typeset(path, () => renderTex(item.tex!, true), '');
+            const math = typeset(path, () => renderMath(item.label), {});
+            return { ...item, ...(html ? { html } : {}), ...(math ? { math } : {}) };
+          }),
+        };
+      }
       return b;
     });
     return { ...card, blocks, sources };
@@ -128,6 +151,8 @@ export function poolData(id: PoolId): PoolData {
     } catch (e) {
       throw new Error(`Explanation ${questionId}: ${(e as Error).message}`);
     }
+    const math = typeset(`Explanation ${questionId}`, () => renderMath(entry.why, entry.tip), {});
+    if (math) explanation.math = math;
     return [questionId, explanation] as const;
   });
   const cites = new Set(pool.questions.flatMap((q) => q.refs ?? []));

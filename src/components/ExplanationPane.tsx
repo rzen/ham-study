@@ -42,11 +42,11 @@ export function ExplanationPane({ question: q, group, entry, revealed, refLinks,
         <div key={q.id} class="explanation">
           {entry ? (
             <>
-              <RichText source={entry.why} />
+              <RichText source={entry.why} math={entry.math} />
               {entry.tip && (
                 <div class="tip">
                   <strong>Memory aid</strong>
-                  <RichText source={entry.tip} />
+                  <RichText source={entry.tip} math={entry.math} />
                 </div>
               )}
             </>

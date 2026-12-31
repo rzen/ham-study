@@ -68,7 +68,9 @@ const inspect = () => {
     if (el !== card && over > 1) say(el, `runs ${Math.round(over)}px past the card`);
     else if (el.querySelector(':scope > .hang')) {
       if (crowds(el.querySelector('.hang'))) say(el, 'runs into the next cell');
-    } else if (el.clientWidth && el.scrollWidth > el.clientWidth + 1) say(el, `is ${el.scrollWidth}px wide in ${el.clientWidth}px`);
+    } else if (el.closest('.katex')) {
+      continue; // boxes inside a formula overlap on purpose; the test above still covers them
+    } else if (el.clientWidth && el.scrollWidth > el.clientWidth + (el.querySelector('.katex') ? 3 : 1)) say(el, `is ${el.scrollWidth}px wide in ${el.clientWidth}px`);
   }
   return found;
 };

@@ -5,6 +5,7 @@ interface Props { text: string }
 const flat = (parts: Inline[]): { tag: 'b' | 'code' | 'span'; text: string }[] =>
   parts.flatMap((p) => p.type === 'bold'
     ? p.children.map((c) => ({ tag: 'b' as const, text: 'text' in c ? c.text : '' }))
+    : p.type === 'math' ? [] // not parsed here
     : [{ tag: p.type === 'code' ? ('code' as const) : ('span' as const), text: p.text }]);
 const parts = flat(parseRichText(Astro.props.text).flat());
 ---
