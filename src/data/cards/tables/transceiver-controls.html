@@ -1,0 +1,81 @@
+<!-- Common front-panel controls. See docs/card-tables.md. -->
+<table class="terms">
+  <caption class="quiet">Front-panel controls.</caption>
+  <thead>
+    <tr>
+      <th class="spine" scope="col">Group</th>
+      <th class="name" scope="col">Control</th>
+      <th class="text" scope="col">What it does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr data-row="vfo">
+      <th class="spine" scope="rowgroup" rowspan="8">Tuning and transmit</th>
+      <th class="name" scope="row">VFO knob / keypad</th>
+      <td class="text">Set the operating frequency</td>
+    </tr>
+    <tr data-row="scan">
+      <th class="name" scope="row">Scan</th>
+      <td class="text">Steps through frequencies or memories to find activity</td>
+    </tr>
+    <tr data-row="rit">
+      <th class="name" scope="row">RIT / clarifier</th>
+      <td class="text">Fine-tunes <strong>receive only</strong>; fixes an SSB voice pitched high or low</td>
+    </tr>
+    <tr data-row="split">
+      <th class="name" scope="row">Dual VFO / split</th>
+      <td class="text">Transmit on one frequency, listen on another</td>
+    </tr>
+    <tr data-row="mic-gain">
+      <th class="name" scope="row">Mic gain</th>
+      <td class="text">Too high <strong>distorts</strong> SSB; set it while watching ALC</td>
+    </tr>
+    <tr data-row="processor">
+      <th class="name" scope="row">Speech processor</th>
+      <td class="text">Raises <strong>average</strong> power, not peak; misadjusted: distortion, splatter, noise</td>
+    </tr>
+    <tr data-row="vox">
+      <th class="name" scope="row">VOX</th>
+      <td class="text">Your voice keys the transmitter, hands free (instead of PTT)</td>
+    </tr>
+    <tr data-row="keyer">
+      <th class="name" scope="row">Electronic keyer</th>
+      <td class="text">Times Morse dots and dashes from a paddle</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr data-row="squelch">
+      <th class="spine" scope="rowgroup" rowspan="8">Receive</th>
+      <th class="name" scope="row">Squelch</th>
+      <td class="text">Mutes audio with no signal; open it fully to hear a weak FM signal</td>
+    </tr>
+    <tr data-row="filter">
+      <th class="name" scope="row">Filter bandwidth</th>
+      <td class="text">Match the mode: about 2400 Hz SSB, 500 Hz CW</td>
+    </tr>
+    <tr data-row="notch">
+      <th class="name" scope="row">Notch filter</th>
+      <td class="text">Removes a carrier (whistle) in the passband</td>
+    </tr>
+    <tr data-row="nr">
+      <th class="name" scope="row">Noise reduction</th>
+      <td class="text">Cuts hiss; too much <strong>distorts</strong> the signal</td>
+    </tr>
+    <tr data-row="nb">
+      <th class="name" scope="row">Noise blanker</th>
+      <td class="text">Cuts gain during a noise <strong>pulse</strong></td>
+    </tr>
+    <tr data-row="attenuator">
+      <th class="name" scope="row">Attenuator</th>
+      <td class="text">Prevents overload from strong signals</td>
+    </tr>
+    <tr data-row="cw-reverse">
+      <th class="name" scope="row">CW reverse sideband</th>
+      <td class="text">Listens from the other side to dodge interference</td>
+    </tr>
+    <tr data-row="s-meter">
+      <th class="name" scope="row">S meter</th>
+      <td class="text">Received strength; 1 S unit ≈ <strong>6 dB</strong>, then dB over S9</td>
+    </tr>
+  </tbody>
+</table>

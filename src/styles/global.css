@@ -565,19 +565,35 @@
   .ref-title a:hover { text-decoration: underline; }
   .ref-full { margin-top: 1.25rem; font-size: 0.9375rem; }
   .ref-card > :first-child { margin-top: 0; }
-  .card-scroll { overflow-x: auto; margin-top: 0.6rem; }
+  .card-scroll { container-type: inline-size; overflow-x: auto; margin-top: 0.6rem; }
   .card-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
   .card-table th, .card-table td { padding: 0.25rem 0.4rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
   .card-table thead th { font-size: 0.75rem; color: var(--muted); }
   .card-table tbody th { font-weight: 600; white-space: nowrap; }
   .card-table.cols-2 { max-width: 54rem; }
   .card-table.cols-3 tbody th { white-space: normal; }
-  /* The band table: notes get a readable width; the card scrolls if it must. */
-  .card-table.cols-4 { min-width: 26rem; }
-  .card-table.cols-4 td:last-child { min-width: 8rem; font-size: 0.8125rem; }
+  .card-table.cols-4 td:last-child { font-size: 0.8125rem; }
   .card-table tr.hit { background: var(--accent-soft); }
   .card-table tr.hit > th { box-shadow: inset 3px 0 0 var(--accent); }
   .card-table tr.hit > * { font-weight: 700; }
+  /* Phones. Every column wraps; a wordy table with three or more columns
+     (.stack, chosen in src/lib/tableMarkup.ts) becomes one block per row: its
+     name, then each cell beside its column's heading. */
+  @container (max-width: 28rem) {
+    .card-table tbody th { white-space: normal; }
+    .card-table :is(th, td) { padding-inline: 0.3rem; overflow-wrap: break-word; }
+    .card-table.stack :is(thead, tbody, tr, th) { display: block; }
+    .card-table.stack { display: block; }
+    .card-table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .card-table.stack tr { padding: 0.4rem 0 0.4rem 0.5rem; border-bottom: 1px solid var(--line); }
+    .card-table.stack tbody tr:first-child { border-top: 1px solid var(--line); }
+    .card-table.stack tbody :is(th, td, td:last-child) { padding: 0; border: 0; font-size: inherit; }
+    .card-table.stack tr.hit { box-shadow: inset 3px 0 0 var(--accent); }
+    .card-table.stack tr.hit > th { box-shadow: none; }
+    .card-table.stack td:has(> span:empty) { display: none; }
+    :is(.card-table.stack, .card-html .terms) td[data-label] { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); column-gap: 0.6rem; align-items: baseline; }
+    :is(.card-table.stack, .card-html .terms) td[data-label]::before { content: attr(data-label) / ''; font-size: 0.75rem; font-weight: 400; color: var(--muted); overflow-wrap: break-word; }
+  }
   .card-formulas, .card-list { display: grid; gap: 0.35rem; margin-top: 0.6rem; }
   .card-formulas > div, .card-list > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.75rem; }
   .card-formulas dt { min-width: 11rem; font-size: 1rem; }
@@ -653,6 +669,17 @@
   .card-html .codes .exam { width: 1%; white-space: nowrap; font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent); }
   .card-html .codes thead .exam { font-family: inherit; color: var(--muted); }
 
+  /* text that takes the room left over, and stays on its row when narrow */
+  .card-html .text { width: auto; }
+  .card-html thead .text { font-weight: 600; }
+
+  /* Named rules or terms in groups: one to three columns of text. */
+  .card-html .terms .spine { width: 9.5rem; white-space: normal; }
+  .card-html .terms tbody .spine { font-size: 0.8125rem; font-weight: 600; color: var(--muted); }
+  .card-html .terms .name { width: 20%; text-align: left; white-space: normal; }
+  .card-html .terms tbody :is(th, td) { padding-block: 0.28rem; }
+  .card-html .quiet { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
   /* Narrow (the explanation pane, phones): the spine becomes a heading over its
      group, and each note goes under its row. */
   @container (max-width: 46rem) {
@@ -675,10 +702,24 @@
     .card-html thead :is(.name, .range, .seg) { align-self: end; padding-bottom: 0; }
     .card-html tbody .spine { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 0.6rem; padding: 0.7rem 0 0.2rem; border: 0; }
     .card-html tbody .note { grid-column: 1 / -1; padding: 0 0.5rem 0.4rem 1.1em; border: 0; font-size: 1em; color: var(--muted); }
+    .card-html .note[data-label]::before { content: attr(data-label) ': ' / ''; }
     .card-html .note:empty { display: none; }
     .card-html tr[data-hit] > .note { color: inherit; font-weight: 400; }
     .card-html .divider tr { display: block; margin-top: 0.4rem; }
     .card-html .divider td { display: block; padding-inline: 0; text-align: center; }
+    /* one range, then text beside it */
+    .card-html tr:has(> .text) { grid-template-columns: 4em minmax(0, 5.6em) 4.6em minmax(0, 1fr); }
+    .card-html .text { grid-column: 4 / -1; padding-left: 1em; }
+    .card-html thead .text { align-self: end; }
+    .card-html .terms { --texts: minmax(0, 5fr); }
+    .card-html .terms:has(thead .text ~ .text) { --texts: repeat(2, minmax(0, 3fr)); }
+    .card-html .terms:has(thead .text ~ .text ~ .text) { --texts: repeat(3, minmax(0, 3fr)); }
+    .card-html .terms tr { grid-template-columns: minmax(0, 2fr) var(--texts); }
+    .card-html .terms :is(.spine, .name) { width: auto; }
+    .card-html .terms :is(.name, .text) { grid-column: auto; padding-inline: 0.5rem; }
+    .card-html .terms .text[colspan='2'] { grid-column: span 2; }
+    .card-html .terms .text[colspan='3'] { grid-column: span 3; }
+    .card-html .terms tbody .spine { font-size: inherit; color: var(--ink); }
     .card-html .codes tr { grid-template-columns: 4em minmax(0, 1fr) 3em; }
     .card-html .codes .name { grid-column: 1; grid-row: 1 / span 2; }
     .card-html .codes .ask { grid-column: 2; grid-row: 1; width: auto; padding: 0.3rem 0.5rem 0 0; color: var(--muted); }
@@ -693,6 +734,16 @@
     .card-html .codes thead :is(.ask, .say) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
     /* the headings that no longer have a column of their own */
     .card-html thead :is(.spine, .note) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  }
+  /* Phones: name over text. The spine's heading and the row's own cells stay in line. */
+  @container (max-width: 28rem) {
+    .card-html .terms thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .card-html .terms tr { grid-template-columns: minmax(0, 1fr); }
+    .card-html .terms :is(.name, .text, .text[colspan]) { grid-column: 1; text-align: left; overflow-wrap: break-word; }
+    .card-html .terms .name { padding-block: 0.35rem 0; }
+    .card-html .terms .text { padding-block: 0 0.1rem; border-top: 0; }
+    .card-html .terms .text:last-child { padding-bottom: 0.4rem; }
+    .card-html .terms tr[data-hit] > .text { box-shadow: inset 3px 0 0 var(--accent); }
   }
   /* Photos: 2 across in the card pane, at most 4. The backing stays light in both
      themes, since photographs often have white grounds. */

@@ -1,5 +1,7 @@
 **December 2026**
 
+Reference card tables now fit the screen on phones instead of running off the edge, and several cards group related rows into one table.
+
 Fourteen reference cards were reorganized for easier reading, and seventeen more gained drawings.
 
 The reference card list can be filtered to cards with drawings or photos, or to those still waiting for an illustration.

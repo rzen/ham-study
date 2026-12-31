@@ -44,7 +44,7 @@
       "Pure resistance",
       "R + j0",
       "0°",
-      "Horizontal (X) axis"
+      "Horizontal axis (x-axis)"
      ]
     },
     {
@@ -53,7 +53,7 @@
       "Pure inductive",
       "0 + jX",
       "+90°",
-      "Vertical (Y) axis, up"
+      "Vertical axis (y-axis), up"
      ]
     },
     {
@@ -62,7 +62,7 @@
       "Pure capacitive",
       "0 − jX",
       "−90°",
-      "Vertical (Y) axis, down"
+      "Vertical axis (y-axis), down"
      ]
     },
     {

@@ -4,180 +4,8 @@
  "summary": "What each grounding and fall-protection practice is for.",
  "blocks": [
   {
-   "type": "table",
-   "columns": [
-    "Lightning and grounding",
-    "What to know"
-   ],
-   "rows": [
-    {
-     "key": "ground-rod",
-     "cells": [
-      "Ground rod",
-      "The earth connection: gives **lightning** charge a path into the soil, **outside** the building"
-     ]
-    },
-    {
-     "key": "spgp",
-     "cells": [
-      "Single point ground panel",
-      "All station cables pass it; protectors **act together**, lines stay near one potential"
-     ]
-    },
-    {
-     "key": "protectors",
-     "cells": [
-      "Surge protectors",
-      "For coax, AC and control: mount them **on the single point ground panel**, where feed lines enter the building"
-     ]
-    },
-    {
-     "key": "bonding",
-     "cells": [
-      "Bonding",
-      "Join all rods and the AC service ground; use short, wide conductors"
-     ]
-    },
-    {
-     "key": "tower-ground",
-     "cells": [
-      "Tower ground",
-      "An 8 ft rod for **each leg**, bonded to the tower and each other"
-     ]
-    },
-    {
-     "key": "ground-runs",
-     "cells": [
-      "Lightning ground wires",
-      "Short and direct, **no sharp bends**"
-     ]
-    },
-    {
-     "key": "joints",
-     "cells": [
-      "Lightning ground joints",
-      "**Never soldered**: use clamps or exothermic welds"
-     ]
-    },
-    {
-     "key": "codes",
-     "cells": [
-      "Grounding requirements",
-      "Set by **local electrical codes**"
-     ]
-    }
-   ]
-  },
-  {
-   "type": "table",
-   "columns": [
-    "Current on a cable",
-    "What happens"
-   ],
-   "rows": [
-    {
-     "key": "common-mode",
-     "cells": [
-      "Common-mode current",
-      "Same direction on all conductors and shield: the cable **radiates or picks up** noise"
-     ]
-    },
-    {
-     "key": "differential",
-     "cells": [
-      "Differential-mode current",
-      "Equal and opposite: the fields cancel (normal signal)"
-     ]
-    }
-   ]
-  },
-  {
-   "type": "table",
-   "columns": [
-    "Climbing a tower",
-    "What to do"
-   ],
-   "rows": [
-    {
-     "key": "tie-off",
-     "cells": [
-      "100% tie-off",
-      "At least one lanyard attached to the tower **at all times**"
-     ]
-    },
-    {
-     "key": "attach-to",
-     "cells": [
-      "Attach to",
-      "The **tower legs**, not rungs, braces, guy brackets or the antenna mast"
-     ]
-    },
-    {
-     "key": "anchor-height",
-     "cells": [
-      "Anchor height",
-      "**Above your head**, to keep any fall short"
-     ]
-    },
-    {
-     "key": "harness",
-     "cells": [
-      "Harness",
-      "Full-body fall-arrest harness rated for your weight and within its service life"
-     ]
-    },
-    {
-     "key": "helper",
-     "cells": [
-      "Helper",
-      "**Never** climb without a helper or observer"
-     ]
-    },
-    {
-     "key": "powered-gear",
-     "cells": [
-      "Powered gear",
-      "Lock out and tag every circuit feeding the tower before climbing"
-     ]
-    },
-    {
-     "key": "crank-up",
-     "cells": [
-      "Crank-up tower",
-      "Do not climb unless retracted or mechanically locked"
-     ]
-    }
-   ]
-  },
-  {
-   "type": "table",
-   "columns": [
-    "Antennas and wires",
-    "What to know"
-   ],
-   "rows": [
-    {
-     "key": "power-lines",
-     "cells": [
-      "Power lines",
-      "If it falls, no part may come within **10 feet** of the wires"
-     ]
-    },
-    {
-     "key": "utility-poles",
-     "cells": [
-      "Utility poles",
-      "Never attach an antenna: it could contact high voltage"
-     ]
-    },
-    {
-     "key": "turnbuckles",
-     "cells": [
-      "Turnbuckles",
-      "A safety wire stops vibration loosening guy lines"
-     ]
-    }
-   ]
+   "type": "html",
+   "name": "grounding-and-surge"
   },
   {
    "type": "photos",
@@ -196,7 +24,13 @@
  ],
  "sources": [],
  "wanted": [
-  {"kind": "photo", "what": "ground rod and clamp"},
-  {"kind": "photo", "what": "climbing harness with lanyards"}
+  {
+   "kind": "photo",
+   "what": "ground rod and clamp"
+  },
+  {
+   "kind": "photo",
+   "what": "climbing harness with lanyards"
+  }
  ]
 }

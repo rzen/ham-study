@@ -90,6 +90,7 @@ npm run import:pool   # regenerate pool data and figures
 npm run import:rules  # regenerate the Part 97 data
 npm run cards:figure -- <name>   # check and preview a card figure
 npm run cards:photo -- <name> "File:…"   # fetch a card photo from Wikimedia Commons
+npm run cards:overflow   # check that no card runs off a phone screen (needs Chrome)
 npm run charts:pdf    # print the wall charts to public/charts/ (needs Chrome)
 ```
 
@@ -184,7 +185,9 @@ Attachments to cards that are not written yet are ignored. The band table is als
 
 ## Card tables
 
-A table that needs more than rows of cells (merged cells, groups, a divider) is written by hand as `src/data/cards/tables/<name>.html` and shown with `{ "type": "html", "name": "<name>" }`. Tags, attributes and classes are limited to a short allowlist, and anything else fails the build. Rows are highlighted by their `data-row` key. Read [docs/card-tables.md](docs/card-tables.md) before writing one; `us-amateur-bands` is the example.
+A table that needs more than rows of cells (merged cells, groups, a divider) is written by hand as `src/data/cards/tables/<name>.html` and shown with `{ "type": "html", "name": "<name>" }`. Tags, attributes and classes are limited to a short allowlist, and anything else fails the build. Rows are highlighted by their `data-row` key. Read [docs/card-tables.md](docs/card-tables.md) before writing one; `us-amateur-bands` and `volunteer-exam-system` are examples.
+
+Plain `table` blocks need no care for phones: two columns wrap, and wordy tables of three or more columns stack each row with its column headings. After changing card styles or adding a wide table, run `npm run cards:overflow`. It builds the site, opens every card in headless Chrome at 390, 500 and 820 px, and fails with a list if anything is wider than its card. It is not part of `npm test`, because it needs Chrome.
 
 ## Card figures
 

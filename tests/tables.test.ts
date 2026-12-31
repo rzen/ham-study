@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { validateCard } from '../src/lib/cards';
 import { TABLE_CLASSES, parseCardTable } from '../src/lib/cardTable';
-import { markRow, tableText } from '../src/lib/tableMarkup';
+import { markRow, stacksWhenNarrow, tableText } from '../src/lib/tableMarkup';
 import { readTable, tableRows, tablesDir } from './cardTables';
 
 const cards = new URL('../src/data/cards/', import.meta.url);
@@ -76,8 +76,10 @@ describe('the class list', () => {
     expect(guide).toContain(`\`${name}\``);
   });
 
-  it('the skeleton in the guide is itself a valid table', () => {
-    expect(() => parse(/```html\n([\s\S]*?)```/.exec(guide)?.[1] ?? '')).not.toThrow();
+  it('the examples in the guide are themselves valid tables', () => {
+    const examples = [...guide.matchAll(/```html\n([\s\S]*?)```/g)].map((m) => m[1]!);
+    expect(examples).toHaveLength(2);
+    for (const example of examples) expect(() => parse(example)).not.toThrow();
   });
 });
 
@@ -98,5 +100,30 @@ describe('table markup', () => {
 
   it('reads as text with cells apart and inline markup joined', () => {
     expect(tableText('<tr><td>7.<strong>1</strong></td><td>a<br>b &amp;lt; &lt;</td></tr>')).toBe('7.1 a b &lt; <');
+  });
+
+  it('stacks wordy tables of three or more columns, and only those', () => {
+    const long = 'x'.repeat(40);
+    expect(stacksWhenNarrow(['a', 'b'], [{ cells: [long, long] }])).toBe(false);
+    expect(stacksWhenNarrow(['a', 'b', 'c'], [{ cells: ['1', '2', '3'] }])).toBe(false);
+    expect(stacksWhenNarrow(['a', 'b', 'c'], [{ cells: [long, '', ''] }, { cells: ['', long, ''] }])).toBe(true);
+  });
+
+  it('labels the cells of a terms table with several text columns', () => {
+    const terms = (heads: string, cells: string) =>
+      parse(`<table class="terms"><caption>c</caption><thead><tr>${heads}</tr></thead><tbody><tr><th class="name" scope="row">N</th>${cells}</tr></tbody></table>`).html;
+    const head = (text: string) => `<th class="text" scope="col">${text}</th>`;
+    const two = terms(head('A &lt; 1') + head('B'), '<td class="text">x</td><td class="text"><em>y</em></td>');
+    expect(two).toContain('<td class="text" role="cell" data-label="A &lt; 1"><span>x</span></td>');
+    expect(two).toContain('data-label="B"><span><em>y</em></span></td>');
+    expect(terms(head('A') + head('B'), '<td class="text" colspan="2">x</td>')).not.toContain('data-label');
+    expect(terms(head('A'), '<td class="text">x</td>')).not.toContain('data-label');
+  });
+
+  it('labels notes whose heading says more than "Notes"', () => {
+    const noted = (heading: string) =>
+      parse(`<table><caption>c</caption><thead><tr><th class="note" scope="col">${heading}</th></tr></thead><tbody><tr><td class="note">1.8</td><td class="note"></td></tr></tbody></table>`).html;
+    expect(noted('Not for General')).toContain('<td class="note" role="cell" data-label="Not for General">1.8</td><td class="note" role="cell"></td>');
+    expect(noted('Notes')).not.toContain('data-label');
   });
 });

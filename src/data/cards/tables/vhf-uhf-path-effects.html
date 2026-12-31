@@ -1,0 +1,71 @@
+<!-- Regrouped from the card’s own rows. See docs/card-tables.md. -->
+<table class="terms">
+  <caption class="quiet">What changes a VHF or UHF signal on its way.</caption>
+  <thead>
+    <tr>
+      <th class="spine" scope="col">Topic</th>
+      <th class="name" scope="col">Signal or path</th>
+      <th class="text" scope="col">What happens</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr data-row="multipath">
+      <th class="spine" scope="rowgroup" rowspan="3">Multiple routes</th>
+      <th class="name" scope="row">Multipath</th>
+      <td class="text">Copies by different routes add or cancel; moving a few feet matters</td>
+    </tr>
+    <tr data-row="picket">
+      <th class="name" scope="row">Picket fencing</th>
+      <td class="text">Rapid flutter from multipath while mobile</td>
+    </tr>
+    <tr data-row="data">
+      <th class="name" scope="row">Multipath on data</th>
+      <td class="text">More errors</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr data-row="reflect">
+      <th class="spine" scope="rowgroup" rowspan="4">Path</th>
+      <th class="name" scope="row">Blocked path</th>
+      <td class="text">Aim a beam at a building or hill that reflects to the other end</td>
+    </tr>
+    <tr data-row="knife">
+      <th class="name" scope="row">Knife-edge diffraction</th>
+      <td class="text">Signal bends over a ridge or roof into the shadow</td>
+    </tr>
+    <tr data-row="horizon">
+      <th class="name" scope="row">Radio horizon</th>
+      <td class="text">Beyond the visual one: the atmosphere refracts slightly</td>
+    </tr>
+    <tr data-row="beyond">
+      <th class="name" scope="row">UHF past the horizon</th>
+      <td class="text">Rare: the ionosphere usually does not return UHF</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr data-row="leaves">
+      <th class="spine" scope="rowgroup" rowspan="2">Absorption</th>
+      <th class="name" scope="row">Vegetation</th>
+      <td class="text">Absorbs UHF and microwaves</td>
+    </tr>
+    <tr data-row="rain">
+      <th class="name" scope="row">Rain and other precipitation</th>
+      <td class="text">Can cut range at microwave; little effect on 10 and 6 m</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr data-row="horizontal">
+      <th class="spine" scope="rowgroup" rowspan="3">Polarization</th>
+      <th class="name" scope="row">Weak-signal CW and SSB</th>
+      <td class="text"><strong>Horizontal</strong> polarization by custom</td>
+    </tr>
+    <tr data-row="vertical">
+      <th class="name" scope="row">FM and repeaters</th>
+      <td class="text"><strong>Vertical</strong> polarization by custom</td>
+    </tr>
+    <tr data-row="cross">
+      <th class="name" scope="row">Mismatched polarization</th>
+      <td class="text">Much weaker signal on a line-of-sight path</td>
+    </tr>
+  </tbody>
+</table>

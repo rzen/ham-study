@@ -8,6 +8,7 @@ export const TABLE_CLASSES: ReadonlySet<string> = new Set([
   'spine', 'name', 'lo', 'hi', 'seg-lo', 'seg-hi', 'range', 'seg', 'note',
   'hang-1', 'hang-d1',
   'cont', 'divider',
+  'terms', 'text', 'quiet',
   'codes', 'ask', 'say', 'exam', 'common',
 ]);
 
@@ -83,6 +84,11 @@ export function parseCardTable(source: string, name: string): CardTable {
 
   const rows: string[] = [];
   let caption = false;
+  /** headings of the text columns of a `terms` table */
+  const headings: string[] = [];
+  let terms = false;
+  /** what the note column holds, when its heading says more than "Notes" */
+  let noteHeading = '';
 
   const write = (node: XmlNode): string => {
     const tag = node.nodeName;
@@ -101,6 +107,9 @@ export function parseCardTable(source: string, name: string): CardTable {
     const role = tag === 'th' ? (scope!.startsWith('col') ? 'columnheader' : 'rowheader') : ROLES[tag];
     if (role) attributes += ` role="${role}"`;
 
+    const classes = given.get('class')?.split(/\s+/) ?? [];
+    if (tag === 'table') terms = classes.includes('terms');
+
     const key = given.get('data-row');
     if (key && key !== rows.at(-1)) {
       if (rows.includes(key)) fail(`rows with data-row="${key}" must follow one another`);
@@ -108,6 +117,7 @@ export function parseCardTable(source: string, name: string): CardTable {
     }
 
     let inner = '';
+    let column = 0;
     for (const child of Array.from(node.childNodes)) {
       if (child.nodeType === 8) continue;
       if (child.nodeType !== 1 && child.nodeType !== 3) fail(`unexpected content in <${tag}>`);
@@ -117,10 +127,27 @@ export function parseCardTable(source: string, name: string): CardTable {
       if (!CONTENT[tag]!.includes(child.nodeName))
         fail(child.nodeType === 3 ? `stray text in <${tag}>: "${text.trim().slice(0, 30)}"` : `<${child.nodeName}> does not belong in <${tag}>`);
       if (child.nodeName === 'caption') caption = true;
-      inner += child.nodeType === 3 ? escape(text.replace(/\s+/g, ' ')) : write(child);
+      if (child.nodeType === 3) inner += escape(text.replace(/\s+/g, ' '));
+      else if (terms && tag === 'tr' && child.nodeName === 'td') {
+        // Stacked, a cell stands beside its column's heading; a merged one has none.
+        const own = Array.from(child.attributes ?? []);
+        const span = Number(own.find((a) => a.name === 'colspan')?.value ?? 1);
+        const isText = own.some((a) => a.name === 'class' && a.value.split(/\s+/).includes('text'));
+        const label = isText && span === 1 && headings.length > 1 ? headings[column] : undefined;
+        if (isText) column += span;
+        const cell = write(child);
+        inner += label ? cell.replace('>', ` data-label="${escape(label)}"><span>`).replace(/<\/td>$/, '</span></td>') : cell;
+      } else inner += write(child);
     }
     if (tag === 'col' || tag === 'br') return `<${tag}${attributes}>`;
     if (tag === 'th' || tag === 'td') inner = inner.trim();
+    if (tag === 'th' && scope === 'col') {
+      const heading = (node as XmlNode & { textContent: string }).textContent.replace(/\s+/g, ' ').trim();
+      if (classes.includes('text')) headings.push(heading);
+      if (classes.includes('note') && !/^notes?$/i.test(heading)) noteHeading = heading;
+    }
+    // The heading is out of sight once notes move under their rows.
+    if (tag === 'td' && classes.includes('note') && inner && noteHeading) attributes += ` data-label="${escape(noteHeading)}"`;
     return `<${tag}${attributes}>${inner}</${tag}>`;
   };
 

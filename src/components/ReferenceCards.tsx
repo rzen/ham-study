@@ -1,6 +1,6 @@
 import { useId, useRef } from 'preact/hooks';
 import { fullRows } from '../lib/referenceLayout';
-import { markRow } from '../lib/tableMarkup';
+import { markRow, plainCell, stacksWhenNarrow } from '../lib/tableMarkup';
 import { withBase } from '../lib/url';
 import type { Inline } from '../lib/richtext';
 import { parseRichText } from '../lib/richtext';
@@ -79,26 +79,31 @@ export function CardBody({ card, row }: ShownCard) {
     <>
       {card.blocks.map((block, i) => {
         switch (block.type) {
-          case 'table':
+          case 'table': {
+            const stack = stacksWhenNarrow(block.columns, block.rows);
+            // Stacked, the rows are no longer display: table-row, which can cost them their roles.
+            const role = (name: 'table' | 'rowgroup' | 'row' | 'rowheader' | 'cell' | 'columnheader') => (stack ? { role: name } : {});
             return (
               <div key={i} class="card-scroll" tabIndex={0} role="group" aria-label={`${card.title} table`}>
-                <table class={`card-table cols-${block.columns.length}`}>
-                  <thead>
-                    <tr>{block.columns.map((c) => <th key={c} scope="col">{inline(c)}</th>)}</tr>
+                <table class={`card-table cols-${block.columns.length}${stack ? ' stack' : ''}`} {...role('table')}>
+                  <thead {...role('rowgroup')}>
+                    <tr {...role('row')}>{block.columns.map((c) => <th key={c} scope="col" {...role('columnheader')}>{inline(c)}</th>)}</tr>
                   </thead>
-                  <tbody>
+                  <tbody {...role('rowgroup')}>
                     {block.rows.map((r, n) => {
                       const hit = row !== undefined && r.key === row;
                       return (
-                        <tr key={r.key ?? n} class={hit ? 'hit' : undefined}>
+                        <tr key={r.key ?? n} class={hit ? 'hit' : undefined} {...role('row')}>
                           {r.cells.map((cell, c) =>
                             c === 0 ? (
-                              <th key={c} scope="row">
+                              <th key={c} scope="row" {...role('rowheader')}>
                                 {inline(cell)}
                                 {hit && <span class="sr-only"> (this question)</span>}
                               </th>
                             ) : (
-                              <td key={c}>{inline(cell)}</td>
+                              <td key={c} {...(stack ? { 'data-label': plainCell(block.columns[c]!) } : {})} {...role('cell')}>
+                                {stack ? <span>{inline(cell)}</span> : inline(cell)}
+                              </td>
                             ),
                           )}
                         </tr>
@@ -108,6 +113,7 @@ export function CardBody({ card, row }: ShownCard) {
                 </table>
               </div>
             );
+          }
           case 'html':
             return block.html ? (
               // Markup from src/lib/cardTable.ts, which lets nothing but a table through.

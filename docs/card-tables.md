@@ -37,6 +37,9 @@ They are the only way to style a table, are defined under "Card tables" in [glob
 | `hang-1`, `hang-d1` | number cells | the number has one more digit, or a point and a digit, than the rest of its column; it hangs out so the decimal points line up |
 | `cont` | `tr` | second line of the row above, for a band in two pieces |
 | `divider` | `tbody` | a line across the table with its label: one `td` over all columns, holding a `span` with the key part in `strong` |
+| `terms` | `table` | named rules or terms in groups: `spine` (a plain label), a left-aligned `name`, then one to three `text` columns. See [Grouped terms](#grouped-terms) |
+| `text` | `th`, `td` | left-aligned text that takes the room left over. In a table of ranges it stands in for `seg` and `note`: after `lo` and `hi` it stays on the row when narrow, so a table with one range needs no `seg` columns |
+| `quiet` | `caption` | shown only to screen readers, for when the card's title already says it |
 | `codes` | `table` | a list of signals and their meanings: `name`, `ask`, `say`, `exam` columns. Narrow, the two meanings stack beside the signal |
 | `ask`, `say` | `th`, `td` | the meaning as a question and as a statement; `em` for an informal use |
 | `exam` | `th`, `td` | T, G, E: which pools ask about the row |
@@ -52,9 +55,44 @@ The text of the table is searchable on the reference card list.
 
 ## Narrow widths
 
-The layout follows the width of the card, not the window. Under 46rem (the explanation pane and phones) each `spine` becomes a heading over its group and each `note` moves under its row. This relies on every cell having its column's class.
+The layout follows the width of the card, not the window. Under 46rem (the explanation pane and phones) each `spine` becomes a heading over its group and each `note` moves under its row, with the column's heading in front unless that is just "Notes". A `text` cell stays on its row. This relies on every cell having its column's class.
+
+## Grouped terms
+
+Use `terms` instead of several plain two-column tables in a row: the columns line up, and each group keeps its label.
+
+```html
+<table class="terms">
+  <caption class="quiet">Repeater terms.</caption>
+  <thead>
+    <tr>
+      <th class="spine" scope="col">Topic</th>
+      <th class="name" scope="col">Term</th>
+      <th class="text" scope="col">What it means</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr data-row="ctcss">
+      <th class="spine" scope="rowgroup" rowspan="2">Access tones</th>
+      <th class="name" scope="row">CTCSS</th>
+      <td class="text">Sub-audible tone that opens the squelch</td>
+    </tr>
+    <tr data-row="dtmf">
+      <th class="name" scope="row">DTMF</th>
+      <td class="text">Two audio tones at once</td>
+    </tr>
+  </tbody>
+</table>
+```
+
+- One `tbody` per group. The `spine` column is optional.
+- Give a `text` cell `colspan="2"` (or `3`) where one statement covers several columns, and say what it covers in the group's label.
+- Under 46rem the group label becomes a heading over its rows. Under 28rem each row stacks, name over text; with two or three `text` columns each cell stands beside its column's heading, which the build copies from the `thead`.
+- `lf-mf-2200-630` is the example with two text columns, `volunteer-exam-system` with one.
 
 ## Skeleton
+
+A table of ranges:
 
 ```html
 <table>
@@ -92,5 +130,6 @@ The layout follows the width of the card, not the window. Under 46rem (the expla
 
 ## Checking
 
-1. `npm test` checks the markup, that each file is used and each block has its file, and that highlighted rows exist. It also compares the band table with Part 97.
-2. Look at the card's own page, a question that highlights a row, and both at phone width, in both themes. While developing, a table that breaks a rule shows "This table is not available" and the reason is in the dev server's log; `npm run build` stops on it.
+1. `npm run cards:overflow` (needs Chrome) opens every card at three widths and lists anything wider than its card.
+2. `npm test` checks the markup, that each file is used and each block has its file, and that highlighted rows exist. It also compares the band table with Part 97.
+3. Look at the card's own page, a question that highlights a row, and both at phone width, in both themes. While developing, a table that breaks a rule shows "This table is not available" and the reason is in the dev server's log; `npm run build` stops on it.

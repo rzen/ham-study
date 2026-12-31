@@ -4,140 +4,21 @@
  "summary": "What each front-panel control does and the problem it fixes.",
  "blocks": [
   {
-   "type": "table",
-   "columns": [
-    "Tuning and transmit",
-    "What it does"
-   ],
-   "rows": [
-    {
-     "key": "vfo",
-     "cells": [
-      "VFO knob / keypad",
-      "Set the operating frequency"
-     ]
-    },
-    {
-     "key": "scan",
-     "cells": [
-      "Scan",
-      "Steps through frequencies or memories to find activity"
-     ]
-    },
-    {
-     "key": "rit",
-     "cells": [
-      "RIT / clarifier",
-      "Fine-tunes **receive only**; fixes an SSB voice pitched high or low"
-     ]
-    },
-    {
-     "key": "split",
-     "cells": [
-      "Dual VFO / split",
-      "Transmit on one frequency, listen on another"
-     ]
-    },
-    {
-     "key": "mic-gain",
-     "cells": [
-      "Mic gain",
-      "Too high **distorts** SSB; set it while watching ALC"
-     ]
-    },
-    {
-     "key": "processor",
-     "cells": [
-      "Speech processor",
-      "Raises **average** power, not peak; misadjusted: distortion, splatter, noise"
-     ]
-    },
-    {
-     "key": "vox",
-     "cells": [
-      "VOX",
-      "Your voice keys the transmitter, hands free (instead of PTT)"
-     ]
-    },
-    {
-     "key": "keyer",
-     "cells": [
-      "Electronic keyer",
-      "Times Morse dots and dashes from a paddle"
-     ]
-    }
-   ]
-  },
-  {
-   "type": "table",
-   "columns": [
-    "Receive",
-    "What it does"
-   ],
-   "rows": [
-    {
-     "key": "squelch",
-     "cells": [
-      "Squelch",
-      "Mutes audio with no signal; open it fully to hear a weak FM signal"
-     ]
-    },
-    {
-     "key": "filter",
-     "cells": [
-      "Filter bandwidth",
-      "Match the mode: about 2400 Hz SSB, 500 Hz CW"
-     ]
-    },
-    {
-     "key": "notch",
-     "cells": [
-      "Notch filter",
-      "Removes a carrier (whistle) in the passband"
-     ]
-    },
-    {
-     "key": "nr",
-     "cells": [
-      "Noise reduction",
-      "Cuts hiss; too much **distorts** the signal"
-     ]
-    },
-    {
-     "key": "nb",
-     "cells": [
-      "Noise blanker",
-      "Cuts gain during a noise **pulse**"
-     ]
-    },
-    {
-     "key": "attenuator",
-     "cells": [
-      "Attenuator",
-      "Prevents overload from strong signals"
-     ]
-    },
-    {
-     "key": "cw-reverse",
-     "cells": [
-      "CW reverse sideband",
-      "Listens from the other side to dodge interference"
-     ]
-    },
-    {
-     "key": "s-meter",
-     "cells": [
-      "S meter",
-      "Received strength; 1 S unit ≈ **6 dB**, then dB over S9"
-     ]
-    }
-   ]
+   "type": "html",
+   "name": "transceiver-controls"
   },
   {
    "type": "photos",
    "items": [
-    { "image": "hf-transceiver", "label": "HF transceiver front panel: large VFO knob, keys such as NOTCH, NB, NR, RIT" },
-    { "image": "morse-paddle", "label": "Paddle for an electronic keyer", "row": "keyer" }
+    {
+     "image": "hf-transceiver",
+     "label": "HF transceiver front panel: large VFO knob, keys such as NOTCH, NB, NR, RIT"
+    },
+    {
+     "image": "morse-paddle",
+     "label": "Paddle for an electronic keyer",
+     "row": "keyer"
+    }
    ]
   },
   {
