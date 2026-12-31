@@ -136,7 +136,7 @@ A card can carry drawings: hand-written SVG files in `src/data/cards/figures/`, 
 
 ## Licensing
 
-The site's own code and original content (explanations, reference cards) are under the MIT License, in [LICENSE](LICENSE). Third-party data keeps its own terms:
+The site's own code and original content (explanations, reference cards) are under the ISC License, in [LICENSE](LICENSE). Third-party data keeps its own terms:
 
 ### Third-party data
 
