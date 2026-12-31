@@ -1,0 +1,86 @@
+{
+ "id": "test-instruments",
+ "title": "Which instrument measures what",
+ "summary": "Instruments matched to quantities and display axes.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Instrument",
+    "Shows or measures",
+    "Typical use"
+   ],
+   "rows": [
+    {
+     "key": "oscilloscope",
+     "cells": [
+      "Oscilloscope",
+      "Amplitude vs **time**",
+      "Waveforms, envelope, ripple"
+     ]
+    },
+    {
+     "key": "spectrum-analyzer",
+     "cells": [
+      "Spectrum analyzer",
+      "Amplitude vs **frequency**",
+      "Spurs, harmonics, IMD"
+     ]
+    },
+    {
+     "key": "antenna-analyzer",
+     "cells": [
+      "Antenna analyzer",
+      "SWR and impedance, from its own signal",
+      "Antennas, coax length, velocity factor, tuned circuits"
+     ]
+    },
+    {
+     "key": "vna",
+     "cells": [
+      "Vector network analyzer",
+      "Magnitude and phase of reflected and passed signals",
+      "Impedance, Γ, SWR, filter response"
+     ]
+    },
+    {
+     "key": "wattmeter",
+     "cells": [
+      "Directional wattmeter",
+      "Forward and reflected power",
+      "Power into the load, SWR"
+     ]
+    },
+    {
+     "key": "swr-bridge",
+     "cells": [
+      "SWR bridge",
+      "SWR, using your transmitter",
+      "Antenna matching"
+     ]
+    },
+    {
+     "key": "counter",
+     "cells": [
+      "Frequency counter",
+      "Frequency",
+      "A **prescaler** divides high inputs into range"
+     ]
+    },
+    {
+     "key": "logic-analyzer",
+     "cells": [
+      "Logic analyzer",
+      "Digital states vs time",
+      "Buses and logic timing"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "**Two-tone test** of an SSB transmitter: feed it two audio tones that are **not harmonically related** and view the RF output on a spectrum analyzer."
+  }
+ ],
+ "sources": []
+}

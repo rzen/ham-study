@@ -1,0 +1,101 @@
+{
+ "id": "sideband-at-band-edge",
+ "title": "Where a signal sits relative to the dial",
+ "summary": "Which side of the carrier a signal occupies, and how close to a band edge the dial may go.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Emission",
+    "Occupies (dial f, width B)",
+    "Dial limit"
+   ],
+   "rows": [
+    {
+     "key": "usb",
+     "cells": [
+      "USB",
+      "f to f + B, **above** the dial",
+      "At most top edge − B"
+     ]
+    },
+    {
+     "key": "lsb",
+     "cells": [
+      "LSB",
+      "f − B to f, **below** the dial",
+      "At least bottom edge + B"
+     ]
+    },
+    {
+     "key": "cw",
+     "cells": [
+      "CW",
+      "A narrow slice around f",
+      "Just inside either edge, never on it"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Case (B)",
+    "Edge",
+    "Dial limit"
+   ],
+   "rows": [
+    {
+     "key": "usb-20-top",
+     "cells": [
+      "USB phone, 20 m (3 kHz)",
+      "14.350 MHz top",
+      "Highest 14.347"
+     ]
+    },
+    {
+     "key": "usb-data-20",
+     "cells": [
+      "USB data, 20 m (2.8 kHz)",
+      "14.150 MHz top",
+      "Highest 14.1472"
+     ]
+    },
+    {
+     "key": "lsb-75",
+     "cells": [
+      "LSB phone, 75 m (3 kHz)",
+      "3.600 MHz bottom",
+      "Lowest 3.603"
+     ]
+    },
+    {
+     "key": "lsb-40",
+     "cells": [
+      "LSB phone, 40 m (3 kHz)",
+      "7.125 MHz bottom",
+      "Lowest 7.128"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "The **whole** emission must stay inside the band or segment your license allows, not just the displayed frequency. 3 kHz is the usual working figure for SSB voice."
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.307(b)",
+   "cite": "97.307(b)"
+  },
+  {
+   "label": "47 CFR 97.305(c)",
+   "cite": "97.305(c)"
+  },
+  {
+   "label": "47 CFR 97.301(b)",
+   "cite": "97.301(b)"
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "id": "volunteer-exam-system",
+ "title": "The volunteer examiner system",
+ "summary": "Who does what from the question pool to the license grant.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Topic",
+    "Rule"
+   ],
+   "rows": [
+    {
+     "key": "vec",
+     "cells": [
+      "VEC",
+      "An organization with a written FCC agreement to coordinate exams"
+     ]
+    },
+    {
+     "key": "pools",
+     "cells": [
+      "Question pools",
+      "Maintained by the VECs; each at least 10 times one exam"
+     ]
+    },
+    {
+     "key": "accredit",
+     "cells": [
+      "Becoming a VE",
+      "Accredited by a VEC; 18 or older; license never revoked or suspended"
+     ]
+    },
+    {
+     "key": "team",
+     "cells": [
+      "Exam team",
+      "At least 3 VEs. Technician exam: General or higher; General: Advanced or Extra; Extra: Extra"
+     ]
+    },
+    {
+     "key": "relatives",
+     "cells": [
+      "Conflicts",
+      "No VE may examine their relatives (including in-laws)"
+     ]
+    },
+    {
+     "key": "supervise",
+     "cells": [
+      "Conduct",
+      "Each administering VE observes and is responsible"
+     ]
+    },
+    {
+     "key": "terminate",
+     "cells": [
+      "Disobeying VEs",
+      "Terminate that examinee's exam immediately"
+     ]
+    },
+    {
+     "key": "pass",
+     "cells": [
+      "Passed everything",
+      "3 VEs certify; CSCE issued; application goes to the VEC"
+     ]
+    },
+    {
+     "key": "fail",
+     "cells": [
+      "Failed an element",
+      "Return the application to the examinee and give the grade"
+     ]
+    },
+    {
+     "key": "fcc-data",
+     "cells": [
+      "After the session",
+      "VEC screens results and forwards data to the FCC"
+     ]
+    },
+    {
+     "key": "expenses",
+     "cells": [
+      "Money",
+      "Only out-of-pocket costs of preparing, processing, administering, coordinating"
+     ]
+    },
+    {
+     "key": "fraud",
+     "cells": [
+      "Fraud by a VE",
+      "Station license may be revoked and operator license suspended"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Element",
+    "Questions",
+    "To pass"
+   ],
+   "rows": [
+    {
+     "key": "element-2",
+     "cells": [
+      "2 (Technician)",
+      "35",
+      "26"
+     ]
+    },
+    {
+     "key": "element-3",
+     "cells": [
+      "3 (General)",
+      "35",
+      "26"
+     ]
+    },
+    {
+     "key": "element-4",
+     "cells": [
+      "4 (Amateur Extra)",
+      "50",
+      "37"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.503",
+   "cite": "97.503"
+  },
+  {
+   "label": "47 CFR 97.509",
+   "cite": "97.509"
+  },
+  {
+   "label": "47 CFR 97.519",
+   "cite": "97.519"
+  },
+  {
+   "label": "47 CFR 97.521",
+   "cite": "97.521"
+  },
+  {
+   "label": "47 CFR 97.523",
+   "cite": "97.523"
+  },
+  {
+   "label": "47 CFR 97.525",
+   "cite": "97.525"
+  },
+  {
+   "label": "47 CFR 97.527",
+   "cite": "97.527"
+  }
+ ]
+}

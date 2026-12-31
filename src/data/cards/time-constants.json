@@ -1,0 +1,88 @@
+{
+ "id": "time-constants",
+ "title": "RC and RL time constants",
+ "summary": "How far a charge or discharge gets after 1 to 5 time constants.",
+ "blocks": [
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "τ = R × C",
+     "label": "RC time constant: ohms × farads = seconds (MΩ × µF = s)"
+    },
+    {
+     "expr": "τ = L / R",
+     "label": "RL time constant: henries ÷ ohms = seconds"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Time",
+    "Charging: reached",
+    "Discharging: left"
+   ],
+   "rows": [
+    {
+     "key": "1tau",
+     "cells": [
+      "1 τ",
+      "**63.2%**",
+      "**36.8%**"
+     ]
+    },
+    {
+     "key": "2tau",
+     "cells": [
+      "2 τ",
+      "86.5%",
+      "13.5%"
+     ]
+    },
+    {
+     "key": "3tau",
+     "cells": [
+      "3 τ",
+      "95.0%",
+      "5.0%"
+     ]
+    },
+    {
+     "key": "4tau",
+     "cells": [
+      "4 τ",
+      "98.2%",
+      "1.8%"
+     ]
+    },
+    {
+     "key": "5tau",
+     "cells": [
+      "5 τ",
+      "99.3% (about full)",
+      "0.7% (about empty)"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Resistors, inductors",
+     "text": "Add in series; equal pairs halve in parallel (inductors: no coupling)"
+    },
+    {
+     "term": "Capacitors",
+     "text": "Add in **parallel**; equal pairs halve in series"
+    },
+    {
+     "term": "RL circuit",
+     "text": "The percentages apply to the current as it rises or decays"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

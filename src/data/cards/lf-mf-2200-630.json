@@ -1,0 +1,123 @@
+{
+ "id": "lf-mf-2200-630",
+ "title": "2200 m and 630 m: the LF/MF rules",
+ "summary": "Limits for the two lowest bands and the notice to file before using them.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Item",
+    "2200 m",
+    "630 m"
+   ],
+   "rows": [
+    {
+     "key": "band",
+     "cells": [
+      "Frequencies",
+      "135.7–137.8 kHz",
+      "472–479 kHz"
+     ]
+    },
+    {
+     "key": "radiated",
+     "cells": [
+      "Radiated power",
+      "**1 W EIRP**",
+      "**5 W EIRP** (1 W in Alaska within 800 km of Russia)"
+     ]
+    },
+    {
+     "key": "pep",
+     "cells": [
+      "Transmitter power",
+      "1.5 kW PEP",
+      "500 W PEP"
+     ]
+    },
+    {
+     "key": "emissions",
+     "cells": [
+      "Emissions",
+      "CW, RTTY, data, phone, image: entire band",
+      "CW, RTTY, data, phone, image: entire band"
+     ]
+    },
+    {
+     "key": "digital",
+     "cells": [
+      "RTTY/data limit",
+      "300 baud, or FSK shift ≤ 1 kHz",
+      "300 baud, or FSK shift ≤ 1 kHz"
+     ]
+    },
+    {
+     "key": "station",
+     "cells": [
+      "Station and antenna",
+      "Fixed only; antenna ≤ 60 m high",
+      "Fixed only; antenna ≤ 60 m high"
+     ]
+    },
+    {
+     "key": "plc",
+     "cells": [
+      "Power line carriers",
+      "Not within 1 km of a PLC line on the band",
+      "Not within 1 km of a PLC line on the band"
+     ]
+    },
+    {
+     "key": "notify",
+     "cells": [
+      "Notify first",
+      "UTC: call sign, band(s), antenna coordinates",
+      "UTC: call sign, band(s), antenna coordinates"
+     ]
+    },
+    {
+     "key": "wait",
+     "cells": [
+      "Then wait",
+      "30 days; go ahead unless told you are within 1 km of PLC",
+      "30 days; go ahead unless told you are within 1 km of PLC"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "**UTC** is the Utilities Telecom Council (some exam questions call it the Utilities Technology Council). PLC means power line carrier signalling used by electric utilities."
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.301(b)",
+   "cite": "97.301(b)"
+  },
+  {
+   "label": "47 CFR 97.303(g)",
+   "cite": "97.303(g)"
+  },
+  {
+   "label": "47 CFR 97.313(k)",
+   "cite": "97.313(k)"
+  },
+  {
+   "label": "47 CFR 97.313(l)",
+   "cite": "97.313(l)"
+  },
+  {
+   "label": "47 CFR 97.305(c)",
+   "cite": "97.305(c)"
+  },
+  {
+   "label": "47 CFR 97.307(f)(3)",
+   "cite": "97.307(f)(3)"
+  },
+  {
+   "label": "47 CFR 97.15(c)",
+   "cite": "97.15(c)"
+  }
+ ]
+}

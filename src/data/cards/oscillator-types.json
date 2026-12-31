@@ -1,0 +1,79 @@
+{
+ "id": "oscillator-types",
+ "title": "Oscillators, synthesizers and stability",
+ "summary": "Common oscillators and synthesizers, and what keeps them stable and clean.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Type",
+    "How it works",
+    "Remember"
+   ],
+   "rows": [
+    {
+     "key": "colpitts",
+     "cells": [
+      "**Colpitts**",
+      "Feedback through a capacitive divider",
+      "C for capacitors"
+     ]
+    },
+    {
+     "key": "hartley",
+     "cells": [
+      "**Hartley**",
+      "Feedback through a tapped coil",
+      "H for henrys"
+     ]
+    },
+    {
+     "key": "pierce",
+     "cells": [
+      "**Pierce**",
+      "Feedback through a quartz crystal",
+      "Crystal-controlled"
+     ]
+    },
+    {
+     "key": "pll",
+     "cells": [
+      "**PLL**",
+      "Phase detector → low-pass filter → VCO, compared with a stable reference",
+      "Frequency synthesis, FM demodulation"
+     ]
+    },
+    {
+     "key": "dds",
+     "cells": [
+      "**DDS**",
+      "Phase accumulator → lookup table of amplitudes → DAC → low-pass filter",
+      "Spurs at discrete frequencies"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Microphonics",
+     "text": "Frequency changes from vibration; isolate the oscillator mechanically from its enclosure"
+    },
+    {
+     "term": "Thermal drift",
+     "text": "NP0 (C0G) capacitors barely change with temperature"
+    },
+    {
+     "term": "Load capacitance",
+     "text": "Give a crystal its specified parallel capacitance to hit the marked frequency"
+    },
+    {
+     "term": "Microwave accuracy",
+     "text": "GPS reference, rubidium oscillator or temperature-controlled high-Q dielectric resonator"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

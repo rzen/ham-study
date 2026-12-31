@@ -1,0 +1,62 @@
+{
+ "id": "phased-array-patterns",
+ "title": "Two-element vertical array patterns",
+ "summary": "Pattern of two quarter-wave verticals for common spacings and phasing.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Spacing",
+    "Feed phase",
+    "Pattern"
+   ],
+   "rows": [
+    {
+     "key": "quarter-0",
+     "cells": [
+      "1/4 λ",
+      "0° (in phase)",
+      "Nearly omni; slightly oval, stronger broadside"
+     ]
+    },
+    {
+     "key": "quarter-90",
+     "cells": [
+      "1/4 λ",
+      "90°",
+      "**Cardioid**, toward the lagging element"
+     ]
+    },
+    {
+     "key": "quarter-180",
+     "cells": [
+      "1/4 λ",
+      "180°",
+      "Figure-eight along the axis (end-fire)"
+     ]
+    },
+    {
+     "key": "half-0",
+     "cells": [
+      "1/2 λ",
+      "0° (in phase)",
+      "Figure-eight **broadside** to the axis"
+     ]
+    },
+    {
+     "key": "half-180",
+     "cells": [
+      "1/2 λ",
+      "180°",
+      "Figure-eight along the axis (end-fire)"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "The **axis** is the line through both antennas. In any direction the two waves add or cancel according to feed phase plus travel delay (1/4 λ of spacing = up to 90°). Phasing lines set the feed phase, and so **control the radiation pattern**."
+  }
+ ],
+ "sources": []
+}

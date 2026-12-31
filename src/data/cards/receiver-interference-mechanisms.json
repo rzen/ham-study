@@ -1,0 +1,99 @@
+{
+ "id": "receiver-interference-mechanisms",
+ "title": "Receiver problems and their cures",
+ "summary": "Symptom, cause and the circuit or control that helps.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Problem",
+    "Cause",
+    "Cure"
+   ],
+   "rows": [
+    {
+     "key": "overload",
+     "cells": [
+      "Out-of-band overload",
+      "Strong **out-of-band** signals",
+      "Front-end filter or **preselector**"
+     ]
+    },
+    {
+     "key": "image",
+     "cells": [
+      "Image response",
+      "Second frequency that mixes to the same IF",
+      "**High IF**, plus front-end filtering"
+     ]
+    },
+    {
+     "key": "desense",
+     "cells": [
+      "Desensitization",
+      "Strong **nearby** signal cuts sensitivity",
+      "**Attenuator** ahead of first RF stage; roofing filter"
+     ]
+    },
+    {
+     "key": "adc",
+     "cells": [
+      "SDR overload",
+      "SDR input exceeds the ADC **reference voltage**",
+      "Attenuate or filter ahead of the ADC"
+     ]
+    },
+    {
+     "key": "reciprocal",
+     "cells": [
+      "Reciprocal mixing",
+      "Oscillator or clock **phase noise** mixes with a strong neighbor",
+      "A cleaner oscillator"
+     ]
+    },
+    {
+     "key": "adjacent",
+     "cells": [
+      "Adjacent-channel QRM",
+      "Station just above or below",
+      "**IF shift**, narrower filter"
+     ]
+    },
+    {
+     "key": "bandwidth",
+     "cells": [
+      "Excess noise and QRM",
+      "Passband wider than the signal",
+      "Match bandwidth to the mode"
+     ]
+    },
+    {
+     "key": "capture",
+     "cells": [
+      "Capture effect",
+      "FM: the stronger co-channel signal wins",
+      "Favor the wanted one, e.g. with a beam"
+     ]
+    },
+    {
+     "key": "repeater",
+     "cells": [
+      "Repeater intermod",
+      "Nearby transmitter mixes in your final amplifier",
+      "Terminated **circulator** at transmitter output"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "f_image = f_wanted ± 2 × IF",
+     "label": "IF 455 kHz: 0.91 MHz away; IF 9 MHz: 18 MHz away"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

@@ -1,0 +1,77 @@
+{
+ "id": "matching-networks",
+ "title": "L, Pi, T and Pi-L networks",
+ "summary": "How each network is arranged and what it is for.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Network",
+    "In series",
+    "To ground",
+    "Result"
+   ],
+   "rows": [
+    {
+     "key": "l",
+     "cells": [
+      "**L**",
+      "one reactance",
+      "one reactance (at one end)",
+      "simplest match; Q set by the resistance ratio"
+     ]
+    },
+    {
+     "key": "pi",
+     "cells": [
+      "**Pi**, low-pass",
+      "inductor",
+      "capacitor at input and at output",
+      "passes low, cuts harmonics"
+     ]
+    },
+    {
+     "key": "t",
+     "cells": [
+      "**T**, high-pass",
+      "capacitor at input and at output",
+      "inductor in the middle",
+      "passes high; common in antenna tuners"
+     ]
+    },
+    {
+     "key": "pi-l",
+     "cells": [
+      "**Pi-L**",
+      "Pi’s inductor plus a second one at the output",
+      "Pi’s two capacitors",
+      "more harmonic suppression than Pi"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "Q = √(R_high / R_low − 1)",
+     "label": "L network matching two resistances"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Complex impedance",
+     "text": "a matching network cancels the reactance and transforms the resistance to the wanted value"
+    },
+    {
+     "term": "Low-pass rule",
+     "text": "series L with shunt C; swapping them gives high-pass"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

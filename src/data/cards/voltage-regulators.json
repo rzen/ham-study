@@ -1,0 +1,84 @@
+{
+ "id": "voltage-regulators",
+ "title": "Power supplies and regulators",
+ "summary": "Regulator types, supply formulas and the parts in Figure E7-2.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Regulator",
+    "Control element",
+    "How output is held"
+   ],
+   "rows": [
+    {
+     "key": "series",
+     "cells": [
+      "**Linear series**",
+      "In series with the load",
+      "Conduction varies; drops the excess. Three-terminal ICs are this type"
+     ]
+    },
+    {
+     "key": "shunt",
+     "cells": [
+      "**Linear shunt**",
+      "Across the load",
+      "Varies how much it loads the unregulated source"
+     ]
+    },
+    {
+     "key": "switching",
+     "cells": [
+      "**Switchmode**",
+      "Switched fully on or off",
+      "Varies pulse duty cycle into an L-C filter; high frequency means small, light parts"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "P = (V_in − V_out) × I_out",
+     "label": "heat in a series linear regulator"
+    },
+    {
+     "expr": "V_in(min) = V_out + V_dropout",
+     "label": "dropout: smallest input-to-output difference that still regulates"
+    },
+    {
+     "expr": "hours ≈ Ah / average A",
+     "label": "battery operating time"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Figure E7-2",
+     "text": "A linear series regulator: Q1 pass transistor, D1 Zener voltage reference, R1 feeds D1"
+    },
+    {
+     "term": "C1, C2, C3",
+     "text": "C1 input filter; C2 bypasses ripple around D1; C3 output bypass against self-oscillation"
+    },
+    {
+     "term": "Resistors across series capacitors",
+     "text": "Equalize voltages, bleed off charge and provide a minimum load"
+    },
+    {
+     "term": "Step-start",
+     "text": "Charges high-voltage filter capacitors gradually to limit inrush current"
+    },
+    {
+     "term": "Inverter",
+     "text": "Converts DC, such as solar panel output, to AC"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

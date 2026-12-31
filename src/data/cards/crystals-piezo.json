@@ -1,0 +1,50 @@
+{
+ "id": "crystals-piezo",
+ "title": "Quartz crystals and piezoelectricity",
+ "summary": "The piezoelectric effect, the crystal equivalent circuit and where crystals are used.",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Piezoelectric effect",
+     "text": "stress produces a voltage, and an applied voltage deforms the material"
+    },
+    {
+     "term": "Equivalent circuit",
+     "text": "a series R-L-C (the vibrating quartz) with a shunt C across it (electrodes, holder, strays)"
+    },
+    {
+     "term": "Series resonance",
+     "text": "the L and C of the series branch cancel: minimum impedance"
+    },
+    {
+     "term": "Parallel resonance",
+     "text": "slightly higher in frequency, involves the shunt C: maximum impedance"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Load capacitance",
+     "text": "give the crystal its specified parallel capacitance to run on the marked frequency"
+    },
+    {
+     "term": "Thermal drift",
+     "text": "NP0 (C0G) capacitors barely change value with temperature"
+    },
+    {
+     "term": "Pierce oscillator",
+     "text": "the crystal is in the positive feedback path from amplifier output to input"
+    },
+    {
+     "term": "Crystal lattice filter",
+     "text": "several crystals make a narrow, steep-sided filter for low-level signals such as SSB"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

@@ -1,0 +1,121 @@
+{
+ "id": "international-operating",
+ "title": "Operating across borders",
+ "summary": "CEPT, IARP, reciprocal operation and international third party rules.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Arrangement",
+    "Applies to",
+    "Needed",
+    "Privileges"
+   ],
+   "rows": [
+    {
+     "key": "cept",
+     "cells": [
+      "CEPT",
+      "US citizens in many European countries",
+      "FCC license, proof of citizenship, copy of DA 16-1048",
+      "Extra/Advanced: CEPT license; General: CEPT Novice; Technician: none"
+     ]
+    },
+    {
+     "key": "iarp",
+     "cells": [
+      "IARP",
+      "US citizens in certain countries of the Americas",
+      "The permit (issued here by ARRL)",
+      "Class 1 or Class 2 (no Morse)"
+     ]
+    },
+    {
+     "key": "canada",
+     "cells": [
+      "Canadian reciprocity",
+      "Canadians in the US",
+      "Canadian license",
+      "Canadian terms, not above US Extra"
+     ]
+    },
+    {
+     "key": "reciprocal",
+     "cells": [
+      "Other reciprocal",
+      "Non-citizens from countries with an agreement (incl. CEPT, IARP)",
+      "Their own license or permit",
+      "Their terms, not above US Extra"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "ID for visitors",
+     "text": "US location indicator **before** the call sign; Canadians put it **after**"
+    },
+    {
+     "term": "Not for US licensees",
+     "text": "US citizens and FCC licensees cannot use reciprocal authority in the US"
+    },
+    {
+     "term": "What you may say",
+     "text": "only matters incidental to amateur radio and personal remarks"
+    },
+    {
+     "term": "Third party abroad",
+     "text": "only to countries with an agreement (emergency relief excepted)"
+    },
+    {
+     "term": "Eligible third party",
+     "text": "the agreement rule does not apply if they could be a control operator"
+    },
+    {
+     "term": "Third party ID",
+     "text": "at the end, also send the other station's call sign"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.107",
+   "cite": "97.107"
+  },
+  {
+   "label": "47 CFR 97.5(d)",
+   "cite": "97.5(d)"
+  },
+  {
+   "label": "47 CFR 97.5(e)",
+   "cite": "97.5(e)"
+  },
+  {
+   "label": "47 CFR 97.117",
+   "cite": "97.117"
+  },
+  {
+   "label": "47 CFR 97.115",
+   "cite": "97.115"
+  },
+  {
+   "label": "47 CFR 97.119(g)",
+   "cite": "97.119(g)"
+  },
+  {
+   "label": "47 CFR 97.301(b)",
+   "cite": "97.301(b)"
+  },
+  {
+   "label": "FCC Public Notice DA 16-1048 (CEPT)",
+   "url": "https://docs.fcc.gov/public/attachments/DA-16-1048A1.pdf"
+  },
+  {
+   "label": "ARRL: IARP",
+   "url": "https://www.arrl.org/iarp"
+  }
+ ]
+}

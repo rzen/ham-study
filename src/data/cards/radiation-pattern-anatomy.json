@@ -1,0 +1,87 @@
+{
+ "id": "radiation-pattern-anatomy",
+ "title": "Reading a radiation pattern",
+ "summary": "The terms on a polar plot and how to measure them.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Term",
+    "Meaning and how to read it"
+   ],
+   "rows": [
+    {
+     "key": "rings",
+     "cells": [
+      "dB rings",
+      "Outer ring is the peak, 0 dB; read the labels, spacing may be uneven"
+     ]
+    },
+    {
+     "key": "lobes",
+     "cells": [
+      "Main, side and rear lobes",
+      "Main lobe is the strongest; nulls lie between lobes"
+     ]
+    },
+    {
+     "key": "beamwidth",
+     "cells": [
+      "3 dB beamwidth",
+      "Angle between the two −3 dB (half power) points of the main lobe"
+     ]
+    },
+    {
+     "key": "fb",
+     "cells": [
+      "Front-to-back ratio",
+      "Peak minus the response toward 180°, in dB"
+     ]
+    },
+    {
+     "key": "fs",
+     "cells": [
+      "Front-to-side ratio",
+      "Peak minus the response at 90° to it, in dB"
+     ]
+    },
+    {
+     "key": "azimuth",
+     "cells": [
+      "Azimuth pattern",
+      "Seen from above, full 360° of compass directions"
+     ]
+    },
+    {
+     "key": "elevation",
+     "cells": [
+      "Elevation pattern",
+      "Side view, often a half circle with the ground as its base"
+     ]
+    },
+    {
+     "key": "takeoff",
+     "cells": [
+      "Elevation of peak response",
+      "Angle above the horizon of the strongest lobe (takeoff angle)"
+     ]
+    },
+    {
+     "key": "near",
+     "cells": [
+      "Near field",
+      "Close in; pattern shape still changes with distance"
+     ]
+    },
+    {
+     "key": "far",
+     "cells": [
+      "Far field",
+      "Pattern shape no longer varies with distance; strength still falls"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

@@ -1,0 +1,97 @@
+{
+ "id": "antenna-efficiency-short-verticals",
+ "title": "Radiation resistance, loading and efficiency",
+ "summary": "What sets the efficiency and bandwidth of an antenna, especially a short vertical.",
+ "blocks": [
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "efficiency = R_rad / (R_rad + R_loss)",
+     "label": "radiation resistance ÷ total resistance"
+    },
+    {
+     "expr": "Q = X / R",
+     "label": "loading coil: high Q means little loss"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Factor",
+    "Effect"
+   ],
+   "rows": [
+    {
+     "key": "height",
+     "cells": [
+      "Height above ground",
+      "Changes the feed point impedance"
+     ]
+    },
+    {
+     "key": "radials",
+     "cells": [
+      "Ground radials under a vertical",
+      "Less ground loss, higher efficiency"
+     ]
+    },
+    {
+     "key": "soil",
+     "cells": [
+      "Soil conductivity",
+      "Determines HF ground loss of a ground-mounted vertical"
+     ]
+    },
+    {
+     "key": "short",
+     "cells": [
+      "Shorter than resonant, or used below resonance",
+      "R_rad falls; feed point is capacitive"
+     ]
+    },
+    {
+     "key": "coil",
+     "cells": [
+      "Loading coil",
+      "Cancels capacitive reactance to resonate the antenna"
+     ]
+    },
+    {
+     "key": "coil-position",
+     "cells": [
+      "Coil near the center of a whip",
+      "Most efficient location"
+     ]
+    },
+    {
+     "key": "coil-q",
+     "cells": [
+      "High reactance-to-resistance coil",
+      "Higher efficiency"
+     ]
+    },
+    {
+     "key": "bandwidth",
+     "cells": [
+      "Any loading coil",
+      "Narrower SWR bandwidth"
+     ]
+    },
+    {
+     "key": "top-load",
+     "cells": [
+      "Top loading (capacity hat)",
+      "Better radiation efficiency; less coil needed"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "The same 4 Ω of loss costs little with R_rad = 36 Ω (**90%** efficient) but half the power with R_rad = 4 Ω (**50%**)."
+  }
+ ],
+ "sources": []
+}

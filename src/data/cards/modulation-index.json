@@ -1,0 +1,88 @@
+{
+ "id": "modulation-index",
+ "title": "Modulation index and deviation ratio",
+ "summary": "The two FM ratios, with worked examples and how PM differs.",
+ "blocks": [
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "m = Δf / f_m",
+     "label": "modulation index: peak deviation ÷ modulating frequency"
+    },
+    {
+     "expr": "DR = Δf_max / f_max",
+     "label": "deviation ratio: maximum deviation ÷ highest audio frequency"
+    },
+    {
+     "expr": "m_PM = peak phase shift (radians)",
+     "label": "does not depend on the RF carrier frequency"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Peak deviation",
+    "Audio frequency",
+    "Ratio"
+   ],
+   "rows": [
+    {
+     "key": "3k-1k",
+     "cells": [
+      "±3 kHz",
+      "1 kHz",
+      "3"
+     ]
+    },
+    {
+     "key": "6k-2k",
+     "cells": [
+      "±6 kHz",
+      "2 kHz",
+      "3"
+     ]
+    },
+    {
+     "key": "5k-3k",
+     "cells": [
+      "±5 kHz",
+      "3 kHz",
+      "≈ 1.67"
+     ]
+    },
+    {
+     "key": "7k5-3k5",
+     "cells": [
+      "±7.5 kHz",
+      "3.5 kHz",
+      "≈ 2.14"
+     ]
+    },
+    {
+     "key": "2k5-3k",
+     "cells": [
+      "±2.5 kHz",
+      "3 kHz",
+      "≈ 0.83"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Use the **one-sided** deviation: ±5 kHz is 5, not 10. In **FM** deviation follows audio loudness; in **PM** the phase shift does, so deviation also rises with audio pitch. Below 29.0 MHz, angle-modulated phone and image may not exceed an index of **1** at the highest modulating frequency."
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.307(f)(1)",
+   "cite": "97.307(f)(1)"
+  },
+  {
+   "label": "47 CFR 97.305(c)",
+   "cite": "97.305(c)"
+  }
+ ]
+}

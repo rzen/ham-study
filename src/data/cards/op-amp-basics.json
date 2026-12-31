@@ -1,0 +1,79 @@
+{
+ "id": "op-amp-basics",
+ "title": "Op-amps and gain formulas",
+ "summary": "Ideal and real op-amp properties, and the Figure E7-3 inverting amplifier.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Property",
+    "Ideal",
+    "Real op-amp"
+   ],
+   "rows": [
+    {
+     "key": "gain",
+     "cells": [
+      "Open-loop voltage gain",
+      "Infinite",
+      "Very high; differential, direct-coupled"
+     ]
+    },
+    {
+     "key": "zin",
+     "cells": [
+      "Input impedance",
+      "Infinite",
+      "**Very high**"
+     ]
+    },
+    {
+     "key": "zout",
+     "cells": [
+      "Output impedance",
+      "Zero",
+      "**Very low**"
+     ]
+    },
+    {
+     "key": "frequency",
+     "cells": [
+      "Gain vs frequency",
+      "**Constant**",
+      "Falls; reaches 1 at the gain-bandwidth frequency"
+     ]
+    },
+    {
+     "key": "offset",
+     "cells": [
+      "Input offset voltage",
+      "Zero",
+      "Small input difference needed to bring output to zero"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "gain = −R_F / R1",
+     "label": "Figure E7-3, inverting: R1 to the − input, R_F as feedback, + input grounded"
+    },
+    {
+     "expr": "V_out = −(R_F / R1) × V_in",
+     "label": "output is inverted; “absolute gain” drops the sign"
+    },
+    {
+     "expr": "f_c = 1 / (2π R_F C)",
+     "label": "capacitor C across R_F makes a low-pass filter with this cutoff"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "The E7-3 circuit’s own input impedance is about **R1**, not the op-amp’s very high value. A **non-inverting** amplifier instead has gain `1 + R_F / R1`."
+  }
+ ],
+ "sources": []
+}

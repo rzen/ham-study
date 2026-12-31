@@ -1,0 +1,91 @@
+{
+ "id": "smith-chart-anatomy",
+ "title": "Anatomy of a Smith chart",
+ "summary": "The parts of a Smith chart and how to read them.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Part",
+    "Where it is",
+    "What it means"
+   ],
+   "rows": [
+    {
+     "key": "resistance-axis",
+     "cells": [
+      "Resistance axis",
+      "The only straight line, across the middle",
+      "Zero reactance; 0 (short) at left, ∞ (open) at right"
+     ]
+    },
+    {
+     "key": "resistance-circles",
+     "cells": [
+      "Resistance circles",
+      "Full circles touching at the right edge",
+      "Constant **resistance**"
+     ]
+    },
+    {
+     "key": "reactance-arcs",
+     "cells": [
+      "Reactance arcs",
+      "Curves fanning out from the right-hand point",
+      "Constant **reactance**: inductive above the line, capacitive below"
+     ]
+    },
+    {
+     "key": "reactance-axis",
+     "cells": [
+      "Reactance axis",
+      "Large outer circle, where the arcs end",
+      "Scale for reactance values"
+     ]
+    },
+    {
+     "key": "prime-center",
+     "cells": [
+      "Prime center",
+      "The 1.0 point in the middle",
+      "The reference impedance; a perfect match"
+     ]
+    },
+    {
+     "key": "swr-circles",
+     "cells": [
+      "SWR circles",
+      "Added by you, centered on the prime center",
+      "Constant **SWR**; read it where the circle crosses the axis right of center"
+     ]
+    },
+    {
+     "key": "wavelength-scales",
+     "cells": [
+      "Wavelength scales",
+      "Around the rim (not on every printed chart)",
+      "Line length in **electrical wavelengths**; once around = ½ λ"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Normalize",
+     "text": "Divide by the reference, usually Z₀: on 50 Ω, 100 + j50 Ω plots at 2 + j1."
+    },
+    {
+     "term": "Move along a line",
+     "text": "Follow the SWR circle; clockwise is toward the generator."
+    },
+    {
+     "term": "Uses",
+     "text": "Impedance and SWR along a line; length and position of matching stubs."
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

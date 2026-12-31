@@ -1,0 +1,98 @@
+{
+ "id": "contest-dx-logging",
+ "title": "Contesting, DX and confirmations",
+ "summary": "Logging formats, QSL services, pileup habits and contest frequencies.",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "ADIF",
+     "text": "Common format for exchanging log data between programs and services"
+    },
+    {
+     "term": "Cabrillo",
+     "text": "Plain-text format for submitting a contest log to the sponsor"
+    },
+    {
+     "term": "LoTW",
+     "text": "ARRL's Logbook of The World: matches both stations' signed uploads; counts for awards such as WAS"
+    },
+    {
+     "term": "QSL manager",
+     "text": "Handles sending and receiving confirmations for a DX station"
+    },
+    {
+     "term": "Split",
+     "text": "DX transmits on one frequency and listens on another: spreads callers, keeps DX audible, suits differing band plans"
+    },
+    {
+     "term": "Pileup",
+     "text": "Send your full call sign once or twice, then listen"
+    },
+    {
+     "term": "No contests",
+     "text": "By convention not on 60, 30, 17 or 12 m"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Band",
+    "SSB/CW calling frequency"
+   ],
+   "rows": [
+    {
+     "key": "6m",
+     "cells": [
+      "6 m",
+      "50.125 MHz (SSB)"
+     ]
+    },
+    {
+     "key": "2m",
+     "cells": [
+      "2 m",
+      "144.200 MHz"
+     ]
+    },
+    {
+     "key": "125cm",
+     "cells": [
+      "1.25 m",
+      "222.100 MHz"
+     ]
+    },
+    {
+     "key": "70cm",
+     "cells": [
+      "70 cm",
+      "432.100 MHz"
+     ]
+    },
+    {
+     "key": "23cm",
+     "cells": [
+      "23 cm",
+      "1296.100 MHz"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "In VHF/UHF contests, most SSB and CW activity is in the **weak-signal segment**, near the calling frequency. These are band-plan conventions, not FCC rules."
+  }
+ ],
+ "sources": [
+  {
+   "label": "ARRL band plan",
+   "url": "https://www.arrl.org/band-plan"
+  },
+  {
+   "label": "Logbook of The World",
+   "url": "https://lotw.arrl.org/"
+  }
+ ]
+}

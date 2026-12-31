@@ -2,15 +2,14 @@
 import { withBase } from '../lib/url';
 import SiteFooter from '../components/SiteFooter.astro';
 import '../styles/global.css';
+import { THEME_KEY } from '../lib/theme';
 
 interface Props {
   title: string;
   /** room for two panes on the study screen */
   wide?: boolean;
-  /** offer the study screen's layouts in the footer */
-  layoutSwitch?: boolean;
 }
-const { title, wide = false, layoutSwitch = false } = Astro.props;
+const { title, wide = false } = Astro.props;
 ---
 
 <!doctype html>
@@ -21,11 +20,26 @@ const { title, wide = false, layoutSwitch = false } = Astro.props;
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
     <title>{title}</title>
+    {/* Inline and first, so a chosen theme is on the page before it paints. */}
+    <script is:inline define:vars={{ key: THEME_KEY }}>
+      const apply = () => {
+        let chosen = null;
+        try {
+          chosen = localStorage.getItem(key);
+        } catch {}
+        if (chosen === 'light' || chosen === 'dark') document.documentElement.dataset.theme = chosen;
+        else delete document.documentElement.dataset.theme;
+      };
+      apply();
+      // Back/forward cache and other tabs.
+      addEventListener('pageshow', (e) => e.persisted && apply());
+      addEventListener('storage', (e) => (e.key === key || e.key === null) && apply());
+    </script>
   </head>
   <body>
     <main class:list={['mx-auto w-full px-4 py-5 sm:px-6', wide ? 'max-w-[1200px]' : 'max-w-[760px] sm:py-10']}>
       <slot />
-      <SiteFooter layoutSwitch={layoutSwitch} />
+      <SiteFooter />
     </main>
   </body>
 </html>

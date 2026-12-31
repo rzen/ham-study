@@ -1,0 +1,131 @@
+{
+ "id": "impedance-coordinates",
+ "title": "Impedance and admittance coordinates",
+ "summary": "Rectangular and polar forms, the impedance plane and the admittance family.",
+ "blocks": [
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "Z = R + jX",
+     "label": "rectangular impedance, ohms (+j inductive, −j capacitive)"
+    },
+    {
+     "expr": "|Z| = √(R² + X²),  θ = arctan(X / R)",
+     "label": "rectangular to polar (magnitude and phase angle)"
+    },
+    {
+     "expr": "R = |Z| cos θ,  X = |Z| sin θ",
+     "label": "polar to rectangular"
+    },
+    {
+     "expr": "Y = 1 / Z = G + jB",
+     "label": "admittance, siemens"
+    },
+    {
+     "expr": "Y = (1 / |Z|) at angle −θ",
+     "label": "reciprocal in polar form"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "On the plane",
+    "Rectangular",
+    "Polar",
+    "Where it plots"
+   ],
+   "rows": [
+    {
+     "key": "pure-r",
+     "cells": [
+      "Pure resistance",
+      "R + j0",
+      "0°",
+      "Horizontal (X) axis"
+     ]
+    },
+    {
+     "key": "pure-l",
+     "cells": [
+      "Pure inductive",
+      "0 + jX",
+      "+90°",
+      "Vertical (Y) axis, up"
+     ]
+    },
+    {
+     "key": "pure-c",
+     "cells": [
+      "Pure capacitive",
+      "0 − jX",
+      "−90°",
+      "Vertical (Y) axis, down"
+     ]
+    },
+    {
+     "key": "series-rl",
+     "cells": [
+      "Series R and L",
+      "R + jX",
+      "0° to +90°",
+      "Upper right"
+     ]
+    },
+    {
+     "key": "series-rc",
+     "cells": [
+      "Series R and C",
+      "R − jX",
+      "0° to −90°",
+      "Lower right"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Symbol",
+    "Name",
+    "Is"
+   ],
+   "rows": [
+    {
+     "key": "r-x",
+     "cells": [
+      "R, X",
+      "Resistance, reactance",
+      "Real and imaginary parts of Z"
+     ]
+    },
+    {
+     "key": "g",
+     "cells": [
+      "G",
+      "Conductance",
+      "Real part of Y; 1/R if purely resistive"
+     ]
+    },
+    {
+     "key": "b",
+     "cells": [
+      "B",
+      "**Susceptance**",
+      "Imaginary part of Y; size 1/X if purely reactive"
+     ]
+    },
+    {
+     "key": "y",
+     "cells": [
+      "Y",
+      "**Admittance**",
+      "1/Z"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

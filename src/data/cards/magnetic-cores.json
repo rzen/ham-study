@@ -1,0 +1,89 @@
+{
+ "id": "magnetic-cores",
+ "title": "Inductor core materials",
+ "summary": "How core material and shape affect inductance, stability and losses.",
+ "blocks": [
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "L ∝ µN²",
+     "label": "for a given core shape: µ = permeability, N = turns"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Core",
+    "Effect on inductance",
+    "Good at",
+    "Watch for"
+   ],
+   "rows": [
+    {
+     "key": "ferrite",
+     "cells": [
+      "**Ferrite**",
+      "raises it a lot (high µ)",
+      "fewer turns for a given L",
+      "less temperature-stable"
+     ]
+    },
+    {
+     "key": "powdered-iron",
+     "cells": [
+      "**Powdered iron**",
+      "raises it moderately",
+      "temperature stability; resists saturation",
+      "needs more turns than ferrite"
+     ]
+    },
+    {
+     "key": "brass",
+     "cells": [
+      "**Brass** (non-magnetic metal)",
+      "**lowers** it (eddy currents)",
+      "tuning slugs, mainly VHF",
+      "not a magnetic core"
+     ]
+    },
+    {
+     "key": "air",
+     "cells": [
+      "**Air**",
+      "baseline (µ = 1)",
+      "cannot saturate",
+      "most turns for a given L"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Permeability",
+     "text": "the material property that sets inductance (permittivity is for capacitors)"
+    },
+    {
+     "term": "Toroid",
+     "text": "closed ring keeps nearly all the field in the core, so little stray coupling"
+    },
+    {
+     "term": "Laminations",
+     "text": "thin insulated layers break up eddy currents and cut power loss"
+    },
+    {
+     "term": "Saturation",
+     "text": "too much magnetic flux: inductance drops, causing distortion, harmonics and heat"
+    },
+    {
+     "term": "Ferrite bead",
+     "text": "on a lead, adds lossy impedance that suppresses VHF/UHF parasitics"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

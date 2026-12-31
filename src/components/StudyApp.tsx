@@ -9,18 +9,12 @@ import type { AnswerRecord, Flag, PoolId, PoolSession, RunSettings, Store } from
 import { ExplanationPane } from './ExplanationPane';
 import { cardsFor } from './ReferenceCards';
 import { Icon } from './Icons';
-import { ModeSwitch, ProgressChart, ShortcutList } from './options';
+import { JumpControl, type JumpProps } from './JumpControl';
 import { QuestionCard } from './QuestionCard';
 import { Rail } from './Rail';
-import { RunSettingsPanel } from './RunSettingsPanel';
-import { SessionTools, type SessionProps } from './SessionTools';
-import { StudyHistory } from './StudyHistory';
+import type { SessionProps } from './SessionTools';
 import { Summary } from './Summary';
 import { usePoolSession } from './usePoolSession';
-
-/** Layout choice comes from the URL only; it is not part of the session. */
-const layoutFromUrl = (): 'rail' | 'bar' =>
-  typeof location !== 'undefined' && new URLSearchParams(location.search).get('ui') === 'bar' ? 'bar' : 'rail';
 
 function focusKind(target: EventTarget | null): FocusKind {
   if (!(target instanceof HTMLElement)) return 'none';
@@ -43,7 +37,6 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
   /** marks where the button row sits before it sticks */
   const navAnchor = useRef<HTMLDivElement>(null);
   const moved = useRef(false);
-  const [layout] = useState(layoutFromUrl);
 
   // "?q=E1C09": go there if the run has it, otherwise show it without disturbing the run.
   useEffect(() => {
@@ -100,6 +93,25 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
     update(next);
   };
 
+  /** Flag the question on screen. It stays there: Next is what moves on. */
+  const pressFlag = (flag: Flag) => {
+    if (session && shown) update(S.toggleFlag(session, shown.id, flag));
+  };
+
+  /** Move the run's index; nothing else about the run changes. */
+  const jump = (index: number, focusQuestion: boolean) => {
+    const id = session?.queue[index];
+    if (!session || id === undefined) return;
+    if (!peek && index === session.index) {
+      if (focusQuestion) heading.current?.focus({ preventScroll: true });
+      return;
+    }
+    setPeek(null);
+    setSelection(null);
+    moved.current = focusQuestion;
+    save(S.jumpTo(session, id));
+  };
+
   const returnToRun = () => {
     moved.current = true;
     setPeek(null);
@@ -121,14 +133,18 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
       } else if (action.type === 'commit') {
         if (session.mode !== 'practice' || answered || selected === null) return;
         commit();
+      } else if (action.type === 'got' || action.type === 'followup') {
+        pressFlag(action.type);
+      } else if (action.type === 'jump') {
+        // The one above the question, unless the wide layout hides it.
+        [...document.querySelectorAll<HTMLInputElement>('input[data-jump]')].find((i) => i.offsetParent)?.focus();
       } else if (peek) {
-        // Looking outside the run: flag it, or go back. The run does not move.
-        if (action.type === 'got' || action.type === 'followup') update(S.setFlag(session, peek, action.type));
-        else returnToRun();
+        // Looking outside the run: Next and Back both return to it.
+        returnToRun();
       } else if (action.type === 'back') {
         update(S.goBack(session), true);
       } else {
-        update(S.mark(session, action.type), true);
+        update(S.advance(session), true);
       }
       e.preventDefault();
     };
@@ -172,13 +188,8 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
   const changeMode = (mode: PoolSession['mode']) => update(S.setMode(session, mode));
 
   const flagged = shown && (peeked || !atEnd) ? session.flags[shown.id]?.flag : undefined;
-  const pressFlag = (flag: Flag) => {
-    if (!shown) return;
-    if (flagged === flag) update(S.clearFlag(session, shown.id));
-    else if (peeked) update(S.setFlag(session, shown.id, flag));
-    else update(S.mark(session, flag), true);
-  };
   const noQuestion = !peeked && (atEnd || !question);
+  const jumpProps: JumpProps = { session, questions: data.questions, subelements: data.subelements, onJump: jump };
   const actions = (
     <>
       <div ref={navAnchor} />
@@ -196,7 +207,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
             type="button"
             class="btn"
             disabled={noQuestion}
-            onClick={() => (peeked ? returnToRun() : update(S.mark(session, 'skip'), true))}
+            onClick={() => (peeked ? returnToRun() : update(S.advance(session), true))}
           >
             Next <Icon name="next" />
           </button>
@@ -227,7 +238,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
     <>
       <div class="run-status">
         <div class="run-line">
-          <span>{atEnd ? `Run of ${stats.total} complete` : `Question ${stats.position} of ${stats.total}`}</span>
+          <JumpControl {...jumpProps} />
           {session.mode === 'practice' && (
             <span>
               Answered {stats.answered} · Correct {stats.correct} · {stats.percent === null ? '—' : `${stats.percent}%`}
@@ -295,7 +306,6 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
           onBack={() => update(S.goBack(session), true)}
         />
       )}
-
     </>
   );
 
@@ -308,46 +318,21 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
         </p>
       )}
 
-      {layout === 'rail' ? (
-        <div class="rail-layout">
-          <div class="rail-main">{content}</div>
-          <Rail
-            session={session}
-            stats={stats}
-            progress={progress}
-            element={element}
-            subelements={data.subelements}
-            questions={data.questions}
-            onMode={changeMode}
-            onStart={start}
-            {...sessionProps}
-          />
-        </div>
-      ) : (
-        <>
-          <div class="toolbar">
-            <ModeSwitch mode={session.mode} onChange={changeMode} />
-            <RunSettingsPanel
-              current={session}
-              run={session.queue}
-              subelements={data.subelements}
-              questions={data.questions}
-              onStart={start}
-            />
-            <SessionTools {...sessionProps} />
-          </div>
-          <div class="bar-progress">
-            <ProgressChart {...progress} current={element} />
-            <StudyHistory session={session} liveRun={session.mode === 'practice' ? session.runId : undefined} />
-          </div>
-          {content}
-          <details class="mt-4 text-sm text-muted">
-            <summary>Keyboard shortcuts</summary>
-            <ShortcutList />
-          </details>
-        </>
-      )}
-
+      <div class="rail-layout">
+        <div class="rail-main">{content}</div>
+        <Rail
+          session={session}
+          stats={stats}
+          progress={progress}
+          element={element}
+          subelements={data.subelements}
+          questions={data.questions}
+          onMode={changeMode}
+          onStart={start}
+          onJump={jump}
+          {...sessionProps}
+        />
+      </div>
     </div>
   );
 }

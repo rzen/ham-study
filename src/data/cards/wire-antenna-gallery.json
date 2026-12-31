@@ -1,0 +1,82 @@
+{
+ "id": "wire-antenna-gallery",
+ "title": "Wire antenna gallery",
+ "summary": "Common wire antennas: how each is built and what it does.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Antenna",
+    "Construction",
+    "Key behaviour"
+   ],
+   "rows": [
+    {
+     "key": "dipole",
+     "cells": [
+      "Half-wave dipole",
+      "Center-fed, 1/2 λ",
+      "≈ 73 Ω in free space; broadside"
+     ]
+    },
+    {
+     "key": "folded",
+     "cells": [
+      "Folded dipole",
+      "1/2 λ with a second wire joining the ends",
+      "≈ 300 Ω, wider bandwidth"
+     ]
+    },
+    {
+     "key": "ocfd",
+     "cells": [
+      "Off-center-fed dipole",
+      "Fed between center and end",
+      "Similar impedance on several bands"
+     ]
+    },
+    {
+     "key": "g5rv",
+     "cells": [
+      "G5RV",
+      "102 ft, center-fed by a set length of open-wire line, then balun and coax",
+      "Multiband, often with a tuner"
+     ]
+    },
+    {
+     "key": "zepp",
+     "cells": [
+      "Zepp",
+      "1/2 λ wire fed at one end",
+      "End-fed half-wave"
+     ]
+    },
+    {
+     "key": "edz",
+     "cells": [
+      "Extended double Zepp",
+      "Center-fed, 1.25 λ (5/8 λ each side)",
+      "≈ 3 dB over a dipole, broadside"
+     ]
+    },
+    {
+     "key": "longwire",
+     "cells": [
+      "Long wire, unterminated",
+      "Several wavelengths",
+      "Longer: more lobes, main ones nearer the wire axis"
+     ]
+    },
+    {
+     "key": "terminated",
+     "cells": [
+      "Terminated rhombic or long wire",
+      "Resistor at the far end",
+      "Bidirectional becomes **unidirectional**"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

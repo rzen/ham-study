@@ -1,0 +1,83 @@
+{
+ "id": "sdr-sampling-chain",
+ "title": "SDR sampling chain and Nyquist",
+ "summary": "A direct-sampling signal path and what limits each stage.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Stage, in order",
+    "What it does",
+    "What matters"
+   ],
+   "rows": [
+    {
+     "key": "antialias",
+     "cells": [
+      "Input filter",
+      "Removes signals too high to sample",
+      "Stops aliasing"
+     ]
+    },
+    {
+     "key": "adc",
+     "cells": [
+      "**ADC**",
+      "Digitizes RF directly, with no mixer or LO first",
+      "Rate sets bandwidth; V_ref and bits set weakest signal; above V_ref it overloads"
+     ]
+    },
+    {
+     "key": "decimation",
+     "cells": [
+      "DSP decimator",
+      "Low-pass filters, then discards samples",
+      "Lowers sample rate and processing load"
+     ]
+    },
+    {
+     "key": "dsp",
+     "cells": [
+      "DSP",
+      "Tunes, filters, demodulates",
+      "All done numerically"
+     ]
+    },
+    {
+     "key": "dac",
+     "cells": [
+      "DAC",
+      "Turns samples back into voltage",
+      "Output is a staircase"
+     ]
+    },
+    {
+     "key": "reconstruction",
+     "cells": [
+      "Output low-pass filter",
+      "Smooths the staircase",
+      "Removes sampling artifacts"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "f_s ≥ 2 × f_max",
+     "label": "Nyquist: sample rate at least twice the highest frequency present"
+    },
+    {
+     "expr": "f_alias = |f − f_s|",
+     "label": "for f between f_s/2 and 1.5 f_s: 10 MHz sampled at 9 MS/s looks like 1 MHz"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "A **digital oscilloscope** has the same limit: sampling rate caps the highest frequency shown correctly, and aliasing draws a false low-frequency waveform. Very fast **flash** ADCs make direct RF sampling possible."
+  }
+ ],
+ "sources": []
+}

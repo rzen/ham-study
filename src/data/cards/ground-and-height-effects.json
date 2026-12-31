@@ -1,0 +1,98 @@
+{
+ "id": "ground-and-height-effects",
+ "title": "Height and ground effects",
+ "summary": "How ground, height and slope shape the elevation pattern.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Factor",
+    "Effect"
+   ],
+   "rows": [
+    {
+     "key": "ground-gain",
+     "cells": [
+      "Ground reflections",
+      "**Ground gain**: direct and reflected waves add at some angles"
+     ]
+    },
+    {
+     "key": "height",
+     "cells": [
+      "Raising a horizontal antenna",
+      "Lowest lobe takeoff angle decreases; more lobes appear"
+     ]
+    },
+    {
+     "key": "seawater",
+     "cells": [
+      "Vertical over seawater, not soil",
+      "More low-angle radiation"
+     ]
+    },
+    {
+     "key": "slope",
+     "cells": [
+      "Horizontal antenna above a long slope",
+      "Takeoff angle decreases in the downhill direction"
+     ]
+    },
+    {
+     "key": "soil",
+     "cells": [
+      "Ground-mounted vertical",
+      "Soil conductivity determines ground loss"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "sin θ ≈ λ / (4h)",
+     "label": "first elevation peak, horizontal antenna over flat ground, h ≥ λ/4"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Height h",
+    "First peak θ"
+   ],
+   "rows": [
+    {
+     "key": "quarter",
+     "cells": [
+      "1/4 λ",
+      "90° (straight up)"
+     ]
+    },
+    {
+     "key": "half",
+     "cells": [
+      "1/2 λ",
+      "≈ 30°"
+     ]
+    },
+    {
+     "key": "one",
+     "cells": [
+      "1 λ",
+      "≈ 14°"
+     ]
+    },
+    {
+     "key": "two",
+     "cells": [
+      "2 λ",
+      "≈ 7°"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

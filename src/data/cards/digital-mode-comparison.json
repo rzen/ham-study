@@ -1,0 +1,153 @@
+{
+ "id": "digital-mode-comparison",
+ "title": "Digital modes compared",
+ "summary": "What each mode is for, how it keys, and how wide it is.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Mode",
+    "Made for",
+    "Signal and timing",
+    "Width (approx.)"
+   ],
+   "rows": [
+    {
+     "key": "ft8",
+     "cells": [
+      "FT8",
+      "Weak-signal HF/VHF QSOs",
+      "8-tone FSK; 15 s periods",
+      "50 Hz"
+     ]
+    },
+    {
+     "key": "ft4",
+     "cells": [
+      "FT4",
+      "Contest-speed QSOs",
+      "4-tone FSK; 7.5 s periods",
+      "83 Hz"
+     ]
+    },
+    {
+     "key": "wspr",
+     "cells": [
+      "WSPR",
+      "Propagation beacons only",
+      "4-tone FSK; 2 min slots",
+      "6 Hz"
+     ]
+    },
+    {
+     "key": "fst4",
+     "cells": [
+      "FST4",
+      "LF/MF weak signal",
+      "4-tone GFSK; 7 periods, 15–1800 s",
+      "Narrower when longer"
+     ]
+    },
+    {
+     "key": "jt65",
+     "cells": [
+      "JT65",
+      "Very weak signals, EME",
+      "Multitone AFSK, 65 tones; 60 s",
+      "180 Hz (JT65A)"
+     ]
+    },
+    {
+     "key": "q65",
+     "cells": [
+      "Q65",
+      "EME and scatter",
+      "65 tones; 15–300 s; averages periods",
+      "Varies by submode"
+     ]
+    },
+    {
+     "key": "msk144",
+     "cells": [
+      "MSK144",
+      "Meteor scatter",
+      "72 ms frames repeated rapidly",
+      "Most of an SSB passband"
+     ]
+    },
+    {
+     "key": "psk31",
+     "cells": [
+      "PSK31",
+      "Keyboard chat",
+      "PSK, 31 baud; variable-length Varicode",
+      "31 Hz"
+     ]
+    },
+    {
+     "key": "rtty",
+     "cells": [
+      "RTTY",
+      "Keyboard, contests",
+      "2-tone FSK, 170 Hz shift, 45 baud; 5-bit Baudot",
+      "A few hundred Hz"
+     ]
+    },
+    {
+     "key": "mfsk16",
+     "cells": [
+      "MFSK16",
+      "Keyboard chat, rough paths",
+      "16-tone FSK",
+      "300 Hz"
+     ]
+    },
+    {
+     "key": "mt63",
+     "cells": [
+      "MT63",
+      "Keyboard and nets, tough paths",
+      "64 tones, heavy error correction",
+      "0.5, 1 or 2 kHz"
+     ]
+    },
+    {
+     "key": "pactor",
+     "cells": [
+      "PACTOR",
+      "Data and binary files",
+      "ARQ (repeats bad blocks); PACTOR IV is fastest",
+      "IV: 2.4 kHz"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "WSJT-X timing",
+     "text": "Both computer clocks must be accurate (NTP or GPS)"
+    },
+    {
+     "term": "VHF contest FT8/FT4",
+     "text": "Grid square is exchanged in place of the signal report"
+    },
+    {
+     "term": "Binary files",
+     "text": "Need error-free delivery, as PACTOR's ARQ provides"
+    },
+    {
+     "term": "ALE",
+     "text": "Radio scans a frequency list and stops when it hears its own call sign"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "WSJT-X (WSJT home)",
+   "url": "https://wsjt.sourceforge.io/wsjtx.html"
+  }
+ ]
+}

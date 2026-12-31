@@ -1,0 +1,71 @@
+{
+ "id": "eme",
+ "title": "Moonbounce (EME) essentials",
+ "summary": "Range, path loss, fading and operating method for Earth–Moon–Earth.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Topic",
+    "What to know"
+   ],
+   "rows": [
+    {
+     "key": "range",
+     "cells": [
+      "Range",
+      "Any two stations that both see the Moon: up to about 12,000 miles apart"
+     ]
+    },
+    {
+     "key": "loss",
+     "cells": [
+      "Path loss",
+      "Least at perigee (closest), about 2 dB less than at apogee"
+     ]
+    },
+    {
+     "key": "libration",
+     "cells": [
+      "Libration fading",
+      "Rapid, irregular flutter from the Moon's apparent rocking and rough surface"
+     ]
+    },
+    {
+     "key": "doppler",
+     "cells": [
+      "Doppler shift",
+      "Shifts the echo's frequency as Earth rotation and the Moon change the distance"
+     ]
+    },
+    {
+     "key": "delay",
+     "cells": [
+      "Echo delay",
+      "About 2.5 s round trip"
+     ]
+    },
+    {
+     "key": "sequence",
+     "cells": [
+      "Operating",
+      "Stations take turns in agreed, time-synchronized periods"
+     ]
+    },
+    {
+     "key": "mode",
+     "cells": [
+      "Modes",
+      "Q65 (JT65 earlier); CW with big antennas"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "WSJT-X (WSJT home)",
+   "url": "https://wsjt.sourceforge.io/wsjtx.html"
+  }
+ ]
+}

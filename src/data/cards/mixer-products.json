@@ -1,0 +1,50 @@
+{
+ "id": "mixer-products",
+ "title": "Mixing and unwanted products",
+ "summary": "Mixer output frequencies and how unwanted products arise.",
+ "blocks": [
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "f₁, f₂, f₁ + f₂, |f₁ − f₂|",
+     "label": "principal mixer outputs; 14 and 5 MHz also give 19 and 9 MHz"
+    },
+    {
+     "expr": "2f₁ − f₂, 2f₂ − f₁",
+     "label": "third-order products; they fall close to the original signals"
+    },
+    {
+     "expr": "f_down = f_LO − f_up",
+     "label": "inverting linear transponder: the difference product is transmitted"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Balanced mixer",
+     "text": "Designed to suppress one or both input frequencies at the output"
+    },
+    {
+     "term": "Overdrive",
+     "text": "Input levels too high produce spurious mixer products"
+    },
+    {
+     "term": "Rusty-bolt mixing",
+     "text": "Corroded metal joints mix strong AM broadcast signals and reradiate the products"
+    },
+    {
+     "term": "Reciprocal mixing",
+     "text": "LO phase noise mixes with a strong nearby signal, covering the wanted one"
+    },
+    {
+     "term": "Filtering",
+     "text": "Selects the wanted product; a spur already on that frequency cannot be removed"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

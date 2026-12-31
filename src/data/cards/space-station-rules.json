@@ -1,0 +1,158 @@
+{
+ "id": "space-station-rules",
+ "title": "Space, Earth and telecommand stations",
+ "summary": "The three satellite station roles and the frequencies each may use.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Station",
+    "What it is",
+    "Who"
+   ],
+   "rows": [
+    {
+     "key": "space",
+     "cells": [
+      "Space station",
+      "More than 50 km above the Earth",
+      "Any station; any license class"
+     ]
+    },
+    {
+     "key": "earth",
+     "cells": [
+      "Earth station",
+      "On or within 50 km, communicating via objects in space",
+      "Any station; any license class"
+     ]
+    },
+    {
+     "key": "telecommand",
+     "cells": [
+      "Telecommand station",
+      "Starts, changes or ends functions of a space station",
+      "Stations designated by the space station licensee"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Range",
+    "Space stations",
+    "Earth and telecommand"
+   ],
+   "rows": [
+    {
+     "key": "hf",
+     "cells": [
+      "HF",
+      "7.0–7.1, 14.00–14.25 MHz; 17, 15, 12, 10 m",
+      "Same"
+     ]
+    },
+    {
+     "key": "vhf",
+     "cells": [
+      "VHF",
+      "144–146 MHz",
+      "Same"
+     ]
+    },
+    {
+     "key": "uhf",
+     "cells": [
+      "UHF",
+      "435–438, 2400–2450 MHz",
+      "Same, plus 1260–1270 MHz"
+     ]
+    },
+    {
+     "key": "shf",
+     "cells": [
+      "SHF",
+      "5.83–5.85, 10.45–10.50, 24.00–24.05 GHz",
+      "5.65–5.67, 10.45–10.50, 24.00–24.05 GHz"
+     ]
+    },
+    {
+     "key": "mm",
+     "cells": [
+      "mm waves",
+      "6, 4, 2, 1 mm",
+      "Same"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Coded commands",
+     "text": "a telecommand station may obscure the meaning of commands to a satellite"
+    },
+    {
+     "term": "Station ID",
+     "text": "space and telecommand stations are exempt; a balloon below 50 km sends its call sign"
+    },
+    {
+     "term": "One-way",
+     "text": "space and telecommand stations may transmit one-way"
+    },
+    {
+     "term": "Posted on site",
+     "text": "a ground station under telecommand posts a license copy, and names, addresses and phones of licensee and control operator"
+    },
+    {
+     "term": "Shutdown",
+     "text": "a space station must be able to stop transmitting by telecommand if the FCC orders"
+    },
+    {
+     "term": "Power",
+     "text": "Earth or telecommand on 435–438 MHz: 611 W ERP, antenna elevated over 10°"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.207",
+   "cite": "97.207"
+  },
+  {
+   "label": "47 CFR 97.209",
+   "cite": "97.209"
+  },
+  {
+   "label": "47 CFR 97.211",
+   "cite": "97.211"
+  },
+  {
+   "label": "47 CFR 97.3(a)(16)",
+   "cite": "97.3(a)(16)"
+  },
+  {
+   "label": "47 CFR 97.3(a)(41)",
+   "cite": "97.3(a)(41)"
+  },
+  {
+   "label": "47 CFR 97.3(a)(45)",
+   "cite": "97.3(a)(45)"
+  },
+  {
+   "label": "47 CFR 97.119(a)",
+   "cite": "97.119(a)"
+  },
+  {
+   "label": "47 CFR 97.213(d)",
+   "cite": "97.213(d)"
+  },
+  {
+   "label": "47 CFR 97.313(f)",
+   "cite": "97.313(f)"
+  }
+ ]
+}

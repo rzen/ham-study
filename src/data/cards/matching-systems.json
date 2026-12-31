@@ -1,0 +1,79 @@
+{
+ "id": "matching-systems",
+ "title": "Antenna matching systems",
+ "summary": "How each match connects and what it asks of the antenna.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "System",
+    "How it connects",
+    "Key facts"
+   ],
+   "rows": [
+    {
+     "key": "gamma",
+     "cells": [
+      "Gamma",
+      "Shield to element center; conductor through a **series capacitor** to a rod tapped to one side",
+      "Element need not be split. Capacitor cancels the rod's inductance. Also shunt-feeds a grounded tower"
+     ]
+    },
+    {
+     "key": "delta",
+     "cells": [
+      "Delta",
+      "Feed line spreads out to two points either side of center",
+      "Balanced; element unbroken"
+     ]
+    },
+    {
+     "key": "t-match",
+     "cells": [
+      "T-match",
+      "Two rods, one tapped each side of center (a double gamma)",
+      "Balanced; element can be unbroken"
+     ]
+    },
+    {
+     "key": "hairpin",
+     "cells": [
+      "Hairpin",
+      "**Beta/hairpin:** U-shaped inductor across a split feed point",
+      "Element **insulated from boom** and cut short, so it looks **capacitive**"
+     ]
+    },
+    {
+     "key": "stub",
+     "cells": [
+      "Stub",
+      "Short open or shorted line in **parallel** with the feed line, at or near the feed point",
+      "Position and length chosen to cancel reactance and match"
+     ]
+    },
+    {
+     "key": "q-section",
+     "cells": [
+      "Q-section",
+      "¼ λ line **in series** between feed line and load",
+      "Matches two resistances; Z₀ is their geometric mean"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "Z₀ = √(Z₁ × Z₂)",
+     "label": "quarter-wave section; 50 Ω to 100 Ω needs 70.7 Ω, so use 75 Ω"
+    },
+    {
+     "expr": "Z ≈ 4 × 73 Ω ≈ 300 Ω",
+     "label": "two-wire folded half-wave dipole (equal conductors), a built-in step-up"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

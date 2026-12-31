@@ -1,12 +1,12 @@
-// The option controls, shared by the "rail" and "bar" layouts.
+// The option controls of the rail.
 import { useEffect, useId, useState } from 'preact/hooks';
 import { label } from '../lib/pool';
 import { sameSettings, toggleScope } from '../lib/run';
 import type { ElementTally, Tally } from '../lib/stats';
 import type { Filter, Mode, Order, Question, RunSettings, Subelement } from '../lib/types';
 
-export const ORDERS: [Order, string][] = [['sequential', 'In order'], ['shuffled', 'Shuffled']];
-export const FILTERS: [Filter, string][] = [
+const ORDERS: [Order, string][] = [['sequential', 'In order'], ['shuffled', 'Shuffled']];
+const FILTERS: [Filter, string][] = [
   ['all', 'All'],
   ['exclude-got', 'Hide “Know it”'],
   ['followup', 'Only “Need follow-up”'],
@@ -158,6 +158,7 @@ const SHORTCUTS: [string[], string][] = [
   [['F'], 'follow-up'],
   [['N', '→'], 'next'],
   [['←'], 'back'],
+  [['J'], 'jump'],
 ];
 
 export const ShortcutList = () => (

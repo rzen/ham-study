@@ -1,0 +1,164 @@
+{
+ "id": "station-type-definitions",
+ "title": "One-way transmissions and prohibited content",
+ "summary": "Which stations and signals may be one-way, and what no amateur may send.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Station or signal",
+    "What it is",
+    "One-way?"
+   ],
+   "rows": [
+    {
+     "key": "beacon",
+     "cells": [
+      "Beacon station",
+      "Sends for propagation and reception experiments",
+      "Yes"
+     ]
+    },
+    {
+     "key": "space",
+     "cells": [
+      "Space station",
+      "More than 50 km up",
+      "Yes"
+     ]
+    },
+    {
+     "key": "telecommand-station",
+     "cells": [
+      "Space telecommand station",
+      "Commands a space station",
+      "Yes"
+     ]
+    },
+    {
+     "key": "auxiliary",
+     "cells": [
+      "Auxiliary station",
+      "Point-to-point within a system of stations",
+      "Yes"
+     ]
+    },
+    {
+     "key": "repeater",
+     "cells": [
+      "Repeater",
+      "Retransmits another station simultaneously",
+      "No special permission"
+     ]
+    },
+    {
+     "key": "telemetry",
+     "cells": [
+      "Telemetry",
+      "**Measurements** sent from a distance",
+      "Yes"
+     ]
+    },
+    {
+     "key": "telecommand",
+     "cells": [
+      "Telecommand",
+      "Starts, changes or ends functions of a distant device",
+      "Yes"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Pay",
+     "text": "no communications for hire or material compensation, except as the rules allow"
+    },
+    {
+     "term": "Business",
+     "text": "no matters in which you or your employer have a financial interest, with few exceptions"
+    },
+    {
+     "term": "Hidden meaning",
+     "text": "no encoding to obscure meaning, mesh networks included"
+    },
+    {
+     "term": "Coding exceptions",
+     "text": "space telecommand; telemetry and model-craft control do not count as codes"
+    },
+    {
+     "term": "Broadcasting",
+     "text": "no broadcasting, and no program production or news gathering for it"
+    },
+    {
+     "term": "Content",
+     "text": "no music on phone (rare exception), obscenity, false signals or help to crime"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Any station may also send brief one-way transmissions to adjust equipment or make contact, plus emergency traffic, Morse practice and information bulletins."
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.3(a)(7)",
+   "cite": "97.3(a)(7)"
+  },
+  {
+   "label": "47 CFR 97.3(a)(9)",
+   "cite": "97.3(a)(9)"
+  },
+  {
+   "label": "47 CFR 97.3(a)(40)",
+   "cite": "97.3(a)(40)"
+  },
+  {
+   "label": "47 CFR 97.3(a)(44)",
+   "cite": "97.3(a)(44)"
+  },
+  {
+   "label": "47 CFR 97.3(a)(46)",
+   "cite": "97.3(a)(46)"
+  },
+  {
+   "label": "47 CFR 97.111(b)",
+   "cite": "97.111(b)"
+  },
+  {
+   "label": "47 CFR 97.113",
+   "cite": "97.113"
+  },
+  {
+   "label": "47 CFR 97.201(e)",
+   "cite": "97.201(e)"
+  },
+  {
+   "label": "47 CFR 97.203(g)",
+   "cite": "97.203(g)"
+  },
+  {
+   "label": "47 CFR 97.207(e)",
+   "cite": "97.207(e)"
+  },
+  {
+   "label": "47 CFR 97.211(b)",
+   "cite": "97.211(b)"
+  },
+  {
+   "label": "47 CFR 97.211(d)",
+   "cite": "97.211(d)"
+  },
+  {
+   "label": "47 CFR 97.215(b)",
+   "cite": "97.215(b)"
+  },
+  {
+   "label": "47 CFR 97.217",
+   "cite": "97.217"
+  }
+ ]
+}

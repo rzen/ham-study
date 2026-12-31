@@ -1,0 +1,58 @@
+{
+ "id": "oscilloscope-and-sampling-limits",
+ "title": "Measurement practice and accuracy",
+ "summary": "Scope habits and the small calculations behind readings.",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Sampling rate",
+     "text": "sets the highest frequency a digital scope can show; sample more than 2×, preferably several ×"
+    },
+    {
+     "term": "Aliasing",
+     "text": "too slow a rate draws a **false, jittery low-frequency** wave: 10 MHz at 9 MS/s looks like 1 MHz"
+    },
+    {
+     "term": "Probe compensation",
+     "text": "view a **square wave** and trim until the tops and bottoms are flat"
+    },
+    {
+     "term": "Probe ground",
+     "text": "keep it **short**; a long lead rings and picks up noise"
+    },
+    {
+     "term": "Ripple",
+     "text": "use **line** trigger; US supply ripple is 60 Hz or 120 Hz"
+    },
+    {
+     "term": "Counter accuracy",
+     "text": "set mainly by the **time base**: 1 ppm at 146 MHz is 146 Hz; a **prescaler** divides inputs that are too high"
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "f_sample > 2 × f_max",
+     "label": "Nyquist limit"
+    },
+    {
+     "expr": "R_in = (Ω/V) × full-scale volts",
+     "label": "voltmeter input resistance on that range"
+    },
+    {
+     "expr": "P_load = P_forward − P_reflected",
+     "label": "power absorbed by the load"
+    },
+    {
+     "expr": "Q = f₀ / BW",
+     "label": "from the half-power (−3 dB) bandwidth of the response"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

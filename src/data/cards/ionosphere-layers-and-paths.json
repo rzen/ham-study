@@ -1,0 +1,80 @@
+{
+ "id": "ionosphere-layers-and-paths",
+ "title": "Ionosphere layers and ray paths",
+ "summary": "The D, E and F layers, and how takeoff angle and hops behave.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Layer",
+    "Height (approx.)",
+    "What it does"
+   ],
+   "rows": [
+    {
+     "key": "d",
+     "cells": [
+      "D",
+      "35–55 mi",
+      "Daytime only; absorbs, mostly the low bands"
+     ]
+    },
+    {
+     "key": "e",
+     "cells": [
+      "E",
+      "55–75 mi",
+      "Sporadic E; most meteor trails and aurora"
+     ]
+    },
+    {
+     "key": "f1",
+     "cells": [
+      "F1",
+      "90–150 mi",
+      "Daytime; merges with F2 at night"
+     ]
+    },
+    {
+     "key": "f2",
+     "cells": [
+      "F2",
+      "Above 150 mi by day",
+      "Main long-distance HF layer; up to about 2,500 mi per hop"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "MUF",
+     "text": "Highest frequency refracted back over a given path; falls after dark, so move to a lower band"
+    },
+    {
+     "term": "Critical frequency",
+     "text": "Highest frequency returned when sent straight up"
+    },
+    {
+     "term": "Takeoff angle",
+     "text": "Lower angle: longer hops and a higher MUF"
+    },
+    {
+     "term": "Multi-hop",
+     "text": "Ionosphere → ground → ionosphere; each ground bounce adds loss"
+    },
+    {
+     "term": "Chordal hop",
+     "text": "Successive refractions without touching ground: less loss"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "ARRL: propagation",
+   "url": "https://www.arrl.org/propagation-of-rf-signals"
+  }
+ ]
+}

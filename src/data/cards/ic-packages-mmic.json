@@ -1,0 +1,95 @@
+{
+ "id": "ic-packages-mmic",
+ "title": "IC packages and MMICs",
+ "summary": "Common package styles and the essentials of MMIC amplifiers.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Package",
+    "Mounting",
+    "Looks like"
+   ],
+   "rows": [
+    {
+     "key": "dip",
+     "cells": [
+      "**DIP** (dual in-line)",
+      "through-hole",
+      "two rows of pins on opposite sides"
+     ]
+    },
+    {
+     "key": "to-220",
+     "cells": [
+      "**TO-220**",
+      "through-hole",
+      "power package with a metal heat-sink tab"
+     ]
+    },
+    {
+     "key": "axial-radial",
+     "cells": [
+      "**Axial / radial lead**",
+      "through-hole",
+      "wire leads from the ends or from one side"
+     ]
+    },
+    {
+     "key": "sot",
+     "cells": [
+      "**SOT** (small outline transistor)",
+      "surface",
+      "tiny body with a few short leads"
+     ]
+    },
+    {
+     "key": "plcc",
+     "cells": [
+      "**PLCC** (plastic leaded chip carrier)",
+      "surface",
+      "leads on all four sides, bent under"
+     ]
+    },
+    {
+     "key": "bga",
+     "cells": [
+      "**BGA** (ball grid array)",
+      "surface",
+      "solder balls underneath"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "At RF, **surface mount** wins: smaller circuit area, shorter traces and less parasitic inductance and capacitance."
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "MMIC",
+     "text": "monolithic microwave integrated circuit: a small RF gain block for VHF through microwave"
+    },
+    {
+     "term": "Why popular",
+     "text": "controlled gain, low noise figure, constant impedance over its frequency range"
+    },
+    {
+     "term": "Impedance",
+     "text": "input and output usually **50 Ω**"
+    },
+    {
+     "term": "Wiring",
+     "text": "often connected with microstrip: a trace over a ground plane"
+    },
+    {
+     "term": "Power",
+     "text": "DC fed through a resistor and/or RF choke to the **output** lead"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

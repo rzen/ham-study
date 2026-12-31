@@ -1,0 +1,118 @@
+{
+ "id": "60m-rules",
+ "title": "60 meter segment and channels",
+ "summary": "The 60 m segment and four channels, with dial settings, power and emission rules.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Allocation",
+    "Carrier (kHz)",
+    "Center (kHz)",
+    "Max power"
+   ],
+   "rows": [
+    {
+     "key": "ch-5332",
+     "cells": [
+      "Channel",
+      "5330.5",
+      "5332.0",
+      "100 W ERP"
+     ]
+    },
+    {
+     "key": "ch-5348",
+     "cells": [
+      "Channel",
+      "5346.5",
+      "5348.0",
+      "100 W ERP"
+     ]
+    },
+    {
+     "key": "segment",
+     "cells": [
+      "Segment",
+      "5351.5–5366.5 (range)",
+      "—",
+      "9.15 W ERP"
+     ]
+    },
+    {
+     "key": "ch-5373",
+     "cells": [
+      "Channel",
+      "5371.5",
+      "5373.0",
+      "100 W ERP"
+     ]
+    },
+    {
+     "key": "ch-5405",
+     "cells": [
+      "Channel",
+      "5403.5",
+      "5405.0",
+      "100 W ERP"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Phone, RTTY, data",
+     "text": "on a channel, set the carrier 1.5 kHz **below** the center (USB)"
+    },
+    {
+     "term": "CW",
+     "text": "on a channel, set the carrier **on** the center frequency"
+    },
+    {
+     "term": "Bandwidth",
+     "text": "no emission wider than 2.8 kHz, anywhere on the band"
+    },
+    {
+     "term": "Emissions",
+     "text": "only phone, RTTY, data and CW; keep RTTY and data transmissions short"
+    },
+    {
+     "term": "ERP",
+     "text": "PEP × antenna gain over a half-wave dipole; record the gain of other antennas"
+    },
+    {
+     "term": "Status",
+     "text": "secondary: do not interfere with other services, and accept their interference"
+    },
+    {
+     "term": "Who",
+     "text": "General, Advanced and Amateur Extra"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.303(h)",
+   "cite": "97.303(h)"
+  },
+  {
+   "label": "47 CFR 97.313(i)",
+   "cite": "97.313(i)"
+  },
+  {
+   "label": "47 CFR 97.307(f)(14)",
+   "cite": "97.307(f)(14)"
+  },
+  {
+   "label": "47 CFR 97.305(c)",
+   "cite": "97.305(c)"
+  },
+  {
+   "label": "47 CFR 97.301(d)",
+   "cite": "97.301(d)"
+  }
+ ]
+}

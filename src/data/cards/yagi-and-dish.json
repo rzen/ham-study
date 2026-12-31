@@ -1,0 +1,76 @@
+{
+ "id": "yagi-and-dish",
+ "title": "Yagi and dish design facts",
+ "summary": "What each Yagi element does, circular polarization, and how dish gain scales.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Element",
+    "Length",
+    "Reactance",
+    "Job"
+   ],
+   "rows": [
+    {
+     "key": "driven",
+     "cells": [
+      "Driven",
+      "About ½ λ",
+      "Near resonance",
+      "Connected to the feed line"
+     ]
+    },
+    {
+     "key": "reflector",
+     "cells": [
+      "Reflector",
+      "A few % longer",
+      "Inductive",
+      "Behind: sends the pattern forward"
+     ]
+    },
+    {
+     "key": "director",
+     "cells": [
+      "Director",
+      "A few % shorter",
+      "Capacitive",
+      "In front: draws the pattern forward"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Parasitic element",
+     "text": "No feed line. Its length and spacing set the **phase** of its re-radiated signal."
+    },
+    {
+     "term": "Two elements",
+     "text": "With normal spacing, driven + reflector usually gives more gain than driven + director."
+    },
+    {
+     "term": "Circular polarization",
+     "text": "Two Yagis on one boom, elements at 90°, driven elements at the same point, fed 90° apart."
+    },
+    {
+     "term": "Dish gain",
+     "text": "Twice the frequency **or** twice the diameter: 4 × gain, **+6 dB**, about half the beamwidth."
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "G = η (πD / λ)²",
+     "label": "ideal parabolic dish gain (ratio over isotropic); η = efficiency, D = diameter"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

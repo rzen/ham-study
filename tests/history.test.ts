@@ -12,12 +12,16 @@ const practising = () => S.setMode(S.newSession(questions, day(1)), 'practice', 
 const answer = (s: PoolSession, choice: number, n: number) =>
   S.commitAnswer(s, questions.find((x) => x.id === S.currentId(s))!, choice, questions, day(n));
 
+/** Flag the current question, then Next. */
+const flagNext = (s: ReturnType<typeof S.newSession>, flag: Parameters<typeof S.toggleFlag>[2], now?: Date) =>
+  S.advance(S.toggleFlag(s, S.currentId(s)!, flag, now), now);
+
 describe('study started', () => {
   it('is set by the first flag or answer, not by moving on', () => {
-    let s = S.mark(S.newSession(questions, day(1)), 'skip', day(2));
+    let s = S.advance(S.newSession(questions, day(1)), day(2));
     expect(s.startedAt).toBeUndefined();
-    s = S.mark(s, 'got', day(3));
-    s = S.mark(s, 'followup', day(4));
+    s = flagNext(s, 'got', day(3));
+    s = flagNext(s, 'followup', day(4));
     expect(s.startedAt).toBe(day(3).toISOString());
     expect(answer(practising(), 0, 5).startedAt).toBe(day(5).toISOString());
   });
@@ -37,7 +41,7 @@ describe('study started', () => {
 describe('practice history', () => {
   it('keeps one record per run, updated by each answer', () => {
     let s = answer(practising(), 0, 2);
-    s = answer(S.mark(s, 'skip', day(2)), 1, 3);
+    s = answer(S.advance(s, day(2)), 1, 3);
     expect(s.practice).toEqual([
       {
         runId: 0, startedAt: day(2).toISOString(), lastAt: day(3).toISOString(),

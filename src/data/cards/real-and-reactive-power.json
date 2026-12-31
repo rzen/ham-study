@@ -1,0 +1,67 @@
+{
+ "id": "real-and-reactive-power",
+ "title": "Real, reactive and apparent power",
+ "summary": "The three kinds of AC power and power factor.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Power",
+    "Unit",
+    "What it is"
+   ],
+   "rows": [
+    {
+     "key": "real",
+     "cells": [
+      "Real (true), P",
+      "watts (W)",
+      "Used up in **resistance**: heat, radiation"
+     ]
+    },
+    {
+     "key": "reactive",
+     "cells": [
+      "Reactive, Q",
+      "VAR",
+      "**Wattless**: stored in L and C fields and returned; V and I 90° apart"
+     ]
+    },
+    {
+     "key": "apparent",
+     "cells": [
+      "Apparent, S",
+      "volt-amperes (VA)",
+      "RMS volts × RMS amps"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "P = I²R",
+     "label": "real power: current through the resistance"
+    },
+    {
+     "expr": "Q = I²X",
+     "label": "reactive power: current through the net reactance (not quality factor)"
+    },
+    {
+     "expr": "S = V × I = √(P² + Q²)",
+     "label": "apparent power: the hypotenuse of the power triangle"
+    },
+    {
+     "expr": "PF = P / S = cos φ",
+     "label": "power factor; φ is the angle between V and I"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Power factor is `1` at 0°, `0.866` at 30°, `0.707` at 45°, `0.5` at 60° and `0` at 90°. So real power = `V × I × PF`."
+  }
+ ],
+ "sources": []
+}

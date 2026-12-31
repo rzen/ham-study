@@ -1,0 +1,125 @@
+{
+ "id": "emission-bandwidths",
+ "title": "Signal bandwidths",
+ "summary": "Approximate width of common signals, the CW and FSK rules of thumb, and key clicks.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Signal",
+    "Approx. bandwidth"
+   ],
+   "rows": [
+    {
+     "key": "ft8",
+     "cells": [
+      "FT8 (8 tones, 6.25 Hz apart)",
+      "50 Hz"
+     ]
+    },
+    {
+     "key": "cw",
+     "cells": [
+      "CW at 13 WPM",
+      "52 Hz"
+     ]
+    },
+    {
+     "key": "psk31",
+     "cells": [
+      "PSK31",
+      "Under 100 Hz"
+     ]
+    },
+    {
+     "key": "rtty",
+     "cells": [
+      "RTTY, 170 Hz shift, 45 baud",
+      "≈ 250 Hz"
+     ]
+    },
+    {
+     "key": "mfsk16",
+     "cells": [
+      "MFSK16",
+      "≈ 300 Hz"
+     ]
+    },
+    {
+     "key": "pactor4",
+     "cells": [
+      "PACTOR IV",
+      "≈ 2.4 kHz"
+     ]
+    },
+    {
+     "key": "ssb",
+     "cells": [
+      "SSB voice; SSTV or digital voice on HF",
+      "≈ 3 kHz or less"
+     ]
+    },
+    {
+     "key": "am",
+     "cells": [
+      "AM voice (both sidebands)",
+      "≈ 6 kHz"
+     ]
+    },
+    {
+     "key": "fsk9600",
+     "cells": [
+      "9,600 baud FSK, 4,800 Hz shift",
+      "15.36 kHz"
+     ]
+    },
+    {
+     "key": "fm",
+     "cells": [
+      "FM voice, ±5 kHz deviation",
+      "≈ 16 kHz"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "BW_CW ≈ 4 × WPM",
+     "label": "from baud ≈ 0.8 × WPM and BW ≈ 5 × baud"
+    },
+    {
+     "expr": "BW_FSK ≈ 1.2 × shift + baud",
+     "label": "FSK data"
+    },
+    {
+     "expr": "BW_FM ≈ 2 × (Δf + f_max)",
+     "label": "FM voice (Carson's rule)"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "**CW width** depends on keying speed and rise/fall time. Edges that are too short cause **key clicks**; lengthen rise and fall times. PSK31 uses **sinusoidal** pulse shaping to stay narrow. Current US rules: RTTY/data on HF, and everything on 60 m, is limited to **2.8 kHz**; image on HF may be no wider than comparable phone."
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.307(f)(2)",
+   "cite": "97.307(f)(2)"
+  },
+  {
+   "label": "47 CFR 97.307(f)(3)",
+   "cite": "97.307(f)(3)"
+  },
+  {
+   "label": "47 CFR 97.303(h)(3)",
+   "cite": "97.303(h)(3)"
+  },
+  {
+   "label": "47 CFR 97.307(b)",
+   "cite": "97.307(b)"
+  }
+ ]
+}

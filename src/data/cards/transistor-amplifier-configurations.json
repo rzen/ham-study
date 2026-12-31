@@ -1,0 +1,89 @@
+{
+ "id": "transistor-amplifier-configurations",
+ "title": "Amplifier configurations, bias and stability",
+ "summary": "Common emitter, base, collector and grounded grid, plus bias parts and oscillation cures.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Stage (in → out)",
+    "Phase",
+    "Gain",
+    "Impedance in / out"
+   ],
+   "rows": [
+    {
+     "key": "ce",
+     "cells": [
+      "**Common emitter** (base → collector)",
+      "inverted",
+      "voltage and current",
+      "medium / fairly high"
+     ]
+    },
+    {
+     "key": "cb",
+     "cells": [
+      "**Common base** (emitter → collector)",
+      "in phase",
+      "voltage; current below 1",
+      "low / high"
+     ]
+    },
+    {
+     "key": "cc",
+     "cells": [
+      "**Common collector** or emitter follower (base → emitter)",
+      "in phase",
+      "current; voltage just under 1",
+      "high / low"
+     ]
+    },
+    {
+     "key": "grounded-grid",
+     "cells": [
+      "**Grounded grid** tube (cathode → plate)",
+      "in phase",
+      "fairly low power gain",
+      "low / high"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "R1, R2 (Fig. E7-1)",
+     "text": "voltage divider that sets the base bias"
+    },
+    {
+     "term": "R3",
+     "text": "emitter resistor: self bias, which steadies the operating point"
+    },
+    {
+     "term": "C3",
+     "text": "emitter bypass: puts the emitter at signal ground, keeping AC gain"
+    },
+    {
+     "term": "C1, C2",
+     "text": "coupling capacitors: pass the signal, block DC"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Neutralization",
+     "text": "feeds back an out-of-phase signal to cancel feedback through the device"
+    },
+    {
+     "term": "Parasitic suppressors",
+     "text": "damp unwanted VHF/UHF oscillation, e.g. ferrite beads on transistor leads"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

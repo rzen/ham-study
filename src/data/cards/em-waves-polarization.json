@@ -1,0 +1,62 @@
+{
+ "id": "em-waves-polarization",
+ "title": "Electromagnetic waves and polarization",
+ "summary": "Field directions, wave speed, and what polarization means.",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Transverse wave",
+     "text": "the electric (E) and magnetic (H) fields are at right angles to each other and to the direction of travel"
+    },
+    {
+     "term": "In phase",
+     "text": "in free space, far from the antenna, E and H peak together: 90° apart in space, not in time"
+    },
+    {
+     "term": "Polarization",
+     "text": "the direction of the **electric** field; horizontal or vertical is relative to Earth"
+    },
+    {
+     "term": "Circular",
+     "text": "E and H rotate, right-hand or left-hand, once per cycle"
+    },
+    {
+     "term": "Making circular",
+     "text": "two equal linear waves, **90° apart in space and 90° in phase** (crossed Yagis)"
+    },
+    {
+     "term": "Ground wave",
+     "text": "vertically polarized; range **falls** as frequency rises"
+    },
+    {
+     "term": "Ionosphere",
+     "text": "splits a wave into **ordinary** and **extraordinary** waves, generally elliptical, travelling independently"
+    },
+    {
+     "term": "Faraday rotation",
+     "text": "the ionosphere turns the polarization of a passing wave; a circular antenna reduces the fading"
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "v = c / n",
+     "label": "speed in a medium with index of refraction n; c ≈ 300,000 km/s in vacuum"
+    },
+    {
+     "expr": "λ = v / f",
+     "label": "wavelength; shorter in a medium than in vacuum"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Mismatch: circular to linear loses about **3 dB** at any angle. Crossed linear antennas can lose 20 dB or more on a direct path."
+  }
+ ],
+ "sources": []
+}

@@ -17,18 +17,19 @@ Reference cards are attached to Extra questions only so far.
 - **Practice mode**: choose, then commit; answers lock, are marked right or wrong, and the score is tracked on screen. The explanation appears after committing.
 - **Explanations** with memory aids, and the exact FCC rule paragraph quoted where a rule is the answer.
 - **Local copy of FCC Part 97**, linked from questions and explanations, with a link to the official eCFR text.
-- **Options always in view**: a right-hand rail (below the content on smaller screens) holds mode, progress, order, filter, scope, session tools and shortcuts. The earlier collapsible layout is at `/<pool>/?ui=bar`.
+- **Options always in view**: a right-hand rail (below the content on smaller screens) holds mode, progress, order, filter, scope, session tools, theme and shortcuts.
 - **Progress chart**: a slim column per subelement showing how much you know and how much needs follow-up, in the study screen and on each license card on the home page, with when you started and how your last practice run went.
 - **Reference cards** (`/reference/`): band plan, formulas, decibels and other background shown under an explanation, with the row the question is about highlighted. Hidden in practice mode until you commit an answer.
 - **Question list** (`/<pool>/questions/`): search, filter and sort every question, see your status and last practice result, expand a row for answers and explanation, flag it there, or open it in study. The view is kept in the URL.
 - **Buttons stay put**: Back, Next and the two flag buttons sit above the question and stick to the top; the set flag shows as pressed (press it again to clear).
 - **Footer** on every page: license, utility links (the list is `UTILITY_LINKS` in `src/lib/links.ts`; add an entry there to show another), a disclaimer, and an [acknowledgements](src/pages/acknowledgements.astro) page listing the sources.
-- **Flags**: mark any question "Know it" or "Need follow-up", or just go to the next one.
+- **Flags**: mark any question "Know it" or "Need follow-up" (K, F). Flagging stays on the question; pressing the set flag clears it. Next moves on.
+- **Jump** within the current run: the position line is editable (a number, a question id such as `E1C09`, or a group id such as `E5B`), with a section picker beside it. J focuses it. Only the position moves.
 - **Runs**: in order or shuffled, whole pool or chosen sections, with flag filters; reload resumes where you left off.
 - **End-of-run summary** with one-tap restart or a follow-ups-only run.
 - **Figures** from the pool shown with their questions, tap to enlarge.
 - **Portable progress**: save your session to a JSON file and restore it later.
-- **Keyboard shortcuts**, light and dark themes, two panes on wide screens and one column on phones.
+- **Keyboard shortcuts**, light and dark themes (follows the system until you choose in the rail), two panes on wide screens and one column on phones.
 
 ## Run, build, test
 

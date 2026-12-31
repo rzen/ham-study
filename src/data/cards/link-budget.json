@@ -1,0 +1,99 @@
+{
+ "id": "link-budget",
+ "title": "Link budget arithmetic",
+ "summary": "Add the gains, subtract the losses, compare with what the receiver needs.",
+ "blocks": [
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "P_rx = P_tx − L_tx + G_tx − L_path + G_rx − L_rx",
+     "label": "dBm for powers, dB for gains and losses"
+    },
+    {
+     "expr": "margin = P_rx − (MDS + required SNR)",
+     "label": "positive means the link should work"
+    },
+    {
+     "expr": "EIRP = P_tx − losses + gain (dBi)",
+     "label": "effective isotropic radiated power"
+    },
+    {
+     "expr": "ERP = P_tx − losses + gain (dBd)",
+     "label": "referred to a dipole; dBi = dBd + 2.15"
+    },
+    {
+     "expr": "P (mW) = 10^(dBm / 10)",
+     "label": "dBm back to power: −100 dBm is 0.1 pW"
+    },
+    {
+     "expr": "watts out = watts in × 10^(net dB / 10)",
+     "label": "turns a net gain or loss back into watts"
+    },
+    {
+     "expr": "L_path ≈ 32.45 + 20 log₁₀ f(MHz) + 20 log₁₀ d(km)",
+     "label": "free-space path loss between isotropic antennas"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Worked example step",
+    "Level after it"
+   ],
+   "rows": [
+    {
+     "key": "tx",
+     "cells": [
+      "Transmit 5 W",
+      "+37 dBm"
+     ]
+    },
+    {
+     "key": "cable",
+     "cells": [
+      "Feed line −2 dB",
+      "+35 dBm"
+     ]
+    },
+    {
+     "key": "tx-gain",
+     "cells": [
+      "Antenna +9 dBi",
+      "+44 dBm"
+     ]
+    },
+    {
+     "key": "path",
+     "cells": [
+      "Path −130 dB",
+      "−86 dBm"
+     ]
+    },
+    {
+     "key": "rx-gain",
+     "cells": [
+      "Antenna +12 dBi",
+      "−74 dBm"
+     ]
+    },
+    {
+     "key": "need",
+     "cells": [
+      "Needs MDS −120 dBm + 10 dB SNR",
+      "−110 dBm"
+     ]
+    },
+    {
+     "key": "margin",
+     "cells": [
+      "Received minus needed",
+      "**+36 dB** margin"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

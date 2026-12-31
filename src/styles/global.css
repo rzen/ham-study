@@ -1,41 +1,27 @@
 @import 'tailwindcss';
 
-/* Warm paper by day, lit radio dial by night. One accent: amber. */
+/* Warm paper by day, lit radio dial by night. One accent: amber.
+   Each colour is light-dark(day, night): the system decides, unless data-theme
+   on <html> (the rail's Theme control) says otherwise. */
 :root {
-  --paper: #f7f3ea;
-  --surface: #fffdf8;
-  --ink: #1f1c17;
-  --muted: #5f584c;
-  --line: #d8cfbd;
-  --accent: #8f4700;
-  --accent-ink: #fffaf0;
-  --accent-soft: #f8e8cf;
-  --good: #1d6b3a;
-  --good-soft: #e1f1e4;
-  --bad: #a4262c;
-  --bad-soft: #fae4e2;
-  --chart-follow: #d9861a;
-  --track: #e9e3d6;
+  color-scheme: light dark;
+  --paper: light-dark(#f7f3ea, #15130f);
+  --surface: light-dark(#fffdf8, #1f1c16);
+  --ink: light-dark(#1f1c17, #ece6d8);
+  --muted: light-dark(#5f584c, #aea593);
+  --line: light-dark(#d8cfbd, #3d382d);
+  --accent: light-dark(#8f4700, #ffb454);
+  --accent-ink: light-dark(#fffaf0, #1c1406);
+  --accent-soft: light-dark(#f8e8cf, #3a2a12);
+  --good: light-dark(#1d6b3a, #7fd69a);
+  --good-soft: light-dark(#e1f1e4, #16301f);
+  --bad: light-dark(#a4262c, #ff9a94);
+  --bad-soft: light-dark(#fae4e2, #3a1a19);
+  --chart-follow: light-dark(#d9861a, #ffb454);
+  --track: light-dark(#e9e3d6, #2b271f);
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #15130f;
-    --surface: #1f1c16;
-    --ink: #ece6d8;
-    --muted: #aea593;
-    --line: #3d382d;
-    --accent: #ffb454;
-    --accent-ink: #1c1406;
-    --accent-soft: #3a2a12;
-    --good: #7fd69a;
-    --good-soft: #16301f;
-    --bad: #ff9a94;
-    --bad-soft: #3a1a19;
-    --chart-follow: #ffb454;
-    --track: #2b271f;
-  }
-}
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
 
 @theme inline {
   --color-paper: var(--paper);
@@ -132,17 +118,6 @@
   .btn.danger { color: var(--bad); }
   .btn.file:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; }
 
-  /* Mode switch plus the two collapsible settings drawers. */
-  .toolbar { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0.5rem; margin-top: 0.75rem; }
-  .drawer > summary {
-    padding: 0.6rem 0.9rem;
-    border: 1px solid var(--line);
-    border-radius: 0.75rem;
-    background: var(--surface);
-  }
-  .drawer[open] { flex-basis: 100%; order: 1; }
-  .drawer-body { margin-top: 0.5rem; }
-
   .segmented {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -151,16 +126,40 @@
     border: 1px solid var(--line);
     border-radius: 0.75rem;
     background: var(--surface);
-    flex: 1 1 100%;
   }
-  @media (min-width: 640px) { .segmented { flex: 0 0 18rem; } }
-  .segmented button { min-height: 2.25rem; border-radius: 0.5rem; font-weight: 600; }
+  .segmented button { display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; min-height: 2.25rem; border-radius: 0.5rem; font-weight: 600; }
   .segmented button[aria-pressed='true'] { background: var(--accent); color: var(--accent-ink); }
 
   .run-status { margin-top: 0.75rem; }
   /* Always two lines on phones, so the buttons below do not move as counts grow. */
   @media (max-width: 639px) { .run-line { flex-direction: column; } }
   .run-line { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 1rem; font-family: var(--font-mono); font-size: 0.875rem; }
+
+  /* The position line, editable: reads as text until focused. */
+  .jump { display: flex; flex-wrap: wrap; align-items: center; column-gap: 0.75rem; }
+  .rail .jump { justify-content: space-between; column-gap: 0.25rem; }
+  .rail .jump-section { max-width: 6rem; }
+  .jump-position { white-space: nowrap; cursor: text; }
+  .jump-position input {
+    min-height: 1.75rem;
+    padding: 0 0.15rem;
+    border: 1px solid transparent;
+    border-bottom: 1px dashed var(--accent);
+    background: transparent;
+    color: var(--accent);
+    font: inherit;
+    font-weight: 700;
+    text-align: center;
+  }
+  .jump-position input:hover { background: var(--accent-soft); }
+  .jump-position input:focus { border: 1px solid var(--accent); background: var(--surface); color: var(--ink); }
+  .jump-section { min-height: 1.75rem; border: 1px solid var(--line); border-radius: 0.4rem; background: var(--surface); color: var(--ink); font: inherit; }
+  .jump-error { flex-basis: 100%; color: var(--bad); }
+  .jump-error:empty { flex-basis: auto; }
+  /* Touch: big enough to hit, and 16px so iOS does not zoom on focus. */
+  @media (pointer: coarse) {
+    .jump-position input, .jump-section { min-height: 2.75rem; font-size: 1rem; }
+  }
 
   .meter {
     display: block;
@@ -299,7 +298,7 @@
     .qtable .qrow .c-group, .qtable .qrow .c-open { display: none; }
   }
 
-  /* Option controls (both layouts) */
+  /* Option controls */
   .option-group legend { margin-bottom: 0.15rem; }
   .option-group .check { flex: 1; min-width: 0; }
   .option-group .option-list { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }
@@ -339,7 +338,10 @@
   .rail-col { display: grid; gap: 1.25rem; min-width: 0; align-content: start; }
   .rail h3.callsign { margin-bottom: 0.25rem; }
   .rail .callsign { font-size: 0.6875rem; }
-  .rail .segmented { flex: none; }
+  @media (min-width: 1280px) { .rail .segmented button { min-height: 1.75rem; } }
+  .theme-row { display: flex; align-items: center; gap: 0.75rem; }
+  .rail .theme-row h3 { margin: 0; }
+  .theme-row .segmented { flex: 1; }
   .rail .btn { min-height: 2.25rem; padding: 0.3rem 0.65rem; font-weight: 400; background: transparent; }
   .rail .btn.primary { background: var(--accent); font-weight: 600; }
   .progress-line { font-family: var(--font-mono); font-size: 0.75rem; }
@@ -383,7 +385,6 @@
   }
   .chart-legend { display: flex; flex-wrap: wrap; column-gap: 0.6rem; margin-top: 0.3rem; font-size: 0.6875rem; }
   .swatch { display: inline-block; width: 0.55rem; height: 0.55rem; margin-right: 0.25rem; border-radius: 2px; }
-  .bar-progress { max-width: 24rem; margin-top: 0.75rem; }
 
   .pending {
     position: sticky;

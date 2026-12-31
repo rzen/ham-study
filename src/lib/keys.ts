@@ -1,6 +1,6 @@
 export type KeyAction =
   | { type: 'select'; choice: number }
-  | { type: 'commit' | 'got' | 'followup' | 'skip' | 'back' };
+  | { type: 'commit' | 'got' | 'followup' | 'skip' | 'back' | 'jump' };
 
 /**
  * What currently has focus:
@@ -19,6 +19,7 @@ export function keyToAction(key: string, focus: FocusKind): KeyAction | null {
   if (k === 'Enter') return focus === 'button' ? null : { type: 'commit' };
   if (k === 'k' || k === 'g') return { type: 'got' }; // G: older alias
   if (k === 'f') return { type: 'followup' };
+  if (k === 'j') return { type: 'jump' };
   if (k === 'n' || k === 's') return { type: 'skip' }; // S: older alias
   // Arrow keys move between radios natively.
   if (focus !== 'answer') {

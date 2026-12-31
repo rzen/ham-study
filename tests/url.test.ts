@@ -16,7 +16,7 @@ describe('withBase', () => {
   });
 
   it('never touches what is not a root path', () => {
-    for (const path of ['https://ecfr.gov/', '//example.org/x', '?ui=bar', '#top', 'data:,x'])
+    for (const path of ['https://ecfr.gov/', '//example.org/x', '?q=E1A01', '#top', 'data:,x'])
       expect(withBase(path, '/ham-study/')).toBe(path);
   });
 });

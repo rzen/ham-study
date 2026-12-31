@@ -1,0 +1,75 @@
+{
+ "id": "multiplexing-and-spread-spectrum",
+ "title": "Sharing the channel: multiplexing and spread spectrum",
+ "summary": "FDM, TDM, OFDM and the two common spread spectrum methods.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Technique",
+    "How it works",
+    "Remember"
+   ],
+   "rows": [
+    {
+     "key": "fdm",
+     "cells": [
+      "**FDM**",
+      "Separate frequency slots, each with its own data stream",
+      "Share by frequency, all at once"
+     ]
+    },
+    {
+     "key": "tdm",
+     "cells": [
+      "**TDM**",
+      "Signals take turns in discrete time slots",
+      "Share by time; DMR has 2 slots"
+     ]
+    },
+    {
+     "key": "ofdm",
+     "cells": [
+      "**OFDM**",
+      "Many parallel subcarriers, spaced 1 ÷ symbol time so they are orthogonal",
+      "Digital modes; long symbols resist intersymbol interference"
+     ]
+    },
+    {
+     "key": "fhss",
+     "cells": [
+      "**Frequency hopping**",
+      "Carrier frequency jumps rapidly in a pseudorandom sequence",
+      "Receiver hops in step"
+     ]
+    },
+    {
+     "key": "dsss",
+     "cells": [
+      "**Direct sequence**",
+      "Fast pseudorandom bit stream shifts the carrier phase",
+      "Spreads energy over a wide band"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "A spread spectrum receiver applies the same code, which gathers up the wanted signal and **suppresses signals that do not follow it**. US amateurs: SS only on bands at **222 MHz and above**, at most **10 W PEP**, and never to obscure meaning."
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.305(c)",
+   "cite": "97.305(c)"
+  },
+  {
+   "label": "47 CFR 97.311(a)",
+   "cite": "97.311(a)"
+  },
+  {
+   "label": "47 CFR 97.313(j)",
+   "cite": "97.313(j)"
+  }
+ ]
+}

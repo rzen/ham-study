@@ -66,13 +66,3 @@ export function SessionButtons({ getStore, onLoad, onReset }: SessionProps) {
     </>
   );
 }
-
-/** The "bar" layout's collapsible session tools. */
-export const SessionTools = (props: SessionProps) => (
-  <details class="drawer" name="settings">
-    <summary><span class="font-semibold">Session</span></summary>
-    <div class="drawer-body panel">
-      <SessionButtons {...props} />
-    </div>
-  </details>
-);

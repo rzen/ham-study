@@ -1,0 +1,67 @@
+{
+ "id": "packet-aprs",
+ "title": "Packet, APRS and mesh networks",
+ "summary": "How APRS packets are sent and relayed, and what a ham mesh network is.",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "APRS",
+     "text": "Short position, telemetry and message packets; tracks vehicles and balloons in real time"
+    },
+    {
+     "term": "Protocol",
+     "text": "AX.25 packet radio; beacons use **Unnumbered Information** (UI) frames: no connection, no ACK"
+    },
+    {
+     "term": "Relaying",
+     "text": "Packet digipeaters repeat frames; internet gateways (iGates) feed online maps"
+    },
+    {
+     "term": "WIDEn-N",
+     "text": "n = hops requested, N = hops left: `WIDE3-1` asked for 3 and has 1 remaining"
+    },
+    {
+     "term": "Frequency",
+     "text": "144.390 MHz in North America, typically 1200 baud"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Mesh hardware",
+     "text": "Commercial wireless routers running custom firmware (such as AREDN)"
+    },
+    {
+     "term": "Mesh bands",
+     "text": "Microwave segments shared with unlicensed wireless services, e.g. 2.4 and 5.8 GHz"
+    },
+    {
+     "term": "Mesh networking",
+     "text": "Nodes use IP addresses and discovery and link-establishment protocols"
+    },
+    {
+     "term": "Mesh content",
+     "text": "Ham rules apply: no encoding to obscure meaning, no business interest"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.113(a)(3)",
+   "cite": "97.113(a)(3)"
+  },
+  {
+   "label": "47 CFR 97.113(a)(4)",
+   "cite": "97.113(a)(4)"
+  },
+  {
+   "label": "AREDN",
+   "url": "https://www.arednmesh.org/"
+  }
+ ]
+}

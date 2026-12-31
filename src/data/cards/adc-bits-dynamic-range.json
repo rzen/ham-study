@@ -1,0 +1,98 @@
+{
+ "id": "adc-bits-dynamic-range",
+ "title": "ADC resolution",
+ "summary": "Bits versus levels, step size and dynamic range, plus converter terms.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Bits (N)",
+    "Levels",
+    "Step, 1 V range",
+    "Dynamic range"
+   ],
+   "rows": [
+    {
+     "key": "8bit",
+     "cells": [
+      "8",
+      "256",
+      "3.9 mV",
+      "≈ 48 dB"
+     ]
+    },
+    {
+     "key": "10bit",
+     "cells": [
+      "10",
+      "1,024",
+      "0.98 mV",
+      "≈ 60 dB"
+     ]
+    },
+    {
+     "key": "12bit",
+     "cells": [
+      "12",
+      "4,096",
+      "0.24 mV",
+      "≈ 72 dB"
+     ]
+    },
+    {
+     "key": "14bit",
+     "cells": [
+      "14",
+      "16,384",
+      "61 µV",
+      "≈ 84 dB"
+     ]
+    },
+    {
+     "key": "16bit",
+     "cells": [
+      "16",
+      "65,536",
+      "15 µV",
+      "≈ 96 dB"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "levels = 2ᴺ",
+     "label": "each added bit doubles them, adding about 6 dB"
+    },
+    {
+     "expr": "step = V_ref / 2ᴺ",
+     "label": "smaller step = weaker signals detectable"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Flash",
+     "text": "Comparators decide all bits at once: very fast, but power-hungry and low resolution"
+    },
+    {
+     "term": "Successive approximation",
+     "text": "Finds one bit per comparison, most significant first"
+    },
+    {
+     "term": "Dither",
+     "text": "A little noise added to the input to reduce quantization noise and distortion"
+    },
+    {
+     "term": "Total harmonic distortion",
+     "text": "A measure of converter quality; lower is better"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

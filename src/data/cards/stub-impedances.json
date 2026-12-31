@@ -1,0 +1,71 @@
+{
+ "id": "stub-impedances",
+ "title": "What a stub looks like",
+ "summary": "Input impedance of shorted and open lines at 1/8, 1/4, 3/8 and 1/2 wavelength.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Electrical length",
+    "Far end shorted",
+    "Far end open"
+   ],
+   "rows": [
+    {
+     "key": "eighth",
+     "cells": [
+      "⅛ λ",
+      "**Inductive** (+jZ₀)",
+      "**Capacitive** (−jZ₀)"
+     ]
+    },
+    {
+     "key": "quarter",
+     "cells": [
+      "¼ λ",
+      "**Very high** (like an open)",
+      "**Very low** (like a short)"
+     ]
+    },
+    {
+     "key": "three-eighths",
+     "cells": [
+      "⅜ λ",
+      "Capacitive (−jZ₀)",
+      "Inductive (+jZ₀)"
+     ]
+    },
+    {
+     "key": "half",
+     "cells": [
+      "½ λ",
+      "**Very low** (like a short)",
+      "**Very high** (like an open)"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "Z_in = +j Z₀ tan θ",
+     "label": "shorted lossless line; θ = 360° × length in wavelengths"
+    },
+    {
+     "expr": "Z_in = −j Z₀ / tan θ",
+     "label": "open lossless line"
+    },
+    {
+     "expr": "Z_in = Z₀² / Z_load",
+     "label": "¼ λ line inverts; a ½ λ line repeats the load"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Lengths are **electrical**: physical length = free-space length × velocity factor. The pattern repeats every ½ λ."
+  }
+ ],
+ "sources": []
+}

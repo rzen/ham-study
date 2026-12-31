@@ -1,0 +1,128 @@
+{
+ "id": "satellite-modes-transponders",
+ "title": "Satellites: modes, transponders, orbits",
+ "summary": "Band letters, how an inverting linear transponder works, and orbit terms.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Letter",
+    "Band",
+    "Range"
+   ],
+   "rows": [
+    {
+     "key": "h",
+     "cells": [
+      "H",
+      "15 m",
+      "21 MHz"
+     ]
+    },
+    {
+     "key": "a",
+     "cells": [
+      "A",
+      "10 m",
+      "29 MHz"
+     ]
+    },
+    {
+     "key": "v",
+     "cells": [
+      "V",
+      "2 m",
+      "145 MHz"
+     ]
+    },
+    {
+     "key": "u",
+     "cells": [
+      "U",
+      "70 cm",
+      "435 MHz"
+     ]
+    },
+    {
+     "key": "l",
+     "cells": [
+      "L",
+      "23 cm",
+      "1.2 GHz"
+     ]
+    },
+    {
+     "key": "s",
+     "cells": [
+      "S",
+      "13 cm",
+      "2.4 GHz"
+     ]
+    },
+    {
+     "key": "c",
+     "cells": [
+      "C",
+      "5 cm",
+      "5.6 GHz"
+     ]
+    },
+    {
+     "key": "x",
+     "cells": [
+      "X",
+      "3 cm",
+      "10 GHz"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Mode",
+     "text": "Uplink letter first, then downlink: U/V is up on 70 cm, down on 2 m"
+    },
+    {
+     "term": "Linear transponder",
+     "text": "Shifts a whole slice of band, so any signal type passes: SSB, CW, FM, SSTV, PSK, packet"
+    },
+    {
+     "term": "Inverting",
+     "text": "Sends `f_LO − f_up`: band order flips, USB ↔ LSB, Doppler shifts partly cancel"
+    },
+    {
+     "term": "Uplink power",
+     "text": "Use little: a strong signal takes power from everyone. Stay no louder than the beacon"
+    },
+    {
+     "term": "Antenna",
+     "text": "Circular polarization reduces fading from spin modulation and Faraday rotation"
+    },
+    {
+     "term": "Passes",
+     "text": "Ascending runs south to north; descending north to south"
+    },
+    {
+     "term": "Keplerian elements",
+     "text": "Numbers defining an orbit, used to predict passes and Doppler"
+    },
+    {
+     "term": "Orbits",
+     "text": "LEO: low, passes of minutes. HEO: elongated, long dwell. Geostationary: fixed in the sky"
+    },
+    {
+     "term": "Perigee / apogee",
+     "text": "Closest to / farthest from Earth"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "AMSAT",
+   "url": "https://www.amsat.org/"
+  }
+ ]
+}

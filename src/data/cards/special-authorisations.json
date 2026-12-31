@@ -1,0 +1,118 @@
+{
+ "id": "special-authorisations",
+ "title": "Special permissions and RACES",
+ "summary": "Spread spectrum, amplifier certification, STAs, business messages and RACES.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Topic",
+    "The rule"
+   ],
+   "rows": [
+    {
+     "key": "ss",
+     "cells": [
+      "Spread spectrum",
+      "Bands above 222 MHz only; 10 W PEP maximum; never to obscure meaning"
+     ]
+    },
+    {
+     "key": "amp",
+     "cells": [
+      "Amplifier below 144 MHz without certification",
+      "Allowed if an amateur built or modified it for use at an amateur station; a few other sales exceptions exist"
+     ]
+    },
+    {
+     "key": "sta",
+     "cells": [
+      "Special Temporary Authority",
+      "Short-term FCC permission for operation the rules don't cover, e.g. experimental amateur communications"
+     ]
+    },
+    {
+     "key": "business",
+     "cells": [
+      "Messages to a business",
+      "Fine if neither you nor your employer has a pecuniary (financial) interest; narrow exceptions exist"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "RACES",
+    "The rule"
+   ],
+   "rows": [
+    {
+     "key": "races-station",
+     "cells": [
+      "Which stations",
+      "Primary, club or military recreation station, registered with and certified by a civil defense organization"
+     ]
+    },
+    {
+     "key": "races-op",
+     "cells": [
+      "Control operator",
+      "Any FCC amateur license class, certified as enrolled in that organization"
+     ]
+    },
+    {
+     "key": "races-freq",
+     "cells": [
+      "Frequencies",
+      "Everything the control operator is licensed for, shared; restricted if War Emergency Powers are invoked"
+     ]
+    },
+    {
+     "key": "races-traffic",
+     "cells": [
+      "Traffic",
+      "Only civil defense messages authorized by that organization"
+     ]
+    },
+    {
+     "key": "races-drills",
+     "cells": [
+      "Drills",
+      "1 hour per week; up to 72 hours twice a year with state approval"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.305(c)",
+   "cite": "97.305(c)"
+  },
+  {
+   "label": "47 CFR 97.311",
+   "cite": "97.311"
+  },
+  {
+   "label": "47 CFR 97.313(j)",
+   "cite": "97.313(j)"
+  },
+  {
+   "label": "47 CFR 97.315(b)",
+   "cite": "97.315(b)"
+  },
+  {
+   "label": "47 CFR 97.113(a)(3)",
+   "cite": "97.113(a)(3)"
+  },
+  {
+   "label": "47 CFR 97.407",
+   "cite": "97.407"
+  },
+  {
+   "label": "47 CFR 1.931 (special temporary authority)",
+   "url": "https://www.ecfr.gov/current/title-47/section-1.931"
+  }
+ ]
+}

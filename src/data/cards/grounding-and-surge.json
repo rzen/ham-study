@@ -1,0 +1,80 @@
+{
+ "id": "grounding-and-surge",
+ "title": "Station grounding and tower safety",
+ "summary": "What each grounding and fall-protection practice is for.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Station item",
+    "What to know"
+   ],
+   "rows": [
+    {
+     "key": "ground-rod",
+     "cells": [
+      "Ground rod (earth connection)",
+      "Gives **lightning** charge a path to dissipate into the soil"
+     ]
+    },
+    {
+     "key": "spgp",
+     "cells": [
+      "Single point ground panel",
+      "All station cables pass it; protectors **act together**, lines stay near one potential"
+     ]
+    },
+    {
+     "key": "protectors",
+     "cells": [
+      "Surge protectors (coax, AC, control)",
+      "Mount them **on the single point ground panel**"
+     ]
+    },
+    {
+     "key": "bonding",
+     "cells": [
+      "Bonding",
+      "Join all rods and the AC service ground; use short, wide conductors"
+     ]
+    },
+    {
+     "key": "common-mode",
+     "cells": [
+      "Common-mode current",
+      "Same direction on all conductors and shield: the cable **radiates or picks up** noise"
+     ]
+    },
+    {
+     "key": "differential",
+     "cells": [
+      "Differential-mode current",
+      "Equal and opposite: the fields cancel (normal signal)"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "100% tie-off",
+     "text": "At least one lanyard attached to the tower **at all times**"
+    },
+    {
+     "term": "Attach to",
+     "text": "The **tower legs**, not rungs, braces, guy brackets or the antenna mast"
+    },
+    {
+     "term": "Anchor height",
+     "text": "**Above your head**, to keep any fall short"
+    },
+    {
+     "term": "Harness",
+     "text": "Use a full-body fall-arrest harness, not just a climbing belt"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

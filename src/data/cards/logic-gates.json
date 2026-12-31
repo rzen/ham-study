@@ -1,0 +1,103 @@
+{
+ "id": "logic-gates",
+ "title": "Logic gates and truth tables",
+ "summary": "Basic gates: symbol shape, outputs and rule.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Gate",
+    "Symbol shape",
+    "Out for 00, 01, 10, 11",
+    "Output is 1 when"
+   ],
+   "rows": [
+    {
+     "key": "and",
+     "cells": [
+      "**AND**",
+      "D shape",
+      "0 0 0 1",
+      "all inputs are 1"
+     ]
+    },
+    {
+     "key": "nand",
+     "cells": [
+      "**NAND**",
+      "D + bubble",
+      "1 1 1 0",
+      "any input is 0"
+     ]
+    },
+    {
+     "key": "or",
+     "cells": [
+      "**OR**",
+      "pointed shield",
+      "0 1 1 1",
+      "any input is 1"
+     ]
+    },
+    {
+     "key": "nor",
+     "cells": [
+      "**NOR**",
+      "shield + bubble",
+      "1 0 0 0",
+      "all inputs are 0"
+     ]
+    },
+    {
+     "key": "xor",
+     "cells": [
+      "**XOR**",
+      "shield + extra back curve",
+      "0 1 1 0",
+      "inputs differ"
+     ]
+    },
+    {
+     "key": "xnor",
+     "cells": [
+      "**XNOR**",
+      "XOR + bubble",
+      "1 0 0 1",
+      "inputs match"
+     ]
+    },
+    {
+     "key": "not",
+     "cells": [
+      "**NOT**",
+      "triangle + bubble",
+      "0 → 1, 1 → 0",
+      "the input is 0"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Bubble",
+     "text": "a small circle means inversion; a triangle without one is a buffer"
+    },
+    {
+     "term": "Truth table",
+     "text": "every input combination with its output; n inputs give 2ⁿ rows"
+    },
+    {
+     "term": "Positive logic",
+     "text": "high voltage = 1, low = 0; negative logic is the reverse"
+    },
+    {
+     "term": "Tri-state",
+     "text": "output can be 0, 1 or high impedance (disconnected), so devices can share a bus"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

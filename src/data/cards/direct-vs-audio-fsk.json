@@ -1,0 +1,76 @@
+{
+ "id": "direct-vs-audio-fsk",
+ "title": "FSK, AFSK and clean signals",
+ "summary": "Direct versus audio frequency-shift keying, and how to avoid distortion.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Point",
+    "Direct FSK",
+    "Audio FSK (AFSK)"
+   ],
+   "rows": [
+    {
+     "key": "shift",
+     "cells": [
+      "What is shifted",
+      "The transmitter's VFO, by the data signal",
+      "An audio tone, from a sound card or modem"
+     ]
+    },
+    {
+     "key": "path",
+     "cells": [
+      "Connection",
+      "Keying line into the rig",
+      "Audio into an SSB transmitter's input"
+     ]
+    },
+    {
+     "key": "watch",
+     "cells": [
+      "Watch for",
+      "Correct shift and polarity",
+      "Audio level: overdrive distorts"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Clean signal",
+    "What to know"
+   ],
+   "rows": [
+    {
+     "key": "cause",
+     "cells": [
+      "Overmodulation",
+      "Usual cause: transmit audio level too high; reduce until little or no ALC"
+     ]
+    },
+    {
+     "key": "imd",
+     "cells": [
+      "Measure",
+      "Intermodulation distortion (IMD): unwanted products beside the signal"
+     ]
+    },
+    {
+     "key": "target",
+     "cells": [
+      "Idling PSK",
+      "−30 dB IMD or better (more negative is cleaner)"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "On HF, data is normally sent as **FSK** or a related method, direct or audio. Done properly, the two put equivalent signals on the air: neither is inherently narrower or faster."
+  }
+ ],
+ "sources": []
+}

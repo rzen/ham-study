@@ -1,12 +1,6 @@
 ---
 import { withBase } from '../lib/url';
 import { UTILITY_LINKS } from '../lib/links';
-
-interface Props {
-  /** offer the study screen's two layouts */
-  layoutSwitch?: boolean;
-}
-const { layoutSwitch = false } = Astro.props;
 ---
 
 <footer class="site-footer">
@@ -35,16 +29,5 @@ const { layoutSwitch = false } = Astro.props;
       Not affiliated with the FCC, NCVEC or ARRL. Questions are from the public NCVEC question pools.
       Explanations are study aids and may contain errors; check the official rules.
     </p>
-    {layoutSwitch && (
-      <p class="mt-2" data-layout-switch>
-        Layout: <a href="?ui=rail" data-ui="rail">rail</a> | <a href="?ui=bar" data-ui="bar">bar</a>
-      </p>
-    )}
   </div>
 </footer>
-
-<script>
-  // The page is static, so which layout is showing is only known here.
-  const ui = new URLSearchParams(location.search).get('ui') === 'bar' ? 'bar' : 'rail';
-  document.querySelector(`[data-layout-switch] [data-ui="${ui}"]`)?.setAttribute('aria-current', 'true');
-</script>

@@ -28,6 +28,10 @@ const memory = (initial?: string): StorageLike => {
   return { getItem: (k) => data.get(k) ?? null, setItem: (k, v) => void data.set(k, v) };
 };
 
+/** Flag the current question, then Next. */
+const flagNext = (s: ReturnType<typeof S.newSession>, flag: Parameters<typeof S.toggleFlag>[2], now?: Date) =>
+  S.advance(S.toggleFlag(s, S.currentId(s)!, flag, now), now);
+
 describe('queue', () => {
   it('shuffles deterministically with an injected RNG, without mutating input', () => {
     const a = shuffle(ids, rng());
@@ -64,18 +68,18 @@ describe('pending run settings', () => {
 });
 
 describe('session', () => {
-  it('flags and advances; Next leaves flags alone; back and clear work', () => {
-    let s = S.mark(fresh(), 'got', now);
-    s = S.mark(s, 'followup', now);
-    s = S.mark(s, 'skip', now);
-    expect(s.index).toBe(3);
-    expect(Object.keys(s.flags)).toEqual(['E1A01', 'E1A02']);
-    s = S.goBack(s, now);
+  it('flags in place; only Next moves; back and clear work', () => {
+    let s = S.toggleFlag(fresh(), 'E1A01', 'got', now);
+    expect(s).toMatchObject({ index: 0, flags: { E1A01: { flag: 'got' } } });
+    expect(S.toggleFlag(s, 'E1A01', 'got', now).flags).toEqual({});
+    expect(S.toggleFlag(s, 'E1A01', 'followup', now).flags.E1A01?.flag).toBe('followup');
+    s = S.advance(S.toggleFlag(S.advance(s, now), 'E1A02', 'followup', now), now);
     expect(s.index).toBe(2);
+    expect(Object.keys(s.flags)).toEqual(['E1A01', 'E1A02']);
     expect(S.clearFlag(s, 'E1A01', now).flags.E1A01).toBeUndefined();
-    s = S.mark(S.mark(s, 'skip'), 'skip');
+    s = S.advance(S.advance(s));
     expect(s.index).toBe(4);
-    expect(S.mark(s, 'got')).toBe(s);
+    expect(S.advance(s)).toBe(s);
     expect(S.goBack(fresh())).toMatchObject({ index: 0 });
   });
 
@@ -96,8 +100,8 @@ describe('session', () => {
 
   it('keeps flags across runs and reports run stats', () => {
     let s = S.setMode(fresh(), 'practice');
-    s = S.mark(S.commitAnswer(s, questions[0]!, 1, questions), 'got');
-    s = S.mark(S.commitAnswer(s, questions[1]!, 0, questions), 'followup');
+    s = flagNext(S.commitAnswer(s, questions[0]!, 1, questions), 'got');
+    s = flagNext(S.commitAnswer(s, questions[1]!, 0, questions), 'followup');
     s = S.commitAnswer(s, questions[2]!, 1, questions);
     expect(runStats(s)).toEqual({
       total: 4, position: 3, answered: 3, correct: 2, percent: 67, got: 1, followup: 1, unflagged: 2,
@@ -133,9 +137,9 @@ describe('progress by subelement', () => {
   ];
 
   it('tallies known, follow-up and unflagged', () => {
-    let s = S.mark(fresh(), 'skip', now);
-    s = S.mark(s, 'got', now);
-    s = S.mark(s, 'followup', now);
+    let s = S.advance(fresh(), now);
+    s = flagNext(s, 'got', now);
+    s = flagNext(s, 'followup', now);
     expect(elementStats(subelements, questions, s)).toEqual({
       elements: [
         { id: 'E1', title: 'One', total: 3, known: 1, followup: 1, unflagged: 1 },
@@ -154,7 +158,7 @@ describe('progress by subelement', () => {
 });
 
 describe('export, import and storage', () => {
-  const store = (): Store => ({ version: 1, pools: { extra: S.mark(fresh(), 'got', now) } });
+  const store = (): Store => ({ version: 1, pools: { extra: flagNext(fresh(), 'got', now) } });
   const file = (change: (s: any) => void) => {
     const v = JSON.parse(serializeExport(store(), now));
     change(v);

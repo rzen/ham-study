@@ -1,0 +1,95 @@
+{
+ "id": "velocity-factor-and-cables",
+ "title": "Velocity factor and feed line types",
+ "summary": "Typical velocity factors by line type, and the length formulas.",
+ "blocks": [
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "VF = v_line / c ≈ 1 / √ε",
+     "label": "velocity factor; ε = dielectric constant of the insulation"
+    },
+    {
+     "expr": "½ λ length (m) ≈ 150 × VF / f(MHz)",
+     "label": "physical length; use 75 for ¼ λ"
+    },
+    {
+     "expr": "Γ = (Z_L − Z₀) / (Z_L + Z₀)",
+     "label": "reflection coefficient: how load Z_L interacts with line Z₀"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Line type",
+    "Typical VF",
+    "Notes"
+   ],
+   "rows": [
+    {
+     "key": "air",
+     "cells": [
+      "Open-wire",
+      "0.95–0.99",
+      "Open-wire, air insulated. Very low loss. Exam math treats it as about 1"
+     ]
+    },
+    {
+     "key": "window",
+     "cells": [
+      "Window line",
+      "about 0.9",
+      "Window or ladder line. Low loss"
+     ]
+    },
+    {
+     "key": "twinlead",
+     "cells": [
+      "Twin-lead",
+      "about 0.8",
+      "300 Ω TV-style twin-lead"
+     ]
+    },
+    {
+     "key": "coax-foam",
+     "cells": [
+      "Foam coax",
+      "about 0.8",
+      "Foam coax: less loss than solid, but **lower voltage rating**"
+     ]
+    },
+    {
+     "key": "coax-ptfe",
+     "cells": [
+      "PTFE coax",
+      "about 0.7",
+      "Solid PTFE coax; tolerates heat"
+     ]
+    },
+    {
+     "key": "coax-solid",
+     "cells": [
+      "Solid PE coax",
+      "about 0.66",
+      "Solid polyethylene coax"
+     ]
+    },
+    {
+     "key": "microstrip",
+     "cells": [
+      "Microstrip",
+      "Depends on board",
+      "Printed trace over a ground plane; microwave circuits and MMICs"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "The **dielectric** sets VF, not length or impedance. A slower wave makes a line **electrically longer** than it is physically. Values are typical; check the data sheet or measure."
+  }
+ ],
+ "sources": []
+}

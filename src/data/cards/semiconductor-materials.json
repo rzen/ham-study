@@ -1,0 +1,80 @@
+{
+ "id": "semiconductor-materials",
+ "title": "Semiconductor materials and doping",
+ "summary": "Which material is used where, and how doping makes N-type and P-type.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Material",
+    "Key property",
+    "Typical use"
+   ],
+   "rows": [
+    {
+     "key": "si",
+     "cells": [
+      "Silicon (Si)",
+      "Cheap, mature; junction drop ≈ 0.6–0.7 V",
+      "General purpose; most **solar cells**"
+     ]
+    },
+    {
+     "key": "ge",
+     "cells": [
+      "Germanium (Ge)",
+      "Low drop, ≈ 0.2–0.3 V",
+      "Point-contact detector diodes"
+     ]
+    },
+    {
+     "key": "gaas",
+     "cells": [
+      "Gallium arsenide (GaAs)",
+      "**High electron mobility**",
+      "**Microwave** and UHF devices, MMICs"
+     ]
+    },
+    {
+     "key": "gan",
+     "cells": [
+      "Gallium nitride (GaN)",
+      "Wide band gap, fast electrons",
+      "**Highest-frequency**, high-power MMICs"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Type",
+    "Impurity added",
+    "Charge carriers"
+   ],
+   "rows": [
+    {
+     "key": "n-type",
+     "cells": [
+      "N-type",
+      "**Donor** (one extra outer electron)",
+      "**Free electrons**"
+     ]
+    },
+    {
+     "key": "p-type",
+     "cells": [
+      "P-type",
+      "**Acceptor** (one electron short)",
+      "**Holes**"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Reverse biasing a PN junction pulls holes and electrons away from it, **widening the depletion region** so almost no current flows. Photoconductive devices mostly use **crystalline semiconductors**."
+  }
+ ],
+ "sources": []
+}

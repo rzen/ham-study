@@ -1,0 +1,123 @@
+{
+ "id": "propagation-modes",
+ "title": "Propagation modes",
+ "summary": "Bands, timing and range for the main ways signals travel.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Mode",
+    "Bands",
+    "Best when",
+    "Range and notes"
+   ],
+   "rows": [
+    {
+     "key": "ground",
+     "cells": [
+      "Ground wave",
+      "160–80 m most useful",
+      "Daytime too",
+      "Short; shrinks as frequency rises"
+     ]
+    },
+    {
+     "key": "nvis",
+     "cells": [
+      "NVIS",
+      "160–40 m",
+      "Band below critical frequency",
+      "Steep angle; a few hundred miles"
+     ]
+    },
+    {
+     "key": "f2",
+     "cells": [
+      "F2 skip",
+      "HF",
+      "Daylight, high solar activity",
+      "≤ about 2,500 mi per hop; drop bands as MUF falls"
+     ]
+    },
+    {
+     "key": "dark",
+     "cells": [
+      "160 m DX",
+      "160 m",
+      "Whole path dark",
+      "Daytime D layer absorbs"
+     ]
+    },
+    {
+     "key": "longpath",
+     "cells": [
+      "Long path",
+      "Mostly 40 and 20 m",
+      "Varies with path",
+      "The long way around the great circle"
+     ]
+    },
+    {
+     "key": "greyline",
+     "cells": [
+      "Grey line",
+      "Low HF",
+      "Sunrise and sunset",
+      "Along the day–night line"
+     ]
+    },
+    {
+     "key": "es",
+     "cells": [
+      "Sporadic E",
+      "10, 6, 2 m",
+      "Near solstices, mostly summer; daytime",
+      "≤ about 1,200 mi per hop"
+     ]
+    },
+    {
+     "key": "tep",
+     "cells": [
+      "Transequatorial",
+      "Upper HF, 6 m and up",
+      "Afternoon, early evening",
+      "2,000–3,000 mi typical, up to 5,000; across geomagnetic equator"
+     ]
+    },
+    {
+     "key": "meteor",
+     "cells": [
+      "Meteor scatter",
+      "28–148 MHz",
+      "Showers; early morning",
+      "E-region trails, brief pings"
+     ]
+    },
+    {
+     "key": "aurora",
+     "cells": [
+      "Aurora",
+      "6 and 2 m",
+      "Severe geomagnetic storm",
+      "Aim north; raspy signals, CW best"
+     ]
+    },
+    {
+     "key": "duct",
+     "cells": [
+      "Tropo duct",
+      "VHF to microwave",
+      "Temperature inversion, often over water",
+      "Typically 100–300 mi"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "ARRL: propagation",
+   "url": "https://www.arrl.org/propagation-of-rf-signals"
+  }
+ ]
+}

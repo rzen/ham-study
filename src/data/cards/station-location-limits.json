@@ -1,0 +1,151 @@
+{
+ "id": "station-location-limits",
+ "title": "Where you may operate and when you must give way",
+ "summary": "Site, vehicle and sharing restrictions, with what each one requires.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Situation",
+    "Trigger",
+    "What is required"
+   ],
+   "rows": [
+    {
+     "key": "monitoring",
+     "cells": [
+      "FCC monitoring facility",
+      "Within 1600 m (1 mile)",
+      "Protect it from harmful interference"
+     ]
+    },
+    {
+     "key": "nrqz",
+     "cells": [
+      "National Radio Quiet Zone (around the radio observatory)",
+      "Parts of MD, VA, WV",
+      "Written notice before setting up or changing an automatic beacon"
+     ]
+    },
+    {
+     "key": "airport",
+     "cells": [
+      "Antenna structure",
+      "Over 200 ft, or near a public use airport",
+      "Certain ones: notify FAA and register with FCC (Part 17)"
+     ]
+    },
+    {
+     "key": "zoning",
+     "cells": [
+      "State and local zoning (PRB-1)",
+      "Antenna rules",
+      "Must reasonably accommodate; minimum practicable regulation"
+     ]
+    },
+    {
+     "key": "broadcast",
+     "cells": [
+      "Broadcast interference to well-designed receivers",
+      "8–10:30 p.m. daily; Sunday also 10:30 a.m.–1 p.m.",
+      "No transmitting on the offending frequencies then"
+     ]
+    },
+    {
+     "key": "line-a",
+     "cells": [
+      "North of Line A (near Canada)",
+      "420–430 MHz",
+      "Do not transmit"
+     ]
+    },
+    {
+     "key": "radiolocation",
+     "cells": [
+      "US radar on 70 cm",
+      "Interference from your station",
+      "Stop, or change the station to cure it"
+     ]
+    },
+    {
+     "key": "aboard",
+     "cells": [
+      "Station on a ship or aircraft",
+      "Before installing or operating",
+      "Master or pilot in command approves; separate from their radios"
+     ]
+    },
+    {
+     "key": "us-vessel",
+     "cells": [
+      "US-registered vessel, even in international waters",
+      "Any FCC amateur license",
+      "A licensee (or reciprocal operator) has physical control"
+     ]
+    },
+    {
+     "key": "rf",
+     "cells": [
+      "RF exposure of neighbors",
+      "Field could exceed limits",
+      "Evaluate against the uncontrolled (public) limits"
+     ]
+    },
+    {
+     "key": "mesh",
+     "cells": [
+      "Mesh networks",
+      "Microwave bands shared with unlicensed devices",
+      "Amateur rules still apply"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.13",
+   "cite": "97.13"
+  },
+  {
+   "label": "47 CFR 97.203(e)",
+   "cite": "97.203(e)"
+  },
+  {
+   "label": "47 CFR 97.3(a)(33)",
+   "cite": "97.3(a)(33)"
+  },
+  {
+   "label": "47 CFR 97.15",
+   "cite": "97.15"
+  },
+  {
+   "label": "47 CFR 97.121(a)",
+   "cite": "97.121(a)"
+  },
+  {
+   "label": "47 CFR 97.303(m)",
+   "cite": "97.303(m)"
+  },
+  {
+   "label": "47 CFR 97.303(b)",
+   "cite": "97.303(b)"
+  },
+  {
+   "label": "47 CFR 97.11",
+   "cite": "97.11"
+  },
+  {
+   "label": "47 CFR 97.5(a)",
+   "cite": "97.5(a)"
+  },
+  {
+   "label": "47 CFR 97.303(e)",
+   "cite": "97.303(e)"
+  },
+  {
+   "label": "47 CFR 97.113(a)(4)",
+   "cite": "97.113(a)(4)"
+  }
+ ]
+}

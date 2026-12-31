@@ -1,0 +1,115 @@
+{
+ "id": "noise-sources-and-cures",
+ "title": "Noise sources and how to suppress them",
+ "summary": "Each kind of interference, its likely source and the remedy.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "What you hear",
+    "Likely source",
+    "Remedy"
+   ],
+   "rows": [
+    {
+     "key": "impulse",
+     "cells": [
+      "Sharp pulses",
+      "Ignition, power lines",
+      "**Noise blanker**, DSP noise reduction"
+     ]
+    },
+    {
+     "key": "broadband",
+     "cells": [
+      "Steady hiss",
+      "Broadband noise",
+      "DSP **noise reduction**, narrower filter"
+     ]
+    },
+    {
+     "key": "carrier",
+     "cells": [
+      "Steady tone on voice",
+      "Interfering carrier",
+      "Auto or manual **notch**"
+     ]
+    },
+    {
+     "key": "charging",
+     "cells": [
+      "Noise conducted from charging system",
+      "Alternator wiring",
+      "**Ferrite chokes** on its leads"
+     ]
+    },
+    {
+     "key": "motor",
+     "cells": [
+      "Motor hash",
+      "Line-driven AC motor",
+      "**Brute-force AC-line filter** in series"
+     ]
+    },
+    {
+     "key": "smps",
+     "cells": [
+      "Carriers at regular intervals",
+      "Switch-mode power supply",
+      "Ferrites, filter or replace the supply"
+     ]
+    },
+    {
+     "key": "network",
+     "cells": [
+      "Unstable carriers, maybe modulated",
+      "Computer network gear",
+      "Find by switching off; choke its cables"
+     ]
+    },
+    {
+     "key": "arcing",
+     "cells": [
+      "Intermittent roar or buzz",
+      "Thermostat, doorbell transformer, lit sign",
+      "Find and repair the device"
+     ]
+    },
+    {
+     "key": "corroded",
+     "cells": [
+      "AM broadcast mixing products on MF/HF",
+      "Corroded metal joint",
+      "Clean, bond or replace the joint"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Blanker side effect",
+     "text": "strong signals get distorted and seem to splatter"
+    },
+    {
+     "term": "Auto notch side effect",
+     "text": "can remove the **CW signal** you want"
+    },
+    {
+     "term": "Common-mode current",
+     "text": "flows the same way on all conductors, so the cable radiates and picks up noise"
+    },
+    {
+     "term": "Differential-mode current",
+     "text": "the normal signal, equal and opposite, so fields largely cancel"
+    },
+    {
+     "term": "Surge protection",
+     "text": "not a noise cure: mount the AC surge protector on the **single point ground panel**"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

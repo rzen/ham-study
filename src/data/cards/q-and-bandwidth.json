@@ -1,0 +1,74 @@
+{
+ "id": "q-and-bandwidth",
+ "title": "Q and half-power bandwidth",
+ "summary": "Both Q formulas, bandwidth from Q, and what high Q does.",
+ "blocks": [
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "Q = X / R",
+     "label": "series circuit: reactance of L or C at resonance over series R"
+    },
+    {
+     "expr": "Q = R / X",
+     "label": "parallel circuit: parallel R over reactance"
+    },
+    {
+     "expr": "BW = f₀ / Q",
+     "label": "half-power (−3 dB) bandwidth, full width; so Q = f₀ / BW"
+    },
+    {
+     "expr": "V_L = V_C ≈ Q × V",
+     "label": "series resonance: voltage across each reactance"
+    },
+    {
+     "expr": "I_circ ≈ Q × I",
+     "label": "parallel resonance: circulating current, I = line current"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "As Q goes up",
+    "Result"
+   ],
+   "rows": [
+    {
+     "key": "bandwidth",
+     "cells": [
+      "Bandwidth",
+      "**Narrower**: matching networks and antennas cover less without retuning"
+     ]
+    },
+    {
+     "key": "series-v",
+     "cells": [
+      "Series circuit",
+      "**Higher internal voltages** across L and C"
+     ]
+    },
+    {
+     "key": "parallel-i",
+     "cells": [
+      "Parallel circuit",
+      "Larger circulating current"
+     ]
+    },
+    {
+     "key": "antenna",
+     "cells": [
+      "Short, loaded antenna",
+      "High Q, so **narrow SWR bandwidth**"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Half-power points are where power is down 3 dB, and voltage or current is 0.707 of peak."
+  }
+ ],
+ "sources": []
+}

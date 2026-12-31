@@ -1,0 +1,41 @@
+{
+ "id": "dsp-filters",
+ "title": "DSP filtering terms",
+ "summary": "FIR, taps, adaptive, Hilbert and FFT at a glance.",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Taps",
+     "text": "Points along a delay line giving incrementally delayed samples, each weighted and summed"
+    },
+    {
+     "term": "More taps",
+     "text": "Sharper filter response, at the cost of more computation and delay"
+    },
+    {
+     "term": "FIR",
+     "text": "Finite impulse response; symmetrical coefficients delay all frequencies equally (linear phase)"
+    },
+    {
+     "term": "IIR",
+     "text": "Infinite impulse response; uses feedback, sharp with fewer calculations but phase not linear"
+    },
+    {
+     "term": "Adaptive filter",
+     "text": "Adjusts itself to the signal; removes noise from received SSB"
+    },
+    {
+     "term": "Hilbert transform",
+     "text": "Shifts all audio frequencies 90°; used to generate SSB by phasing"
+    },
+    {
+     "term": "FFT",
+     "text": "Fast Fourier Transform: time domain to frequency domain, as in a waterfall display"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

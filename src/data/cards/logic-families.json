@@ -1,0 +1,76 @@
+{
+ "id": "logic-families",
+ "title": "Logic families and interfacing",
+ "summary": "CMOS, TTL, ECL and BiCMOS compared, plus comparators, pull-ups and FPGAs.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Family",
+    "Built from",
+    "Strength",
+    "Trade-off"
+   ],
+   "rows": [
+    {
+     "key": "cmos",
+     "cells": [
+      "**CMOS**",
+      "complementary MOSFETs",
+      "lowest power, high input Z, noise-immune (switches near ½ supply)",
+      "power rises with clock speed; static-sensitive"
+     ]
+    },
+    {
+     "key": "ttl",
+     "cells": [
+      "**TTL**",
+      "bipolar, 5 V supply",
+      "rugged, long-standing standard",
+      "draws more current than CMOS"
+     ]
+    },
+    {
+     "key": "ecl",
+     "cells": [
+      "**ECL**",
+      "bipolar, kept out of saturation",
+      "very fast",
+      "high power use"
+     ]
+    },
+    {
+     "key": "bicmos",
+     "cells": [
+      "**BiCMOS**",
+      "bipolar + CMOS",
+      "CMOS high input Z with bipolar low output Z",
+      "more complex and costly"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Comparator",
+     "text": "output takes one of two states; it flips when the input crosses the threshold"
+    },
+    {
+     "term": "Hysteresis",
+     "text": "separate rising and falling thresholds, so noise cannot make the output chatter"
+    },
+    {
+     "term": "Pull-up / pull-down",
+     "text": "resistor to + or − supply (or ground) that sets the level when nothing drives the line"
+    },
+    {
+     "term": "FPGA",
+     "text": "configurable array of logic, designed with a hardware description language (VHDL, Verilog)"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

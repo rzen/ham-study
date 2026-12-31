@@ -1,0 +1,107 @@
+{
+ "id": "diode-types",
+ "title": "Diode types and their uses",
+ "summary": "What sets each diode apart and what it is used for.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Diode",
+    "Key property",
+    "Typical use"
+   ],
+   "rows": [
+    {
+     "key": "junction",
+     "cells": [
+      "Silicon PN junction",
+      "Drops ≈ 0.7 V",
+      "Power rectifier"
+     ]
+    },
+    {
+     "key": "zener",
+     "cells": [
+      "Zener",
+      "**Constant voltage** in reverse breakdown",
+      "Voltage reference, regulator"
+     ]
+    },
+    {
+     "key": "schottky",
+     "cells": [
+      "Schottky",
+      "**Metal-semiconductor** junction; low drop (≈ 0.2–0.4 V), fast",
+      "Supply rectifier, **VHF/UHF mixer, detector**"
+     ]
+    },
+    {
+     "key": "varactor",
+     "cells": [
+      "Varactor",
+      "Reverse voltage up, capacitance down",
+      "Voltage-controlled capacitor, tuning"
+     ]
+    },
+    {
+     "key": "pin",
+     "cells": [
+      "PIN",
+      "**Low junction capacitance**; forward DC sets RF resistance",
+      "RF switch, attenuator"
+     ]
+    },
+    {
+     "key": "point-contact",
+     "cells": [
+      "Point contact",
+      "Tiny contact, very low capacitance",
+      "**RF detector**"
+     ]
+    },
+    {
+     "key": "led",
+     "cells": [
+      "LED",
+      "**Band gap** sets drop (red ≈ 2 V, blue ≈ 3 V)",
+      "Indicator, light source"
+     ]
+    },
+    {
+     "key": "tunnel",
+     "cells": [
+      "Tunnel",
+      "Negative resistance region",
+      "Microwave oscillator"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Plain diode symbol",
+     "text": "Triangle pointing to a straight bar (the cathode)"
+    },
+    {
+     "term": "Zener symbol",
+     "text": "Bar with short angled ends"
+    },
+    {
+     "term": "Schottky symbol",
+     "text": "Bar with squared hooks, like an **S**"
+    },
+    {
+     "term": "LED symbol",
+     "text": "Diode with two arrows pointing away"
+    },
+    {
+     "term": "Current failure",
+     "text": "Too much current overheats the **junction**"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

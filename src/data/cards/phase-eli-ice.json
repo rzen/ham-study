@@ -1,0 +1,83 @@
+{
+ "id": "phase-eli-ice",
+ "title": "Voltage and current phase (ELI the ICE man)",
+ "summary": "Who leads in L, C and R, and the phase angle of a series RLC circuit.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Circuit",
+    "Phase",
+    "Memory aid"
+   ],
+   "rows": [
+    {
+     "key": "resistor",
+     "cells": [
+      "Resistance only",
+      "In phase (0°)",
+      "—"
+     ]
+    },
+    {
+     "key": "inductor",
+     "cells": [
+      "Pure inductor",
+      "**Voltage leads** current by 90°",
+      "**ELI**: E before I in L"
+     ]
+    },
+    {
+     "key": "capacitor",
+     "cells": [
+      "Pure capacitor",
+      "**Current leads** voltage by 90°",
+      "**ICE**: I before E in C"
+     ]
+    },
+    {
+     "key": "resonance",
+     "cells": [
+      "Series RLC, X_L = X_C",
+      "In phase (0°)",
+      "Looks resistive"
+     ]
+    },
+    {
+     "key": "net-inductive",
+     "cells": [
+      "Series RLC, X_L > X_C",
+      "Voltage leads, 0° to 90°",
+      "Net inductive"
+     ]
+    },
+    {
+     "key": "net-capacitive",
+     "cells": [
+      "Series RLC, X_C > X_L",
+      "Voltage lags, 0° to 90°",
+      "Net capacitive"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "X = X_L − X_C",
+     "label": "net series reactance"
+    },
+    {
+     "expr": "tan φ = X / R",
+     "label": "series phase angle: φ = arctan(X / R); positive means voltage leads"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Check: `X = R` gives 45°; `X = R/2` gives about 26.6°; `X = 2R` gives about 63.4°; `X = R/4` gives about 14.0°."
+  }
+ ],
+ "sources": []
+}

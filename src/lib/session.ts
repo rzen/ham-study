@@ -171,14 +171,14 @@ export function jumpTo(s: PoolSession, id: string, now = new Date()): PoolSessio
   return index < 0 || index === s.index ? s : { ...s, index, updatedAt: iso(now) };
 }
 
-/** "Know it", "Need follow-up" or "Next" ('skip'): flag (except Next) and advance. */
-export function mark(s: PoolSession, action: Flag | 'skip', now = new Date()): PoolSession {
-  const id = currentId(s);
-  if (id === undefined) return s;
-  const at = iso(now);
-  const flags = action === 'skip' ? s.flags : { ...s.flags, [id]: { flag: action, at } };
-  const next = { ...s, flags, index: s.index + 1, updatedAt: at };
-  return action === 'skip' ? next : { ...next, startedAt: s.startedAt ?? at };
+/** A flag button: set this flag, or clear it if it is already set. The run does not move. */
+export function toggleFlag(s: PoolSession, id: string, flag: Flag, now = new Date()): PoolSession {
+  return setFlag(s, id, s.flags[id]?.flag === flag ? null : flag, now);
+}
+
+/** "Next": move on, past the last question to the end of the run. Flags are untouched. */
+export function advance(s: PoolSession, now = new Date()): PoolSession {
+  return currentId(s) === undefined ? s : { ...s, index: s.index + 1, updatedAt: iso(now) };
 }
 
 export function goBack(s: PoolSession, now = new Date()): PoolSession {

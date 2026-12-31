@@ -1,0 +1,100 @@
+{
+ "id": "symbol-rate-psk-qam",
+ "title": "Symbols, bits, codes and error control",
+ "summary": "Symbol rate against bit rate, PSK and QAM, character codes and error handling.",
+ "blocks": [
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "bit rate = symbol rate × bits per symbol",
+     "label": "baud is symbols per second"
+    },
+    {
+     "expr": "bits per symbol = log₂(states)",
+     "label": "BPSK 1, QPSK 2, 16-QAM 4, 64-QAM 6"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Symbol rate",
+     "text": "How often the waveform changes to convey information; measured in baud"
+    },
+    {
+     "term": "QAM",
+     "text": "Amplitude-modulates two same-frequency carriers 90° apart (I and Q)"
+    },
+    {
+     "term": "Constellation",
+     "text": "Plot of the possible phase and amplitude states of a symbol"
+    },
+    {
+     "term": "Gray code",
+     "text": "Neighbouring values differ in only one bit"
+    },
+    {
+     "term": "Narrow PSK",
+     "text": "Change phase at the RF zero crossing; PSK31 uses sinusoidal pulses"
+    },
+    {
+     "term": "Parity bit",
+     "text": "Detects some errors (an odd number of flipped bits); corrects none"
+    },
+    {
+     "term": "ARQ",
+     "text": "Errors detected, so a retransmission is requested"
+    },
+    {
+     "term": "FEC",
+     "text": "Extra bits sent in advance let the receiver repair errors"
+    },
+    {
+     "term": "Coding rate 3/4",
+     "text": "3 of every 4 bits are data; 1 of 4 (25%) is FEC"
+    },
+    {
+     "term": "DVB-T (digital TV)",
+     "text": "OFDM carriers modulated with QPSK or QAM"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Code",
+    "Bits per character",
+    "Notes"
+   ],
+   "rows": [
+    {
+     "key": "baudot",
+     "cells": [
+      "Baudot (RTTY)",
+      "5 data bits",
+      "Letters and figures shift codes; one letter case"
+     ]
+    },
+    {
+     "key": "ascii",
+     "cells": [
+      "ASCII",
+      "7 or 8",
+      "No shift codes; upper and lower case"
+     ]
+    },
+    {
+     "key": "varicode",
+     "cells": [
+      "Varicode (PSK31)",
+      "Variable",
+      "Short codes for common characters: more text in the same bandwidth"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

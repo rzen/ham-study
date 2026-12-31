@@ -1,0 +1,89 @@
+{
+ "id": "amplifier-classes",
+ "title": "Amplifier classes",
+ "summary": "Conduction angle, ideal efficiency and linearity of classes A, AB, B, C and D.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Class",
+    "Each device conducts",
+    "Best-case efficiency",
+    "Linearity and use"
+   ],
+   "rows": [
+    {
+     "key": "a",
+     "cells": [
+      "**A**",
+      "360° (whole cycle)",
+      "50% (25% with resistor load)",
+      "most linear; small-signal stages"
+     ]
+    },
+    {
+     "key": "ab",
+     "cells": [
+      "**AB**",
+      "more than 180°, less than 360°",
+      "between A and B",
+      "linear; common for SSB power amps"
+     ]
+    },
+    {
+     "key": "b",
+     "cells": [
+      "**B**",
+      "180°",
+      "≈ 78.5%",
+      "linear in push-pull or with a tuned output"
+     ]
+    },
+    {
+     "key": "c",
+     "cells": [
+      "**C**",
+      "less than 180°",
+      "higher than B",
+      "nonlinear; CW and FM, not SSB"
+     ]
+    },
+    {
+     "key": "d",
+     "cells": [
+      "**D**",
+      "switch: fully on or off",
+      "100% ideal",
+      "high efficiency; needs output filter"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Class A bias",
+     "text": "operating (Q) point about halfway between saturation and cutoff"
+    },
+    {
+     "term": "Push-pull AB",
+     "text": "slight overlap of the two devices reduces crossover distortion"
+    },
+    {
+     "term": "Why switching is efficient",
+     "text": "in saturation or cutoff, voltage × current in the device is small"
+    },
+    {
+     "term": "Harmonic filter",
+     "text": "a switching amplifier’s square-like output must be filtered"
+    },
+    {
+     "term": "Class C on SSB",
+     "text": "distorted audio and excessive bandwidth (splatter)"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

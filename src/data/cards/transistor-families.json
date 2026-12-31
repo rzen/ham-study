@@ -1,0 +1,100 @@
+{
+ "id": "transistor-families",
+ "title": "BJT and FET families and symbols",
+ "summary": "Bipolar and field-effect transistors compared, with symbol clues.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Compare",
+    "Bipolar (BJT)",
+    "Field-effect (FET)"
+   ],
+   "rows": [
+    {
+     "key": "terminals",
+     "cells": [
+      "Terminals",
+      "Base, collector, emitter",
+      "Gate, drain, source"
+     ]
+    },
+    {
+     "key": "control",
+     "cells": [
+      "Controlled by",
+      "Base **current**",
+      "Gate **voltage**"
+     ]
+    },
+    {
+     "key": "input-z",
+     "cells": [
+      "DC input impedance",
+      "Low",
+      "**High**"
+     ]
+    },
+    {
+     "key": "types",
+     "cells": [
+      "Types",
+      "NPN, PNP",
+      "JFET, MOSFET; N or P channel"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Biased on (silicon NPN)",
+     "text": "Base-to-emitter about **0.6 to 0.7 V**"
+    },
+    {
+     "term": "Beta, β = ΔI_C / ΔI_B",
+     "text": "Common-emitter current gain"
+    },
+    {
+     "term": "Alpha, α = I_C / I_E",
+     "text": "Common-base gain; **alpha cutoff** is where it falls to 0.707 of its 1 kHz value"
+    },
+    {
+     "term": "Depletion mode",
+     "text": "Conducts with **no gate voltage** (normally on)"
+    },
+    {
+     "term": "Enhancement mode",
+     "text": "Off until gate voltage creates a channel"
+    },
+    {
+     "term": "MOSFET gate Zeners",
+     "text": "Protect the thin gate insulation from **static** damage"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "JFET symbol",
+     "text": "Gate lead touches the channel line"
+    },
+    {
+     "term": "MOSFET symbol",
+     "text": "Gap between gate and channel (insulated gate)"
+    },
+    {
+     "term": "Dual gate",
+     "text": "Two gate leads, G1 and G2"
+    },
+    {
+     "term": "Arrow direction",
+     "text": "**In** toward the channel: N-channel. Out: P-channel"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

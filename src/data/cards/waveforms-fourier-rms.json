@@ -1,0 +1,80 @@
+{
+ "id": "waveforms-fourier-rms",
+ "title": "Waveforms, spectra, RMS and PEP",
+ "summary": "Time and frequency views, RMS values and peak envelope power.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Waveform",
+    "RMS voltage",
+    "Frequency content"
+   ],
+   "rows": [
+    {
+     "key": "sine",
+     "cells": [
+      "Sine",
+      "≈ 0.707 × V_peak",
+      "One frequency only"
+     ]
+    },
+    {
+     "key": "square",
+     "cells": [
+      "Square",
+      "= V_peak",
+      "Fundamental + odd harmonics, amplitudes 1/3, 1/5, 1/7…"
+     ]
+    },
+    {
+     "key": "triangle",
+     "cells": [
+      "Triangle",
+      "≈ 0.577 × V_peak",
+      "Odd harmonics, falling off much faster"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "PEP = (0.707 × V_peak)² / R",
+     "label": "V_peak at the crest of the RF envelope, resistive load"
+    },
+    {
+     "expr": "PEP / average ≈ 2.5 : 1",
+     "label": "unprocessed SSB voice; depends on speech characteristics"
+    },
+    {
+     "expr": "PEP / average = 1 : 1",
+     "label": "steady carrier, such as FM; speech processing lowers the SSB ratio"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Time domain",
+     "text": "Amplitude at different times, as on an oscilloscope"
+    },
+    {
+     "term": "Frequency domain",
+     "text": "Amplitude at different frequencies, as on a spectrum analyzer"
+    },
+    {
+     "term": "Fourier analysis",
+     "text": "Splits a waveform into sine waves; the FFT goes from time to frequency"
+    },
+    {
+     "term": "True-RMS meter",
+     "text": "Reads RMS correctly for sine and non-sine signals, within its limits"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

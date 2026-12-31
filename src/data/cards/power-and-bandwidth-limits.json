@@ -1,0 +1,168 @@
+{
+ "id": "power-and-bandwidth-limits",
+ "title": "Part 97 numbers: power, bandwidth, spurious",
+ "summary": "The numeric limits on power, signal width and unwanted emissions in one place.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Power case",
+    "Maximum"
+   ],
+   "rows": [
+    {
+     "key": "general",
+     "cells": [
+      "Any station (use the minimum needed)",
+      "1.5 kW PEP"
+     ]
+    },
+    {
+     "key": "30m",
+     "cells": [
+      "30 m; Novice/Technician on HF",
+      "200 W PEP"
+     ]
+    },
+    {
+     "key": "60m-power",
+     "cells": [
+      "60 m channels / 60 m segment",
+      "100 W ERP / 9.15 W ERP"
+     ]
+    },
+    {
+     "key": "2200m",
+     "cells": [
+      "2200 m",
+      "1 W EIRP (and 1.5 kW PEP)"
+     ]
+    },
+    {
+     "key": "630m",
+     "cells": [
+      "630 m",
+      "5 W EIRP (and 500 W PEP); 1 W EIRP in part of Alaska"
+     ]
+    },
+    {
+     "key": "ss",
+     "cells": [
+      "Spread spectrum",
+      "10 W PEP"
+     ]
+    },
+    {
+     "key": "model",
+     "cells": [
+      "Telecommand of a model craft",
+      "1 W"
+     ]
+    },
+    {
+     "key": "beacon",
+     "cells": [
+      "Beacon",
+      "100 W"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Emission limit",
+    "Requirement"
+   ],
+   "rows": [
+    {
+     "key": "spur-hf",
+     "cells": [
+      "Spurious, below 30 MHz",
+      "At least **43 dB** below the fundamental"
+     ]
+    },
+    {
+     "key": "spur-vhf",
+     "cells": [
+      "Spurious, 30–225 MHz",
+      "At least 60 dB down (relaxed at 25 W or less)"
+     ]
+    },
+    {
+     "key": "fm-index",
+     "cells": [
+      "FM/PM below 29.0 MHz",
+      "Modulation index ≤ 1 at highest audio frequency"
+     ]
+    },
+    {
+     "key": "hf-nonphone",
+     "cells": [
+      "HF image and other non-phone",
+      "No wider than a voice signal of the same modulation (about 3 kHz for SSB)"
+     ]
+    },
+    {
+     "key": "hf-data",
+     "cells": [
+      "RTTY/data on HF",
+      "2.8 kHz"
+     ]
+    },
+    {
+     "key": "60m-bw",
+     "cells": [
+      "Anything on 60 m",
+      "2.8 kHz"
+     ]
+    },
+    {
+     "key": "amp",
+     "cells": [
+      "Amplifier certification",
+      "Spurious limits met at lesser of 1.5 kW PEP or full output; gain ≤ 15 dB; none at 26–28 MHz"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "**Spurious emission:** anything outside the necessary bandwidth that can be reduced without affecting the information sent. The dB figures are for transmitters installed after January 1, 2003."
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.313",
+   "cite": "97.313"
+  },
+  {
+   "label": "47 CFR 97.307(d)",
+   "cite": "97.307(d)"
+  },
+  {
+   "label": "47 CFR 97.307(e)",
+   "cite": "97.307(e)"
+  },
+  {
+   "label": "47 CFR 97.307(f)",
+   "cite": "97.307(f)"
+  },
+  {
+   "label": "47 CFR 97.317(a)",
+   "cite": "97.317(a)"
+  },
+  {
+   "label": "47 CFR 97.215(c)",
+   "cite": "97.215(c)"
+  },
+  {
+   "label": "47 CFR 97.203(c)",
+   "cite": "97.203(c)"
+  },
+  {
+   "label": "47 CFR 97.3(a)(43)",
+   "cite": "97.3(a)(43)"
+  }
+ ]
+}

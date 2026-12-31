@@ -1,0 +1,83 @@
+{
+ "id": "flipflops-and-multivibrators",
+ "title": "Flip-flops, multivibrators and dividers",
+ "summary": "Stable states of each circuit and how flip-flops divide frequency.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Circuit",
+    "Stable states",
+    "What it does"
+   ],
+   "rows": [
+    {
+     "key": "bistable",
+     "cells": [
+      "**Bistable** (flip-flop)",
+      "two",
+      "stays put until signalled; stores one bit"
+     ]
+    },
+    {
+     "key": "monostable",
+     "cells": [
+      "**Monostable** (one-shot)",
+      "one",
+      "a trigger flips it for a set time, then it returns"
+     ]
+    },
+    {
+     "key": "astable",
+     "cells": [
+      "**Astable**",
+      "none",
+      "switches back and forth on its own: a square-wave oscillator"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Flip-flops in a chain",
+    "Divides frequency by"
+   ],
+   "rows": [
+    {
+     "key": "n1",
+     "cells": [
+      "1",
+      "2"
+     ]
+    },
+    {
+     "key": "n2",
+     "cells": [
+      "2",
+      "4"
+     ]
+    },
+    {
+     "key": "n3",
+     "cells": [
+      "3",
+      "8"
+     ]
+    },
+    {
+     "key": "n4",
+     "cells": [
+      "4",
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Each toggling flip-flop halves the frequency, so n of them divide by **2ⁿ**. A **decade counter** gives 1 output pulse per 10 input pulses: it needs 4 flip-flops, reset after ten states."
+  }
+ ],
+ "sources": []
+}

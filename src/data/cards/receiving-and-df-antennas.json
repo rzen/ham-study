@@ -1,0 +1,71 @@
+{
+ "id": "receiving-and-df-antennas",
+ "title": "Receiving and direction-finding antennas",
+ "summary": "Patterns and key design points of low-band receiving and DF antennas.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Antenna",
+    "Pattern",
+    "Key points"
+   ],
+   "rows": [
+    {
+     "key": "beverage",
+     "cells": [
+      "Beverage",
+      "Mainly one direction, toward the terminated end",
+      "Low straight wire, **at least 1 λ** long. Resistor absorbs signals from the reverse direction"
+     ]
+    },
+    {
+     "key": "loop",
+     "cells": [
+      "Small loop",
+      "Figure eight: **two** nulls 180° apart",
+      "Output rises with turns × area. An electrostatic shield balances it for deep nulls"
+     ]
+    },
+    {
+     "key": "sense",
+     "cells": [
+      "Sense antenna",
+      "Loop + sense antenna: cardioid",
+      "Omnidirectional sense signal removes one null, resolving the 180° ambiguity"
+     ]
+    },
+    {
+     "key": "pennant",
+     "cells": [
+      "Pennant / flag",
+      "**Cardioid**",
+      "Single-turn **terminated** loop (pennant, flag)"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Direction finding",
+     "text": "Use the **null**, which is much sharper than the peak; a cardioid has just one."
+    },
+    {
+     "term": "RDF",
+     "text": "Receiving directivity factor: peak gain compared with average gain over the whole hemisphere."
+    },
+    {
+     "term": "160 and 80 m",
+     "text": "Atmospheric noise dominates, so directivity matters far more than losses."
+    },
+    {
+     "term": "Beverage resistor",
+     "text": "Correct value gives the **least SWR variation** across the frequency range."
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

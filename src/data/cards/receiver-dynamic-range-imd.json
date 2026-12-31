@@ -1,0 +1,91 @@
+{
+ "id": "receiver-dynamic-range-imd",
+ "title": "Dynamic range, IMD and intercept point",
+ "summary": "Where the limits of a receiver sit, and where mixing products land.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Level, weakest first",
+    "What it marks"
+   ],
+   "rows": [
+    {
+     "key": "floor",
+     "cells": [
+      "**Noise floor / MDS**",
+      "Weakest detectable signal"
+     ]
+    },
+    {
+     "key": "imd-onset",
+     "cells": [
+      "**IMD3 threshold**",
+      "Two equal signals whose product just reaches the floor"
+     ]
+    },
+    {
+     "key": "compression",
+     "cells": [
+      "**1 dB compression**",
+      "One strong signal cuts gain by 1 dB"
+     ]
+    },
+    {
+     "key": "ip3",
+     "cells": [
+      "**IP3** (theoretical)",
+      "IMD3 product would equal each input"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "BDR = compression level − noise floor",
+     "label": "blocking dynamic range, in dB"
+    },
+    {
+     "expr": "IMD3 DR ≈ ⅔ (IP3 − noise floor)",
+     "label": "spur-free range for two signals, in dB"
+    },
+    {
+     "expr": "2f₁ − f₂  and  2f₂ − f₁",
+     "label": "third-order products: 14.200 and 14.210 MHz give 14.190 and 14.220 MHz"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Cause",
+     "text": "intermodulation needs a **nonlinear** circuit or device"
+    },
+    {
+     "term": "Odd orders",
+     "text": "land near the originals, in band; f₁ + f₂ (28.410 MHz) is easy to filter"
+    },
+    {
+     "term": "Slope",
+     "text": "1 dB more input gives 3 dB more third-order product"
+    },
+    {
+     "term": "IP3 of +40 dBm",
+     "text": "means two 10 W inputs, on paper only; higher is better"
+    },
+    {
+     "term": "Poor dynamic range",
+     "text": "desensitization, cross modulation and spurious signals"
+    },
+    {
+     "term": "Roofing filter",
+     "text": "narrow, at the first IF: improves close-in blocking dynamic range"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

@@ -1,0 +1,112 @@
+{
+ "id": "receiver-noise-figures",
+ "title": "Noise floor, noise figure and MDS",
+ "summary": "From −174 dBm in 1 Hz to a receiver’s weakest signal.",
+ "blocks": [
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "P = kTB",
+     "label": "thermal noise power; at 290 K it is −174 dBm in 1 Hz"
+    },
+    {
+     "expr": "floor (dBm) = −174 + 10 log₁₀(BW) + NF",
+     "label": "BW in hertz, NF = noise figure in dB"
+    },
+    {
+     "expr": "Δ floor = 10 log₁₀(BW₂ / BW₁)",
+     "label": "50 Hz to 1,000 Hz raises it 13 dB"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Bandwidth",
+    "Added to 1 Hz",
+    "Perfect receiver floor"
+   ],
+   "rows": [
+    {
+     "key": "1hz",
+     "cells": [
+      "1 Hz",
+      "0 dB",
+      "−174 dBm"
+     ]
+    },
+    {
+     "key": "50hz",
+     "cells": [
+      "50 Hz",
+      "17 dB",
+      "−157 dBm"
+     ]
+    },
+    {
+     "key": "500hz",
+     "cells": [
+      "500 Hz (CW)",
+      "27 dB",
+      "−147 dBm"
+     ]
+    },
+    {
+     "key": "1khz",
+     "cells": [
+      "1,000 Hz",
+      "30 dB",
+      "−144 dBm"
+     ]
+    },
+    {
+     "key": "2400hz",
+     "cells": [
+      "2.4 kHz (SSB)",
+      "34 dB",
+      "−140 dBm"
+     ]
+    },
+    {
+     "key": "6khz",
+     "cells": [
+      "6 kHz (AM)",
+      "38 dB",
+      "−136 dBm"
+     ]
+    },
+    {
+     "key": "15khz",
+     "cells": [
+      "15 kHz (FM)",
+      "42 dB",
+      "−132 dBm"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Noise figure",
+     "text": "receiver noise in dB above the theoretical minimum; 0 dB is perfect"
+    },
+    {
+     "term": "MDS",
+     "text": "minimum discernible signal: equal to the noise floor, so it raises audio output 3 dB; depends on bandwidth"
+    },
+    {
+     "term": "UHF preamp",
+     "text": "a good low-noise one is about **0.5 dB** NF"
+    },
+    {
+     "term": "Lower HF",
+     "text": "atmospheric noise dominates, so an **attenuator** costs little or no S/N"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

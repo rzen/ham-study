@@ -1,0 +1,98 @@
+{
+ "id": "parasitics-and-rf-effects",
+ "title": "Real components at RF",
+ "summary": "The hidden inductance, capacitance and loss that show up as frequency rises.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Part or effect",
+    "What happens at RF"
+   ],
+   "rows": [
+    {
+     "key": "skin",
+     "cells": [
+      "Skin effect",
+      "Current flows near the surface, so **resistance rises** with frequency"
+     ]
+    },
+    {
+     "key": "leads",
+     "cells": [
+      "Component leads",
+      "Add inductance; keep short to **minimize inductive reactance**"
+     ]
+    },
+    {
+     "key": "connections",
+     "cells": [
+      "Microwave connections",
+      "Keep short to **reduce phase shift**"
+     ]
+    },
+    {
+     "key": "diameter",
+     "cells": [
+      "Fatter conductor",
+      "**Electrically longer** (cut antennas shorter)"
+     ]
+    },
+    {
+     "key": "electrolytic",
+     "cells": [
+      "Electrolytic capacitor",
+      "Too much **inductance** for RF"
+     ]
+    },
+    {
+     "key": "film",
+     "cells": [
+      "Film capacitor",
+      "Pool's main RF loss: **skin effect**"
+     ]
+    },
+    {
+     "key": "inductor",
+     "cells": [
+      "Inductor",
+      "**Inter-turn capacitance** makes it self-resonant"
+     ]
+    },
+    {
+     "key": "self-resonance",
+     "cells": [
+      "Any component",
+      "Self-resonates: **nominal + parasitic** reactance"
+     ]
+    },
+    {
+     "key": "loading-coil",
+     "cells": [
+      "Antenna loading coil",
+      "High X/R (coil Q) means less loss, **more efficiency**"
+     ]
+    },
+    {
+     "key": "dip",
+     "cells": [
+      "DIP, through-hole ICs",
+      "**Lead length** too long for UHF and up"
+     ]
+    },
+    {
+     "key": "smt",
+     "cells": [
+      "Surface mount",
+      "Least parasitic L and C, small area, short traces"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "A `10 nH` lead is about `9 Ω` at 144 MHz. Skin depth in copper is roughly `17 µm` at 14 MHz and `5 µm` at 144 MHz."
+  }
+ ],
+ "sources": []
+}

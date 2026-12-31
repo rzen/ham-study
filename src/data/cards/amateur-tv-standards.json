@@ -1,0 +1,105 @@
+{
+ "id": "amateur-tv-standards",
+ "title": "Fast-scan and slow-scan TV",
+ "summary": "NTSC, DVB-T and SSTV with their key numbers.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Feature",
+    "Analog fast-scan (NTSC)",
+    "Digital (DVB-T)",
+    "Analog SSTV"
+   ],
+   "rows": [
+    {
+     "key": "picture",
+     "cells": [
+      "Picture",
+      "Live video, about 30 frames/s",
+      "Live digital video",
+      "Still pictures, sent line by line"
+     ]
+    },
+    {
+     "key": "modulation",
+     "cells": [
+      "Modulation",
+      "AM, vestigial sideband",
+      "OFDM carriers using QPSK or QAM",
+      "Audio tones whose frequency varies"
+     ]
+    },
+    {
+     "key": "width",
+     "cells": [
+      "Bandwidth",
+      "About 6 MHz channel",
+      "Set by channel width; 2 MHz is common on ham bands",
+      "Fits a voice channel; 3 kHz on HF"
+     ]
+    },
+    {
+     "key": "where",
+     "cells": [
+      "Typical use",
+      "70 cm and higher",
+      "70 cm and higher",
+      "HF through UHF, with a voice transceiver"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "NTSC frame",
+     "text": "525 lines in two interlaced fields of 262.5: odd lines, then even (about 60 fields/s)"
+    },
+    {
+     "term": "Vestigial sideband",
+     "text": "Carrier, one full sideband and part of the other: saves width, keeps low video frequencies"
+    },
+    {
+     "term": "NTSC color and sound",
+     "text": "Color on a 3.58 MHz subcarrier; FM sound 4.5 MHz above the picture carrier"
+    },
+    {
+     "term": "Cable channels",
+     "text": "Cable 57–60 fall in 70 cm, so an analog TV with a cable tuner can receive them"
+    },
+    {
+     "term": "Coding rate 3/4",
+     "text": "3 of every 4 bits are data; 1 in 4 (25%) is forward error correction"
+    },
+    {
+     "term": "SSTV tones",
+     "text": "1200 Hz sync (new line), 1500 Hz black to 2300 Hz white"
+    },
+    {
+     "term": "SSTV color",
+     "text": "Color components are sent sequentially, line after line"
+    },
+    {
+     "term": "VIS code",
+     "text": "Header at the start of a picture naming the SSTV mode"
+    },
+    {
+     "term": "Digital SSTV (DRM)",
+     "text": "Audio subcarriers received with an ordinary SSB receiver and decoded by computer"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.305(c)",
+   "cite": "97.305(c)"
+  },
+  {
+   "label": "47 CFR 97.307(f)(2)",
+   "cite": "97.307(f)(2)"
+  }
+ ]
+}

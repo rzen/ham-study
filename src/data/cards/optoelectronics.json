@@ -1,0 +1,83 @@
+{
+ "id": "optoelectronics",
+ "title": "Light-sensitive and optical devices",
+ "summary": "Photovoltaic, photoconductive, optoisolator and related devices.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Device or effect",
+    "What happens",
+    "Typical use"
+   ],
+   "rows": [
+    {
+     "key": "photovoltaic",
+     "cells": [
+      "**Photovoltaic cell**",
+      "light energy, absorbed by electrons, becomes electrical energy",
+      "solar panels (mostly silicon)"
+     ]
+    },
+    {
+     "key": "photoconductive",
+     "cells": [
+      "**Photoconductor**",
+      "more light, **lower** resistance",
+      "light sensors; usually a crystalline semiconductor"
+     ]
+    },
+    {
+     "key": "phototransistor",
+     "cells": [
+      "**Phototransistor**",
+      "light turns the transistor on",
+      "detectors"
+     ]
+    },
+    {
+     "key": "optoisolator",
+     "cells": [
+      "**Optoisolator** (optocoupler)",
+      "LED shines on a phototransistor",
+      "isolating control circuits from 120 VAC loads"
+     ]
+    },
+    {
+     "key": "encoder",
+     "cells": [
+      "**Optical shaft encoder**",
+      "patterned wheel interrupts a light beam",
+      "sensing rotation, e.g. tuning knobs"
+     ]
+    },
+    {
+     "key": "ssr",
+     "cells": [
+      "**Solid-state relay**",
+      "semiconductors do a relay’s job, no moving contacts",
+      "switching power circuits"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Silicon cell voltage",
+     "text": "about 0.5 V open circuit in full light; wire cells in series for more"
+    },
+    {
+     "term": "Cell efficiency",
+     "text": "the fraction of the incoming light turned into electricity"
+    },
+    {
+     "term": "Isolation",
+     "text": "only light crosses an optoisolator: no electrical connection between the two sides"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

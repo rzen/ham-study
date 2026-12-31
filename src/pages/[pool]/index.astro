@@ -11,7 +11,7 @@ export const getStaticPaths = (() =>
 const { id, title } = Astro.props;
 ---
 
-<Base title={`${title} · Ham Study`} wide layoutSwitch>
+<Base title={`${title} · Ham Study`} wide>
   <header class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
     <a class="callsign hover:underline" href={withBase('/')}>&larr; All licenses</a>
     <h1 class="text-xl font-semibold tracking-tight">{title} class</h1>

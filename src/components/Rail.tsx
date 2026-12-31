@@ -1,8 +1,10 @@
 import type { ElementTally, RunStats, Tally } from '../lib/stats';
 import type { Mode, PoolSession, Question, RunSettings, Subelement } from '../lib/types';
+import { JumpControl, type JumpProps } from './JumpControl';
 import { FilterField, ModeSwitch, OrderField, ProgressChart, ScopeField, ShortcutList, useRunDraft } from './options';
 import { SessionButtons, type SessionProps } from './SessionTools';
 import { StudyHistory } from './StudyHistory';
+import { ThemeToggle } from './ThemeToggle';
 
 interface Props extends SessionProps {
   session: PoolSession;
@@ -14,6 +16,7 @@ interface Props extends SessionProps {
   questions: Question[];
   onMode: (mode: Mode) => void;
   onStart: (settings: RunSettings) => void;
+  onJump: JumpProps['onJump'];
 }
 
 /**
@@ -25,7 +28,8 @@ function releasePointerFocus(e: MouseEvent) {
   const rail = e.currentTarget as HTMLElement;
   setTimeout(() => {
     const active = document.activeElement;
-    if (active instanceof HTMLElement && rail.contains(active)) active.blur();
+    // Except where the click was to type or to choose.
+    if (active instanceof HTMLElement && rail.contains(active) && !active.matches('input[type="text"], select')) active.blur();
   });
 }
 
@@ -42,9 +46,9 @@ export function Rail(p: Props) {
         </section>
         <section>
           <h3 class="callsign">Progress</h3>
-          <p class="progress-line">
-            {session.index >= stats.total ? `Run of ${stats.total} complete` : `Question ${stats.position} of ${stats.total}`}
-          </p>
+          <div class="progress-line">
+            <JumpControl session={session} questions={p.questions} subelements={p.subelements} onJump={p.onJump} />
+          </div>
           <ProgressChart {...p.progress} current={p.element} />
           <StudyHistory session={session} liveRun={session.mode === 'practice' ? session.runId : undefined} />
           {session.mode === 'practice' && (
@@ -72,6 +76,10 @@ export function Rail(p: Props) {
         <section>
           <h3 class="callsign">Session</h3>
           <SessionButtons getStore={p.getStore} onLoad={p.onLoad} onReset={p.onReset} />
+        </section>
+        <section class="theme-row">
+          <h3 class="callsign">Theme</h3>
+          <ThemeToggle />
         </section>
         <section>
           <h3 class="callsign">Keyboard</h3>
