@@ -32,6 +32,8 @@ The tool saves a scaled copy, 960 px wide unless `--width` says otherwise (a sma
 
 To replace a photo, run the tool again with the same name. To remove one, delete its file, its `credits.json` entry and its items on cards; `npm test` fails on leftovers.
 
+If you cannot find a usable picture, record it under the card's `wanted` list (see "Adding a reference card" in the README), and remove the entry when the photo is added.
+
 ## Licences
 
 Allowed: **public domain, CC0, CC BY, CC BY-SA** (any version). Not allowed: anything with NC or ND, GFDL only, fair use, or unknown. An author is required; "Unknown" is accepted only for public domain and CC0 files where Commons has none. The rule is in [src/lib/photos.ts](../src/lib/photos.ts) and `tests/photos.test.ts` enforces it.

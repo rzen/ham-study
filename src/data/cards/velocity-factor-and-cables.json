@@ -98,5 +98,8 @@
    "text": "The **dielectric** sets VF, not length or impedance. A slower wave makes a line **electrically longer** than it is physically. Values are typical; check the data sheet or measure."
   }
  ],
- "sources": []
+ "sources": [],
+ "wanted": [
+  {"kind": "photo", "what": "twin-lead"}
+ ]
 }

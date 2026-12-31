@@ -67,5 +67,8 @@
    "label": "WSJT-X (WSJT home)",
    "url": "https://wsjt.sourceforge.io/wsjtx.html"
   }
+ ],
+ "wanted": [
+  {"kind": "photo", "what": "moonbounce antenna array"}
  ]
 }

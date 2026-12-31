@@ -98,5 +98,8 @@
    ]
   }
  ],
- "sources": []
+ "sources": [],
+ "wanted": [
+  {"kind": "photo", "what": "SO-239 socket"}
+ ]
 }

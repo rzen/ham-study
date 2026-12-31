@@ -21,6 +21,8 @@ npm test
 
 The command needs Chrome (set `CHROME` if it is not in the usual place), not the dev server. It writes `<name>-light.png` and `<name>-dark.png`, each showing the figure at desktop (440px) and phone (310px) card width, and it fails on text that leaves the viewBox, overlaps other text, or has an upright or level `<line>` through it. It cannot see paths, polylines or shape edges crossing a label, or a shape drawn in the background colour: **you have to look**.
 
+If a card should have a drawing you cannot make yet, record it under its `wanted` list (see "Adding a reference card" in the README), and remove the entry when the drawing is added.
+
 ## Rules
 
 - **Facts**: every number and claim matches the card's table and the keyed answers of the attached questions (`src/data/cards/attach/`, `src/data/pools/`). Draw only what you can check.

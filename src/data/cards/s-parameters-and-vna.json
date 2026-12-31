@@ -100,5 +100,8 @@
    ]
   }
  ],
- "sources": []
+ "sources": [],
+ "wanted": [
+  {"kind": "photo", "what": "short, open and load calibration standards"}
+ ]
 }

@@ -88,5 +88,10 @@
    ]
   }
  ],
- "sources": []
+ "sources": [],
+ "wanted": [
+  {"kind": "photo", "what": "trap antenna"},
+  {"kind": "photo", "what": "screwdriver antenna"},
+  {"kind": "photo", "what": "halo antenna"}
+ ]
 }

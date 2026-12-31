@@ -52,6 +52,19 @@ describe('reference card files', () => {
     expect(() => validateCard({ ...good, sources: [{ label: 'x', url: 'javascript:alert(1)' }] }, 'a')).toThrow(/https/);
   });
 
+  it('take wanted illustrations alongside existing ones', () => {
+    const card = {
+      id: 'a', title: 't', summary: 's', sources: [],
+      blocks: [{ type: 'photos', items: [{ image: 'x', label: 'X' }] }, { type: 'figure', name: 'a', alt: 'A' }],
+    };
+    const wanted = [{ kind: 'photo', what: 'SO-239 socket' }, { kind: 'drawing', what: 'cutaway' }];
+    expect(() => validateCard({ ...card, wanted }, 'a')).not.toThrow();
+    expect(() => validateCard({ ...card, wanted: [] }, 'a')).toThrow(/non-empty/);
+    expect(() => validateCard({ ...card, wanted: [{ kind: 'video', what: 'x' }] }, 'a')).toThrow(/kind/);
+    expect(() => validateCard({ ...card, wanted: [{ kind: 'photo', what: ' ' }] }, 'a')).toThrow(/what/);
+    expect(() => validateCard({ ...card, wanted: [{ kind: 'photo', what: 'A socket.' }] }, 'a')).toThrow(/period/);
+  });
+
   it('keep hand-written row highlights when attachments are regenerated', () => {
     const catalog = { cards: [{ id: 'one', questions: ['q1', 'q2'] }, { id: 'two', questions: ['q1', 'gone'] }] };
     const first = buildAttach(catalog, ['q1', 'q2']);

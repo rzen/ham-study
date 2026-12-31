@@ -31,7 +31,7 @@ npm run dev     # then open the URL it prints
 | General (Element 3) | 2023–2027 | July 1, 2023 – June 30, 2027 | 423 | 1 | 35 questions, 26 to pass |
 | Extra (Element 4) | 2024–2028 | July 1, 2024 – June 30, 2028 | 599 | 10 | 50 questions, 37 to pass |
 
-Reference cards (115) are attached to questions in all three pools: 393 Technician, 400 General and 592 Extra questions show at least one.
+Reference cards (117) are attached to questions in all three pools: 393 Technician, 400 General and 592 Extra questions show at least one.
 
 ## Key features
 
@@ -41,7 +41,7 @@ Reference cards (115) are attached to questions in all three pools: 393 Technici
 - **Local copy of FCC Part 97**, linked from questions and explanations, with a link to the official eCFR text.
 - **Options always in view**: a right-hand rail (below the content on smaller screens) holds mode, progress, order, filter, scope, session tools, theme and shortcuts.
 - **Progress chart**: a slim column per subelement showing how much you know and how much needs follow-up, in the study screen and on each license card on the home page, with when you started and how your last practice run went.
-- **Reference cards** (`/reference/`): band plan, formulas, decibels and other background shown under an explanation, with the row the question is about highlighted. Some carry openly licensed photographs, credited under each one. Hidden in practice mode until you commit an answer. The list of cards can be searched by any word on a card, and the search is kept in the URL.
+- **Reference cards** (`/reference/`): band plan, formulas, decibels and other background shown under an explanation, with the row the question is about highlighted. Some carry openly licensed photographs, credited under each one. Hidden in practice mode until you commit an answer. The list of cards can be searched by any word on a card and filtered by illustration (drawings, photos, or still wanted), and both are kept in the URL.
 - **Reference cards** below the question and explanation at full width, or beside the question in the explanation pane: choose with **Reference** in the rail.
 - **Wall charts** (`/charts/`): the US amateur band map with what each license class may use, one chart per license of the frequencies its questions ask about, the Q signals, and CW codes with phonetics, each a one-page PDF.
 - **Question list** (`/<pool>/questions/`): search, filter and sort every question, see your status and last practice result, expand a row for answers and explanation, flag it there, or open it in study. The view is kept in the URL.
@@ -173,6 +173,8 @@ Cards are shared between license pools and live in `src/data/cards/<id>.json`; t
 2. If the card is not in the catalog, add it there with its `questions`, then run `npm run cards:attach`. This rewrites `src/data/cards/attach/<pool>.json`.
 3. To highlight a table row for a question, edit its entry in the attach file from `"card-id"` to `{ "card": "card-id", "row": "<row key>" }`. Re-running the script keeps these.
 4. `npm test` checks the files, question ids, row keys and rule citations.
+
+A card that should have an illustration it does not have yet says so in an optional `wanted` list: `"wanted": [{ "kind": "photo", "what": "SO-239 socket" }]`. `kind` is `photo` or `drawing`; `what` is a short noun phrase with no trailing period. The reference list can be filtered to these cards, and readers see a quiet note on the list and the card's page. Remove the entry when the illustration is added.
 
 Attachments to cards that are not written yet are ignored. The band table is also checked against `src/data/rules/part97.json`, so a rules update that moves a band edge fails the tests.
 

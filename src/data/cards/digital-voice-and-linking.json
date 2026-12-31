@@ -98,5 +98,8 @@
    "label": "EchoLink",
    "url": "https://www.echolink.org/"
   }
+ ],
+ "wanted": [
+  {"kind": "photo", "what": "hotspot"}
  ]
 }

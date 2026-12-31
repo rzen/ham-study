@@ -102,5 +102,8 @@
    ]
   }
  ],
- "sources": []
+ "sources": [],
+ "wanted": [
+  {"kind": "photo", "what": "radial-lead part"}
+ ]
 }

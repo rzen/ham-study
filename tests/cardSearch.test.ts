@@ -14,12 +14,13 @@ const card: Parameters<typeof cardSearchText>[0] = {
     { type: 'html', name: 'table-name', html: '<table><tr data-row="hidden-key"><td>3000 kHz</td><td><strong>Fifty</strong>-one &lt; 52</td></tr></table>' },
     { type: 'photos', items: [{ image: 'file-name', label: 'Ladder line' }], caption: 'Seen outdoors' },
   ],
+  wanted: [{ kind: 'photo', what: 'SO-239 socket' }],
 };
 const text = cardSearchText(card);
 
 describe('card search', () => {
   it('indexes the id, title, summary and every block', () => {
-    for (const q of ['dipole-length', 'Dipole', 'half-wave', 'band', '33 ft', 'balun', 'feeds', '468', 'feet', 'paragraph', 'insulators', 'inverted', 'ladder', 'outdoors', '3000 kHz', 'fifty-one', '< 52']) {
+    for (const q of ['dipole-length', 'Dipole', 'half-wave', 'band', '33 ft', 'balun', 'feeds', '468', 'feet', 'paragraph', 'insulators', 'inverted', 'ladder', 'outdoors', '3000 kHz', 'fifty-one', '< 52', 'so-239 socket']) {
       expect(matchesCard(text, q), q).toBe(true);
     }
   });

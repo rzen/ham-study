@@ -26,8 +26,8 @@ function blockText(block: SearchBlock): string[] {
 }
 
 /** Everything a card says, lower-cased and without the bold and code markers. */
-export const cardSearchText = (card: Pick<CardFile, 'id' | 'title' | 'summary'> & { blocks: SearchBlock[] }): string =>
-  [card.id, card.title, card.summary, ...card.blocks.flatMap(blockText)]
+export const cardSearchText = (card: Pick<CardFile, 'id' | 'title' | 'summary' | 'wanted'> & { blocks: SearchBlock[] }): string =>
+  [card.id, card.title, card.summary, ...card.blocks.flatMap(blockText), ...(card.wanted ?? []).map((w) => w.what)]
     .map((source) => parseRichText(source).map(plain).join('\n'))
     .join('\n')
     .toLowerCase();

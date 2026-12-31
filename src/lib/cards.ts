@@ -16,6 +16,9 @@ export type CardBlock =
 /** `image` names an entry in photos/credits.json; `row` is a table row of the same card */
 export interface PhotoItem { image: string; label: string; row?: string }
 
+/** An illustration a card should have and does not yet. `what` is a short noun phrase. */
+export interface WantedIllustration { kind: 'photo' | 'drawing'; what: string }
+
 export interface CardSource { label: string; cite?: string; url?: string }
 
 export interface CardFile {
@@ -24,6 +27,7 @@ export interface CardFile {
   summary: string;
   blocks: CardBlock[];
   sources: CardSource[];
+  wanted?: WantedIllustration[];
 }
 
 export interface CardRef { card: string; row?: string }
@@ -132,6 +136,14 @@ export function validateCard(value: unknown, path: string, tableRows?: TableRows
   });
 
   for (const { row, at } of photoRows) if (!keys.has(row) && !unread) fail(`${at}.row "${row}" is not a row key of this card`);
+
+  if (card.wanted !== undefined) {
+    list(card.wanted, 'wanted').forEach((raw, i) => {
+      const w = object(raw, `wanted[${i}]`);
+      if (w.kind !== 'photo' && w.kind !== 'drawing') fail(`wanted[${i}].kind must be "photo" or "drawing"`);
+      if (string(w.what, `wanted[${i}].what`).trim().endsWith('.')) fail(`wanted[${i}].what takes no trailing period`);
+    });
+  }
 
   if (!Array.isArray(card.sources)) fail('sources must be a list');
   (card.sources as unknown[]).forEach((raw, i) => {

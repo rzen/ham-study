@@ -147,5 +147,9 @@
    ]
   }
  ],
- "sources": []
+ "sources": [],
+ "wanted": [
+  {"kind": "photo", "what": "ground rod and clamp"},
+  {"kind": "photo", "what": "climbing harness with lanyards"}
+ ]
 }

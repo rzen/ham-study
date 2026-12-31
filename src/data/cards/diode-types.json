@@ -115,5 +115,8 @@
    ]
   }
  ],
- "sources": []
+ "sources": [],
+ "wanted": [
+  {"kind": "photo", "what": "germanium point-contact diode"}
+ ]
 }

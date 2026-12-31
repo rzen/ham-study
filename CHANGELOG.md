@@ -1,5 +1,7 @@
 **December 2026**
 
+The reference card list can be filtered to cards with drawings or photos, or to those still waiting for an illustration.
+
 Printable wall charts show the full US amateur band map, the frequencies each license exam asks about, the Q signals, and CW codes with the phonetic alphabet.
 
 The reference list now has a full table of Q signals with the common ones marked, and a card of CW prosigns, abbreviations, RST reports and phonetics.

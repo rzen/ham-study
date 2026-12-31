@@ -94,5 +94,8 @@
    "text": "The same 4 Ω of loss costs little with R_rad = 36 Ω (**90%** efficient) but half the power with R_rad = 4 Ω (**50%**)."
   }
  ],
- "sources": []
+ "sources": [],
+ "wanted": [
+  {"kind": "photo", "what": "HF mobile whip with a loading coil"}
+ ]
 }

@@ -131,6 +131,14 @@
   .segmented button { display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; min-height: 2.25rem; border-radius: 0.5rem; font-weight: 600; }
   .segmented button[aria-pressed='true'] { background: var(--accent); color: var(--accent-ink); }
 
+  /* The reference list's filter: as wide as its labels, wrapping on a phone. */
+  .segmented.card-show { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; margin-top: 0.6rem; }
+  .card-show button { flex: 1 1 auto; padding: 0 0.75rem; }
+  .card-show .count { margin: 0; padding: 0; }
+  .card-show [aria-pressed='true'] .count { color: inherit; }
+  /* Plain words, so they do not read as links inside the card's link. */
+  .card-tags { display: flex; flex-wrap: wrap; column-gap: 1.25rem; margin-top: 0.3rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--muted); }
+
   .run-status { margin-top: 0.75rem; }
   /* Always two lines on phones, so the buttons below do not move as counts grow. */
   @media (max-width: 639px) { .run-line { flex-direction: column; } }

@@ -140,5 +140,8 @@
    ]
   }
  ],
- "sources": []
+ "sources": [],
+ "wanted": [
+  {"kind": "photo", "what": "LiFePO4 battery"}
+ ]
 }
