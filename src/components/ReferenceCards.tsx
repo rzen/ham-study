@@ -1,8 +1,8 @@
-import { useId } from 'preact/hooks';
+import { useId, useRef } from 'preact/hooks';
 import { withBase } from '../lib/url';
 import type { Inline } from '../lib/richtext';
 import { parseRichText } from '../lib/richtext';
-import type { CardData, PoolData, ServedBlock } from '../lib/types';
+import type { CardData, PoolData, ServedBlock, ServedPhoto } from '../lib/types';
 import { RichText, render } from './RichText';
 
 export interface ShownCard { card: CardData; row?: string | undefined }
@@ -30,6 +30,43 @@ function CardFigure({ block }: { block: Extract<ServedBlock, { type: 'figure' }>
         <p>{block.alt}</p>
       )}
       {block.caption && <figcaption>{inline(block.caption)}</figcaption>}
+    </figure>
+  );
+}
+
+/** A link to the image that, once the page is live, enlarges it in place as pool figures do. */
+function Photo({ photo, hit }: { photo: ServedPhoto; hit: boolean }) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const credit = `${photo.author} · ${photo.license}`;
+  const external = { target: '_blank', rel: 'noopener noreferrer' };
+  return (
+    <figure class={hit ? 'card-photo hit' : 'card-photo'}>
+      <a
+        class="card-photo-box"
+        href={photo.src}
+        {...external}
+        aria-label={`Enlarge photo: ${photo.label}`}
+        onClick={(e) => {
+          if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+          e.preventDefault();
+          dialog.current?.showModal();
+        }}
+      >
+        <img src={photo.src} alt={photo.label} width={photo.width} height={photo.height} loading="lazy" decoding="async" />
+      </a>
+      <figcaption>
+        <span class="card-photo-label">
+          {photo.label}
+          {hit && <span class="sr-only"> (this question)</span>}
+        </span>
+        <a class="card-photo-credit" href={photo.source} title={credit} {...external}>{credit}</a>
+      </figcaption>
+      <dialog ref={dialog} class="figure-dialog" aria-label={photo.label} onClick={() => dialog.current?.close()}>
+        <img src={photo.src} alt={photo.label} width={photo.width} height={photo.height} loading="lazy" />
+        <p class="mt-2">{photo.label}</p>
+        <a class="card-photo-credit" href={photo.source} {...external}>{credit}</a>
+        <button type="button" class="btn mt-3 w-full">Close</button>
+      </dialog>
     </figure>
   );
 }
@@ -95,6 +132,17 @@ export function CardBody({ card, row }: ShownCard) {
             return <div key={i} class="card-text"><RichText source={block.text} /></div>;
           case 'figure':
             return <CardFigure key={i} block={block} />;
+          case 'photos':
+            return (
+              <div key={i} class="card-photos">
+                <div class="card-photo-grid">
+                  {block.items.map((p) => (
+                    <Photo key={p.image} photo={p} hit={row !== undefined && p.row === row} />
+                  ))}
+                </div>
+                {block.caption && <p class="card-photos-caption">{inline(block.caption)}</p>}
+              </div>
+            );
         }
       })}
       {card.sources.length > 0 && (

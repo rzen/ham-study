@@ -169,7 +169,8 @@ describe('export, import and storage', () => {
     const text = serializeExport(store(), now);
     expect(JSON.parse(text)).toMatchObject({ app: 'ham-study', exportedAt: now.toISOString(), version: 1 });
     expect(parseImport(text)).toEqual({ ok: true, value: store() });
-    expect(exportFilename(new Date(2026, 0, 5))).toBe('ham-study-session-2026-01-05.json');
+    expect(exportFilename(new Date(2026, 0, 5, 9, 4, 7))).toBe('ham-study-session-2026-01-05-090407.json');
+    expect(exportFilename(new Date(2026, 11, 31, 23, 59, 59))).toBe('ham-study-session-2026-12-31-235959.json');
   });
 
   it.each([

@@ -78,9 +78,9 @@ for (const file of files) {
     const html = readFileSync(path, 'utf8').replace(/<script\b([^>]*)>[\s\S]*?<\/script>/g, '<script$1></script>');
     for (const [, url] of html.matchAll(/\s(?:href|src|component-url|renderer-url|before-hydration-url)="([^"]*)"/g))
       check(unescape(url), from, where);
-    // island props carry links that only appear once the island renders
+    // island props carry links and images that only appear once the island renders
     for (const [, props] of html.matchAll(/\sprops="([^"]*)"/g))
-      for (const [, url] of unescape(props).matchAll(/"href":\[0,"([^"]*)"\]/g)) check(url, from, where);
+      for (const [, url] of unescape(props).matchAll(/"(?:href|src|source|licenseUrl)":\[0,"([^"]*)"\]/g)) check(url, from, where);
   } else if (/^data[/\\].*\.json$/.test(file)) {
     counts.data++;
     walk(JSON.parse(readFileSync(path, 'utf8')), (url) => check(url, from, where));

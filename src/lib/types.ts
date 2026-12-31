@@ -1,4 +1,5 @@
-import type { CardBlock, CardFile, CardRef } from './cards';
+import type { CardBlock, CardFile, CardRef, PhotoItem } from './cards';
+import type { PhotoCredit } from './photos';
 
 export type PoolId = 'technician' | 'general' | 'extra';
 export const POOL_IDS: readonly PoolId[] = ['technician', 'general', 'extra'];
@@ -46,9 +47,14 @@ export interface RuleQuote {
   text: string;
 }
 
+export type ServedPhoto = PhotoItem &
+  Pick<PhotoCredit, 'author' | 'license' | 'licenseUrl' | 'source' | 'width' | 'height'> & { src: string };
+
 /** A reference card as served: source links already resolved. */
 export type ServedBlock =
-  | Exclude<CardBlock, { type: 'figure' }>
+  | Exclude<CardBlock, { type: 'figure' | 'photos' }>
+  /** each item with its file's URL (base path included) and credit */
+  | (Omit<Extract<CardBlock, { type: 'photos' }>, 'items'> & { items: ServedPhoto[] })
   /** svg: the sanitized drawing, to be inlined */
   | (Extract<CardBlock, { type: 'figure' }> & { svg: string });
 

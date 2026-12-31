@@ -12,13 +12,14 @@ const card: Pick<CardFile, 'id' | 'title' | 'summary' | 'blocks'> = {
     { type: 'formulas', items: [{ expr: '468 / f', label: 'feet' }] },
     { type: 'text', text: 'First paragraph.\n\nTrim the **e**nds.' },
     { type: 'figure', name: 'drawing-name', alt: 'Wire between insulators', caption: 'Inverted V' },
+    { type: 'photos', items: [{ image: 'file-name', label: 'Ladder line' }], caption: 'Seen outdoors' },
   ],
 };
 const text = cardSearchText(card);
 
 describe('card search', () => {
   it('indexes the id, title, summary and every block', () => {
-    for (const q of ['dipole-length', 'Dipole', 'half-wave', 'band', '33 ft', 'balun', 'feeds', '468', 'feet', 'paragraph', 'insulators', 'inverted']) {
+    for (const q of ['dipole-length', 'Dipole', 'half-wave', 'band', '33 ft', 'balun', 'feeds', '468', 'feet', 'paragraph', 'insulators', 'inverted', 'ladder', 'outdoors']) {
       expect(matchesCard(text, q), q).toBe(true);
     }
   });

@@ -1,6 +1,10 @@
 **December 2026**
 
-Restoring a saved session can now merge it with the progress already in your browser, after showing what each choice would change.
+The coax and connectors reference card now shows photos of each connector type; tap one to enlarge it.
+
+Saved session files now carry the time as well as the date in their name.
+
+Restoring a session always shows what is in your browser, what is in the file and what each choice would change, and can merge the two.
 
 The reference card list can be searched by title or by anything written on a card.
 

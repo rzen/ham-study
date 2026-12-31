@@ -1,11 +1,13 @@
 // Build-time access to the committed pools and explanation files.
-import { toRef, validateCard, type AttachFile } from '../lib/cards';
+import { toRef, validateCard, type AttachFile, type PhotoItem } from '../lib/cards';
 import { sanitizeFigure } from '../lib/figure';
+import { validateCredit } from '../lib/photos';
 import { mergeExplanations } from '../lib/pool';
 import { withBase } from '../lib/url';
 import { ruleLink, ruleQuote, type Rules } from '../lib/rules';
-import { POOL_IDS, type CardData, type Explanation, type Pool, type PoolData, type PoolId } from '../lib/types';
+import { POOL_IDS, type CardData, type Explanation, type Pool, type PoolData, type PoolId, type ServedPhoto } from '../lib/types';
 import part97 from './rules/part97.json';
+import photoCredits from './cards/photos/credits.json';
 
 export const rules = part97 as Rules;
 
@@ -14,6 +16,8 @@ const explanations = import.meta.glob<unknown>('./explanations/*/*.json', { eage
 
 const cardFiles = import.meta.glob<unknown>('./cards/*.json', { eager: true, import: 'default' });
 const figureFiles = import.meta.glob<string>('./cards/figures/*.svg', { eager: true, query: '?raw', import: 'default' });
+// Vite emits these as assets; their URLs already carry the base path.
+const photoFiles = import.meta.glob<string>('./cards/photos/*.{jpg,png,webp}', { eager: true, query: '?url&no-inline', import: 'default' });
 const attachFiles = import.meta.glob<AttachFile>('./cards/attach/*.json', { eager: true, import: 'default' });
 
 export const availablePools: Pool[] = Object.values(pools).sort(
@@ -36,6 +40,22 @@ function figure(name: string, card: string): string {
   }
 }
 
+/** A photo with its file and credit. Fails like a drawing does: the build stops, dev skips it. */
+function photo(item: PhotoItem, card: string): ServedPhoto[] {
+  try {
+    const entry = (photoCredits as Record<string, unknown>)[item.image];
+    if (entry === undefined) throw new Error(`${card}: photos/credits.json has no "${item.image}"`);
+    const { file, author, license, licenseUrl, source, width, height } = validateCredit(entry, item.image);
+    const src = photoFiles[`./cards/photos/${file}`];
+    if (src === undefined) throw new Error(`${card}: there is no photos/${file}`);
+    return [{ ...item, src, author, license, ...(licenseUrl ? { licenseUrl } : {}), source, width, height }];
+  } catch (e) {
+    if (!import.meta.env.DEV) throw e;
+    console.warn((e as Error).message);
+    return [];
+  }
+}
+
 /** Every written reference card, by title. */
 export const cards: CardData[] = Object.entries(cardFiles)
   .map(([path, file]) => {
@@ -47,7 +67,11 @@ export const cards: CardData[] = Object.entries(cardFiles)
       if (!href) throw new Error(`${path}: cite "${cite}" is not in the local rules`);
       return { label, href: withBase(href), external: false };
     });
-    const blocks = card.blocks.map((b) => (b.type === 'figure' ? { ...b, svg: figure(b.name, path) } : b));
+    const blocks = card.blocks.map((b) => {
+      if (b.type === 'figure') return { ...b, svg: figure(b.name, path) };
+      if (b.type === 'photos') return { ...b, items: b.items.flatMap((item) => photo(item, path)) };
+      return b;
+    });
     return { ...card, blocks, sources };
   })
   .sort((a, b) => a.title.localeCompare(b.title));

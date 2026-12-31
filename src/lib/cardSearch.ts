@@ -13,6 +13,7 @@ function blockText(block: CardBlock): string[] {
     case 'formulas': return block.items.flatMap((i) => [i.expr, i.label]);
     case 'text': return [block.text];
     case 'figure': return [block.alt, block.caption ?? ''];
+    case 'photos': return [...block.items.map((i) => i.label), block.caption ?? ''];
   }
 }
 

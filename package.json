@@ -16,7 +16,8 @@
     "import:pool": "node scripts/import-pool.mjs",
     "import:rules": "node scripts/import-rules.mjs",
     "cards:attach": "node scripts/attach-cards.mjs",
-    "cards:figure": "node --disable-warning=ExperimentalWarning scripts/card-figure.mjs"
+    "cards:figure": "node --disable-warning=ExperimentalWarning scripts/card-figure.mjs",
+    "cards:photo": "node --disable-warning=ExperimentalWarning scripts/card-photo.mjs"
   },
   "dependencies": {
     "@astrojs/preact": "^6.1.7",

@@ -54,6 +54,17 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "pl259-plug", "label": "PL-259 (UHF) plug", "row": "pl259" },
+    { "image": "bnc-plug", "label": "BNC plug", "row": "bnc" },
+    { "image": "type-n-plug", "label": "Type N plug", "row": "type-n" },
+    { "image": "sma-plug", "label": "SMA plug", "row": "sma" },
+    { "image": "rca-plug", "label": "RCA phono plugs", "row": "rca" }
+   ],
+   "caption": "All plugs (male). Tap a photo to enlarge it."
+  },
+  {
    "type": "list",
    "items": [
     {

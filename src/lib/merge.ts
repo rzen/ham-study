@@ -25,36 +25,60 @@ const isBlank = (s: PoolSession) =>
 export const hasProgress = (store: Store): boolean =>
   Object.values(store.pools).some((s) => Object.keys(s.flags).length > 0 || s.practice.length > 0);
 
-/** True when the file already holds all the progress in `current`, so merging would add nothing. */
+/**
+ * True when `incoming` holds all the progress `current` does: every flag (or a
+ * newer one), every practice run (or a later state of it) and as early a start.
+ */
 export function isSuperset(current: Store, incoming: Store): boolean {
   return POOL_IDS.every((pool) => {
     const cur = current.pools[pool];
     if (!cur || !hasData(cur)) return true;
     const inc = incoming.pools[pool];
     if (!inc) return false;
-
-    const flags = Object.entries(cur.flags).every(([id, mine]) => {
-      const theirs = Object.hasOwn(inc.flags, id) ? inc.flags[id] : undefined;
-      if (!theirs) return false;
-      const [a, b] = [time(theirs.at), time(mine.at)];
-      return a > b || (a === b && theirs.flag === mine.flag);
-    });
-
-    const runs = new Map(inc.practice.map((r) => [runKey(r), r]));
-    const practice = cur.practice.every((mine) => {
-      const theirs = runs.get(runKey(mine));
-      if (!theirs) return false;
-      const [a, b] = [time(theirs.lastAt), time(mine.lastAt)];
-      return (
-        a > b ||
-        (a === b && theirs.answered === mine.answered && theirs.correct === mine.correct && theirs.total === mine.total)
-      );
-    });
-
-    const started =
-      cur.startedAt === undefined || (inc.startedAt !== undefined && time(inc.startedAt) <= time(cur.startedAt));
-    return flags && practice && started;
+    const lost = losses(cur, inc);
+    return !lost.got && !lost.followup && !lost.runs && !lost.started;
   });
+}
+
+export interface Losses {
+  got: boolean;
+  followup: boolean;
+  runs: boolean;
+  started: boolean;
+}
+
+/** Which kinds of progress in `cur` would be gone with only `inc` left. */
+function losses(cur: PoolSession | undefined, inc: PoolSession | undefined): Losses {
+  const gone = Object.entries(cur?.flags ?? {}).filter(([id, mine]) => {
+    const theirs = inc && Object.hasOwn(inc.flags, id) ? inc.flags[id] : undefined;
+    return !theirs || (theirs.flag !== mine.flag && time(theirs.at) <= time(mine.at));
+  });
+  const runs = new Map(inc?.practice.map((r) => [runKey(r), r]));
+  const sameOrLater = (mine: PracticeRecord) => {
+    const theirs = runs.get(runKey(mine));
+    if (!theirs) return false;
+    if (theirs.answered === mine.answered && theirs.correct === mine.correct && theirs.total === mine.total) return true;
+    return time(theirs.lastAt) > time(mine.lastAt) && theirs.answered >= mine.answered;
+  };
+  const started = cur?.startedAt;
+  return {
+    got: gone.some(([, f]) => f.flag === 'got'),
+    followup: gone.some(([, f]) => f.flag === 'followup'),
+    runs: !(cur?.practice ?? []).every(sameOrLater),
+    started: started !== undefined && !(inc?.startedAt !== undefined && time(inc.startedAt) <= time(started)),
+  };
+}
+
+/** How a file stands to what is in this browser. */
+export type RestoreKind = 'empty' | 'identical' | 'file-ahead' | 'browser-ahead' | 'diverged';
+
+/** Run state (position, settings, answers) is not progress and does not count. */
+export function classifyRestore(current: Store, incoming: Store): RestoreKind {
+  if (!hasProgress(current)) return 'empty';
+  const fileHasAll = isSuperset(current, incoming);
+  const browserHasAll = isSuperset(incoming, current);
+  if (fileHasAll) return browserHasAll ? 'identical' : 'file-ahead';
+  return browserHasAll ? 'browser-ahead' : 'diverged';
 }
 
 function mergeFlags(current: Record<string, FlagRecord>, incoming: Record<string, FlagRecord>) {
@@ -141,6 +165,8 @@ export interface FlagDifference extends Sides<Flag | undefined> { id: string }
 export interface PoolComparison {
   pool: PoolId;
   totals: Sides<Tallies>;
+  /** what replacing this browser's pool with the file's would discard */
+  lost: Losses;
   /** questions flagged differently here and in the file, in pool order */
   differences: FlagDifference[];
 }
@@ -173,6 +199,7 @@ export function compareSessions(current: Store, incoming: Store, merged: Store):
     return [{
       pool,
       totals: { current: tallies(cur), incoming: tallies(inc), merged: tallies(merged.pools[pool]) },
+      lost: losses(cur, inc),
       differences,
     }];
   });

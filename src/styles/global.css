@@ -571,6 +571,20 @@
   .card-formulas dd { color: var(--muted); }
   .card-list dt { font-weight: 600; }
   .card-text p { margin-top: 0.6rem; }
+  /* Photos: 2 across in the card pane, at most 4. The backing stays light in both
+     themes, since photographs often have white grounds. */
+  .card-photos { margin-top: 0.6rem; }
+  .card-photo-grid { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(max(8rem, (100% - 1.5rem) / 4), 1fr)); }
+  .card-photo { min-width: 0; }
+  .card-photo-box { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: #f1efea; border: 1px solid var(--line); border-radius: 0.5rem; padding: 0.25rem; }
+  .card-photo-box img { width: 100%; height: 100%; object-fit: contain; }
+  .card-photo figcaption { margin-top: 0.2rem; line-height: 1.3; }
+  .card-photo-label { display: block; font-size: 0.8125rem; }
+  .card-photo.hit .card-photo-box { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+  .card-photo.hit .card-photo-label { font-weight: 700; }
+  .card-photo-credit { display: block; font-size: 0.6875rem; color: var(--muted); overflow-wrap: anywhere; }
+  .card-photo-credit:hover { text-decoration: underline; }
+  .card-photos-caption { margin-top: 0.3rem; font-size: 0.75rem; color: var(--muted); }
   .card-sources { display: flex; flex-wrap: wrap; gap: 0 0.75rem; margin-top: 0.6rem; font-size: 0.75rem; color: var(--muted); }
   .explanation .card-sources { margin-top: 0.6rem; }
 
@@ -628,6 +642,9 @@
   .restore-scroll .card-table { font-size: 0.8125rem; }
   .restore-scroll .card-table tbody th { white-space: normal; }
   .restore-scroll td.changed { background: var(--accent-soft); font-weight: 700; }
+  .restore-scroll td.lost, .swatch.lost { background: var(--bad-soft); }
+  .restore-scroll td.lost { color: var(--bad); font-weight: 700; }
+  .swatch.lost { border: 1px solid var(--bad); }
   .restore-pool summary { padding: 0.45rem 0; color: var(--accent); font-weight: 600; }
   .restore-list { max-height: 14rem; overflow-y: auto; }
   .restore-list thead th { position: sticky; top: 0; background: var(--surface); }

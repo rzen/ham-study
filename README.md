@@ -41,21 +41,32 @@ Reference cards (115) are attached to questions in all three pools: 393 Technici
 - **Local copy of FCC Part 97**, linked from questions and explanations, with a link to the official eCFR text.
 - **Options always in view**: a right-hand rail (below the content on smaller screens) holds mode, progress, order, filter, scope, session tools, theme and shortcuts.
 - **Progress chart**: a slim column per subelement showing how much you know and how much needs follow-up, in the study screen and on each license card on the home page, with when you started and how your last practice run went.
-- **Reference cards** (`/reference/`): band plan, formulas, decibels and other background shown under an explanation, with the row the question is about highlighted. Hidden in practice mode until you commit an answer. The list of cards can be searched by any word on a card, and the search is kept in the URL.
+- **Reference cards** (`/reference/`): band plan, formulas, decibels and other background shown under an explanation, with the row the question is about highlighted. Some carry openly licensed photographs, credited under each one. Hidden in practice mode until you commit an answer. The list of cards can be searched by any word on a card, and the search is kept in the URL.
 - **Question list** (`/<pool>/questions/`): search, filter and sort every question, see your status and last practice result, expand a row for answers and explanation, flag it there, or open it in study. The view is kept in the URL.
 - **Buttons stay put**: Back, Next and the two flag buttons sit above the question and stick to the top; the set flag shows as pressed (press it again to clear).
+- **Changelog** (`/changelog/`), generated from [CHANGELOG.md](CHANGELOG.md).
 - **Footer** on every page: license, utility links (the list is `UTILITY_LINKS` in `src/lib/links.ts`; add an entry there to show another), a disclaimer, and an [acknowledgements](src/pages/acknowledgements.astro) page listing the sources.
 - **Flags**: mark any question "Know it" or "Need follow-up" (K, F). Flagging stays on the question; pressing the set flag clears it. Next moves on.
 - **Jump** within the current run: the position line is editable (a number, a question id such as `E1C09`, or a group id such as `E5B`), with a section picker beside it. J focuses it. Only the position moves.
 - **Runs**: in order or shuffled, whole pool or chosen sections, with flag filters; reload resumes where you left off.
 - **End-of-run summary** with one-tap restart or a follow-ups-only run.
 - **Figures** from the pool shown with their questions, tap to enlarge.
-- **Portable progress**: save your session to a JSON file and restore it later. If this browser has progress the file does not, you can merge the two or replace yours.
+- **Portable progress**: save your session to a JSON file and restore it later. Restoring says what will happen first, and where this browser and the file each have progress of their own, you can merge the two or replace yours.
 - **Keyboard shortcuts**, light and dark themes (follows the system until you choose in the rail), two panes on wide screens and one column on phones.
 
 ## Session files
 
-**Save** writes the progress for every license to a JSON file. **Restore** loads it directly when the file already holds everything this browser does; otherwise it shows both sides, what a merge would give, and asks you to **Merge** or **Replace**. Merging works per license:
+**Save** writes the progress for every license to a JSON file named for the local date and time, `ham-study-session-YYYY-MM-DD-HHMMSS.json`. **Restore** always shows what the file and this browser hold, and what will happen, before doing it:
+
+| Situation | Choices |
+|---|---|
+| This browser has no progress | Restore |
+| Both hold the same progress | Close |
+| The file has all of this browser's progress and more | Restore (loads the file as is, including your place in the run) |
+| This browser has all of the file's progress and more | Keep current, or Replace |
+| Each has something the other lacks | Merge, or Replace |
+
+Progress means flags, practice history and start dates, not your place in a run or answers. Merging works per license:
 
 - Flags: every flagged question from either side; where both flag it, the more recently set flag wins (this browser's on a tie). A flag you cleared after saving the file comes back.
 - Practice history: both histories combined, one entry per run (the later one where both have it), newest 100 kept.
@@ -76,6 +87,7 @@ npm run check:links   # build under /ham-study/ and verify every internal link
 npm run import:pool   # regenerate pool data and figures
 npm run import:rules  # regenerate the Part 97 data
 npm run cards:figure -- <name>   # check and preview a card figure
+npm run cards:photo -- <name> "File:…"   # fetch a card photo from Wikimedia Commons
 ```
 
 ## Layout
@@ -161,13 +173,17 @@ Cards are shared between license pools and live in `src/data/cards/<id>.json`; t
 
 Attachments to cards that are not written yet are ignored. The band table is also checked against `src/data/rules/part97.json`, so a rules update that moves a band edge fails the tests.
 
+## Adding a photo to a card
+
+`npm run cards:photo -- --search "<terms>"` finds openly licensed photographs on Wikimedia Commons; `npm run cards:photo -- <name> "File:…"` copies one into `src/data/cards/photos/` with its credit. Add a `photos` block naming it to the card. Read [docs/card-photos.md](docs/card-photos.md) first: it covers the licences allowed and what makes a usable picture.
+
 ## Card figures
 
 A card can carry drawings: hand-written SVG files in `src/data/cards/figures/`, inlined into the page so they follow the light and dark themes. A strict allowlist is applied at build time, and `npm run cards:figure -- <name>` checks one and renders it to PNG in both themes. Read [docs/card-figures.md](docs/card-figures.md) before drawing one.
 
 ## Licensing
 
-The site's own code and original content (explanations, reference cards) are under the ISC License, in [LICENSE](LICENSE). Third-party data keeps its own terms:
+The site's own code and original content (explanations, reference cards) are under the ISC License, in [LICENSE](LICENSE). Third-party data keeps its own terms. The photographs on reference cards are not covered by the ISC License and remain under their own licenses, listed per photo in `src/data/cards/photos/credits.json` and on the site's acknowledgements page.
 
 ### Third-party data
 

@@ -129,8 +129,9 @@ export function serializeExport(store: Store, now = new Date()): string {
   return JSON.stringify({ app: APP_ID, exportedAt: now.toISOString(), ...store }, null, 2);
 }
 
-/** Uses the local calendar date. */
+/** Uses the local date and time, to the second. */
 export function exportFilename(now = new Date()): string {
   const p = (n: number) => String(n).padStart(2, '0');
-  return `ham-study-session-${now.getFullYear()}-${p(now.getMonth() + 1)}-${p(now.getDate())}.json`;
+  const date = `${now.getFullYear()}-${p(now.getMonth() + 1)}-${p(now.getDate())}`;
+  return `ham-study-session-${date}-${p(now.getHours())}${p(now.getMinutes())}${p(now.getSeconds())}.json`;
 }

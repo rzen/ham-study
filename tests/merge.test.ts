@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { compareSessions, hasProgress, isSuperset, mergeSessions } from '../src/lib/merge';
+import { classifyRestore, compareSessions, hasProgress, isSuperset, mergeSessions } from '../src/lib/merge';
 import * as S from '../src/lib/session';
 import { validateStore } from '../src/lib/transfer';
 import type { PoolSession, PracticeRecord, Question, Store } from '../src/lib/types';
@@ -44,6 +44,10 @@ describe('isSuperset', () => {
     }, pool({ flags: { E1A01: got(1) } })))).toBe(true);
   });
 
+  it('does not care when the same flag was set', () => {
+    expect(isSuperset(current, file({ flags: { E1A01: got(1) } }))).toBe(true);
+  });
+
   it('ignores pools with nothing in them', () => {
     expect(isSuperset(store(base(), pool()), current)).toBe(true);
   });
@@ -51,7 +55,7 @@ describe('isSuperset', () => {
   it.each([
     ['a flag is missing', file({ flags: {} })],
     ['the current flag is newer', file({ flags: { E1A01: follow(1) } })],
-    ['the same flag is older in the file', file({ flags: { E1A01: got(1) } })],
+    ['a continued run has fewer answers', file({ practice: [run(3, { lastAt: at(4), answered: 1 })] })],
     ['flags differ at the same time', file({ flags: { E1A01: follow(2) } })],
     ['a practice entry is missing', file({ practice: [] })],
     ['the file has an older state of a run', file({ practice: [run(3, { lastAt: at(2), answered: 1 })] })],
@@ -64,6 +68,54 @@ describe('isSuperset', () => {
 
   it('fails when a pool only here has progress', () => {
     expect(isSuperset(store(base(), base()), current)).toBe(false);
+  });
+});
+
+describe('classifyRestore', () => {
+  const current = store(base());
+  const file = (over: Partial<PoolSession>) => store({ ...base(), ...over });
+  const more = file({ flags: { E1A01: got(2), E1A02: follow(4) } });
+
+  it('is empty when nothing here would count, whatever the file holds', () => {
+    expect(classifyRestore(store(), current)).toBe('empty');
+    expect(classifyRestore(store(pool()), current)).toBe('empty');
+    expect(classifyRestore(store(pool({ index: 2, startedAt: at(1) })), store())).toBe('empty');
+  });
+
+  it.each([
+    ['the same session', current],
+    ['another place and settings in the run', file({ index: 2, mode: 'practice', order: 'shuffled' })],
+    ['the same flag set at another time', file({ flags: { E1A01: got(1) } })],
+    ['a blank pool only in the file', store(base(), pool())],
+  ])('is identical for %s', (_, incoming) => {
+    expect(classifyRestore(current, incoming)).toBe('identical');
+  });
+
+  it.each([
+    ['another flag', more],
+    ['a newer, different flag', file({ flags: { E1A01: follow(4) } })],
+    ['a further state of a run', file({ practice: [run(3, { lastAt: at(4), answered: 3 })] })],
+    ['an earlier start', file({ startedAt: at(1) })],
+    ['a pool this browser does not have', store(base(), base())],
+  ])('is file-ahead with %s, and browser-ahead the other way round', (_, incoming) => {
+    expect(classifyRestore(current, incoming)).toBe('file-ahead');
+    expect(classifyRestore(incoming, current)).toBe('browser-ahead');
+  });
+
+  it.each([
+    ['a flag on each side only', file({ flags: { E1A02: got(2) } })],
+    ['different flags set at the same time', file({ flags: { E1A01: follow(2) } })],
+    ['each has a pool the other lacks', store(undefined, base())],
+    ['a run further on in one and later in the other', file({ practice: [run(3, { lastAt: at(4), answered: 1 })] })],
+  ])('is diverged when %s', (_, incoming) => {
+    expect(classifyRestore(current, incoming)).toBe('diverged');
+    expect(classifyRestore(incoming, current)).toBe('diverged');
+  });
+
+  it('tells what replacing would discard', () => {
+    const incoming = file({ flags: { E1A01: got(2) }, practice: [run(5)] });
+    const [extra] = compareSessions(more, incoming, mergeSessions(more, incoming, now));
+    expect(extra!.lost).toEqual({ got: false, followup: true, runs: true, started: false });
   });
 });
 

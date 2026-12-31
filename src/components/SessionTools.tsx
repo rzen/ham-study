@@ -1,5 +1,5 @@
 import { useState } from 'preact/hooks';
-import { compareSessions, hasProgress, isSuperset, mergeSessions } from '../lib/merge';
+import { classifyRestore, compareSessions, mergeSessions } from '../lib/merge';
 import { MAX_IMPORT_BYTES, exportFilename, exportedAt, parseImport, serializeExport } from '../lib/transfer';
 import type { Store } from '../lib/types';
 import { RestoreDialog, type Choice } from './RestoreDialog';
@@ -16,10 +16,10 @@ export interface SessionProps {
 export function SessionButtons({ getStore, onLoad, tidy, onReset }: SessionProps) {
   const [message, setMessage] = useState<{ text: string; bad: boolean } | null>(null);
 
-  /** a restored file waiting for the user to choose between merging and replacing */
+  /** a file that has been read, waiting for the user to say what to do with it */
   const [pending, setPending] = useState<{ incoming: Store; fileName: string; savedAt: string | undefined } | null>(null);
 
-  const restore = (store: Store, text = 'Session restored.') => {
+  const restore = (store: Store, text: string) => {
     onLoad(store);
     setMessage({ text, bad: false });
   };
@@ -29,12 +29,21 @@ export function SessionButtons({ getStore, onLoad, tidy, onReset }: SessionProps
     setPending(null);
     // Merged from the progress as it is now, not as it was when the file was read.
     if (choice === 'merge') restore(mergeSessions(getStore(), pending.incoming, new Date()), 'Session merged.');
-    else if (choice === 'replace') restore(pending.incoming);
+    else if (choice === 'replace') restore(pending.incoming, 'Session restored.');
+    else setMessage({ text: 'No changes made.', bad: false });
   };
 
-  const comparison = () => {
+  const dialog = ({ incoming, fileName, savedAt }: NonNullable<typeof pending>) => {
     const current = getStore();
-    return compareSessions(current, pending!.incoming, mergeSessions(current, pending!.incoming, new Date()));
+    return (
+      <RestoreDialog
+        kind={classifyRestore(current, incoming)}
+        fileName={fileName}
+        savedAt={savedAt}
+        pools={compareSessions(current, incoming, mergeSessions(current, incoming, new Date()))}
+        onChoose={choose}
+      />
+    );
   };
 
   const download = () => {
@@ -58,10 +67,7 @@ export function SessionButtons({ getStore, onLoad, tidy, onReset }: SessionProps
       const text = await file.text();
       const result = parseImport(text);
       if (!result.ok) throw new Error(result.error);
-      const incoming = tidy(result.value);
-      const current = getStore();
-      if (!hasProgress(current) || isSuperset(current, incoming)) restore(incoming);
-      else setPending({ incoming, fileName: file.name, savedAt: exportedAt(text) });
+      setPending({ incoming: tidy(result.value), fileName: file.name, savedAt: exportedAt(text) });
     } catch (e) {
       setMessage({ text: `Could not restore from that file. ${e instanceof Error ? e.message : ''}`, bad: true });
     }
@@ -90,9 +96,7 @@ export function SessionButtons({ getStore, onLoad, tidy, onReset }: SessionProps
         </button>
       </div>
       <p role="status" class={`mt-2 text-sm ${message?.bad ? 'text-bad' : 'text-muted'}`}>{message?.text}</p>
-      {pending && (
-        <RestoreDialog fileName={pending.fileName} savedAt={pending.savedAt} pools={comparison()} onChoose={choose} />
-      )}
+      {pending && dialog(pending)}
     </>
   );
 }

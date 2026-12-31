@@ -7,7 +7,12 @@ export type CardBlock =
   | { type: 'list'; items: { term: string; text: string }[] }
   | { type: 'text'; text: string }
   /** a drawing, src/data/cards/figures/<name>.svg; see docs/card-figures.md */
-  | { type: 'figure'; name: string; alt: string; caption?: string };
+  | { type: 'figure'; name: string; alt: string; caption?: string }
+  /** photographs, src/data/cards/photos/; see docs/card-photos.md */
+  | { type: 'photos'; items: PhotoItem[]; caption?: string };
+
+/** `image` names an entry in photos/credits.json; `row` is a table row of the same card */
+export interface PhotoItem { image: string; label: string; row?: string }
 
 export interface CardSource { label: string; cite?: string; url?: string }
 
@@ -24,6 +29,8 @@ export interface CardRef { card: string; row?: string }
 export type AttachFile = Record<string, (string | CardRef)[]>;
 
 export const toRef = (entry: string | CardRef): CardRef => (typeof entry === 'string' ? { card: entry } : entry);
+
+const PHOTO_NAME = /^[a-z0-9-]+$/;
 
 export const rowKeys = (card: CardFile): string[] =>
   card.blocks.flatMap((b) => (b.type === 'table' ? b.rows.flatMap((r) => (r.key ? [r.key] : [])) : []));
@@ -46,6 +53,8 @@ export function validateCard(value: unknown, path: string): CardFile {
   string(card.summary, 'summary');
 
   const keys = new Set<string>();
+  // checked after the blocks, since a table may follow the photos
+  const photoRows: { row: string; at: string }[] = [];
   list(card.blocks, 'blocks').forEach((raw, i) => {
     const at = `blocks[${i}]`;
     const b = object(raw, at);
@@ -82,10 +91,25 @@ export function validateCard(value: unknown, path: string): CardFile {
         string(b.alt, `${at}.alt`);
         if (b.caption !== undefined) string(b.caption, `${at}.caption`);
         break;
+      case 'photos': {
+        const items = list(b.items, `${at}.items`);
+        if (items.length > 6) fail(`${at}.items takes at most 6 photos`);
+        items.forEach((item, n) => {
+          const o = object(item, `${at}.items[${n}]`);
+          if (!PHOTO_NAME.test(string(o.image, `${at}.items[${n}].image`)))
+            fail(`${at}.items[${n}].image must be lower-case words joined by hyphens`);
+          string(o.label, `${at}.items[${n}].label`);
+          if (o.row !== undefined) photoRows.push({ row: string(o.row, `${at}.items[${n}].row`), at: `${at}.items[${n}]` });
+        });
+        if (b.caption !== undefined) string(b.caption, `${at}.caption`);
+        break;
+      }
       default:
         fail(`${at} has unknown type "${String(b.type)}"`);
     }
   });
+
+  for (const { row, at } of photoRows) if (!keys.has(row)) fail(`${at}.row "${row}" is not a row key of this card`);
 
   if (!Array.isArray(card.sources)) fail('sources must be a list');
   (card.sources as unknown[]).forEach((raw, i) => {

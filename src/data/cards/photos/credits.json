@@ -1,0 +1,57 @@
+{
+  "bnc-plug": {
+    "file": "bnc-plug.jpg",
+    "title": "File:BNC connector (male).jpg",
+    "author": "Krzysztof Burghardt",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:BNC_connector_(male).jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
+  },
+  "pl259-plug": {
+    "file": "pl259-plug.jpg",
+    "title": "File:UHF PL Connector.jpg",
+    "author": "Appaloosa",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:UHF_PL_Connector.jpg",
+    "changes": "None",
+    "width": 726,
+    "height": 798
+  },
+  "rca-plug": {
+    "file": "rca-plug.jpg",
+    "title": "File:Cinch-Stecker.jpg",
+    "author": "Wollschaf",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinch-Stecker.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 631
+  },
+  "sma-plug": {
+    "file": "sma-plug.jpg",
+    "title": "File:SMA Stecker.jpg",
+    "author": "Markus Bärlocher",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:SMA_Stecker.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
+  },
+  "type-n-plug": {
+    "file": "type-n-plug.jpg",
+    "title": "File:Male type N connector.jpg",
+    "author": "Swift.Hg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Male_type_N_connector.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 640
+  }
+}

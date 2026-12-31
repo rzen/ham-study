@@ -1,10 +1,18 @@
 ---
 import { withBase } from '../lib/url';
-import { availablePools, rules } from '../data';
 import Base from '../layouts/Base.astro';
 import { longDate } from '../lib/pool';
+import { availablePools, cards, rules } from '../data';
+import photoCredits from '../data/cards/photos/credits.json';
+import { validateCredit } from '../lib/photos';
 
 const poolRepo = availablePools[0]!.source.url;
+
+const photoItems = cards.flatMap((c) => c.blocks.flatMap((b) => (b.type === 'photos' ? b.items : [])));
+const photos = Object.entries(photoCredits).map(([name, entry]) => ({
+  ...validateCredit(entry, name),
+  label: photoItems.find((i) => i.image === name)?.label ?? name,
+}));
 ---
 
 <Base title="Acknowledgements · Ham Study">
@@ -44,6 +52,20 @@ const poolRepo = availablePools[0]!.source.url;
 
     <h2>Explanations and reference cards</h2>
     <p>The explanations and reference cards were written for this site with AI assistance (Claude). Rule citations were checked against the regulation text and numeric answers were recomputed, but the explanations have not been independently reviewed by a licensed examiner or subject expert and may contain errors.</p>
+
+    <h2>Photographs</h2>
+    <p>The photographs on reference cards come from <a class="link" href="https://commons.wikimedia.org/" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>. They are not covered by this site's ISC License and remain under their own licenses.</p>
+    <ul>
+      {photos.map((p) => (
+        <li>
+          <strong>{p.label}</strong>:{' '}
+          <a class="link break-words" href={p.source} target="_blank" rel="noopener noreferrer">{p.title.replace(/^File:/, '')}</a>{' '}
+          by {p.author},{' '}
+          {p.licenseUrl ? <a class="link" href={p.licenseUrl} target="_blank" rel="noopener noreferrer">{p.license}</a> : p.license}.
+          Changes: {p.changes.replace(/\.$/, '')}.
+        </li>
+      ))}
+    </ul>
 
     <h2>Software</h2>
     <p>Built with <a class="link" href="https://astro.build/" target="_blank" rel="noopener noreferrer">Astro</a>, <a class="link" href="https://preactjs.com/" target="_blank" rel="noopener noreferrer">Preact</a> and <a class="link" href="https://tailwindcss.com/" target="_blank" rel="noopener noreferrer">Tailwind CSS</a>, each under the MIT License.</p>
