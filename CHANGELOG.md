@@ -1,5 +1,7 @@
 **December 2026**
 
+Practice mode now shows the answer options in a scrambled order, so you learn the answer and not its position.
+
 The band maps and the bands reference card now cover the SHF and EHF bands, show each range's wavelengths, and line up their frequencies in fixed-width type.
 
 Wall charts now print complete from Safari and leave spare room so they stay on one page.

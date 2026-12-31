@@ -1,7 +1,7 @@
 import { withBase } from '../lib/url';
 import { useEffect, useState } from 'preact/hooks';
-import { newSession, reconcile } from '../lib/session';
-import { STORAGE_KEY, browserStorage, loadStore, saveSession, type StorageLike } from '../lib/storage';
+import { newSession } from '../lib/session';
+import { STORAGE_KEY, browserStorage, openSession, saveSession, type StorageLike } from '../lib/storage';
 import type { PoolData, PoolId, PoolSession } from '../lib/types';
 
 export interface Loaded {
@@ -26,9 +26,9 @@ export function usePoolSession(poolId: PoolId) {
       })
       .then((data) => {
         const storage = browserStorage();
-        const saved = loadStore(storage).pools[poolId];
-        setUnsaved(storage === null);
-        setSession(saved ? reconcile(saved, data.questions) : newSession(data.questions));
+        const opened = openSession(storage, poolId, data.questions);
+        setUnsaved(storage === null || !!opened?.unsaved);
+        setSession(opened?.session ?? newSession(data.questions));
         setLoaded({ data, storage });
       })
       .catch((e: unknown) => setError(e instanceof Error ? e.message : String(e)));
@@ -39,9 +39,10 @@ export function usePoolSession(poolId: PoolId) {
   useEffect(() => {
     if (!loaded) return;
     const reread = () => {
-      const saved = loadStore(loaded.storage).pools[poolId];
-      if (!saved) return;
-      setSession(reconcile(saved, loaded.data.questions));
+      const opened = openSession(loaded.storage, poolId, loaded.data.questions);
+      if (!opened) return;
+      if (opened.unsaved) setUnsaved(true);
+      setSession(opened.session);
       setSyncs((n) => n + 1);
     };
     const onStorage = (e: StorageEvent) => e.key === STORAGE_KEY && reread();

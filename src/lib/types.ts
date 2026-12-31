@@ -121,6 +121,8 @@ export interface PoolSession extends RunSettings {
   startedAt?: string;
   /** counts the runs, to tell their practice records apart */
   runId: number;
+  /** orders the options in practice; unset in runs saved before there was one */
+  seed?: number;
   /** oldest first, at most 100 */
   practice: PracticeRecord[];
   updatedAt: string;

@@ -5,7 +5,7 @@ import { parseRichText } from '../src/lib/richtext';
 import { buildQueue, sameSettings, shuffle, toggleScope } from '../src/lib/run';
 import * as S from '../src/lib/session';
 import { elementStats, runStats } from '../src/lib/stats';
-import { STORAGE_KEY, loadStore, saveSession, type StorageLike } from '../src/lib/storage';
+import { STORAGE_KEY, loadStore, openSession, saveSession, type StorageLike } from '../src/lib/storage';
 import { exportFilename, parseImport, serializeExport } from '../src/lib/transfer';
 import type { Pool, Question, Store } from '../src/lib/types';
 
@@ -15,7 +15,7 @@ const q = (id: string, correct = 1): Question => ({
 const questions = [q('E1A01'), q('E1A02', 2), q('E1B01'), q('E2A01')];
 const ids = questions.map((x) => x.id);
 const now = new Date('2026-01-02T03:04:05Z');
-const fresh = () => S.newSession(questions, now);
+const fresh = () => S.newSession(questions, now, () => 0.5);
 const seq = { order: 'sequential', scope: null, filter: 'all' } as const;
 const rng = () => {
   const values = [0.1, 0.7, 0.4];
@@ -128,6 +128,30 @@ describe('session', () => {
     expect(s).toMatchObject({ queue: ['E1A01', 'E1A02'], index: 1, flags: {}, runAnswered: ['E1A01'] });
     expect(s.answers).toEqual({ E1A01: { choice: 1, correct: true, at: '' } });
   });
+
+  it('seeds a new run, and keeps the seed for as long as the run lasts', () => {
+    let s = S.setMode(S.newSession(questions, now, () => 0.25), 'practice', now);
+    expect(s.seed).toBe(2 ** 30);
+    const { seed } = s;
+    s = S.advance(S.commitAnswer(s, questions[0]!, 0, questions, now), now);
+    expect([s.seed, S.reconcile(s, questions).seed, S.jumpTo(s, 'E1A01', now).seed]).toEqual([seed, seed, seed]);
+    expect(S.startRun(s, questions, seq, now, () => 0.75).seed).toBe(3 * 2 ** 30);
+  });
+
+  it('seeds a session that has no seed, once', () => {
+    const { seed, ...old } = fresh();
+    const seeded = S.ensureSeed(old, () => 0.25);
+    expect(seeded).toEqual({ ...old, seed: 2 ** 30 });
+    expect(S.ensureSeed(seeded)).toBe(seeded);
+  });
+
+  it('leaves seeding to whoever loads the session', () => {
+    const { seed, ...old } = S.setMode(fresh(), 'practice', now);
+    const s = S.reconcile(old, questions);
+    expect(s).not.toHaveProperty('seed');
+    expect(S.commitAnswer(s, questions[0]!, 1, questions, now)).not.toHaveProperty('seed');
+    expect(S.startRun(s, questions, seq, now).seed).toBeTypeOf('number');
+  });
 });
 
 describe('progress by subelement', () => {
@@ -173,6 +197,12 @@ describe('export, import and storage', () => {
     expect(exportFilename(new Date(2026, 11, 31, 23, 59, 59))).toBe('ham-study-session-2026-12-31-235959.json');
   });
 
+  it('accepts a file saved before runs had a seed', () => {
+    const result = file((v) => delete v.pools.extra.seed);
+    expect(result.ok && result.value.pools.extra).not.toHaveProperty('seed');
+    expect(result.ok).toBe(true);
+  });
+
   it.each([
     ['wrong app', (v: any) => (v.app = 'other')],
     ['wrong version', (v: any) => (v.version = 2)],
@@ -182,6 +212,10 @@ describe('export, import and storage', () => {
     ['index past the end', (v: any) => (v.pools.extra.index = 99999)],
     ['bad flag', (v: any) => (v.pools.extra.flags.E1A01.flag = 'nope')],
     ['choice out of range', (v: any) => (v.pools.extra.answers = { E1A01: { choice: 4, correct: true, at: '' } })],
+    ['negative seed', (v: any) => (v.pools.extra.seed = -1)],
+    ['fractional seed', (v: any) => (v.pools.extra.seed = 1.5)],
+    ['seed too large', (v: any) => (v.pools.extra.seed = 2 ** 32)],
+    ['non-numeric seed', (v: any) => (v.pools.extra.seed = '7')],
     ['missing field', (v: any) => delete v.pools.extra.queue],
   ])('rejects %s', (_name, change) => {
     expect(file(change).ok).toBe(false);
@@ -205,6 +239,27 @@ describe('export, import and storage', () => {
     expect(loadStore({ getItem: () => { throw new Error('denied'); }, setItem() {} })).toEqual(empty);
     expect(saveSession(null, 'extra', fresh())).toBe(false);
     expect(saveSession({ getItem: () => null, setItem: () => { throw new Error('full'); } }, 'extra', fresh())).toBe(false);
+  });
+
+  it('seeds a stored session without a seed at load, and keeps that seed', () => {
+    const { seed, ...old } = flagNext(fresh(), 'got', now);
+    const m = memory(JSON.stringify({ version: 1, pools: { extra: old } }));
+    const first = openSession(m, 'extra', questions)!;
+    expect(first.unsaved).toBe(false);
+    expect(first.session).toEqual({ ...old, seed: expect.any(Number) });
+    expect(loadStore(m).pools.extra).toEqual(first.session);
+    expect(openSession(m, 'extra', questions)!.session.seed).toBe(first.session.seed);
+  });
+
+  it('writes nothing for a seeded or absent session, and says when a seed could not be saved', () => {
+    const { seed, ...old } = fresh();
+    const readOnly = (s: object) => ({
+      getItem: () => JSON.stringify({ version: 1, pools: { extra: s } }),
+      setItem: () => { throw new Error('full'); },
+    });
+    expect(openSession(readOnly(fresh()), 'extra', questions)!.unsaved).toBe(false);
+    expect(openSession(readOnly(old), 'extra', questions)!.unsaved).toBe(true);
+    expect(openSession(memory(), 'extra', questions)).toBeUndefined();
   });
 
   it('saving one pool keeps the others', () => {

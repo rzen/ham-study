@@ -9,7 +9,7 @@ const questions = [q('E1A01'), q('E1A02'), q('E1B01')];
 const now = new Date('2026-03-01T00:00:00.000Z');
 const at = (day: number) => `2026-01-${String(day).padStart(2, '0')}T00:00:00.000Z`;
 
-const pool = (over: Partial<PoolSession> = {}): PoolSession => ({ ...S.newSession(questions, new Date(at(1))), ...over });
+const pool = (over: Partial<PoolSession> = {}): PoolSession => ({ ...S.newSession(questions, new Date(at(1)), () => 0.5), ...over });
 const store = (extra?: PoolSession, general?: PoolSession): Store => ({
   version: 1,
   pools: { ...(extra ? { extra } : {}), ...(general ? { general } : {}) },
@@ -181,6 +181,13 @@ describe('mergeSessions', () => {
       runAnswered: ['E1A02'], answers: { E1A02: { choice: 1, correct: true, at: at(2) } }, runId: 4,
     } satisfies Partial<PoolSession>;
     expect(extra(pool(state), pool({ answers: { E1B01: { choice: 0, correct: false, at: at(9) } } }))).toMatchObject(state);
+  });
+
+  it("keeps this browser's option order, or its lack of one", () => {
+    const theirs = pool({ seed: 2, flags: { E1A02: got(4) } });
+    expect(extra(pool({ index: 1, seed: 1 }), theirs).seed).toBe(1);
+    const { seed, ...old } = pool({ index: 1 });
+    expect(extra(old, theirs)).not.toHaveProperty('seed');
   });
 
   it("takes the file's pool where there is nothing here", () => {

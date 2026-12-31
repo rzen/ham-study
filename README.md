@@ -36,7 +36,7 @@ Reference cards (117) are attached to questions in all three pools: 393 Technici
 ## Key features
 
 - **Study mode**: question and answers with the correct one highlighted, beside an explanation pane.
-- **Practice mode**: choose, then commit; answers lock, are marked right or wrong, and the score is tracked on screen. The explanation appears after committing.
+- **Practice mode**: choose, then commit; answers lock, are marked right or wrong, and the score is tracked on screen. The explanation appears after committing. Answer options are shown in a scrambled order that stays put for the run; "All these choices are correct" keeps its place.
 - **Explanations** with memory aids, and the exact FCC rule paragraph quoted where a rule is the answer.
 - **Local copy of FCC Part 97**, linked from questions and explanations, with a link to the official eCFR text.
 - **Options always in view**: a right-hand rail (below the content on smaller screens) holds mode, progress, order, filter, scope, session tools, theme and shortcuts.

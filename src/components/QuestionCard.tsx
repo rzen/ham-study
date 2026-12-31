@@ -10,6 +10,9 @@ interface Props {
   headless?: boolean;
   /** committed answer in this run (practice) */
   committed?: AnswerRecord | undefined;
+  /** the pool's option indexes by displayed position (practice); pool order if unset */
+  order?: readonly number[] | undefined;
+  /** the pool's index, not the displayed position */
   selected?: number | null;
   headingRef?: RefObject<HTMLHeadingElement | null>;
   onSelect?: (choice: number) => void;
@@ -22,18 +25,20 @@ export function QuestionCard(p: Props) {
   const { question: q, mode, committed } = p;
   const reveal = mode === 'study' || committed !== undefined;
   const yours = mode === 'practice' ? committed?.choice : undefined;
+  const order = (mode === 'practice' && p.order) || q.answers.map((_, i) => i);
 
   const stateOf = (i: number) =>
     reveal && i === q.correct ? 'correct' : yours === i ? 'wrong' : !reveal && p.selected === i ? 'selected' : '';
 
-  const row = (text: string, i: number) => {
+  /** `i` is the pool's option index; the letter goes by where it is shown */
+  const row = (i: number, position: number) => {
     const state = stateOf(i);
     return (
       <>
-        <span class="letter" aria-hidden="true">{LETTERS[i]}</span>
+        <span class="letter" aria-hidden="true">{LETTERS[position]}</span>
         <span class="flex-1">
-          <span class="sr-only">{LETTERS[i]}. </span>
-          {text}
+          <span class="sr-only">{LETTERS[position]}. </span>
+          {q.answers[i]}
           {(state === 'correct' || state === 'wrong') && (
             <span class="verdict">
               <Icon name={state === 'correct' ? 'check' : 'cross'} />
@@ -57,24 +62,24 @@ export function QuestionCard(p: Props) {
 
       {mode === 'study' ? (
         <ol class="mt-5 space-y-2.5">
-          {q.answers.map((a, i) => <li key={i} class={`answer ${stateOf(i)}`}>{row(a, i)}</li>)}
+          {order.map((i, position) => <li key={i} class={`answer ${stateOf(i)}`}>{row(i, position)}</li>)}
         </ol>
       ) : (
         <fieldset class="mt-5 space-y-2.5">
           <legend class="sr-only">Choose an answer for {q.id}</legend>
-          {q.answers.map((a, i) => (
+          {order.map((i, position) => (
             <label key={`${q.id}-${i}`} class={`answer ${stateOf(i)} ${committed ? '' : 'choosable'}`}>
               <input
                 type="radio"
                 class="sr-only"
                 name={`answer-${q.id}`}
-                value={i}
+                value={position}
                 data-answer
                 checked={(committed ? committed.choice : p.selected) === i}
                 disabled={committed !== undefined}
                 onChange={() => p.onSelect?.(i)}
               />
-              {row(a, i)}
+              {row(i, position)}
             </label>
           ))}
         </fieldset>
@@ -89,7 +94,7 @@ export function QuestionCard(p: Props) {
         {mode === 'practice' && committed && (
           <>
             <Icon name={committed.correct ? 'check' : 'cross'} />
-            {committed.correct ? 'Correct.' : `Incorrect. The answer is ${LETTERS[q.correct]}.`}
+            {committed.correct ? 'Correct.' : `Incorrect. The answer is ${LETTERS[order.indexOf(q.correct)]}.`}
           </>
         )}
       </p>

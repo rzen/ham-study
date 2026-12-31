@@ -3,6 +3,7 @@ import { keyToAction, type FocusKind } from '../lib/keys';
 import { editionLine } from '../lib/pool';
 import { REFERENCE_LAYOUT_KEY, effectiveReferenceLayout, type ReferenceLayout } from '../lib/referenceLayout';
 import { buildQueue } from '../lib/run';
+import { optionOrder } from '../lib/scramble';
 import * as S from '../lib/session';
 import { elementStats, runStats } from '../lib/stats';
 import { loadStore, writeStore } from '../lib/storage';
@@ -84,6 +85,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
   const peeked = data && peek ? data.questions.find((q) => q.id === peek) : undefined;
   const shown = peeked ?? question;
   const selected = selection && selection.id === shown?.id ? selection.choice : null;
+  const order = shown && session ? optionOrder(shown, session.mode === 'practice' ? session.seed : undefined) : undefined;
 
   const update = (next: PoolSession, navigates = false) => {
     if (!loaded || next === session) return;
@@ -137,7 +139,10 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
       const answered = peeked ? peekCommitted : committed;
       if (action.type === 'select') {
         if (!shown || session.mode !== 'practice' || answered) return;
-        setSelection({ id: shown.id, choice: action.choice });
+        // The key names a displayed position; the selection is the pool's option.
+        const choice = order?.[action.choice];
+        if (choice === undefined) return;
+        setSelection({ id: shown.id, choice });
         // Keep native radio focus in step with the shortcut.
         document.querySelector<HTMLInputElement>(`input[data-answer][value="${action.choice}"]`)?.focus();
       } else if (action.type === 'commit') {
@@ -189,7 +194,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
     },
     onLoad: (store) => {
       const incoming = store.pools[poolId];
-      const next = incoming ? S.reconcile(incoming, data.questions) : S.newSession(data.questions);
+      const next = incoming ? S.ensureSeed(S.reconcile(incoming, data.questions)) : S.newSession(data.questions);
       if (incoming) store.pools[poolId] = next;
       setUnsaved(!writeStore(loaded.storage, store));
       setPeek(null);
@@ -290,6 +295,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
                 question={peeked}
                 mode={session.mode}
                 committed={session.mode === 'practice' ? peekCommitted : undefined}
+                order={order}
                 selected={selected}
                 headingRef={heading}
                 onSelect={(choice) => setSelection({ id: peeked.id, choice })}
@@ -314,6 +320,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
               question={question}
               mode={session.mode}
               committed={session.mode === 'practice' ? committed : undefined}
+              order={order}
               selected={selected}
               headingRef={heading}
               onSelect={(choice) => setSelection({ id: question.id, choice })}

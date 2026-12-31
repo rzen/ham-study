@@ -1,5 +1,6 @@
+import { ensureSeed, reconcile } from './session';
 import { validateStore } from './transfer';
-import type { PoolId, PoolSession, Store } from './types';
+import type { PoolId, PoolSession, Question, Store } from './types';
 
 export const STORAGE_KEY = 'ham-study:v1';
 
@@ -46,4 +47,17 @@ export function saveSession(storage: StorageLike | null, pool: PoolId, session: 
   const store = loadStore(storage);
   store.pools[pool] = session;
   return writeStore(storage, store);
+}
+
+/**
+ * The stored session for a pool, ready to use. One saved without a seed is given
+ * one and written back at once, so that its option order holds from then on.
+ * `unsaved` is true if that write failed.
+ */
+export function openSession(storage: StorageLike | null, pool: PoolId, questions: readonly Question[]) {
+  const stored = loadStore(storage).pools[pool];
+  if (!stored) return undefined;
+  const session = ensureSeed(reconcile(stored, questions));
+  const unsaved = stored.seed === undefined && !saveSession(storage, pool, session);
+  return { session, unsaved };
 }

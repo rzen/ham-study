@@ -1,4 +1,5 @@
 import { buildQueue, type Rng } from './run';
+import { newSeed } from './scramble';
 import type { Flag, Mode, PoolSession, PracticeRecord, Question, RunSettings } from './types';
 
 // Every function here is pure: it returns a new session (or the same object
@@ -79,6 +80,7 @@ export function newSession(questions: readonly Question[], now = new Date(), rng
     flags: {},
     answers: {},
     runId: 0,
+    seed: newSeed(rng),
     practice: [],
     updatedAt: iso(now),
   };
@@ -102,9 +104,14 @@ export function startRun(
     index: 0,
     runAnswered: [],
     runId: s.runId + 1,
+    seed: newSeed(rng),
     updatedAt: iso(now),
   };
 }
+
+/** A seed for a session saved, here or in a file, before runs had one. */
+export const ensureSeed = (s: PoolSession, rng?: Rng): PoolSession =>
+  s.seed === undefined ? { ...s, seed: newSeed(rng) } : s;
 
 export const currentId = (s: PoolSession): string | undefined => s.queue[s.index];
 

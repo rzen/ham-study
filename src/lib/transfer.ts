@@ -1,3 +1,4 @@
+import { MAX_SEED } from './scramble';
 import { MAX_PRACTICE_RECORDS } from './session';
 import { POOL_IDS, type PoolSession, type PracticeRecord, type Store } from './types';
 
@@ -78,9 +79,10 @@ function session(v: unknown, name: string): PoolSession {
       correct: typeof a.correct === 'boolean' ? a.correct : fail(`${n}.correct must be true or false`),
       at: str(a.at, `${n}.at`),
     })),
-    // The next three are absent in files saved by earlier versions.
+    // The next four are absent in files saved by earlier versions.
     ...(s.startedAt === undefined ? {} : { startedAt: time(s.startedAt, `${name}.startedAt`) }),
     runId: s.runId === undefined ? 0 : int(s.runId, 0, MAX_COUNT, `${name}.runId`),
+    ...(s.seed === undefined ? {} : { seed: int(s.seed, 0, MAX_SEED, `${name}.seed`) }),
     practice: s.practice === undefined ? [] : practice(s.practice, `${name}.practice`),
     updatedAt: str(s.updatedAt, `${name}.updatedAt`),
   };
