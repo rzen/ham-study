@@ -10,6 +10,36 @@
    "caption": "Inverting: the whole passband is flipped."
   },
   {
+   "type": "list",
+   "items": [
+    {
+     "term": "Linear transponder",
+     "text": "Shifts a whole slice of band, so any signal type passes: SSB, CW, FM, SSTV, PSK, packet"
+    },
+    {
+     "term": "Inverting",
+     "text": "Sends `f_LO − f_up`: band order flips, USB ↔ LSB, Doppler shifts partly cancel"
+    },
+    {
+     "term": "Uplink power",
+     "text": "Use little: a strong signal takes power from everyone. Stay no louder than the beacon"
+    },
+    {
+     "term": "Beacon",
+     "text": "Satellite's own transmission of status: health telemetry. Anyone may receive it"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Mode",
+     "text": "Uplink letter first, then downlink: U/V is up on 70 cm, down on 2 m"
+    }
+   ]
+  },
+  {
    "type": "table",
    "columns": [
     "Letter",
@@ -87,24 +117,16 @@
    "type": "list",
    "items": [
     {
-     "term": "Mode",
-     "text": "Uplink letter first, then downlink: U/V is up on 70 cm, down on 2 m"
+     "term": "Orbits",
+     "text": "LEO: low, passes of minutes. HEO: elongated, long dwell. Geostationary: fixed in the sky"
     },
     {
-     "term": "Linear transponder",
-     "text": "Shifts a whole slice of band, so any signal type passes: SSB, CW, FM, SSTV, PSK, packet"
+     "term": "LEO period",
+     "text": "Low Earth orbit takes about 100 minutes"
     },
     {
-     "term": "Inverting",
-     "text": "Sends `f_LO − f_up`: band order flips, USB ↔ LSB, Doppler shifts partly cancel"
-    },
-    {
-     "term": "Uplink power",
-     "text": "Use little: a strong signal takes power from everyone. Stay no louder than the beacon"
-    },
-    {
-     "term": "Antenna",
-     "text": "Circular polarization reduces fading from spin modulation and Faraday rotation"
+     "term": "Perigee / apogee",
+     "text": "Closest to / farthest from Earth"
     },
     {
      "term": "Passes",
@@ -115,29 +137,6 @@
      "text": "Numbers defining an orbit, used to predict passes and Doppler"
     },
     {
-     "term": "Orbits",
-     "text": "LEO: low, passes of minutes. HEO: elongated, long dwell. Geostationary: fixed in the sky"
-    },
-    {
-     "term": "Perigee / apogee",
-     "text": "Closest to / farthest from Earth"
-    }
-   ]
-  },
-  {
-   "type": "photos",
-   "items": [
-    { "image": "satellite-yagis", "label": "Satellite ground station: Yagis on a rotator that tracks the pass" }
-   ]
-  },
-  {
-   "type": "list",
-   "items": [
-    {
-     "term": "Beacon",
-     "text": "Satellite's own transmission of status: health telemetry. Anyone may receive it"
-    },
-    {
      "term": "Doppler shift",
      "text": "Frequency change caused by motion between satellite and ground station"
     },
@@ -146,9 +145,15 @@
      "text": "Give a map, pass times, azimuth and elevation, and Doppler shift"
     },
     {
-     "term": "LEO period",
-     "text": "Low Earth orbit takes about 100 minutes"
+     "term": "Antenna",
+     "text": "Circular polarization reduces fading from spin modulation and Faraday rotation"
     }
+   ]
+  },
+  {
+   "type": "photos",
+   "items": [
+    { "image": "satellite-yagis", "label": "Satellite ground station: Yagis on a rotator that tracks the pass" }
    ]
   }
  ],

@@ -1,0 +1,18 @@
+<svg viewBox="0 0 400 240">
+  <text class="t-sm f-muted" x="12" y="20">FF = flip-flop</text>
+  <text class="b f-muted" x="76" y="48" text-anchor="end">input</text>
+  <path class="s-muted" d="M88 54V32H97V54H106V32H115V54H124V32H133V54H142V32H151V54H160V32H169V54H178V32H187V54H196V32H205V54H214V32H223V54H232V32H241V54H250V32H259V54H268V32H277V54H286V32H295V54H304V32H313V54H322V32H331V54H340V32H349V54H358V32H367V54H376"/>
+  <text class="b" x="76" y="90" text-anchor="end">÷2</text>
+  <text class="t-sm f-muted" x="12" y="90">1 FF</text>
+  <path class="s-accent" d="M88 96V74H106V96H124V74H142V96H160V74H178V96H196V74H214V96H232V74H250V96H268V74H286V96H304V74H322V96H340V74H358V96H376"/>
+  <text class="b" x="76" y="132" text-anchor="end">÷4</text>
+  <text class="t-sm f-muted" x="12" y="132">2 FF</text>
+  <path class="s-accent" d="M88 138V116H124V138H160V116H196V138H232V116H268V138H304V116H340V138H376"/>
+  <text class="b" x="76" y="174" text-anchor="end">÷8</text>
+  <text class="t-sm f-muted" x="12" y="174">3 FF</text>
+  <path class="s-accent" d="M88 180V158H160V180H232V158H304V180H376"/>
+  <text class="b" x="76" y="216" text-anchor="end">÷16</text>
+  <text class="t-sm f-muted" x="12" y="216">4 FF</text>
+  <path class="s-accent" d="M88 222V200H232V222H376"/>
+  <text class="t-sm f-muted" x="376" y="20" text-anchor="end">time →</text>
+</svg>

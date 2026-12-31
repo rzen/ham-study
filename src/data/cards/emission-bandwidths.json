@@ -4,23 +4,32 @@
  "summary": "Approximate width of common signals, the CW and FSK rules of thumb, and key clicks.",
  "blocks": [
   {
+   "type": "figure",
+   "name": "emission-bandwidths",
+   "alt": "Approximate bandwidths on a logarithmic scale, narrowest first: FT8 50 Hz, PSK31 under 100 Hz, CW about 150 Hz (general figure), RTTY about 250 Hz, SSB voice about 2.4 to 3 kHz, AM voice about 6 kHz, FM voice about 16 kHz.",
+   "caption": "Each gridline is 10 times wider than the one before. CW shows the general figure."
+  },
+  {
    "type": "table",
    "columns": [
     "Signal",
+    "Details",
     "Approx. bandwidth"
    ],
    "rows": [
     {
      "key": "ft8",
      "cells": [
-      "FT8 (8 tones, 6.25 Hz apart)",
+      "FT8",
+      "8 tones, 6.25 Hz apart",
       "50 Hz"
      ]
     },
     {
      "key": "cw",
      "cells": [
-      "CW at 13 WPM",
+      "CW",
+      "at 13 WPM",
       "≈ 52 Hz (general figure: about 150 Hz)"
      ]
     },
@@ -28,13 +37,15 @@
      "key": "psk31",
      "cells": [
       "PSK31",
+      "",
       "Under 100 Hz"
      ]
     },
     {
      "key": "rtty",
      "cells": [
-      "RTTY, 170 Hz shift, 45 baud",
+      "RTTY",
+      "170 Hz shift, 45 baud",
       "≈ 250 Hz"
      ]
     },
@@ -42,6 +53,7 @@
      "key": "mfsk16",
      "cells": [
       "MFSK16",
+      "",
       "≈ 300 Hz"
      ]
     },
@@ -49,34 +61,39 @@
      "key": "pactor4",
      "cells": [
       "PACTOR IV",
+      "",
       "≈ 2.4 kHz"
      ]
     },
     {
      "key": "ssb",
      "cells": [
-      "SSB voice; SSTV or digital voice on HF",
+      "SSB voice",
+      "also SSTV or digital voice on HF",
       "≈ 2.4–3 kHz"
      ]
     },
     {
      "key": "am",
      "cells": [
-      "AM voice (both sidebands)",
+      "AM voice",
+      "both sidebands",
       "≈ 6 kHz"
      ]
     },
     {
      "key": "fsk9600",
      "cells": [
-      "9,600 baud FSK, 4,800 Hz shift",
+      "9,600 baud FSK",
+      "4,800 Hz shift",
       "15.36 kHz"
      ]
     },
     {
      "key": "fm",
      "cells": [
-      "FM voice, ±5 kHz deviation",
+      "FM voice",
+      "±5 kHz deviation",
       "≈ 16 kHz (repeaters typically 10–15 kHz)"
      ]
     }

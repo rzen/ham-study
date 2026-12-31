@@ -4,6 +4,12 @@
  "summary": "Mixer output frequencies, superheterodyne basics and how unwanted products arise.",
  "blocks": [
   {
+   "type": "figure",
+   "name": "mixer-products",
+   "alt": "Top: inputs of 5 MHz (f₂) and 14 MHz (f₁) to a mixer give outputs at 5, 9 (f₁ − f₂), 14 and 19 MHz (f₁ + f₂). Bottom: for two close signals f₁ and f₂, the third-order products 2f₁ − f₂ and 2f₂ − f₁ fall just outside them, close to the originals.",
+   "caption": "Line heights are not to scale."
+  },
+  {
    "type": "formulas",
    "items": [
     {

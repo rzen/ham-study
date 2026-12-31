@@ -4,6 +4,11 @@
  "summary": "What each tube element does and how an RF amplifier is adjusted.",
  "blocks": [
   {
+   "type": "figure",
+   "name": "vacuum-tubes-amplifier-tuning",
+   "alt": "A vacuum tube from bottom to top: heater, cathode, control grid, screen grid, suppressor grid and plate (anode). Electrons leave the heated cathode and pass through the three grids to the positive plate."
+  },
+  {
    "type": "table",
    "columns": [
     "Tube element",

@@ -1,0 +1,39 @@
+<svg viewBox="0 0 400 252">
+  <!-- log scale: one gridline per factor of ten -->
+  <line class="s-faint" x1="102.0" y1="10" x2="102.0" y2="220"/>
+  <text class="t-sm f-muted" x="102.0" y="240" text-anchor="middle">10 Hz</text>
+  <line class="s-faint" x1="156.7" y1="10" x2="156.7" y2="220"/>
+  <text class="t-sm f-muted" x="156.7" y="240" text-anchor="middle">100 Hz</text>
+  <line class="s-faint" x1="211.3" y1="10" x2="211.3" y2="220"/>
+  <text class="t-sm f-muted" x="211.3" y="240" text-anchor="middle">1 kHz</text>
+  <line class="s-faint" x1="265.9" y1="10" x2="265.9" y2="220"/>
+  <text class="t-sm f-muted" x="265.9" y="240" text-anchor="middle">10 kHz</text>
+  <text class="b" x="90" y="33" text-anchor="end">FT8</text>
+  <line class="s-muted thin dot" x1="102.0" y1="28" x2="140.2" y2="28"/>
+  <circle class="f-accent" cx="140.2" cy="28" r="6"/>
+  <text class="t-sm" x="392" y="33" text-anchor="end">50 Hz</text>
+  <text class="b" x="90" y="62" text-anchor="end">PSK31</text>
+  <line class="s-muted thin dot" x1="102.0" y1="57" x2="156.7" y2="57"/>
+  <circle class="f-surface s-accent thick" cx="156.7" cy="57" r="5"/>
+  <text class="t-sm" x="392" y="62" text-anchor="end">&lt; 100 Hz</text>
+  <text class="b" x="90" y="91" text-anchor="end">CW</text>
+  <line class="s-muted thin dot" x1="102.0" y1="86" x2="166.2" y2="86"/>
+  <circle class="f-accent" cx="166.2" cy="86" r="6"/>
+  <text class="t-sm" x="392" y="91" text-anchor="end">≈ 150 Hz</text>
+  <text class="b" x="90" y="120" text-anchor="end">RTTY</text>
+  <line class="s-muted thin dot" x1="102.0" y1="115" x2="178.4" y2="115"/>
+  <circle class="f-accent" cx="178.4" cy="115" r="6"/>
+  <text class="t-sm" x="392" y="120" text-anchor="end">≈ 250 Hz</text>
+  <text class="b" x="90" y="149" text-anchor="end">SSB voice</text>
+  <line class="s-muted thin dot" x1="102.0" y1="144" x2="232.1" y2="144"/>
+  <rect class="f-accent" x="232.1" y="138" width="5.3" height="12"/>
+  <text class="t-sm" x="392" y="149" text-anchor="end">≈ 2.4–3 kHz</text>
+  <text class="b" x="90" y="178" text-anchor="end">AM voice</text>
+  <line class="s-muted thin dot" x1="102.0" y1="173" x2="253.8" y2="173"/>
+  <circle class="f-accent" cx="253.8" cy="173" r="6"/>
+  <text class="t-sm" x="392" y="178" text-anchor="end">≈ 6 kHz</text>
+  <text class="b" x="90" y="207" text-anchor="end">FM voice</text>
+  <line class="s-muted thin dot" x1="102.0" y1="202" x2="277.1" y2="202"/>
+  <circle class="f-accent" cx="277.1" cy="202" r="6"/>
+  <text class="t-sm" x="392" y="207" text-anchor="end">≈ 16 kHz</text>
+</svg>

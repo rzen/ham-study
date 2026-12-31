@@ -1,0 +1,24 @@
+<svg viewBox="0 0 400 180">
+  <!-- small loop: figure eight -->
+  <text class="b" x="64" y="24" text-anchor="middle">small loop</text>
+  <circle class="f-accent-soft s-accent" cx="37" cy="96" r="27"/>
+  <circle class="f-accent-soft s-accent" cx="91" cy="96" r="27"/>
+  <line class="s-fg dash" x1="64" y1="58" x2="64" y2="134"/>
+  <text class="t-sm f-muted" x="64" y="52" text-anchor="middle">null</text>
+  <text class="t-sm f-muted" x="64" y="150" text-anchor="middle">null</text>
+  <text class="t-lg" x="136" y="102" text-anchor="middle">+</text>
+  <!-- sense antenna: all round -->
+  <text class="b" x="191" y="24" text-anchor="middle">sense</text>
+  <circle class="f-accent-soft s-accent" cx="191" cy="96" r="34"/>
+  <circle class="f-fg" cx="191" cy="96" r="3"/>
+  <text class="t-sm f-muted" x="191" y="170" text-anchor="middle">all directions</text>
+  <text class="t-lg" x="244" y="102" text-anchor="middle">=</text>
+  <!-- together: cardioid -->
+  <text class="b" x="328" y="24" text-anchor="middle">cardioid</text>
+  <path class="f-accent-soft s-accent" d="M383.0 96.0 L381.9 106.8 L378.5 117.1 L373.2 126.4 L366.1 134.2 L357.8 140.3 L348.6 144.4 L339.0 146.4 L329.6 146.4 L320.8 144.6 L312.9 141.1 L306.4 136.3 L301.3 130.7 L297.8 124.7 L295.9 118.6 L295.2 112.9 L295.8 107.8 L297.1 103.6 L299.0 100.4 L301.0 98.1 L302.8 96.8 L304.2 96.2 L304.9 96.0 L304.9 96.0 L304.2 95.8 L302.8 95.2 L301.0 93.9 L299.0 91.6 L297.1 88.4 L295.8 84.2 L295.2 79.1 L295.9 73.4 L297.8 67.3 L301.3 61.3 L306.4 55.7 L312.9 50.9 L320.8 47.4 L329.6 45.6 L339.0 45.6 L348.6 47.6 L357.8 51.7 L366.1 57.8 L373.2 65.6 L378.5 74.9 L381.9 85.2 L383.0 96.0z"/>
+  <line class="s-fg dash" x1="305" y1="96" x2="265" y2="96"/>
+  <circle class="f-fg" cx="305" cy="96" r="3"/>
+  <text class="t-sm f-muted" x="279" y="88" text-anchor="middle">null</text>
+  <text class="t-sm f-muted" x="328" y="170" text-anchor="middle">one null</text>
+  <text class="t-sm f-muted" x="64" y="170" text-anchor="middle">two nulls</text>
+</svg>

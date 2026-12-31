@@ -3,6 +3,7 @@
  "title": "DSP filtering terms",
  "summary": "FIR, taps, adaptive, Hilbert and FFT at a glance.",
  "blocks": [
+  {"type": "figure", "name": "dsp-filters", "alt": "A digital filter built on a delay line: incoming samples pass through a chain of delays. Each tap takes an incrementally delayed sample, multiplies it by its weight, and the results are summed to make the filtered output.", "caption": "Taps along a delay line, each weighted, then summed. More taps give a sharper response, at the cost of computation and delay."},
   {
    "type": "list",
    "items": [

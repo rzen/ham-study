@@ -6,7 +6,7 @@
   {
    "type": "table",
    "columns": [
-    "Topic",
+    "Before the exam",
     "Rule"
    ],
    "rows": [
@@ -30,7 +30,16 @@
       "Becoming a VE",
       "Accredited by a VEC; 18 or older; license never revoked or suspended"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "At the session",
+    "Rule"
+   ],
+   "rows": [
     {
      "key": "team",
      "cells": [
@@ -58,7 +67,16 @@
       "Disobeying VEs",
       "Terminate that examinee's exam immediately"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "After the exam",
+    "Rule"
+   ],
+   "rows": [
     {
      "key": "pass",
      "cells": [
@@ -79,7 +97,16 @@
       "After the session",
       "VEC screens results and forwards data to the FCC"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Money and misconduct",
+    "Rule"
+   ],
+   "rows": [
     {
      "key": "expenses",
      "cells": [

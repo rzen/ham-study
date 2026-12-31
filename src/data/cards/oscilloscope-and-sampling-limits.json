@@ -4,6 +4,12 @@
  "summary": "Scope habits and the small calculations behind readings.",
  "blocks": [
   {
+   "type": "figure",
+   "name": "oscilloscope-and-sampling-limits",
+   "alt": "Aliasing over 1 microsecond: a 10 MHz sine wave is sampled at 9 MS/s. The sample points also lie on a 1 MHz sine wave, which is the false, low-frequency trace the digital scope draws.",
+   "caption": "Too few samples: the scope joins the dots into the **wrong wave**."
+  },
+  {
    "type": "list",
    "items": [
     {
@@ -33,13 +39,6 @@
    ]
   },
   {
-   "type": "photos",
-   "items": [
-    { "image": "oscilloscope", "label": "Oscilloscope (analog), showing two traces" },
-    { "image": "oscilloscope-probe", "label": "Scope probe with its ground clip lead" }
-   ]
-  },
-  {
    "type": "formulas",
    "items": [
     {
@@ -58,6 +57,13 @@
      "expr": "Q = f₀ / BW",
      "label": "from the half-power (−3 dB) bandwidth of the response"
     }
+   ]
+  },
+  {
+   "type": "photos",
+   "items": [
+    { "image": "oscilloscope", "label": "Oscilloscope (analog), showing two traces" },
+    { "image": "oscilloscope-probe", "label": "Scope probe with its ground clip lead" }
    ]
   }
  ],

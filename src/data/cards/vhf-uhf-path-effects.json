@@ -6,21 +6,21 @@
   {
    "type": "table",
    "columns": [
-    "Effect",
+    "Multiple routes",
     "What happens"
    ],
    "rows": [
     {
      "key": "multipath",
      "cells": [
-      "**Multipath**",
+      "Multipath",
       "Copies by different routes add or cancel; moving a few feet matters"
      ]
     },
     {
      "key": "picket",
      "cells": [
-      "**Picket fencing**",
+      "Picket fencing",
       "Rapid flutter from multipath while mobile"
      ]
     },
@@ -30,7 +30,16 @@
       "Multipath on data",
       "More errors"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Path",
+    "What happens"
+   ],
+   "rows": [
     {
      "key": "reflect",
      "cells": [
@@ -41,14 +50,14 @@
     {
      "key": "knife",
      "cells": [
-      "**Knife-edge diffraction**",
+      "Knife-edge diffraction",
       "Signal bends over a ridge or roof into the shadow"
      ]
     },
     {
      "key": "horizon",
      "cells": [
-      "**Radio horizon**",
+      "Radio horizon",
       "Beyond the visual one: the atmosphere refracts slightly"
      ]
     },
@@ -58,7 +67,16 @@
       "UHF past the horizon",
       "Rare: the ionosphere usually does not return UHF"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Absorption",
+    "What happens"
+   ],
+   "rows": [
     {
      "key": "leaves",
      "cells": [
@@ -72,7 +90,16 @@
       "Rain and other precipitation",
       "Can cut range at microwave; little effect on 10 and 6 m"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Polarization",
+    "What happens"
+   ],
+   "rows": [
     {
      "key": "horizontal",
      "cells": [

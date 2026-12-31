@@ -1,0 +1,36 @@
+<svg viewBox="0 0 400 274">
+  <!-- y = signal level in dBm, to scale: y = 48 + (50 - dBm) * 166 / 170 -->
+  <text class="t-sm f-muted" x="8" y="18">signal level, dBm</text>
+  <line class="s-accent thick" x1="8" y1="60.7" x2="60" y2="60.7"/>
+  <text class="t-sm mono b" x="34.0" y="51.7" text-anchor="middle">+37</text>
+  <line class="s-accent thick" x1="70" y1="62.6" x2="122" y2="62.6"/>
+  <polyline class="s-muted thin dot f-none" points="60,60.7 70,62.6"/>
+  <text class="t-sm mono b" x="96.0" y="53.6" text-anchor="middle">+35</text>
+  <line class="s-accent thick" x1="132" y1="53.9" x2="184" y2="53.9"/>
+  <polyline class="s-muted thin dot f-none" points="122,62.6 132,53.9"/>
+  <text class="t-sm mono b" x="158.0" y="44.9" text-anchor="middle">+44</text>
+  <line class="s-accent thick" x1="204" y1="180.8" x2="256" y2="180.8"/>
+  <polyline class="s-muted thin dot f-none" points="184,53.9 204,180.8"/>
+  <text class="t-sm mono b" x="230.0" y="199.8" text-anchor="middle">−86</text>
+  <line class="s-accent thick" x1="266" y1="169.1" x2="318" y2="169.1"/>
+  <polyline class="s-muted thin dot f-none" points="256,180.8 266,169.1"/>
+  <text class="t-sm mono b" x="292.0" y="188.1" text-anchor="middle">−74</text>
+  <text class="t-sm" x="34.0" y="248" text-anchor="middle">5 W</text>
+  <text class="t-sm f-muted" x="34.0" y="265" text-anchor="middle">transmit</text>
+  <text class="t-sm" x="96.0" y="248" text-anchor="middle">−2 dB</text>
+  <text class="t-sm f-muted" x="96.0" y="265" text-anchor="middle">feed line</text>
+  <text class="t-sm" x="158.0" y="248" text-anchor="middle">+9 dBi</text>
+  <text class="t-sm f-muted" x="158.0" y="265" text-anchor="middle">antenna</text>
+  <text class="t-sm" x="230.0" y="248" text-anchor="middle">−130 dB</text>
+  <text class="t-sm f-muted" x="230.0" y="265" text-anchor="middle">path</text>
+  <text class="t-sm" x="292.0" y="248" text-anchor="middle">+12 dBi</text>
+  <text class="t-sm f-muted" x="292.0" y="265" text-anchor="middle">antenna</text>
+
+  <line class="s-warn dash" x1="132" y1="204.2" x2="392" y2="204.2"/>
+  <text class="t-sm f-warn b" x="132" y="223.2">needed −110</text>
+
+  <line class="s-good thick" x1="358" y1="169.1" x2="358" y2="204.2"/>
+  <path class="s-good thick f-none" d="M350 169.1H366M350 204.2H366"/>
+  <text class="t-sm f-good b" x="392" y="143.1" text-anchor="end">margin</text>
+  <text class="t-sm f-good b" x="392" y="159.1" text-anchor="end">36 dB</text>
+</svg>

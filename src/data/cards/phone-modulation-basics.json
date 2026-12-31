@@ -46,6 +46,11 @@
    ]
   },
   {
+   "type": "figure",
+   "name": "phone-modulation-basics",
+   "alt": "Two AM waveforms. Normal: the envelope, the outline joining the peaks of the RF waveform, follows the audio. Flat-topped: overdrive clips the peaks, so the top and bottom of the envelope are flat, which means distortion and excess bandwidth."
+  },
+  {
    "type": "list",
    "items": [
     {

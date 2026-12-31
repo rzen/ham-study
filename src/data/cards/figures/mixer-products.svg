@@ -1,0 +1,29 @@
+<svg viewBox="0 0 400 332">
+<text class="t b" x="8" y="20" text-anchor="start">One mix: 14 and 5 MHz in</text>
+<line class="s-muted" x1="20" y1="130" x2="388" y2="130"/>
+<text class="t-sm f-muted" x="388" y="170" text-anchor="end">MHz</text>
+<line class="s-fg thick" x1="112.5" y1="130" x2="112.5" y2="60"/>
+<text class="t-sm b" x="112.5" y="52" text-anchor="middle">f₂</text>
+<text class="t-sm" x="112.5" y="148" text-anchor="middle">5</text>
+<line class="s-accent thick" x1="178.5" y1="130" x2="178.5" y2="78"/>
+<text class="t-sm f-accent b" x="178.5" y="70" text-anchor="middle">f₁ − f₂</text>
+<text class="t-sm" x="178.5" y="148" text-anchor="middle">9</text>
+<line class="s-fg thick" x1="261" y1="130" x2="261" y2="60"/>
+<text class="t-sm b" x="261" y="52" text-anchor="middle">f₁</text>
+<text class="t-sm" x="261" y="148" text-anchor="middle">14</text>
+<line class="s-accent thick" x1="343.5" y1="130" x2="343.5" y2="78"/>
+<text class="t-sm f-accent b" x="343.5" y="70" text-anchor="middle">f₁ + f₂</text>
+<text class="t-sm" x="343.5" y="148" text-anchor="middle">19</text>
+<line class="s-faint" x1="8" y1="180" x2="392" y2="180"/>
+<text class="t b" x="8" y="204" text-anchor="start">Two close signals: third order</text>
+<line class="s-muted" x1="20" y1="286" x2="388" y2="286"/>
+<text class="t-sm f-muted" x="388" y="326" text-anchor="end">frequency</text>
+<line class="s-accent thick dash" x1="65" y1="286" x2="65" y2="256"/>
+<text class="t-sm f-accent b" x="65" y="305" text-anchor="middle">2f₁ − f₂</text>
+<line class="s-fg thick" x1="155" y1="286" x2="155" y2="232"/>
+<text class="t-sm b" x="155" y="305" text-anchor="middle">f₁</text>
+<line class="s-fg thick" x1="245" y1="286" x2="245" y2="232"/>
+<text class="t-sm b" x="245" y="305" text-anchor="middle">f₂</text>
+<line class="s-accent thick dash" x1="335" y1="286" x2="335" y2="256"/>
+<text class="t-sm f-accent b" x="335" y="305" text-anchor="middle">2f₂ − f₁</text>
+</svg>

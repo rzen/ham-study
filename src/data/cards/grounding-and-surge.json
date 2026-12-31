@@ -6,15 +6,15 @@
   {
    "type": "table",
    "columns": [
-    "Station item",
+    "Lightning and grounding",
     "What to know"
    ],
    "rows": [
     {
      "key": "ground-rod",
      "cells": [
-      "Ground rod (earth connection)",
-      "Gives **lightning** charge a path into the soil, **outside** the building"
+      "Ground rod",
+      "The earth connection: gives **lightning** charge a path into the soil, **outside** the building"
      ]
     },
     {
@@ -27,8 +27,8 @@
     {
      "key": "protectors",
      "cells": [
-      "Surge protectors (coax, AC, control)",
-      "Mount them **on the single point ground panel**, where feed lines enter the building"
+      "Surge protectors",
+      "For coax, AC and control: mount them **on the single point ground panel**, where feed lines enter the building"
      ]
     },
     {
@@ -65,7 +65,16 @@
       "Grounding requirements",
       "Set by **local electrical codes**"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Current on a cable",
+    "What happens"
+   ],
+   "rows": [
     {
      "key": "common-mode",
      "cells": [
@@ -83,52 +92,90 @@
    ]
   },
   {
-   "type": "list",
-   "items": [
+   "type": "table",
+   "columns": [
+    "Climbing a tower",
+    "What to do"
+   ],
+   "rows": [
     {
-     "term": "100% tie-off",
-     "text": "At least one lanyard attached to the tower **at all times**"
+     "key": "tie-off",
+     "cells": [
+      "100% tie-off",
+      "At least one lanyard attached to the tower **at all times**"
+     ]
     },
     {
-     "term": "Attach to",
-     "text": "The **tower legs**, not rungs, braces, guy brackets or the antenna mast"
+     "key": "attach-to",
+     "cells": [
+      "Attach to",
+      "The **tower legs**, not rungs, braces, guy brackets or the antenna mast"
+     ]
     },
     {
-     "term": "Anchor height",
-     "text": "**Above your head**, to keep any fall short"
+     "key": "anchor-height",
+     "cells": [
+      "Anchor height",
+      "**Above your head**, to keep any fall short"
+     ]
     },
     {
-     "term": "Harness",
-     "text": "Full-body fall-arrest harness rated for your weight and within its service life"
+     "key": "harness",
+     "cells": [
+      "Harness",
+      "Full-body fall-arrest harness rated for your weight and within its service life"
+     ]
     },
     {
-     "term": "Helper",
-     "text": "**Never** climb without a helper or observer"
+     "key": "helper",
+     "cells": [
+      "Helper",
+      "**Never** climb without a helper or observer"
+     ]
     },
     {
-     "term": "Powered gear",
-     "text": "Lock out and tag every circuit feeding the tower before climbing"
+     "key": "powered-gear",
+     "cells": [
+      "Powered gear",
+      "Lock out and tag every circuit feeding the tower before climbing"
+     ]
     },
     {
-     "term": "Crank-up tower",
-     "text": "Do not climb unless retracted or mechanically locked"
+     "key": "crank-up",
+     "cells": [
+      "Crank-up tower",
+      "Do not climb unless retracted or mechanically locked"
+     ]
     }
    ]
   },
   {
-   "type": "list",
-   "items": [
+   "type": "table",
+   "columns": [
+    "Antennas and wires",
+    "What to know"
+   ],
+   "rows": [
     {
-     "term": "Power lines",
-     "text": "If it falls, no part may come within **10 feet** of the wires"
+     "key": "power-lines",
+     "cells": [
+      "Power lines",
+      "If it falls, no part may come within **10 feet** of the wires"
+     ]
     },
     {
-     "term": "Utility poles",
-     "text": "Never attach an antenna: it could contact high voltage"
+     "key": "utility-poles",
+     "cells": [
+      "Utility poles",
+      "Never attach an antenna: it could contact high voltage"
+     ]
     },
     {
-     "term": "Turnbuckles",
-     "text": "A safety wire stops vibration loosening guy lines"
+     "key": "turnbuckles",
+     "cells": [
+      "Turnbuckles",
+      "A safety wire stops vibration loosening guy lines"
+     ]
     }
    ]
   },

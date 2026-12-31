@@ -4,6 +4,11 @@
  "summary": "From AC to smooth DC: rectifier types, ripple and filter parts.",
  "blocks": [
   {
+   "type": "figure",
+   "name": "rectifiers-and-power-supply-filters",
+   "alt": "Waveforms for two cycles of 60 Hz AC. A half-wave rectifier passes only one half (180°) of each cycle, giving pulses at 60 Hz. A full-wave rectifier uses the whole cycle (360°), giving pulses at 120 Hz. A filter capacitor smooths the pulses into nearly steady DC with a small ripple."
+  },
+  {
    "type": "table",
    "columns": [
     "Rectifier",
@@ -24,7 +29,7 @@
     {
      "key": "center-tap",
      "cells": [
-      "**Full-wave**, center-tapped transformer",
+      "**Full-wave**, center-tap",
       "2",
       "360°",
       "120 Hz"
@@ -33,7 +38,7 @@
     {
      "key": "bridge",
      "cells": [
-      "**Full-wave bridge**, no center tap needed",
+      "**Full-wave bridge**",
       "4",
       "360°",
       "120 Hz"
@@ -50,6 +55,10 @@
   {
    "type": "list",
    "items": [
+    {
+     "term": "Transformer",
+     "text": "The two-diode full-wave circuit uses a center-tapped transformer; the bridge needs no center tap"
+    },
     {
      "term": "Unfiltered output",
      "text": "Pulses of DC; full-wave pulses come at **twice** the input frequency"

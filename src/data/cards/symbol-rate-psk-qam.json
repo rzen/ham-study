@@ -46,22 +46,6 @@
      "text": "Change phase at the RF zero crossing; PSK31 uses sinusoidal pulses"
     },
     {
-     "term": "Parity bit",
-     "text": "Detects some errors (an odd number of flipped bits); corrects none"
-    },
-    {
-     "term": "ARQ",
-     "text": "Bad blocks are resent; after too many failed tries the link drops"
-    },
-    {
-     "term": "FEC",
-     "text": "Extra bits sent in advance let the receiver repair errors"
-    },
-    {
-     "term": "Coding rate 3/4",
-     "text": "3 of every 4 bits are data; 1 of 4 (25%) is FEC"
-    },
-    {
      "term": "DVB-T (digital TV)",
      "text": "OFDM carriers modulated with QPSK or QAM"
     }
@@ -97,6 +81,39 @@
       "Varicode (PSK31)",
       "Variable",
       "Short codes for common characters: more text in the same bandwidth"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Error control",
+    "What it does"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Parity bit",
+      "Detects some errors (an odd number of flipped bits); corrects none"
+     ]
+    },
+    {
+     "cells": [
+      "ARQ",
+      "Bad blocks are resent; after too many failed tries the link drops"
+     ]
+    },
+    {
+     "cells": [
+      "FEC",
+      "Extra bits sent in advance let the receiver repair errors"
+     ]
+    },
+    {
+     "cells": [
+      "Coding rate 3/4",
+      "3 of every 4 bits are data; 1 of 4 (25%) is FEC"
      ]
     }
    ]

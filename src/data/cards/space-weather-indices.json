@@ -78,19 +78,45 @@
    ]
   },
   {
+   "type": "table",
+   "columns": [
+    "From the Sun",
+    "Reaches Earth",
+    "Effect"
+   ],
+   "rows": [
+    {
+     "key": "flare",
+     "cells": [
+      "Flare (X-rays)",
+      "about 8 minutes",
+      "Sudden **D-region** blackout on the sunlit side"
+     ]
+    },
+    {
+     "key": "cme",
+     "cells": [
+      "CME",
+      "about 15 hours to several days",
+      "Geomagnetic storm, absorption on paths through the **auroral oval**"
+     ]
+    },
+    {
+     "key": "coronal-hole",
+     "cells": [
+      "Coronal hole",
+      "",
+      "Fast charged particles from the Sun disturb HF"
+     ]
+    }
+   ]
+  },
+  {
    "type": "list",
    "items": [
     {
-     "term": "Flare",
-     "text": "X-rays arrive in about 8 minutes: sudden **D-region** blackout on the sunlit side"
-    },
-    {
-     "term": "CME",
-     "text": "arrives in about 15 hours to several days: geomagnetic storm, absorption on paths through the **auroral oval**"
-    },
-    {
-     "term": "Coronal hole",
-     "text": "fast charged particles from the Sun disturb HF"
+     "term": "Sudden HF noise",
+     "text": "broad rise in background noise points to a flare or CME"
     },
     {
      "term": "26–28 days",
@@ -99,18 +125,29 @@
     {
      "term": "20 m",
      "text": "usually open worldwide by day at **any point** of the solar cycle"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Prediction and reporting",
+    "What it gives"
+   ],
+   "rows": [
+    {
+     "key": "voacap",
+     "cells": [
+      "VOACAP",
+      "Software that **predicts HF** paths: MUF, signal strength, reliability"
+     ]
     },
     {
-     "term": "Sudden HF noise",
-     "text": "broad rise in background noise points to a flare or CME"
-    },
-    {
-     "term": "VOACAP",
-     "text": "software that **predicts HF** paths: MUF, signal strength, reliability"
-    },
-    {
-     "term": "PSK Reporter, RBN, WSPRnet",
-     "text": "**observed** reception reports from digital and CW signals"
+     "key": "reception-reports",
+     "cells": [
+      "PSK Reporter, RBN, WSPRnet",
+      "**Observed** reception reports from digital and CW signals"
+     ]
     }
    ]
   },

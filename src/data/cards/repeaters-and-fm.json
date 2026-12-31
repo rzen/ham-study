@@ -30,56 +30,104 @@
    ]
   },
   {
-   "type": "list",
-   "items": [
+   "type": "table",
+   "columns": [
+    "Access tones",
+    "What it means"
+   ],
+   "rows": [
     {
-     "term": "Offset",
-     "text": "Difference between a repeater's transmit and receive frequencies"
+     "cells": [
+      "CTCSS",
+      "Sub-audible tone sent with your voice to open the repeater's squelch"
+     ]
     },
     {
-     "term": "CTCSS",
-     "text": "Sub-audible tone sent with your voice to open the repeater's squelch"
+     "cells": [
+      "DCS",
+      "Digital code that does the same job as CTCSS"
+     ]
     },
     {
-     "term": "DCS",
-     "text": "Digital code that does the same job as CTCSS"
-    },
-    {
-     "term": "DTMF",
-     "text": "Keypad signaling: two audio tones at once"
-    },
-    {
-     "term": "Can hear, can't get in",
-     "text": "Check the offset, CTCSS tone and DCS code"
-    },
-    {
-     "term": "Distorted or dropping audio",
-     "text": "Talking too loud or close, off frequency, or poor location"
+     "cells": [
+      "DTMF",
+      "Keypad signaling: two audio tones at once"
+     ]
     }
    ]
   },
   {
-   "type": "list",
-   "items": [
+   "type": "table",
+   "columns": [
+    "Operating",
+    "What it means"
+   ],
+   "rows": [
     {
-     "term": "Simplex",
-     "text": "Same frequency both ways; keeps the repeater free"
+     "cells": [
+      "Offset",
+      "Difference between a repeater's transmit and receive frequencies"
+     ]
     },
     {
-     "term": "Reverse button",
-     "text": "Listen on the repeater's input: can you hear the other station directly?"
+     "cells": [
+      "Simplex",
+      "Same frequency both ways; keeps the repeater free"
+     ]
     },
     {
-     "term": "Squelch",
-     "text": "Mutes the noise when no signal; open it fully to hear a very weak one"
+     "cells": [
+      "Reverse button",
+      "Listen on the repeater's input: can you hear the other station directly?"
+     ]
     },
     {
-     "term": "Linked repeaters",
-     "text": "What one receives, all of them transmit"
+     "cells": [
+      "Squelch",
+      "Mutes the noise when no signal; open it fully to hear a very weak one"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Trouble",
+    "What it means"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Can hear, can't get in",
+      "Check the offset, CTCSS tone and DCS code"
+     ]
     },
     {
-     "term": "Frequency coordinator",
-     "text": "Recommends repeater and auxiliary channels; chosen by local amateurs eligible to run them"
+     "cells": [
+      "Distorted or dropping audio",
+      "Talking too loud or close, off frequency, or poor location"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "System",
+    "What it means"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Linked repeaters",
+      "What one receives, all of them transmit"
+     ]
+    },
+    {
+     "cells": [
+      "Frequency coordinator",
+      "Recommends repeater and auxiliary channels; chosen by local amateurs eligible to run them"
+     ]
     }
    ]
   }

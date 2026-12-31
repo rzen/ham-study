@@ -1,0 +1,23 @@
+<svg viewBox="0 0 400 212">
+<text class="t-lg b" x="100" y="22" text-anchor="middle">Series</text>
+<text class="t-lg b" x="300" y="22" text-anchor="middle">Parallel</text>
+<line class="s-faint thin" x1="200" y1="12" x2="200" y2="208"/>
+<path class="s-fg f-none" d="M30 60H170V140H30z"/>
+<rect class="f-surface s-fg" x="55" y="52" width="40" height="16"/>
+<rect class="f-surface s-fg" x="110" y="52" width="40" height="16"/>
+<circle class="f-surface s-fg" cx="30" cy="100" r="14"/>
+<text class="t b" x="30" y="105" text-anchor="middle">E</text>
+<path class="s-accent f-none" d="M70 120H128l-7 -4M128 120l-7 4"/>
+<text class="t b f-accent" x="100" y="110" text-anchor="middle">I</text>
+<text class="t b" x="100" y="178" text-anchor="middle">same current</text>
+<text class="t-sm f-muted" x="100" y="198" text-anchor="middle">voltage divides</text>
+<path class="s-fg f-none" d="M230 60H360V140H230zM310 60V140"/>
+<rect class="f-surface s-fg" x="302" y="80" width="16" height="40"/>
+<rect class="f-surface s-fg" x="352" y="80" width="16" height="40"/>
+<circle class="f-surface s-fg" cx="230" cy="100" r="14"/>
+<text class="t b" x="230" y="105" text-anchor="middle">E</text>
+<circle class="f-fg" cx="310" cy="60" r="3"/>
+<circle class="f-fg" cx="310" cy="140" r="3"/>
+<text class="t b" x="300" y="178" text-anchor="middle">same voltage</text>
+<text class="t-sm f-muted" x="300" y="198" text-anchor="middle">current splits and adds</text>
+</svg>

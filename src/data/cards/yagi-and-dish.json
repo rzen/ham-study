@@ -3,6 +3,7 @@
  "title": "Yagi and dish design facts",
  "summary": "What each Yagi element does, circular polarization, and how dish gain scales.",
  "blocks": [
+  {"type": "figure", "name": "yagi-and-dish", "alt": "Three-element Yagi seen from above. The elements cross the boom: the reflector at the back is a few percent longer than the driven element and is inductive; the driven element is about half a wavelength and is the only one connected to the feed line; the director in front is a few percent shorter and is capacitive. Maximum radiation is forward, past the director.", "caption": "Length differences are exaggerated."},
   {
    "type": "table",
    "columns": [
@@ -79,19 +80,19 @@
    ]
   },
   {
-   "type": "photos",
-   "items": [
-    { "image": "yagi-antenna", "label": "Yagi antenna with four elements (inset: close-up of a fitting)" },
-    { "image": "dish-antenna", "label": "Parabolic dish antenna (a large one, 11 m)" }
-   ]
-  },
-  {
    "type": "formulas",
    "items": [
     {
      "expr": "G = η (πD / λ)²",
      "label": "ideal parabolic dish gain (ratio over isotropic); η = efficiency, D = diameter"
     }
+   ]
+  },
+  {
+   "type": "photos",
+   "items": [
+    { "image": "yagi-antenna", "label": "Yagi antenna with four elements (inset: close-up of a fitting)" },
+    { "image": "dish-antenna", "label": "Parabolic dish antenna (a large one, 11 m)" }
    ]
   }
  ],

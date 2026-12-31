@@ -70,45 +70,70 @@
    ]
   },
   {
-   "type": "list",
-   "items": [
-    {
-     "term": "Pay",
-     "text": "no communications for hire or material compensation; exceptions include a teacher using a station in classroom instruction"
-    },
-    {
-     "term": "Business",
-     "text": "no matters in which you or your employer have a financial interest; you may occasionally (not regularly) offer ham gear for sale or trade"
-    },
-    {
-     "term": "Hidden meaning",
-     "text": "no encoding to obscure meaning, mesh networks included"
-    },
-    {
-     "term": "Coding exceptions",
-     "text": "space telecommand; telemetry and model-craft control do not count as codes"
-    },
-    {
-     "term": "Broadcasting",
-     "text": "no broadcasting (meant for the general public), program production or news gathering; exception: immediate safety of life or property, with no other means"
-    },
-    {
-     "term": "Content",
-     "text": "no music on phone (rare exception), obscenity, false signals or help to crime"
-    },
-    {
-     "term": "Beacon limits",
-     "text": "one signal per band per location, 100 W; automatic on HF only in 28.20–28.30 MHz"
-    },
-    {
-     "term": "Beacon limits",
-     "text": "one signal per band per location, 100 W; automatic on HF only in 28.20–28.30 MHz"
-    }
-   ]
+   "type": "text",
+   "text": "**Also one-way:** any station may send brief one-way transmissions to adjust equipment or make contact, plus emergency traffic, Morse practice and information bulletins."
   },
   {
    "type": "text",
-   "text": "Any station may also send brief one-way transmissions to adjust equipment or make contact, plus emergency traffic, Morse practice and information bulletins."
+   "text": "**Beacon limits:** one signal per band per location, 100 W; automatic on HF only in 28.20–28.30 MHz."
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Never",
+    "What is barred",
+    "Exception, or what does not count"
+   ],
+   "rows": [
+    {
+     "key": "pay",
+     "cells": [
+      "Pay",
+      "Communications for hire or **material compensation**",
+      "A teacher using a station in classroom instruction"
+     ]
+    },
+    {
+     "key": "business",
+     "cells": [
+      "Business",
+      "Matters in which you or your employer have a **financial interest**",
+      "You may occasionally (not regularly) offer ham gear for sale or trade"
+     ]
+    },
+    {
+     "key": "hidden-meaning",
+     "cells": [
+      "Secrecy",
+      "Encoding to **obscure meaning**, mesh networks included",
+      "Space telecommand; telemetry and model-craft control do not count as codes"
+     ]
+    },
+    {
+     "key": "broadcasting",
+     "cells": [
+      "Broadcasts",
+      "**Broadcasting** (meant for the general public), program production or news gathering",
+      "Immediate safety of life or property, with no other means"
+     ]
+    },
+    {
+     "key": "music",
+     "cells": [
+      "Music",
+      "**Music** on phone",
+      "Rare exception"
+     ]
+    },
+    {
+     "key": "content",
+     "cells": [
+      "Content",
+      "Obscenity, false signals or help to crime",
+      ""
+     ]
+    }
+   ]
   }
  ],
  "sources": [

@@ -1,0 +1,27 @@
+<svg viewBox="0 0 400 312">
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path class="f-accent" d="M0 0L8 4L0 8z"/></marker></defs>
+<rect class="s-muted" x="40" y="14" width="150" height="284" rx="70"/>
+<line class="s-fg thick" x1="70" y1="58" x2="160" y2="58"/>
+<line class="s-fg dash thick" x1="68" y1="112" x2="162" y2="112"/>
+<line class="s-fg dash thick" x1="68" y1="154" x2="162" y2="154"/>
+<line class="s-fg dash thick" x1="68" y1="196" x2="162" y2="196"/>
+<path class="s-fg thick" d="M76 258 L76 246 L154 246 L154 258"/>
+<path class="s-muted" d="M96 298 L96 276 L106 262 L115 276 L124 262 L134 276 L134 298"/>
+<line class="s-accent" x1="115" y1="236" x2="115" y2="70" marker-end="url(#arrow)"/>
+<line class="s-muted thin" x1="162" y1="58" x2="214" y2="58"/>
+<text class="t" x="220" y="63" text-anchor="start">plate (anode)</text>
+<line class="s-muted thin" x1="164" y1="112" x2="214" y2="112"/>
+<text class="t" x="220" y="117" text-anchor="start">suppressor grid</text>
+<line class="s-muted thin" x1="164" y1="154" x2="214" y2="154"/>
+<text class="t b" x="220" y="159" text-anchor="start">screen grid</text>
+<line class="s-muted thin" x1="164" y1="196" x2="214" y2="196"/>
+<text class="t b" x="220" y="201" text-anchor="start">control grid</text>
+<line class="s-muted thin" x1="164" y1="246" x2="214" y2="246"/>
+<text class="t" x="220" y="251" text-anchor="start">cathode</text>
+<text class="t-sm f-muted" x="220" y="281" text-anchor="start">heater</text>
+<line class="s-muted thin" x1="140" y1="276" x2="214" y2="276"/>
+<text class="t-lg b" x="8" y="20" text-anchor="start">+</text>
+<line class="s-muted thin" x1="20" y1="15" x2="66" y2="52"/>
+<text class="t-sm f-accent" x="220" y="89" text-anchor="start">electrons</text>
+<line class="s-accent thin dot" x1="214" y1="85" x2="121" y2="85"/>
+</svg>

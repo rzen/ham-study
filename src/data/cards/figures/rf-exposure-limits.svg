@@ -1,0 +1,34 @@
+<svg viewBox="0 0 400 250">
+  <!-- x = log10(MHz), y = log10(mW/cm2), from 47 CFR 1.1310 as given in the card's table -->
+  <rect class="f-accent-soft" x="167.1" y="30" width="61.6" height="176"/>
+  <text class="t-sm b" x="197.9" y="22" text-anchor="middle">strictest</text>
+  <text class="t-sm f-muted" x="8" y="18">mW/cm²</text>
+  <line class="s-faint thin" x1="44" y1="46.0" x2="384" y2="46.0"/>
+  <text class="t-sm mono f-muted" x="36" y="50.0" text-anchor="end">100</text>
+  <line class="s-faint thin" x1="44" y1="115.4" x2="384" y2="115.4"/>
+  <text class="t-sm mono f-muted" x="36" y="119.4" text-anchor="end">5</text>
+  <line class="s-faint thin" x1="44" y1="152.7" x2="384" y2="152.7"/>
+  <text class="t-sm mono f-muted" x="36" y="156.7" text-anchor="end">1</text>
+  <line class="s-faint thin" x1="44" y1="190.0" x2="384" y2="190.0"/>
+  <text class="t-sm mono f-muted" x="36" y="194.0" text-anchor="end">0.2</text>
+
+  <polyline class="s-accent thick f-none" points="44.0,46.0 105.6,46.0 167.1,152.7 228.7,152.7 271.7,115.4 384.0,115.4"/>
+  <polyline class="s-fg thick dash f-none" points="44.0,46.0 84.0,46.0 167.1,190.0 228.7,190.0 271.7,152.7 384.0,152.7"/>
+
+  <text class="t-sm b f-accent" x="384" y="105.4" text-anchor="end">controlled</text>
+  <text class="t-sm b" x="384" y="171" text-anchor="end">uncontrolled</text>
+  <text class="t-sm" x="384" y="187" text-anchor="end">(dashed)</text>
+
+  <line class="s-muted" x1="44" y1="206" x2="392" y2="206"/>
+  <path class="s-muted thin" d="M44.0 206v6"/>
+  <text class="t-sm mono f-muted" x="44.0" y="226" text-anchor="middle">0.3</text>
+  <path class="s-muted thin" d="M105.6 206v6"/>
+  <text class="t-sm mono f-muted" x="105.6" y="226" text-anchor="middle">3</text>
+  <path class="s-muted thin" d="M167.1 206v6"/>
+  <text class="t-sm mono f-muted" x="167.1" y="226" text-anchor="middle">30</text>
+  <path class="s-muted thin" d="M228.7 206v6"/>
+  <text class="t-sm mono f-muted" x="228.7" y="226" text-anchor="middle">300</text>
+  <path class="s-muted thin" d="M271.7 206v6"/>
+  <text class="t-sm mono f-muted" x="271.7" y="226" text-anchor="middle">1500</text>
+  <text class="t-sm f-muted" x="384" y="244" text-anchor="end">frequency, MHz</text>
+</svg>

@@ -36,6 +36,7 @@
     }
    ]
   },
+  {"type": "figure", "name": "link-budget", "alt": "Signal level along the worked example link. Transmitter +37 dBm; after 2 dB of feed line loss +35 dBm; after a 9 dBi antenna +44 dBm; after 130 dB of path loss −86 dBm; after a 12 dBi receive antenna −74 dBm. The receiver needs −110 dBm (MDS −120 dBm plus 10 dB SNR), so the margin is 36 dB.", "caption": "The worked example below as signal levels."},
   {
    "type": "table",
    "columns": [
@@ -47,42 +48,42 @@
      "key": "tx",
      "cells": [
       "Transmit 5 W",
-      "+37 dBm"
+      "+37 dBm"
      ]
     },
     {
      "key": "cable",
      "cells": [
       "Feed line −2 dB",
-      "+35 dBm"
+      "+35 dBm"
      ]
     },
     {
      "key": "tx-gain",
      "cells": [
       "Antenna +9 dBi",
-      "+44 dBm"
+      "+44 dBm"
      ]
     },
     {
      "key": "path",
      "cells": [
       "Path −130 dB",
-      "−86 dBm"
+      "−86 dBm"
      ]
     },
     {
      "key": "rx-gain",
      "cells": [
       "Antenna +12 dBi",
-      "−74 dBm"
+      "−74 dBm"
      ]
     },
     {
      "key": "need",
      "cells": [
       "Needs MDS −120 dBm + 10 dB SNR",
-      "−110 dBm"
+      "−110 dBm"
      ]
     },
     {

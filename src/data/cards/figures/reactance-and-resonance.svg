@@ -1,0 +1,23 @@
+<svg viewBox="0 0 400 266">
+  <!-- axes -->
+  <line class="s-muted" x1="40" y1="180" x2="388" y2="180"/>
+  <line class="s-muted" x1="40" y1="180" x2="40" y2="16"/>
+  <text class="t-sm f-muted" x="34" y="24" text-anchor="end">X</text>
+  <text class="t-sm f-muted" x="388" y="196" text-anchor="end">frequency</text>
+  <!-- resonance -->
+  <line class="s-muted dash" x1="200" y1="62" x2="200" y2="258"/>
+  <text class="t-sm b" x="200" y="50" text-anchor="middle">resonance, f₀</text>
+  <!-- reactances: told apart by solid and by their labels -->
+  <line class="s-accent thick" x1="40" y1="180" x2="376.0" y2="33.0"/>
+  <path class="s-fg thick f-none" d="M113.6 27.8 L120.0 40.0 L128.0 52.7 L136.0 63.3 L152.0 80.0 L168.0 92.5 L184.0 102.2 L200.0 110.0 L224.0 119.1 L248.0 126.2 L280.0 133.3 L312.0 138.8 L344.0 143.2 L376.0 146.7"/>
+  <text class="b" x="88" y="30">X<tspan class="t-sm" dy="4">C</tspan></text>
+  <text class="b f-accent" x="352" y="28" text-anchor="end">X<tspan class="t-sm" dy="4">L</tspan></text>
+  <!-- what each circuit looks like on each side -->
+  <line class="s-faint" x1="12" y1="206" x2="388" y2="206"/>
+  <text class="t-sm f-muted" x="12" y="228">series</text>
+  <text x="132" y="228" text-anchor="middle">capacitive</text>
+  <text x="292" y="228" text-anchor="middle">inductive</text>
+  <text class="t-sm f-muted" x="12" y="254">parallel</text>
+  <text x="132" y="254" text-anchor="middle">inductive</text>
+  <text x="292" y="254" text-anchor="middle">capacitive</text>
+</svg>

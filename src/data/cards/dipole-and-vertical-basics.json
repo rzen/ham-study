@@ -17,6 +17,11 @@
    ]
   },
   {
+   "type": "figure",
+   "name": "dipole-and-vertical-basics",
+   "alt": "Left, a half-wave dipole seen from above: its pattern is a figure-eight, strongest broadside to the wire and weak off the ends. Right, two quarter-wave ground planes: with flat radials the feed point is about 35 ohms; with the radials sloped down it is about 50 ohms."
+  },
+  {
    "type": "table",
    "columns": [
     "Antenna",

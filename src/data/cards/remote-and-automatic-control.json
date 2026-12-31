@@ -42,11 +42,19 @@
    ]
   },
   {
+   "type": "text",
+   "text": "**Remote control**"
+  },
+  {
    "type": "list",
    "items": [
     {
      "term": "Radio control link",
      "text": "must use an auxiliary station; fiber or telecom links count as wireline"
+    },
+    {
+     "term": "Auxiliary station",
+     "text": "control operator must be Technician, General, Advanced or Extra"
     },
     {
      "term": "Posted at a remote site",
@@ -57,25 +65,22 @@
      "text": "protect it against unauthorized transmissions"
     },
     {
-     "term": "Auxiliary station",
-     "text": "control operator must be Technician, General, Advanced or Extra"
-    },
-    {
      "term": "Station ID",
      "text": "no special indicator is required for remote operation"
     },
     {
-     "term": "Message forwarding",
-     "text": "originating station's control operator is primarily accountable"
-    },
-    {
-     "term": "First forwarder",
-     "text": "must authenticate the sender or accept accountability"
-    },
-    {
      "term": "Latency",
      "text": "delay between your action and the change in the transmitted signal"
-    },
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "**Automatic digital stations**"
+  },
+  {
+   "type": "list",
+   "items": [
     {
      "term": "Auto digital (RTTY/data)",
      "text": "anywhere on 6 m and shorter; on HF only in small segments of 80–10 m"
@@ -83,6 +88,23 @@
     {
      "term": "Outside those segments",
      "text": "may only answer a locally or remotely controlled station, 500 Hz wide at most"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "**Forwarded messages**"
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Message forwarding",
+     "text": "originating station's control operator is primarily accountable"
+    },
+    {
+     "term": "First forwarder",
+     "text": "must authenticate the sender or accept accountability"
     }
    ]
   }

@@ -3,6 +3,7 @@
  "title": "Receiving and direction-finding antennas",
  "summary": "Patterns and key design points of low-band receiving and DF antennas.",
  "blocks": [
+  {"type": "figure", "name": "receiving-and-df-antennas", "alt": "A small loop has a figure-eight pattern with two nulls 180° apart. Adding the signal of an omnidirectional sense antenna gives a cardioid, which has only one null.", "caption": "A sense antenna removes one of the loop’s two nulls, resolving the 180° ambiguity."},
   {
    "type": "table",
    "columns": [

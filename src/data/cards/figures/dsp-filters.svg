@@ -1,0 +1,47 @@
+<svg viewBox="0 0 400 206">
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8"
+            markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path class="f-fg" d="M0 0L8 4L0 8z"/>
+    </marker>
+  </defs>
+  <text class="t-sm f-muted" x="10" y="24">samples in</text>
+  <line class="s-fg" x1="10" y1="46" x2="66" y2="46"/>
+  <rect class="f-faint s-fg" x="66" y="32" width="48" height="28"/>
+  <text class="t-sm" x="90" y="51" text-anchor="middle">delay</text>
+  <line class="s-fg" x1="114" y1="46" x2="166" y2="46"/>
+  <rect class="f-faint s-fg" x="166" y="32" width="48" height="28"/>
+  <text class="t-sm" x="190" y="51" text-anchor="middle">delay</text>
+  <line class="s-fg" x1="214" y1="46" x2="266" y2="46"/>
+  <rect class="f-faint s-fg" x="266" y="32" width="48" height="28"/>
+  <text class="t-sm" x="290" y="51" text-anchor="middle">delay</text>
+  <line class="s-fg" x1="314" y1="46" x2="340" y2="46"/>
+  <circle class="f-accent" cx="40" cy="46" r="5"/>
+  <line class="s-fg" x1="40" y1="46" x2="40" y2="88" marker-end="url(#arrow)"/>
+  <circle class="f-surface s-fg" cx="40" cy="104" r="15"/>
+  <text x="40" y="109" text-anchor="middle">×</text>
+  <line class="s-fg" x1="40" y1="119" x2="40" y2="150"/>
+  <circle class="f-accent" cx="140" cy="46" r="5"/>
+  <line class="s-fg" x1="140" y1="46" x2="140" y2="88" marker-end="url(#arrow)"/>
+  <circle class="f-surface s-fg" cx="140" cy="104" r="15"/>
+  <text x="140" y="109" text-anchor="middle">×</text>
+  <line class="s-fg" x1="140" y1="119" x2="140" y2="150"/>
+  <circle class="f-accent" cx="240" cy="46" r="5"/>
+  <line class="s-fg" x1="240" y1="46" x2="240" y2="88" marker-end="url(#arrow)"/>
+  <circle class="f-surface s-fg" cx="240" cy="104" r="15"/>
+  <text x="240" y="109" text-anchor="middle">×</text>
+  <line class="s-fg" x1="240" y1="119" x2="240" y2="150"/>
+  <circle class="f-accent" cx="340" cy="46" r="5"/>
+  <line class="s-fg" x1="340" y1="46" x2="340" y2="88" marker-end="url(#arrow)"/>
+  <circle class="f-surface s-fg" cx="340" cy="104" r="15"/>
+  <text x="340" y="109" text-anchor="middle">×</text>
+  <line class="s-fg" x1="340" y1="119" x2="340" y2="150"/>
+  <text class="t-sm b f-accent" x="340" y="24" text-anchor="middle">taps</text>
+  <text class="t-sm f-muted" x="90" y="109" text-anchor="middle">weights</text>
+  <line class="s-fg" x1="40" y1="150" x2="340" y2="150"/>
+  <line class="s-fg" x1="190" y1="150" x2="190" y2="162" marker-end="url(#arrow)"/>
+  <rect class="f-accent-soft s-accent" x="166" y="164" width="48" height="30"/>
+  <text class="b" x="190" y="184" text-anchor="middle">sum</text>
+  <line class="s-fg" x1="214" y1="179" x2="270" y2="179" marker-end="url(#arrow)"/>
+  <text class="t-sm f-muted" x="280" y="184">filtered out</text>
+</svg>

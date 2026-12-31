@@ -33,6 +33,11 @@
       ]
     },
     {
+      "type": "figure",
+      "name": "ohms-law-and-power",
+      "alt": "Two circuits, each a source with two resistors. Series: one path through both resistors; the current is the same through each and the voltage divides between them. Parallel: the resistors sit side by side; the voltage is the same across each and the current splits into branches that add up to the total."
+    },
+    {
       "type": "table",
       "columns": [
         "In the circuit",

@@ -38,6 +38,11 @@
    ]
   },
   {
+   "type": "figure",
+   "name": "flipflops-and-multivibrators",
+   "alt": "Square waves on one time scale: the input, then the output after one, two, three and four toggling flip-flops in a chain. Each output has half the frequency of the one above, so the input frequency is divided by 2, 4, 8 and 16."
+  },
+  {
    "type": "table",
    "columns": [
     "Flip-flops in a chain",

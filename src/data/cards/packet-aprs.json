@@ -3,6 +3,7 @@
  "title": "Packet, APRS, Winlink and mesh",
  "summary": "How packet and APRS data move, radio email, and what a ham mesh network is.",
  "blocks": [
+  {"type": "text", "text": "**Packet and APRS**"},
   {
    "type": "list",
    "items": [
@@ -15,19 +16,42 @@
      "text": "AX.25 packet radio; APRS uses **Unnumbered Information** (UI) frames: no connection, no ACK"
     },
     {
+     "term": "Frequency",
+     "text": "144.390 MHz in North America, typically 1200 baud"
+    },
+    {
+     "term": "Packet frame",
+     "text": "Header (addresses, routing), data and a checksum to detect errors"
+    },
+    {
+     "term": "Connected packet",
+     "text": "Bad or missing frames are sent again (automatic repeat request)"
+    },
+    {
      "term": "Relaying",
      "text": "Packet digipeaters repeat frames; internet gateways (iGates) feed online maps"
     },
     {
      "term": "WIDEn-N",
      "text": "n = hops requested, N = hops left: `WIDE3-1` asked for 3 and has 1 remaining"
-    },
-    {
-     "term": "Frequency",
-     "text": "144.390 MHz in North America, typically 1200 baud"
     }
    ]
   },
+  {"type": "text", "text": "**Winlink: email by radio**"},
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Winlink",
+     "text": "Email by radio on HF and VHF, via packet, PACTOR or VARA"
+    },
+    {
+     "term": "Winlink gateway",
+     "text": "The Remote Message Server; send a connect message on its published frequency"
+    }
+   ]
+  },
+  {"type": "text", "text": "**Mesh networks**"},
   {
    "type": "list",
    "items": [
@@ -46,27 +70,6 @@
     {
      "term": "Mesh content",
      "text": "Ham rules apply: no encoding to obscure meaning, no business interest"
-    }
-   ]
-  },
-  {
-   "type": "list",
-   "items": [
-    {
-     "term": "Packet frame",
-     "text": "Header (addresses, routing), data and a checksum to detect errors"
-    },
-    {
-     "term": "Connected packet",
-     "text": "Bad or missing frames are sent again (automatic repeat request)"
-    },
-    {
-     "term": "Winlink",
-     "text": "Email by radio on HF and VHF, via packet, PACTOR or VARA"
-    },
-    {
-     "term": "Winlink gateway",
-     "text": "The Remote Message Server; send a connect message on its published frequency"
     }
    ]
   }

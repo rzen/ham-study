@@ -4,6 +4,12 @@
  "summary": "Common oscillators and synthesizers, and what keeps them stable and clean.",
  "blocks": [
   {
+   "type": "figure",
+   "name": "oscillator-types",
+   "alt": "Where the positive feedback comes from in three oscillators. Colpitts: the tap between two capacitors, a capacitive divider. Hartley: a tap on a coil. Pierce: through a quartz crystal.",
+   "caption": "The feedback part only, not the whole circuit."
+  },
+  {
    "type": "table",
    "columns": [
     "Type",

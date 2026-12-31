@@ -1,0 +1,36 @@
+<svg viewBox="0 0 400 270">
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="12" markerHeight="12"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path class="f-accent" d="M0 0L8 4L0 8z"/>
+    </marker>
+  </defs>
+
+  <!-- boom, running back (left) to front (right) -->
+  <line class="s-muted" x1="48" y1="116" x2="328" y2="116"/>
+  <text class="t-sm f-muted" x="132" y="108" text-anchor="middle">boom</text>
+
+  <line class="s-fg thick" x1="68" y1="40" x2="68" y2="192"/>
+  <line class="s-accent thick" x1="196" y1="50" x2="196" y2="111"/>
+  <line class="s-accent thick" x1="196" y1="121" x2="196" y2="182"/>
+  <line class="s-fg thick" x1="308" y1="62" x2="308" y2="170"/>
+
+  <!-- feed line, to the driven element only -->
+  <path class="s-accent f-none" d="M196 111H204V196M196 121H188V196"/>
+  <text class="t-sm f-muted" x="196" y="212" text-anchor="middle">feed line</text>
+
+  <text class="b" x="68" y="28" text-anchor="middle">Reflector</text>
+  <text class="b f-accent" x="196" y="28" text-anchor="middle">Driven</text>
+  <text class="b" x="308" y="28" text-anchor="middle">Director</text>
+
+  <text class="t-sm" x="68" y="236" text-anchor="middle">a few % longer</text>
+  <text class="t-sm f-muted" x="68" y="254" text-anchor="middle">inductive</text>
+  <text class="t-sm" x="196" y="236" text-anchor="middle">about ½ λ</text>
+  <text class="t-sm f-muted" x="196" y="254" text-anchor="middle">near resonance</text>
+  <text class="t-sm" x="316" y="236" text-anchor="middle">a few % shorter</text>
+  <text class="t-sm f-muted" x="316" y="254" text-anchor="middle">capacitive</text>
+
+  <line class="s-accent thick" x1="326" y1="116" x2="392" y2="116" marker-end="url(#arrow)"/>
+  <text class="t-sm b f-accent" x="392" y="88" text-anchor="end">max</text>
+  <text class="t-sm b f-accent" x="392" y="104" text-anchor="end">signal</text>
+</svg>

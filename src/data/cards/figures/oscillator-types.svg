@@ -1,0 +1,35 @@
+<svg viewBox="0 0 400 200">
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9"
+            markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path class="f-accent" d="M0 0L8 4L0 8z"/>
+    </marker>
+  </defs>
+
+  <text class="b" x="66" y="22" text-anchor="middle">Colpitts</text>
+  <text class="b" x="200" y="22" text-anchor="middle">Hartley</text>
+  <text class="b" x="334" y="22" text-anchor="middle">Pierce</text>
+
+  <!-- Colpitts: two capacitors in series, tapped between them -->
+  <path class="s-fg" d="M46 40V63M46 73V117M46 127V150"/>
+  <path class="s-fg thick" d="M30 63H62M30 73H62M30 117H62M30 127H62"/>
+  <circle class="f-accent" cx="46" cy="95" r="4"/>
+  <line class="s-accent" x1="46" y1="95" x2="112" y2="95" marker-end="url(#arrow)"/>
+
+  <!-- Hartley: one coil, tapped part way -->
+  <path class="s-fg" d="M180 40V50C196 50 196 68 180 68C196 68 196 86 180 86C196 86 196 104 180 104C196 104 196 122 180 122C196 122 196 140 180 140V150"/>
+  <circle class="f-accent" cx="180" cy="104" r="4"/>
+  <line class="s-accent" x1="180" y1="104" x2="246" y2="104" marker-end="url(#arrow)"/>
+
+  <!-- Pierce: the signal fed back has passed through the crystal -->
+  <path class="s-fg" d="M326 40V68M326 122V140"/>
+  <path class="s-fg thick" d="M310 68H342M310 122H342"/>
+  <rect class="s-fg" x="312" y="80" width="28" height="30"/>
+  <circle class="f-accent" cx="326" cy="140" r="4"/>
+  <line class="s-accent" x1="326" y1="140" x2="388" y2="140" marker-end="url(#arrow)"/>
+
+  <text class="t-sm" x="66" y="172" text-anchor="middle">capacitive divider</text>
+  <text class="t-sm" x="200" y="172" text-anchor="middle">tapped coil</text>
+  <text class="t-sm" x="334" y="172" text-anchor="middle">quartz crystal</text>
+  <text class="t-sm f-accent" x="200" y="192" text-anchor="middle">arrows: the positive feedback</text>
+</svg>

@@ -4,6 +4,12 @@
  "summary": "Both Q formulas, bandwidth from Q, and what high Q does.",
  "blocks": [
   {
+   "type": "figure",
+   "name": "q-and-bandwidth",
+   "alt": "Power against frequency for two resonant circuits tuned to the same f₀. The high-Q curve is narrow and the low-Q curve is wide. Each bandwidth is measured between the two half-power (−3 dB) points.",
+   "caption": "BW is the full width between the half-power points."
+  },
+  {
    "type": "formulas",
    "items": [
     {
