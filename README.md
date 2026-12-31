@@ -3,6 +3,28 @@
 A self-study web app for the US amateur radio license exams. It is a fully
 static Astro site: no server, no accounts, all progress stays in the browser.
 
+**Live site: <https://rzen.github.io/ham-study/>**
+
+![Study mode: a question with the correct answer highlighted, its explanation with the quoted FCC rule, and the options rail](docs/screenshot.png)
+
+## Quick start
+
+To study, open the [live site](https://rzen.github.io/ham-study/); there is nothing to install or sign up for.
+
+1. Pick a license: Technician, General or Extra.
+2. Read in **Study** mode (answer and explanation shown), or switch to **Practice** in the rail to commit answers and keep score.
+3. Mark questions **Know it** or **Need follow-up** as you go, then filter to the follow-ups for another pass.
+4. Use **Save** in the rail to keep your progress in a file; **Restore** loads it on another browser or device.
+
+To run it yourself (Node 22.23.4 or later):
+
+```sh
+git clone https://github.com/rzen/ham-study.git
+cd ham-study
+npm install
+npm run dev     # then open the URL it prints
+```
+
 | License | Pool | Valid | Questions | Figures | Exam |
 |---|---|---|---|---|---|
 | Technician (Element 2) | 2026–2030 | July 1, 2026 – June 30, 2030 | 409 | 3 | 35 questions, 26 to pass |
