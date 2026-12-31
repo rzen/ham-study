@@ -115,6 +115,16 @@ export function parseImport(text: string): Result<Store> {
   return validateStore(value);
 }
 
+/** When a session file says it was saved, if it does. */
+export function exportedAt(text: string): string | undefined {
+  try {
+    const at = (JSON.parse(text) as Obj | null)?.exportedAt;
+    return typeof at === 'string' && !Number.isNaN(Date.parse(at)) ? at : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 export function serializeExport(store: Store, now = new Date()): string {
   return JSON.stringify({ app: APP_ID, exportedAt: now.toISOString(), ...store }, null, 2);
 }

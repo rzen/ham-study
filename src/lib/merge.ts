@@ -1,0 +1,179 @@
+// Combining a restored session file with the progress already in this browser.
+import { MAX_PRACTICE_RECORDS } from './session';
+import { POOL_IDS, type Flag, type FlagRecord, type PoolId, type PoolSession, type PracticeRecord, type Store } from './types';
+
+/** An unreadable time counts as the oldest. */
+const time = (iso: string): number => {
+  const t = Date.parse(iso);
+  return Number.isNaN(t) ? -Infinity : t;
+};
+
+/**
+ * A practice run's identity. Its counts grow as the run goes on, and runId only
+ * counts within one browser, so neither is part of it.
+ */
+const runKey = (r: PracticeRecord) => JSON.stringify([r.startedAt, r.order, r.scope]);
+
+const hasData = (s: PoolSession | undefined) =>
+  !!s && (Object.keys(s.flags).length > 0 || s.practice.length > 0 || s.startedAt !== undefined);
+
+/** A session nobody has done anything with, such as the one a pool page makes on first visit. */
+const isBlank = (s: PoolSession) =>
+  !hasData(s) && s.index === 0 && s.runAnswered.length === 0 && Object.keys(s.answers).length === 0;
+
+/** Any flags or practice history, in any pool. */
+export const hasProgress = (store: Store): boolean =>
+  Object.values(store.pools).some((s) => Object.keys(s.flags).length > 0 || s.practice.length > 0);
+
+/** True when the file already holds all the progress in `current`, so merging would add nothing. */
+export function isSuperset(current: Store, incoming: Store): boolean {
+  return POOL_IDS.every((pool) => {
+    const cur = current.pools[pool];
+    if (!cur || !hasData(cur)) return true;
+    const inc = incoming.pools[pool];
+    if (!inc) return false;
+
+    const flags = Object.entries(cur.flags).every(([id, mine]) => {
+      const theirs = Object.hasOwn(inc.flags, id) ? inc.flags[id] : undefined;
+      if (!theirs) return false;
+      const [a, b] = [time(theirs.at), time(mine.at)];
+      return a > b || (a === b && theirs.flag === mine.flag);
+    });
+
+    const runs = new Map(inc.practice.map((r) => [runKey(r), r]));
+    const practice = cur.practice.every((mine) => {
+      const theirs = runs.get(runKey(mine));
+      if (!theirs) return false;
+      const [a, b] = [time(theirs.lastAt), time(mine.lastAt)];
+      return (
+        a > b ||
+        (a === b && theirs.answered === mine.answered && theirs.correct === mine.correct && theirs.total === mine.total)
+      );
+    });
+
+    const started =
+      cur.startedAt === undefined || (inc.startedAt !== undefined && time(inc.startedAt) <= time(cur.startedAt));
+    return flags && practice && started;
+  });
+}
+
+function mergeFlags(current: Record<string, FlagRecord>, incoming: Record<string, FlagRecord>) {
+  const out = { ...current };
+  for (const [id, theirs] of Object.entries(incoming)) {
+    if (!Object.hasOwn(out, id) || time(theirs.at) > time(out[id]!.at)) out[id] = theirs;
+  }
+  return out;
+}
+
+/** Union of the two histories, oldest first, and the runId the current run should have. */
+function mergePractice(cur: PoolSession, inc: PoolSession): Pick<PoolSession, 'practice' | 'runId'> {
+  const runs = new Map(cur.practice.map((r) => [runKey(r), r]));
+  for (const theirs of inc.practice) {
+    const key = runKey(theirs);
+    const mine = runs.get(key);
+    if (!mine) runs.set(key, theirs);
+    else if (time(theirs.lastAt) > time(mine.lastAt)) runs.set(key, { ...theirs, runId: mine.runId });
+  }
+
+  const liveRecord = cur.practice.find((r) => r.runId === cur.runId);
+  const liveKey = liveRecord && runKey(liveRecord);
+  let practice = [...runs.values()].sort((a, b) => time(a.lastAt) - time(b.lastAt));
+  if (practice.length > MAX_PRACTICE_RECORDS) {
+    // The run in progress keeps its record, however old.
+    const live = practice.find((r) => runKey(r) === liveKey);
+    const kept = new Set(practice.filter((r) => r !== live).slice(-(MAX_PRACTICE_RECORDS - (live ? 1 : 0))));
+    practice = practice.filter((r) => r === live || kept.has(r));
+  }
+
+  // A record from the file must not share the current run's id, or one it will
+  // reach later: the next committed answer would overwrite that record.
+  const others = practice.filter((r) => runKey(r) !== liveKey);
+  if (!others.some((r) => r.runId >= cur.runId)) return { practice, runId: cur.runId };
+  let n = 0;
+  const runId = others.length;
+  return {
+    practice: practice.map((r) => ({ ...r, runId: runKey(r) === liveKey ? runId : n++ })),
+    runId,
+  };
+}
+
+function mergePool(cur: PoolSession, inc: PoolSession, now: Date): PoolSession {
+  // Nothing here to lose, so take the file's place in its run too.
+  if (isBlank(cur)) return inc;
+  const startedAt = [cur.startedAt, inc.startedAt]
+    .filter((t) => t !== undefined)
+    .sort((a, b) => Date.parse(a) - Date.parse(b))[0];
+  return {
+    ...cur,
+    ...mergePractice(cur, inc),
+    flags: mergeFlags(cur.flags, inc.flags),
+    ...(startedAt === undefined ? {} : { startedAt }),
+    updatedAt: now.toISOString(),
+  };
+}
+
+/**
+ * Keep both: the newer flag wins (the current one on a tie), practice histories
+ * are combined, and the current run stays where it is.
+ */
+export function mergeSessions(current: Store, incoming: Store, now: Date): Store {
+  const out: Store = { version: 1, pools: {} };
+  for (const pool of POOL_IDS) {
+    const cur = current.pools[pool];
+    const inc = incoming.pools[pool];
+    const merged = cur && inc ? mergePool(cur, inc, now) : (cur ?? inc);
+    if (merged) out.pools[pool] = merged;
+  }
+  return out;
+}
+
+export interface Tallies {
+  got: number;
+  followup: number;
+  runs: number;
+  startedAt: string | undefined;
+}
+
+export interface Sides<T> { current: T; incoming: T; merged: T }
+
+export interface FlagDifference extends Sides<Flag | undefined> { id: string }
+
+export interface PoolComparison {
+  pool: PoolId;
+  totals: Sides<Tallies>;
+  /** questions flagged differently here and in the file, in pool order */
+  differences: FlagDifference[];
+}
+
+function tallies(s: PoolSession | undefined): Tallies {
+  const flags = Object.values(s?.flags ?? {});
+  return {
+    got: flags.filter((f) => f.flag === 'got').length,
+    followup: flags.filter((f) => f.flag === 'followup').length,
+    runs: s?.practice.length ?? 0,
+    startedAt: s?.startedAt,
+  };
+}
+
+/** Side by side, for every pool with something to show on either side. */
+export function compareSessions(current: Store, incoming: Store, merged: Store): PoolComparison[] {
+  return POOL_IDS.flatMap((pool) => {
+    const cur = current.pools[pool];
+    const inc = incoming.pools[pool];
+    if (!hasData(cur) && !hasData(inc)) return [];
+    const flagOf = (s: PoolSession | undefined, id: string) =>
+      s && Object.hasOwn(s.flags, id) ? s.flags[id]!.flag : undefined;
+    const ids = [...new Set([...Object.keys(cur?.flags ?? {}), ...Object.keys(inc?.flags ?? {})])].sort();
+    const differences = ids.flatMap((id) => {
+      const [mine, theirs] = [flagOf(cur, id), flagOf(inc, id)];
+      return mine === theirs
+        ? []
+        : [{ id, current: mine, incoming: theirs, merged: flagOf(merged.pools[pool], id) }];
+    });
+    return [{
+      pool,
+      totals: { current: tallies(cur), incoming: tallies(inc), merged: tallies(merged.pools[pool]) },
+      differences,
+    }];
+  });
+}

@@ -50,8 +50,17 @@ Reference cards (115) are attached to questions in all three pools: 393 Technici
 - **Runs**: in order or shuffled, whole pool or chosen sections, with flag filters; reload resumes where you left off.
 - **End-of-run summary** with one-tap restart or a follow-ups-only run.
 - **Figures** from the pool shown with their questions, tap to enlarge.
-- **Portable progress**: save your session to a JSON file and restore it later.
+- **Portable progress**: save your session to a JSON file and restore it later. If this browser has progress the file does not, you can merge the two or replace yours.
 - **Keyboard shortcuts**, light and dark themes (follows the system until you choose in the rail), two panes on wide screens and one column on phones.
+
+## Session files
+
+**Save** writes the progress for every license to a JSON file. **Restore** loads it directly when the file already holds everything this browser does; otherwise it shows both sides, what a merge would give, and asks you to **Merge** or **Replace**. Merging works per license:
+
+- Flags: every flagged question from either side; where both flag it, the more recently set flag wins (this browser's on a tie). A flag you cleared after saving the file comes back.
+- Practice history: both histories combined, one entry per run (the later one where both have it), newest 100 kept.
+- Started date: the earlier of the two.
+- The current run (mode, order, scope, filter, position and answers): this browser's. A license you have not used here takes the file's.
 
 ## Run, build, test
 

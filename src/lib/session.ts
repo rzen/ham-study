@@ -63,7 +63,7 @@ export function upgrade(s: PoolSession, questions: readonly Question[]): PoolSes
   }
   if (out.runAnswered.length && !out.practice.some((r) => r.runId === out.runId)) {
     const lastAt = latest(out.runAnswered.flatMap((id) => out.answers[id]?.at ?? []));
-    if (lastAt !== undefined) out = { ...out, practice: [...out.practice, practiceRecord(out, questions, lastAt)] };
+    if (lastAt !== undefined) out = { ...out, practice: [...out.practice, practiceRecord(out, questions, lastAt)].slice(-MAX_PRACTICE_RECORDS) };
   }
   return out;
 }

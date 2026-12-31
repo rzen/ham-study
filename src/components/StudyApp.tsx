@@ -173,6 +173,10 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
 
   const sessionProps: SessionProps = {
     getStore: currentStore,
+    tidy: (store) => {
+      const incoming = store.pools[poolId];
+      return incoming ? { ...store, pools: { ...store.pools, [poolId]: S.reconcile(incoming, data.questions) } } : store;
+    },
     onLoad: (store) => {
       const incoming = store.pools[poolId];
       const next = incoming ? S.reconcile(incoming, data.questions) : S.newSession(data.questions);

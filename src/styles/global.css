@@ -606,6 +606,33 @@
   .figure-dialog::backdrop { background: rgb(0 0 0 / 0.7); }
   .figure-dialog img { display: block; width: 100%; max-height: 76vh; object-fit: contain; background: #fff; padding: 0.5rem; }
 
+  /* Restore: merge or replace. The explanation scrolls; the buttons stay. */
+  .restore-dialog {
+    margin: auto;
+    width: min(40rem, 100vw - 1.5rem);
+    max-width: none;
+    max-height: calc(100dvh - 1.5rem);
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 0.75rem;
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 0.9375rem;
+  }
+  .restore-dialog[open] { display: flex; flex-direction: column; }
+  .restore-dialog::backdrop { background: rgb(0 0 0 / 0.6); }
+  .restore-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.6rem; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 1rem; }
+  .restore-file { font-family: var(--font-mono); font-size: 0.75rem; color: var(--muted); }
+  .restore-pool { min-width: 0; margin-top: 0.4rem; }
+  .restore-scroll { overflow-x: auto; }
+  .restore-scroll .card-table { font-size: 0.8125rem; }
+  .restore-scroll .card-table tbody th { white-space: normal; }
+  .restore-scroll td.changed { background: var(--accent-soft); font-weight: 700; }
+  .restore-pool summary { padding: 0.45rem 0; color: var(--accent); font-weight: 600; }
+  .restore-list { max-height: 14rem; overflow-y: auto; }
+  .restore-list thead th { position: sticky; top: 0; background: var(--surface); }
+  .restore-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0.75rem 1rem; border-top: 1px solid var(--line); }
+
   /* The buttons sit above the question so they stay put under the pointer. */
   .nav-row {
     position: sticky;
