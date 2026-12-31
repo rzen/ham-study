@@ -1,0 +1,27 @@
+---
+import { withBase } from '../lib/url';
+import changelog from '../../CHANGELOG.md?raw';
+import Base from '../layouts/Base.astro';
+
+// CHANGELOG.md: a bold month on its own line, then one paragraph per change, newest first.
+const months: { name: string; entries: string[] }[] = [];
+for (const block of changelog.trim().split(/\n\s*\n/)) {
+  const heading = block.trim().match(/^\*\*(.+)\*\*$/);
+  if (heading) months.push({ name: heading[1]!, entries: [] });
+  else months.at(-1)?.entries.push(block.trim());
+}
+---
+
+<Base title="Changelog · Ham Study">
+  <a class="callsign hover:underline" href={withBase('/')}>&larr; Ham Study</a>
+  <h1 class="mt-3 text-2xl font-semibold tracking-tight">Changelog</h1>
+  <p class="mt-1 text-muted">What changed on this site, newest first.</p>
+  {months.map((month) => (
+    <section class="mt-6">
+      <h2 class="callsign">{month.name}</h2>
+      <ul class="mt-2 grid gap-2">
+        {month.entries.map((entry) => <li class="panel leading-relaxed">{entry}</li>)}
+      </ul>
+    </section>
+  ))}
+</Base>

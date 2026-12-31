@@ -10,4 +10,5 @@ export const UTILITY_LINKS: readonly UtilityLink[] = [
   { label: 'Reference cards', href: '/reference/' },
   { label: 'FCC Part 97', href: '/rules/' },
   { label: 'Acknowledgements', href: '/acknowledgements/' },
+  { label: 'Changelog', href: '/changelog/' },
 ];
