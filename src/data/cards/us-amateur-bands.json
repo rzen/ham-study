@@ -1,7 +1,7 @@
 {
  "id": "us-amateur-bands",
  "title": "US amateur bands (Amateur Extra)",
- "summary": "Band edges and phone segments for an Amateur Extra in ITU Region 2, from 2200 m to 13 cm.",
+ "summary": "Band edges and phone segments for an Amateur Extra in ITU Region 2, from 2200 m to 1 mm and above.",
  "blocks": [
   {
    "type": "html",
@@ -45,10 +45,6 @@
      ]
     }
    ]
-  },
-  {
-   "type": "text",
-   "text": "Higher bands: 5 cm 5.650–5.925 GHz; 3 cm 10.0–10.5 GHz; 1.2 cm 24.00–24.25 GHz; 6 mm 47.0–47.2 GHz; 4 mm 76–81 GHz; 2.5 mm 122.25–123.00 GHz; 2 mm 134–141 GHz; 1 mm 241–250 GHz; and everything above 275 GHz."
   },
   {
    "type": "text",

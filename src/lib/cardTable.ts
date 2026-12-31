@@ -2,12 +2,12 @@
 // built. The output is re-written from the parsed tree, so nothing that is not
 // named here can reach a page. The guide is docs/card-tables.md.
 import { DOMParser } from '@xmldom/xmldom';
-import { bandName, pointColumn } from './monospace';
+import { hangingNumber, pointColumn, splitBand } from './monospace';
 
 /** The only way a table gets a look: see "Card tables" in src/styles/global.css. */
 export const TABLE_CLASSES: ReadonlySet<string> = new Set([
   'spine', 'name', 'lo', 'hi', 'seg-lo', 'seg-hi', 'range', 'seg', 'note',
-  'hang-1', 'hang-d1', 'mono',
+  'hang-1', 'hang-d1', 'mono', 'shift-1', 'with-above', 'compact',
   'cont', 'divider',
   'terms', 'text', 'quiet',
   'codes', 'ask', 'say', 'exam', 'common',
@@ -59,6 +59,9 @@ interface XmlNode {
   attributes?: ArrayLike<{ name: string; value: string }>;
 }
 
+const classesOf = (node: XmlNode): string[] =>
+  Array.from(node.attributes ?? []).find((a) => a.name === 'class')?.value.split(/\s+/) ?? [];
+
 export interface CardTable {
   html: string;
   /** the data-row keys, in order; neighbouring rows may share one */
@@ -91,8 +94,10 @@ export function parseCardTable(source: string, name: string): CardTable {
   /** headings of the text columns of a `terms` table */
   const headings: string[] = [];
   let terms = false;
-  /** in a `mono` table, how to pad the numbers of each column */
-  const points = new Map<string, (value: string) => string>();
+  let mono = false;
+  /** in a `mono` table, how to pad the numbers of each column, for this tbody */
+  let points = new Map<string, (value: string) => string>();
+  const pointsOf = new Map<XmlNode, typeof points>();
   /** what the note column holds, when its heading says more than "Notes" */
   let noteHeading = '';
 
@@ -116,14 +121,25 @@ export function parseCardTable(source: string, name: string): CardTable {
     const classes = given.get('class')?.split(/\s+/) ?? [];
     if (tag === 'table') {
       terms = classes.includes('terms');
-      if (classes.includes('mono')) {
-        const found = Array.from((node as unknown as { getElementsByTagName(n: string): ArrayLike<XmlNode & { textContent: string }> }).getElementsByTagName('td'));
-        for (const column of NUMBERS) {
-          const own = found.filter((td) => Array.from(td.attributes ?? []).some((a) => a.name === 'class' && a.value.split(/\s+/).includes(column)));
-          points.set(column, pointColumn(own.map((td) => td.textContent.trim())));
+      mono = classes.includes('mono');
+      if (mono) {
+        const groups: XmlNode[][] = [];
+        for (const body of Array.from(node.childNodes).filter((n) => n.nodeName === 'tbody' && !classesOf(n).includes('divider'))) {
+          if (classesOf(body).includes('with-above') && groups.length) groups.at(-1)!.push(body);
+          else groups.push([body]);
+        }
+        for (const bodies of groups) {
+          const cells = bodies.flatMap((body) => Array.from(body.childNodes).flatMap((row) => Array.from(row.childNodes))).filter((n) => n.nodeName === 'td');
+          const having = (...wanted: string[]) =>
+            cells
+              .filter((td) => wanted.every((c) => classesOf(td).includes(c)))
+              .map((td) => (td as XmlNode & { textContent: string }).textContent.trim());
+          const own = new Map(NUMBERS.map((column) => [column, pointColumn(having(column), having(column, 'shift-1'))]));
+          for (const body of bodies) pointsOf.set(body, own);
         }
       }
     }
+    if (tag === 'tbody') points = pointsOf.get(node) ?? points;
 
     const key = given.get('data-row');
     if (key && key !== rows.at(-1)) {
@@ -156,14 +172,16 @@ export function parseCardTable(source: string, name: string): CardTable {
     }
     if (tag === 'col' || tag === 'br') return `<${tag}${attributes}>`;
     if (tag === 'th' || tag === 'td') inner = inner.trim();
-    if (points.size && tag === 'td') {
+    if (mono && tag === 'td') {
       const column = NUMBERS.find((c) => classes.includes(c));
       if (column) {
         if (!/^\d+(\.\d+)?$/.test(inner)) fail(`"${inner}" in a ${column} cell of a mono table is not a number`);
         inner = points.get(column)!(inner);
       }
     }
-    if (points.size && tag === 'th' && scope === 'row') inner = bandName(inner);
+    if (mono && tag === 'th' && scope === 'row') {
+      inner = `${hangingNumber(inner)}<span class="sr-only"> ${splitBand(inner).unit}</span>`;
+    }
     if (tag === 'th' && scope === 'col') {
       const heading = (node as XmlNode & { textContent: string }).textContent.replace(/\s+/g, ' ').trim();
       if (classes.includes('text')) headings.push(heading);

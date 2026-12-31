@@ -1,6 +1,6 @@
 <!-- 47 CFR 97.301(a), (b) (Region 2) and 97.305(c). See docs/card-tables.md. -->
 <table class="mono">
-  <caption>Frequencies are in kilohertz down to the 3000 kHz line and in megahertz after it.</caption>
+  <caption>Frequencies are in kilohertz down to the 3000 kHz line, in megahertz down to the 3000 MHz line, and in gigahertz after it. Bands are in meters, in centimeters from UHF and in millimeters in EHF.</caption>
   <thead>
     <tr>
       <th class="spine" scope="col" rowspan="2">Part of spectrum</th>
@@ -18,7 +18,7 @@
   </thead>
   <tbody>
     <tr data-row="2200m">
-      <th class="spine" scope="rowgroup"><abbr title="low frequency">LF</abbr> <span>30–300 kHz</span></th>
+      <th class="spine" scope="rowgroup"><abbr title="low frequency">LF</abbr> <span>30–300 kHz</span> <span>10–1 km</span></th>
       <th class="name" scope="row">2200 m</th>
       <td class="lo">135.7</td><td class="hi">137.8</td>
       <td class="seg" colspan="2">Entire band</td>
@@ -27,7 +27,7 @@
   </tbody>
   <tbody>
     <tr data-row="630m">
-      <th class="spine" scope="rowgroup" rowspan="2"><abbr title="medium frequency">MF</abbr> <span>300–3000 kHz</span></th>
+      <th class="spine" scope="rowgroup" rowspan="2"><abbr title="medium frequency">MF</abbr> <span>300–3000 kHz</span> <span>1000–100 m</span></th>
       <th class="name" scope="row">630 m</th>
       <td class="lo">472</td><td class="hi">479</td>
       <td class="seg" colspan="2">Entire band</td>
@@ -45,7 +45,7 @@
   </tbody>
   <tbody>
     <tr data-row="80m">
-      <th class="spine" scope="rowgroup" rowspan="10"><abbr title="high frequency">HF</abbr> <span>3–30 MHz</span></th>
+      <th class="spine" scope="rowgroup" rowspan="10"><abbr title="high frequency">HF</abbr> <span>3–30 MHz</span> <span>100–10 m</span></th>
       <th class="name" scope="row">80 m</th>
       <td class="lo">3.500</td><td class="hi">3.600</td>
       <td class="seg" colspan="2">None</td>
@@ -59,7 +59,7 @@
     </tr>
     <tr data-row="60m">
       <th class="name" scope="row">60 m</th>
-      <td class="lo hang-1">5.3515</td><td class="hi hang-1">5.3665</td>
+      <td class="lo hang-1 shift-1">5.3515</td><td class="hi hang-1 shift-1">5.3665</td>
       <td class="seg" colspan="2">Segment and channels</td>
       <td class="note">Also four channels centered on 5.332, 5.348, 5.373 and 5.405 MHz (100 W ERP). Segment limit 9.15 W ERP. Emissions up to 2.8 kHz wide. Phone, RTTY and data; no image.</td>
     </tr>
@@ -106,9 +106,9 @@
       <td class="note"></td>
     </tr>
   </tbody>
-  <tbody>
+  <tbody class="compact">
     <tr data-row="6m">
-      <th class="spine" scope="rowgroup" rowspan="4"><abbr title="very high frequency">VHF</abbr> <span>30–300 MHz</span></th>
+      <th class="spine" scope="rowgroup" rowspan="4"><abbr title="very high frequency">VHF</abbr> <span>30–300 MHz</span> <span>10–1 m</span></th>
       <th class="name" scope="row">6 m</th>
       <td class="lo">50</td><td class="hi">54</td>
       <td class="seg-lo hang-d1">50.1</td><td class="seg-hi">54</td>
@@ -131,9 +131,12 @@
       <td class="seg-lo">222</td><td class="seg-hi">225</td>
     </tr>
   </tbody>
-  <tbody>
+  <tbody class="divider">
+    <tr><td colspan="7"><span>bands in m above <strong>1 m = 100 cm</strong> in cm below</span></td></tr>
+  </tbody>
+  <tbody class="with-above compact">
     <tr data-row="70cm">
-      <th class="spine" scope="rowgroup" rowspan="5"><abbr title="ultra high frequency">UHF</abbr> <span>300–3000 MHz</span></th>
+      <th class="spine" scope="rowgroup" rowspan="5"><abbr title="ultra high frequency">UHF</abbr> <span>300–3000 MHz</span> <span>100–10 cm</span></th>
       <th class="name" scope="row">70 cm</th>
       <td class="lo">420</td><td class="hi">450</td>
       <td class="seg" colspan="2">Entire band</td>
@@ -161,6 +164,66 @@
       <td class="lo">2390</td><td class="hi">2450</td>
       <td class="seg" colspan="2">Entire band</td>
       <td class="note"></td>
+    </tr>
+  </tbody>
+  <tbody class="divider">
+    <tr><td colspan="7"><span>MHz above <strong>3000 MHz = 3 GHz</strong> GHz below</span></td></tr>
+  </tbody>
+  <tbody>
+    <tr data-row="5cm">
+      <th class="spine" scope="rowgroup" rowspan="3"><abbr title="super high frequency">SHF</abbr> <span>3–30 GHz</span> <span>10–1 cm</span></th>
+      <th class="name" scope="row">5 cm</th>
+      <td class="lo">5.650</td><td class="hi">5.925</td>
+      <td class="seg" colspan="2">Entire band</td>
+      <td class="note"></td>
+    </tr>
+    <tr data-row="3cm">
+      <th class="name" scope="row">3 cm</th>
+      <td class="lo">10.0</td><td class="hi">10.5</td>
+      <td class="seg" colspan="2">Entire band</td>
+      <td class="note"></td>
+    </tr>
+    <tr data-row="1.2cm">
+      <th class="name" scope="row">1.2 cm</th>
+      <td class="lo">24.00</td><td class="hi">24.25</td>
+      <td class="seg" colspan="2">Entire band</td>
+      <td class="note"></td>
+    </tr>
+  </tbody>
+  <tbody class="divider">
+    <tr><td colspan="7"><span>bands in cm above <strong>1 cm = 10 mm</strong> in mm below</span></td></tr>
+  </tbody>
+  <tbody>
+    <tr data-row="6mm">
+      <th class="spine" scope="rowgroup" rowspan="5"><abbr title="extremely high frequency">EHF</abbr> <span>30–300 GHz</span> <span>10–1 mm</span></th>
+      <th class="name" scope="row">6 mm</th>
+      <td class="lo">47.0</td><td class="hi">47.2</td>
+      <td class="seg" colspan="2">Entire band</td>
+      <td class="note"></td>
+    </tr>
+    <tr data-row="4mm">
+      <th class="name" scope="row">4 mm</th>
+      <td class="lo">76</td><td class="hi">81</td>
+      <td class="seg" colspan="2">Entire band</td>
+      <td class="note">316 W EIRP maximum.</td>
+    </tr>
+    <tr data-row="2.5mm">
+      <th class="name" scope="row">2.5 mm</th>
+      <td class="lo">122.25</td><td class="hi">123.00</td>
+      <td class="seg" colspan="2">Entire band</td>
+      <td class="note"></td>
+    </tr>
+    <tr data-row="2mm">
+      <th class="name" scope="row">2 mm</th>
+      <td class="lo">134</td><td class="hi">141</td>
+      <td class="seg" colspan="2">Entire band</td>
+      <td class="note"></td>
+    </tr>
+    <tr data-row="1mm">
+      <th class="name" scope="row">1 mm</th>
+      <td class="lo">241</td><td class="hi">250</td>
+      <td class="seg" colspan="2">Entire band</td>
+      <td class="note">Everything above 275 GHz is open too, past the top of EHF.</td>
     </tr>
   </tbody>
 </table>

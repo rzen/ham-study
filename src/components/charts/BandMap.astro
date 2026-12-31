@@ -1,8 +1,11 @@
 ---
 import part97 from '../../data/rules/part97.json';
-import { PARTS, bandChart, runs, type Band, type License, type Segment } from '../../lib/charts';
-import { bandName, pointColumn } from '../../lib/monospace';
+import { PARTS, alignment, bandChart, runs, wavelengths, type Band, type License, type Segment } from '../../lib/charts';
+import { hangingNumber, rangeColumn } from '../../lib/monospace';
 import AlignedRange from './AlignedRange.astro';
+import BandUnits from './BandUnits.astro';
+import HigherBands from './HigherBands.astro';
+import Power from './Power.astro';
 import SheetFooter from './SheetFooter.astro';
 
 const LICENSES: { id: License; title: string }[] = [
@@ -10,10 +13,9 @@ const LICENSES: { id: License; title: string }[] = [
   { id: 'general', title: 'General' },
   { id: 'technician', title: 'Technician' },
 ];
-const { bands, higher, region } = bandChart;
+const { bands, region } = bandChart;
 const groups = runs(bands, (b) => b.part).map((g) => ({ ...PARTS.find((p) => p.part === g.key)!, bands: g.items }));
 
-const range = (s: { low: string; high: string }) => `${s.low}–${s.high}`;
 const mode = { cw: 'CW only', all: 'all modes', dataonly: 'data only', noimage: 'CW, RTTY, data, phone (no image)', ssb: 'SSB phone', data: '', phone: '' };
 /** Split by license and by mode, with a bar; other bands are said in words. */
 const detailed = (b: Band) => b.part === 'HF' && !b.channels;
@@ -25,19 +27,21 @@ const continues = (list: Band[], i: number) => list[i - 1]?.band === list[i]!.ba
 /** Percent along the band. */
 const at = (b: Band, mhz: string) => ((Number(mhz) - Number(b.low)) / (Number(b.high) - Number(b.low))) * 100;
 const bar = (b: Band, s: Segment) => `left:${at(b, s.low).toFixed(3)}%;width:${(at(b, s.high) - at(b, s.low)).toFixed(3)}%`;
-/** Decimal points line up down every column, across the kHz and MHz parts. */
-const edge = pointColumn(bands.flatMap((b) => [b.low, b.high]));
-const ends = (segments: (Segment | undefined)[]) => segments.flatMap((s) => (s ? [s.low, s.high] : []));
-const inHf = bands.filter(detailed);
-const hf = pointColumn(ends(inHf.flatMap((b) => LICENSES.flatMap(({ id }) => b.use[id]))));
-const spoken = [0, 1].map((i) => pointColumn(ends(bands.filter((b) => b.use.technician.length && !detailed(b)).map((b) => b.use.extra[i]))));
+/** Decimal points line up within a part of the spectrum, and across VHF and UHF. */
+const placed = (b: Band, { low, high }: { low: string; high: string }) => ({ group: alignment(b.part), low, high, shifted: b.shifted });
+/** VHF and UHF edges are short, and stand closer together than the columns of the others. */
+const compact = (b: Band) => b.part === 'VHF' || b.part === 'UHF';
+const edges = [false, true].map((short) => rangeColumn(bands.filter((b) => compact(b) === short).map((b) => placed(b, b))));
+const edgesOf = (b: Band) => edges[Number(compact(b))]!(placed(b, b));
+const hf = rangeColumn(bands.filter(detailed).flatMap((b) => LICENSES.flatMap(({ id }) => b.use[id].map((s) => placed(b, s)))));
+const spoken = [0, 1].map((i) => rangeColumn(bands.filter((b) => b.use.technician.length && !detailed(b)).flatMap((b) => b.use.extra.slice(i, i + 1).map((s) => placed(b, s)))));
 const first = (list: Band[], i: number) => i === 0;
 ---
 
 <section class="sheet landscape band-map">
   <header class="sheet-header">
     <h1>US amateur band map</h1>
-    <p>{region} · rules as of {part97.asOf}</p>
+    <p>Bands in meters, centimeters in UHF · {region} · rules as of {part97.asOf}</p>
   </header>
   <table>
     <colgroup>
@@ -55,7 +59,7 @@ const first = (list: Band[], i: number) => i === 0;
       </tr>
       <tr>
         <th class="lo">Low</th><th class="hi">High</th>
-        {LICENSES.map((l) => <><th class="seg start"><i class="key data"></i>CW, RTTY, data</th><th class="seg"><i class="key phone"></i>Phone, image</th></>)}
+        {LICENSES.map((l) => <><th class="seg start low"><i class="key data"></i>CW, RTTY, data</th><th class="seg high split"><i class="key phone"></i>Phone, image</th></>)}
       </tr>
     </thead>
     {groups.map((group) => (
@@ -63,18 +67,25 @@ const first = (list: Band[], i: number) => i === 0;
         {group.part === 'HF' && (
           <tbody class="divider"><tr><td colspan="11"><span>kHz above <strong>3000 kHz = 3 MHz</strong> MHz below</span></td></tr></tbody>
         )}
+        {group.part === 'UHF' && <BandUnits columns={11} />}
         <tbody class={group.part.toLowerCase()}>
           {group.bands.map((b, i) => (
             <>
               <tr class:list={['line', { cont: continues(group.bands, i) }]}>
                 {first(group.bands, i) && (
                   <th class="spine" rowspan={group.bands.reduce((n, x) => n + rowsOf(x), 0)}>
-                    <b>{group.part}</b><small>{group.range}</small>
+                    <b>{group.part}</b><small>{group.range}</small><small>{wavelengths(group)}</small>
                   </th>
                 )}
-                <th class="band" rowspan={rowsOf(b)}>{continues(group.bands, i) ? '' : bandName(b.band)}</th>
-                <td class="lo" rowspan={rowsOf(b)}>{edge(b.low)}</td>
-                <td class="hi" rowspan={rowsOf(b)}>{edge(b.high)}</td>
+                <th class="band" rowspan={rowsOf(b)} set:html={continues(group.bands, i) ? '' : hangingNumber(b.band)} />
+                {compact(b) ? (
+                  <td class="edges" colspan="2"><AlignedRange range={edgesOf(b)} /></td>
+                ) : (
+                  <>
+                    <td class="lo" rowspan={rowsOf(b)}>{edgesOf(b).low}</td>
+                    <td class="hi" rowspan={rowsOf(b)}>{edgesOf(b).high}</td>
+                  </>
+                )}
                 {detailed(b) ? (
                   LICENSES.map(({ id }) => {
                     const low = find(b, id, 'data', 'cw');
@@ -83,30 +94,30 @@ const first = (list: Band[], i: number) => i === 0;
                       <td colspan="2" rowspan="2" class="seg start none">not available</td>
                     ) : (
                       <>
-                        <td class="seg start">{low ? <AlignedRange range={low} point={hf} /> : '—'}</td>
-                        <td class="seg">
-                          {low?.kind === 'cw' ? <em>CW only</em> : high ? <><AlignedRange range={high} point={hf} />{high.kind === 'ssb' && <em> SSB</em>}</> : '—'}
+                        <td class:list={['seg start', { low }]}>{low ? <AlignedRange range={hf(placed(b, low))} /> : <span class="none">none</span>}</td>
+                        <td class:list={['seg split', { high }]}>
+                          {low?.kind === 'cw' ? <em>CW only</em> : high ? <><AlignedRange range={hf(placed(b, high))} />{high.kind === 'ssb' && <em> SSB</em>}</> : <span class="none">none</span>}
                         </td>
                       </>
                     );
                   })
                 ) : b.use.technician.length ? (
                   <td colspan="6" class="words start">
-                    <b>All classes</b>
-                    {b.use.extra.map((s, k) => <span><code><AlignedRange range={s} point={spoken[k]!} /></code> <em>{mode[s.kind]}</em></span>)}
+                    <i>All classes</i>
+                    {b.use.extra.map((s, k) => <span><code><AlignedRange range={spoken[k]!(placed(b, s))} /></code> <em>{mode[s.kind]}</em></span>)}
                     {b.note && <small>{b.note}</small>}
                   </td>
                 ) : (
                   <>
                     <td colspan="4" class="words start">
-                      {b.channels && <b><code>{range(b)}</code> and channels <code>{b.channels.join(', ')}</code></b>}
+                      {b.channels && <p><code>{b.low}</code> to <code>{b.high}</code> and channels <code>{b.channels.join(', ')}</code></p>}
                       {b.use.extra.map((s) => <span>{!b.channels && 'Entire band, '}<em>{mode[s.kind]}</em></span>)}
                       {b.note && <small>{b.note}</small>}
                     </td>
                     <td colspan="2" class="seg start none">not available</td>
                   </>
                 )}
-                <td class="power" rowspan={rowsOf(b)}>{b.power}{b.channelPower && `; channels ${b.channelPower.replace(' ERP', '')}`}</td>
+                <td class="power" rowspan={rowsOf(b)}><Power limits={[{ power: b.power }, ...(b.channelPower ? [{ power: b.channelPower, of: 'ch.' }] : [])]} /></td>
               </tr>
               {detailed(b) && (
                 <tr class="bars">
@@ -121,18 +132,15 @@ const first = (list: Band[], i: number) => i === 0;
       </>
     ))}
   </table>
-  <p class="higher">
-    <strong>Higher bands (GHz), all classes, all modes:</strong>
-    {higher.bands.map((b) => <span><b>{b.band}</b> <code>{range(b)}</code>{b.power && ` (${b.power})`}</span>)}
-    <span>and everything above {higher.above}</span>
-  </p>
+  <HigherBands who="SHF and EHF: all classes, all modes." />
   <div class="legend">
     <p>
+      <span><strong>CW is allowed on every frequency you may use</strong>, except 219–220 MHz.</span>
       <span><i class="key data"></i> CW, RTTY, data</span>
       <span><i class="key cw"></i> CW only</span>
       <span><i class="key phone"></i> phone, image</span>
       <span><i class="key off"></i> not for this class</span>
-      Bars span the band, to scale. <strong>CW is allowed on every frequency you may use</strong>, except 219–220 MHz.
+      Bars span the band, to scale.
       All modes: all of these.
     </p>
     <p>

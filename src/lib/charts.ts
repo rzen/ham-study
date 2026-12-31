@@ -2,7 +2,7 @@
 import bandsJson from '../data/charts/bands.json';
 import type { PoolId } from './types';
 
-export type Part = 'LF' | 'MF' | 'HF' | 'VHF' | 'UHF' | 'SHF';
+export type Part = 'LF' | 'MF' | 'HF' | 'VHF' | 'UHF' | 'SHF' | 'EHF';
 export type License = 'extra' | 'general' | 'technician';
 export const LICENSE_NAMES: Record<License, string> = { technician: 'Technician', general: 'General', extra: 'Amateur Extra' };
 
@@ -18,6 +18,8 @@ export interface Band {
   low: string;
   high: string;
   use: Record<License, Segment[]>;
+  /** 60 m: its extra decimal is left out of the alignment of its group, see pointColumn() */
+  shifted?: boolean;
   /** 60 m: center frequencies of the channels outside the segment */
   channels?: string[];
   power: string;
@@ -41,12 +43,23 @@ export interface BandChart {
 
 export const bandChart = bandsJson as BandChart;
 
+/** The group whose frequencies a band lines up with: its part of the spectrum, but VHF and UHF go together. */
+export const alignment = (part: Part): string => (part === 'UHF' ? 'VHF' : part);
+
+/** "1.5 kW PEP" -> its parts, for lining up a column of them. */
+export function powerParts(power: string): { number: string; unit: string; kind: string } {
+  const [, number, unit, kind] = /^(\d{1,3}(?:\.\d{1,2})?) (k?W) (PEP|ERP|EIRP)$/.exec(power) ?? [];
+  if (!number) throw new Error(`"${power}" is not a power limit`);
+  return { number, unit: unit!, kind: kind! };
+}
+
 /** A line on the band map of one class. */
 export interface ClassRow {
   band: string;
   part: Part;
   /** empty on the line of the 60 m channels */
   segments: Segment[];
+  shifted?: boolean;
   channels?: string[];
   power: string;
   notes: string[];
@@ -59,6 +72,7 @@ export function classRows(license: License): ClassRow[] {
     const notes = (b.classNotes ?? []).filter((n) => !n.for || n.for.includes(license)).map((n) => n.text);
     if (b.note && !b.channels) notes.push(b.note);
     const row: ClassRow = { band, part, segments: b.use[license], power: b.classPower?.[license] ?? b.power, notes };
+    if (b.shifted) row.shifted = true;
     if (!b.channels) return [row];
     return [row, { band, part, segments: [], channels: b.channels, power: b.channelPower!, notes: b.channelNote ? [b.channelNote] : [] }];
   });
@@ -94,9 +108,25 @@ export const PARTS: { part: Part; name: string; range: string; from: number; to:
   { part: 'VHF', name: 'very high frequency', range: '30–300 MHz', from: 30, to: 300 },
   { part: 'UHF', name: 'ultra high frequency', range: '300–3000 MHz', from: 300, to: 3000 },
   { part: 'SHF', name: 'super high frequency', range: '3–30 GHz', from: 3000, to: 30000 },
+  { part: 'EHF', name: 'extremely high frequency', range: '30–300 GHz', from: 30000, to: 300000 },
 ];
 
+const LENGTHS = [['km', 1000], ['m', 1], ['cm', 0.01], ['mm', 0.001]] as const;
+
+/** The wavelengths of a part of the spectrum, long to short as its frequencies go low to high:
+    "100–10 m". In the largest unit that makes both ends whole numbers. */
+export function wavelengths({ from, to }: { from: number; to: number }): string {
+  const [long, short] = [300 / from, 300 / to]; // meters, from MHz
+  const [unit, size] = LENGTHS.find(([, m]) => short / m > 0.999)!;
+  return `${Math.round(long / size)}–${Math.round(short / size)} ${unit}`;
+}
+
 const PER_MHZ = { kHz: 0.001, MHz: 1, GHz: 1000 };
+
+/** The bands above UHF, by the part of the spectrum their frequencies are in. */
+export const higherParts = () =>
+  runs(bandChart.higher.bands, (b) => PARTS.find((p) => Number(b.low) * PER_MHZ.GHz >= p.from && Number(b.high) * PER_MHZ.GHz <= p.to)!)
+    .map(({ key, items }) => ({ ...key, bands: items }));
 
 /** Where a row sits in the spectrum, in MHz. "Below 30" sits just under 30. */
 export function position(row: ExamRow): number {

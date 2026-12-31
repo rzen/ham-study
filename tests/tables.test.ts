@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { validateCard } from '../src/lib/cards';
 import { TABLE_CLASSES, parseCardTable } from '../src/lib/cardTable';
-import { bandName, pointColumn } from '../src/lib/monospace';
+import { pointColumn, hangingNumber, rangeColumn, splitBand } from '../src/lib/monospace';
 import { markRow, stacksWhenNarrow, tableText } from '../src/lib/tableMarkup';
 import { readTable, tableRows, tablesDir } from './cardTables';
 
@@ -121,23 +121,92 @@ describe('table markup', () => {
     expect(terms(head('A'), '<td class="text">x</td>')).not.toContain('data-label');
   });
 
-  it('lines up the decimal points and units of a mono table', () => {
-    const row = (name: string, low: string) => `<tr><th class="name" scope="row">${name}</th><td class="lo hang-1">${low}</td><td class="note">1.8</td></tr>`;
-    const mono = (rows: string) => parse(`<table class="mono"><caption>c</caption><tbody>${rows}</tbody></table>`).html;
-    const cells = [...mono(row('60 m', '5.3515') + row('2 m', '144') + row('70 cm', '420.5')).matchAll(/<(?:th|td class="lo)[^>]*>([^<]*)</g)].map((m) => m[1]!.replace(/\u00a0/g, '_'));
-    expect(cells).toEqual(['60_m_', '__5.3515', '2_m_', '144_____', '70_cm', '420.5___']);
-    expect(() => mono(row('60 m', 'about 5'))).toThrow(/not a number/);
+  const shown = (text: string) => text.replace(/\u00a0/g, '_');
+
+  it('lines up a mono table: decimal points within a tbody, and with the one above where it says so', () => {
+    const row = (name: string, low: string, more = '') => `<tr><th class="name" scope="row">${name}</th><td class="lo${more}">${low}</td><td class="note">1.8</td></tr>`;
+    const mono = (...bodies: string[]) => parse(`<table class="mono"><caption>c</caption>${bodies.join('')}</table>`).html;
+    const lows = (html: string) => [...html.matchAll(/<td class="lo[^>]*>([^<]*)</g)].map((m) => shown(m[1]!));
+    const hf = `<tbody>${row('10 m', '28.000')}${row('60 m', '5.3515', ' shift-1')}${row('40 m', '7.000')}</tbody>`;
+    const vhf = `<tbody>${row('2 m', '144.1')}</tbody>`;
+    const uhf = row('23 cm', '1240');
+    expect(lows(mono(hf, vhf, `<tbody>${uhf}</tbody>`))).toEqual(['28.000', '5.3515', '_7.000', '144.1', '1240']);
+    const line = '<tbody class="divider"><tr><td colspan="3"><span>x</span></td></tr></tbody>';
+    expect(lows(mono(hf, vhf, line, `<tbody class="with-above">${uhf}</tbody>`))).toEqual(['28.000', '5.3515', '_7.000', '_144.1', '1240__']);
+    expect(() => mono(`<tbody>${row('60 m', 'about 5')}</tbody>`)).toThrow(/not a number/);
+    expect(() => mono(`<tbody>${row('sixty', '5')}</tbody>`)).toThrow(/not a band/);
     expect(parse(`<table><caption>c</caption><tbody>${row('60 m', '5.35')}</tbody></table>`).html).toContain('>5.35<');
   });
 
-  it('keeps every decimal point of the band table in one column', () => {
+  it('leaves the unit of a band to screen readers and search, and says where it changes', () => {
     const { html } = readTable('us-amateur-bands');
-    for (const column of ['lo', 'hi', 'seg-lo', 'seg-hi']) {
-      const cells = [...html.matchAll(new RegExp(`<td class="${column}[ "][^>]*>([^<]*)<`, 'g'))].map((m) => m[1]!);
-      expect(cells.length, column).toBeGreaterThan(8);
-      expect(new Set(cells.map((c) => c.length)).size, column).toBe(1);
-      expect(new Set(cells.filter((c) => c.includes('.')).map((c) => c.indexOf('.'))).size, column).toBe(1);
+    const text = tableText(html);
+    expect(html).toContain('>20<span class="sr-only"> m</span></th>');
+    expect(html).toContain('>70<span class="sr-only"> cm</span></th>');
+    expect(text).toContain('20 m 14.000 14.350');
+    // every band stands between the lines that name its unit
+    let unit = 'm';
+    for (const row of html.split('<tr').slice(1)) {
+      const line = /bands in (\w+) above .* in (\w+) below/.exec(tableText(`<tr${row}`));
+      if (line) {
+        expect(line[1]).toBe(unit);
+        unit = line[2]!;
+      }
+      const name = />[\d.]+(?:<\/span>)?<span class="sr-only"> ([cm]?m)</.exec(row);
+      if (name) expect(name[1]).toBe(unit);
     }
+    expect(unit).toBe('mm');
+  });
+
+  it('keeps the decimal points of the band table in line within each group, but for 60 m', () => {
+    const { html } = readTable('us-amateur-bands');
+    const groups = html.split('<tbody').slice(1).filter((g) => g.includes('data-row'));
+    expect(groups).toHaveLength(7);
+    const whole = (part: string, column: string) => new RegExp(`>${part}<[^]*?<td class="${column}[ "][^>]*>([^<]*)<`).exec(html)![1]!.length;
+    for (const column of ['lo', 'hi']) expect(whole('VHF', column)).toBe(whole('UHF', column));
+    let shifted = 0;
+    for (const group of groups) for (const column of ['lo', 'hi', 'seg-lo', 'seg-hi']) {
+      const cells = [...group.matchAll(new RegExp(`<td class="${column}([ "][^>]*)>([^<]*)<`, 'g'))].map((m) => ({ shift: m[1]!.includes('shift-1'), text: m[2]! }));
+      expect(new Set(cells.map((c) => c.text.length)).size, column).toBeLessThan(2);
+      const points = new Set(cells.filter((c) => !c.shift && c.text.includes('.')).map((c) => c.text.indexOf('.')));
+      expect(points.size, column).toBeLessThan(2);
+      for (const c of cells.filter((x) => x.shift)) {
+        shifted++;
+        expect(c.text).toMatch(/^5\.3[56]\d5$/);
+        expect(c.text.indexOf('.')).toBe([...points][0]! - 1);
+      }
+    }
+    expect(shifted).toBe(2);
+  });
+
+  it('ends every whole band number on one edge, and starts the decimals of the others two characters before it', () => {
+    // characters past the edge; the cell is right-aligned, so what has no negative margin ends on it
+    const past = (html: string) => Number(/margin-right:-(\d)ch/.exec(html)?.[1] ?? 0);
+    const text = (html: string) => html.replace(/<[^>]*>/g, '');
+    const { html } = readTable('us-amateur-bands');
+    const names = [...html.matchAll(/<th class="name" scope="row"[^>]*>(.*?)<span class="sr-only">/g)].map((m) => m[1]!);
+    expect(names).toHaveLength(28);
+    for (const name of names) {
+      const [, fraction] = text(name).split('.');
+      expect(past(name), name).toBe(fraction === undefined ? 0 : fraction.length + 1 - 2);
+    }
+    expect(names.filter((n) => text(n).includes('.')).map((n) => [text(n), past(n)])).toEqual([['1.25', 1], ['1.2', 0], ['2.5', 0]]);
+    expect(hangingNumber('6 m')).toBe('6');
+    expect(tableText(html)).toContain('1.25 m 219 220');
+  });
+
+  it('ends the low numbers of every group in one place', () => {
+    const ranges = [
+      { group: 'MF', low: '472', high: '479' }, { group: 'MF', low: '1800', high: '2000' },
+      { group: 'HF', low: '3.500', high: '3.600' }, { group: 'HF', low: '5.3515', high: '5.3665', shifted: true }, { group: 'HF', low: '28.000', high: '29.700' },
+      { group: 'VHF', low: '50.0', high: '54' }, { group: 'VHF', low: '144', high: '148' },
+    ];
+    const place = rangeColumn(ranges);
+    expect(ranges.map((r) => shown(`${place(r).low}–${place(r).high}`))).toEqual([
+      '___472–_479', '__1800–2000',
+      '_3.500–_3.600', '5.3515–5.3665', '28.000–29.700',
+      '__50.0–_54', '_144__–148',
+    ]);
   });
 
   it('pads without changing the number', () => {
@@ -145,7 +214,7 @@ describe('table markup', () => {
     const point = pointColumn(values);
     for (const v of values) expect(point(v)).toHaveLength(9);
     expect(values.map((v) => point(v).trim())).toEqual(values);
-    expect([bandName('20 m'), bandName('70 cm')].map((n) => n.length)).toEqual([5, 5]);
+    expect([splitBand('1.25 m'), splitBand('70 cm')]).toEqual([{ number: '1.25', unit: 'm' }, { number: '70', unit: 'cm' }]);
   });
 
   it('labels notes whose heading says more than "Notes"', () => {

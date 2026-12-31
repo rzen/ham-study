@@ -1,0 +1,19 @@
+---
+// SHF and EHF, a line each: as rows they would not fit the sheet.
+import { bandChart, higherParts, wavelengths } from '../../lib/charts';
+
+interface Props { who: string }
+const { who } = Astro.props;
+const parts = higherParts();
+---
+
+<div class="higher">
+  {parts.map(({ part, range, from, to, bands }, i) => (
+    <p>
+      <span class="part"><b>{part}</b> <span class="detail"><small>{range}</small> <small>{wavelengths({ from, to })}</small></span></span>
+      {bands.map((b) => <span><b>{b.band}</b> <code>{b.low}–{b.high}</code>{b.power && ` (${b.power})`}</span>)}
+      {i === 0 && <span class="who">In GHz. {who}</span>}
+      {i === parts.length - 1 && <span>and all above <code>{bandChart.higher.above}</code>, past EHF</span>}
+    </p>
+  ))}
+</div>

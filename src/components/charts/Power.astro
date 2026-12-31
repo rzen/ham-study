@@ -1,0 +1,12 @@
+---
+// Power limits, one to a line, in three parts that line up down the column:
+// the number on its last digit, the unit, and what is measured.
+import { powerParts } from '../../lib/charts';
+
+interface Props { limits: { power: string; of?: string }[] }
+const lines = Astro.props.limits.map(({ power, of }) => ({ ...powerParts(power), of }));
+---
+
+{lines.map(({ number, unit, kind, of }) => (
+  <span class="limit"><span class="n">{number}</span> <span class="u">{unit}</span> {kind}{of && <small> {of}</small>}</span>
+))}

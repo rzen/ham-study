@@ -6,6 +6,8 @@ import SheetFooter from './SheetFooter.astro';
 
 const card = cards.find((c) => c.id === 'cw-codes-and-phonetics')!;
 const { prosigns, abbreviations, rst, phonetics } = readCodes(card.blocks);
+/** Three columns, filled one after the other. Not CSS columns: Safari loses some of those when it prints. */
+const thirds = (list: unknown[]) => `grid-template-rows:repeat(${Math.ceil(list.length / 3)},auto)`;
 ---
 
 <section class="sheet portrait codes-chart cw-codes">
@@ -19,14 +21,14 @@ const { prosigns, abbreviations, rst, phonetics } = readCodes(card.blocks);
     </section>
     <section class="panel-box">
       <p class="intro"><Rich text={phonetics.intro} /></p>
-      <div class="list letters">
+      <div class="list letters" style={thirds(phonetics.rows)}>
         {phonetics.rows.map((r) => <p><b class="code">{r.letter}</b><span>{r.word}</span></p>)}
       </div>
     </section>
   </div>
   <section class="panel-box">
     <p class="intro"><Rich text={abbreviations.intro} /></p>
-    <div class="list abbreviations">
+    <div class="list abbreviations" style={thirds(abbreviations.rows)}>
       {abbreviations.rows.map((r) => <p><b class="code">{r.sent}</b><span>{r.meaning}</span><b class="mark">{r.exam}</b></p>)}
     </div>
   </section>

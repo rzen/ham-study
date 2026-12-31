@@ -1,5 +1,9 @@
 **December 2026**
 
+The band maps and the bands reference card now cover the SHF and EHF bands, show each range's wavelengths, and line up their frequencies in fixed-width type.
+
+Wall charts now print complete from Safari and leave spare room so they stay on one page.
+
 New printable band maps for Technician, General and Amateur Extra show only your own frequencies in larger type.
 
 Reference card tables now fit the screen on phones instead of running off the edge, and several cards group related rows into one table.

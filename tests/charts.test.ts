@@ -1,8 +1,8 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import part97 from '../src/data/rules/part97.json';
-import { CHARTS } from '../src/lib/chartList';
-import { bandChart, classRows, partOf, position, type Band, type ExamChart, type Kind, type License, type Segment } from '../src/lib/charts';
+import { CHARTS, MAY_SPILL } from '../src/lib/chartList';
+import { PARTS, alignment, bandChart, classRows, higherParts, partOf, position, powerParts, wavelengths, type Band, type ExamChart, type Kind, type License, type Segment } from '../src/lib/charts';
 import type { CardFile } from '../src/lib/cards';
 import { readCaption, readCodes, readSignals } from '../src/lib/codeCharts';
 import { tableText } from '../src/lib/tableMarkup';
@@ -123,9 +123,51 @@ describe('band map against Part 97', () => {
     });
   }
 
+  it('puts the bands above UHF in the part of the spectrum the rules list them under', () => {
+    const rule: Record<string, string[]> = {};
+    let part = '';
+    for (const block of blocks('97.301')) {
+      if (block.type === 'p' && block.path === '(b)') break;
+      if (block.type !== 'table') continue;
+      for (const [cell] of block.body) {
+        const name = cell!.text.trim();
+        if (/^[A-Z]HF$/.test(name)) part = name;
+        else if (name && name !== 'Do') (rule[part] ??= []).push(name);
+      }
+    }
+    expect(Object.fromEntries(higherParts().map((p) => [p.part, p.bands.map((b) => b.band)]))).toEqual({ SHF: rule.SHF, EHF: rule.EHF });
+  });
+
+  it('gives each part of the spectrum its frequencies and wavelengths', () => {
+    expect(PARTS.map((p) => `${p.part} ${p.range} ${wavelengths(p)}`)).toEqual([
+      'LF 30–300 kHz 10–1 km', 'MF 300–3000 kHz 1000–100 m', 'HF 3–30 MHz 100–10 m', 'VHF 30–300 MHz 10–1 m',
+      'UHF 300–3000 MHz 100–10 cm', 'SHF 3–30 GHz 10–1 cm', 'EHF 30–300 GHz 10–1 mm',
+    ]);
+    const card = readFileSync(new URL('../src/data/cards/tables/us-amateur-bands.html', import.meta.url), 'utf8');
+    const shown = [...card.matchAll(/>([A-Z]+F)<\/abbr> <span>([^<]+)<\/span> <span>([^<]+)<\/span>/g)].map((m) => m.slice(1).join(' '));
+    expect(shown).toEqual(PARTS.map((p) => `${p.part} ${p.range} ${wavelengths(p)}`));
+  });
+
+  it('leaves only 60 m out of the alignment of its group', () => {
+    const decimals = (b: Band) => Math.max(...[b.low, b.high].map((v) => v.split('.')[1]?.length ?? 0));
+    expect(bandChart.bands.filter((b) => b.shifted).map((b) => b.band)).toEqual(['60 m']);
+    expect(bandChart.bands.filter((b) => b.part === 'HF' && decimals(b) > 3).map((b) => b.band)).toEqual(['60 m']);
+    expect(classRows('general').filter((r) => r.shifted).map((r) => r.band)).toEqual(['60 m']);
+  });
+
+  it('lines up VHF with UHF and nothing else', () => {
+    expect((['LF', 'MF', 'HF', 'VHF', 'UHF', 'SHF', 'EHF'] as const).map(alignment)).toEqual(['LF', 'MF', 'HF', 'VHF', 'VHF', 'SHF', 'EHF']);
+  });
+
   it('has the 60 m channels', () => {
     const list = emissions.find((e) => e.band === '60 m')!.list!;
     expect(bandChart.bands.find((b) => b.band === '60 m')!.channels).toEqual(list.filter((f) => !f.includes('-')));
+  });
+
+  it('has power limits that line up in three parts', () => {
+    expect(['1.5 kW PEP', '9.15 W ERP'].map(powerParts)).toEqual([{ number: '1.5', unit: 'kW', kind: 'PEP' }, { number: '9.15', unit: 'W', kind: 'ERP' }]);
+    expect(() => powerParts('9.15 W ERP; channels 100 W')).toThrow();
+    for (const b of bandChart.bands) for (const p of [b.power, b.channelPower, ...Object.values(b.classPower ?? {})]) if (p) expect(powerParts(p).number).toMatch(/^\d/);
   });
 
   it('gives the power limits', () => {
@@ -306,9 +348,11 @@ describe('code charts', () => {
 });
 
 it('has a committed PDF for every chart, with the right number of pages', () => {
-  for (const { pdf, pages } of CHARTS) {
+  for (const { slug, pdf, pages } of CHARTS) {
     const file = new URL(`../public/charts/${pdf}`, import.meta.url);
     expect(existsSync(file), `${pdf}: run npm run charts:pdf`).toBe(true);
-    expect(readFileSync(file, 'latin1').match(/\/Type\s*\/Page\b/g), pdf).toHaveLength(pages);
+    const count = readFileSync(file, 'latin1').match(/\/Type\s*\/Page\b/g)!.length;
+    if (MAY_SPILL.has(slug)) expect(count, pdf).toBeGreaterThanOrEqual(pages);
+    else expect(count, pdf).toBe(pages);
   }
 });

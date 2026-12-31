@@ -92,7 +92,7 @@ describe('US amateur band card against Part 97', () => {
     for (const row of [...block.head, ...block.body]) {
       const [name = '', , range] = row.map((c) => c.text.trim());
       const band = name === 'Do' ? last : name;
-      if (!/^[\d.]+ c?m$/.test(band)) continue;
+      if (!/^[\d.]+ [cm]?m$/.test(band)) continue;
       last = band;
       if (range) region2.set(band, [...(region2.get(band) ?? []), clean(range)]);
     }
@@ -104,7 +104,7 @@ describe('US amateur band card against Part 97', () => {
     if (block.type !== 'table') continue;
     for (const [name, range, emissions] of block.body.map((row) => row.map((c) => c.text))) {
       if (!/phone/i.test(emissions!)) continue;
-      const band = name!.replace(/^\(\w+\) /, '').replace(/(\d)(c?m)$/, '$1 $2');
+      const band = name!.replace(/^\(\w+\) /, '').replace(/(\d)([cm]?m)$/, '$1 $2');
       const [low, high] = clean(range!).split('–');
       const list = phone.get(band) ?? [];
       const before = list.at(-1)?.split('–');
@@ -119,7 +119,7 @@ describe('US amateur band card against Part 97', () => {
   let carried: Record<string, string> = {};
   for (const [, key, body] of readTable('us-amateur-bands').html.matchAll(/<tr data-row="([^"]*)"[^>]*>(.*?)<\/tr>/g)) {
     const cells = Object.fromEntries(
-      [...body!.matchAll(/<t[hd] class="([\w-]+)[^>]*>(.*?)<\/t[hd]>/g)].map(([, name, html]) => [name, html!.replace(/<[^>]*>/g, '').replace(/\u00a0(?=c?m)/, ' ').replace(/\u00a0/g, '')]),
+      [...body!.matchAll(/<t[hd] class="([\w-]+)[^>]*>(.*?)<\/t[hd]>/g)].map(([, name, html]) => [name, html!.replace(/<[^>]*>/g, '').replace(/\u00a0/g, '')]),
     );
     carried = { spine: cells.spine ?? carried.spine!, name: cells.name ?? carried.name! };
     lines.push({ ...carried, ...cells, key: key! });
@@ -127,8 +127,8 @@ describe('US amateur band card against Part 97', () => {
   const bands = [...new Set(lines.map((l) => l.name!))];
   const same = (ranges: string[]) => ranges.map((r) => r.split('–').map(Number));
 
-  it('lists every band up to 13 cm with the ranges in the rule', () => {
-    expect(bands).toHaveLength(20);
+  it('lists every band with the ranges in the rule', () => {
+    expect(bands).toHaveLength(28);
     for (const { name, key } of lines) expect(key).toBe(name!.replace(' ', ''));
     for (const band of bands) {
       expect(lines.filter((l) => l.name === band).map((l) => `${l.lo}–${l.hi}`), band).toEqual(region2.get(band));
@@ -139,7 +139,7 @@ describe('US amateur band card against Part 97', () => {
     for (const { name, lo, hi, seg, 'seg-lo': low, 'seg-hi': high } of lines) {
       const allowed = phone.get(name!) ?? [];
       if (low) expect(same(allowed), name).toContainEqual(same([`${low}–${high}`])[0]);
-      else if (seg === 'Entire band') expect(allowed, name).toEqual(['Entire band']);
+      else if (seg === 'Entire band') expect(allowed[0], name).toBe('Entire band');
       else if (seg === 'None') expect(allowed, name).not.toContain(`${lo}–${hi}`);
       else expect(name).toBe('60 m');
     }
@@ -147,18 +147,15 @@ describe('US amateur band card against Part 97', () => {
 
   it('puts each band in its part of the spectrum', () => {
     for (const { name, spine, lo, hi } of lines) {
-      const [, from, to, unit] = /([\d]+)–([\d]+) (kHz|MHz)$/.exec(spine!)!;
-      expect(unit, name).toBe(/^(LF|MF)/.test(spine!) ? 'kHz' : 'MHz');
+      const [, from, to, unit] = /([\d]+)–([\d]+) ([kMG]Hz)\b/.exec(spine!)!;
+      expect(unit, name).toBe(/^(LF|MF)/.test(spine!) ? 'kHz' : /^(SHF|EHF)/.test(spine!) ? 'GHz' : 'MHz');
       expect(Number(lo), name).toBeGreaterThanOrEqual(Number(from));
       expect(Number(hi), name).toBeLessThanOrEqual(Number(to));
     }
   });
 
-  it('mentions every higher band', () => {
-    const text = JSON.stringify(card.blocks);
-    for (const [band, ranges] of region2) {
-      if (bands.includes(band)) continue;
-      for (const range of ranges) expect(text, band).toContain(range);
-    }
+  it('says that everything above the last band is open', () => {
+    expect(JSON.stringify(section('97.301').blocks)).toContain('Above 275');
+    expect(lines.at(-1)!.note).toContain('above 275 GHz');
   });
 });

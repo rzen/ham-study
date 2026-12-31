@@ -2,6 +2,13 @@
 export const CHART_GROUPS = ['Band maps', 'Exam frequencies', 'Codes and signals', 'Everything'] as const;
 export interface ChartInfo { group: (typeof CHART_GROUPS)[number]; slug: string; title: string; summary: string; pdf: string; pages: number }
 
+/**
+ * Slugs of band maps that may run past their pages while a layout is on trial:
+ * `npm run charts:pdf` then says so and by how much, but writes the PDF. Empty,
+ * as it should be, every page count is strict.
+ */
+export const MAY_SPILL: ReadonlySet<string> = new Set([]);
+
 /** Every chart page. scripts/charts-pdf.mjs prints each to public/charts/<pdf>. */
 export const CHARTS: readonly ChartInfo[] = [
   { group: 'Band maps', slug: 'bands', title: 'US amateur band map', pages: 1, pdf: 'ham-band-map.pdf', summary: 'Every band, and what each license class may use on it.' },

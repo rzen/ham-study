@@ -3,20 +3,22 @@
 // General and Extra: a line per band, HF split into two columns by mode, with a
 // bar. Technicians have few bands: a line per segment, and larger type.
 import part97 from '../../data/rules/part97.json';
-import { LICENSE_NAMES, PARTS, bandChart, classRows, runs, type ClassRow, type License, type Segment } from '../../lib/charts';
-import { bandName, pointColumn } from '../../lib/monospace';
+import { LICENSE_NAMES, PARTS, alignment, bandChart, classRows, runs, wavelengths, type ClassRow, type License, type Segment } from '../../lib/charts';
+import { hangingNumber, rangeColumn } from '../../lib/monospace';
 import AlignedRange from './AlignedRange.astro';
+import BandUnits from './BandUnits.astro';
+import HigherBands from './HigherBands.astro';
+import Power from './Power.astro';
 import SheetFooter from './SheetFooter.astro';
 
 interface Props { license: License }
 const { license } = Astro.props;
 const name = LICENSE_NAMES[license];
-const { higher, region } = bandChart;
+const { region } = bandChart;
 const rows = classRows(license);
 const groups = runs(rows, (r) => r.part).map((g) => ({ ...PARTS.find((p) => p.part === g.key)!, bands: runs(g.items, (r) => r.band) }));
 const split = license !== 'technician';
 
-const range = (s: { low: string; high: string }) => `${s.low}–${s.high}`;
 const mode = { cw: 'CW only', data: 'CW, RTTY, data', phone: 'phone, image, CW', ssb: 'SSB phone, CW', noimage: 'CW, RTTY, data, phone; no image', dataonly: 'data only', all: 'all modes' };
 /** The column heads say what these are. */
 const byColumn = (r: ClassRow) => r.segments.length > 0 && r.segments.every((s) => s.kind === 'data' || s.kind === 'phone');
@@ -24,12 +26,10 @@ const byColumn = (r: ClassRow) => r.segments.length > 0 && r.segments.every((s) 
 const cells = (r: ClassRow): (Segment | undefined)[] =>
   byColumn(r) ? [r.segments.find((s) => s.kind === 'data'), r.segments.find((s) => s.kind === 'phone')] : r.segments;
 
-/** Decimal points line up down each column, across the kHz and MHz parts. */
-const ends = (segments: (Segment | undefined)[]) => segments.flatMap((s) => (s ? [s.low, s.high] : []));
-const columns = split
-  ? [0, 1].map((i) => pointColumn(ends(rows.map((r) => cells(r)[i]))))
-  : [pointColumn(ends(rows.flatMap((r) => r.segments)))];
-const channels = (list: string[]) => [columns[0]!(list[0]!).trimEnd(), ...list.slice(1)].join(', ');
+/** Decimal points line up within a part of the spectrum, and across VHF and UHF. */
+const placed = (r: ClassRow, { low, high }: { low: string; high: string }) => ({ group: alignment(r.part), low, high, shifted: r.shifted });
+const inColumn = (r: ClassRow, k: number) => (split ? cells(r).slice(k, k + 1) : r.segments).flatMap((s) => (s ? [placed(r, s)] : []));
+const columns = (split ? [0, 1] : [0]).map((k) => rangeColumn(rows.flatMap((r) => inColumn(r, k))));
 const height = (r: ClassRow) => (split ? 1 : r.segments.length);
 const total = (list: ClassRow[]) => list.reduce((n, r) => n + height(r), 0);
 
@@ -46,7 +46,7 @@ const gaps = rows.some((r) => r.segments.some((s, i) => i > 0 && s.low !== r.seg
 <section class={`sheet landscape class-map ${license}`}>
   <header class="sheet-header">
     <h1>{name} band map</h1>
-    <p>{!split && 'Frequencies in MHz · '}{region} · rules as of {part97.asOf}</p>
+    <p>Bands in meters, centimeters in UHF · {!split && 'frequencies in MHz · '}{region} · rules as of {part97.asOf}</p>
   </header>
   <table>
     <colgroup>
@@ -59,7 +59,7 @@ const gaps = rows.some((r) => r.segments.some((s, i) => i > 0 && s.low !== r.seg
         <th class="spine">Spectrum</th>
         <th class="band">Band</th>
         {split ? (
-          <><th class="seg start"><i class="key data"></i>CW, RTTY, data</th><th class="seg"><i class="key phone"></i>Phone, image, CW</th><th></th></>
+          <><th class="seg start"><i class="key data"></i>CW, RTTY, data</th><th class="seg split"><i class="key phone"></i>Phone, image</th><th class="mode">CW in both</th></>
         ) : (
           <><th class="seg start">Your frequencies</th><th class="mode">You may send</th></>
         )}
@@ -72,15 +72,16 @@ const gaps = rows.some((r) => r.segments.some((s, i) => i > 0 && s.low !== r.seg
         {split && group.part === 'HF' && (
           <tbody class="divider"><tr><td colspan="7"><span>kHz above <strong>3000 kHz = 3 MHz</strong> MHz below</span></td></tr></tbody>
         )}
-        <tbody>
+        {group.part === 'UHF' && <BandUnits columns={split ? 7 : 6} />}
+        <tbody class={group.part.toLowerCase()}>
           {group.bands.map((band, b) => band.items.map((r, i) => {
             const spine = b === 0 && i === 0 && (
-              <th class="spine" rowspan={group.bands.reduce((n, x) => n + total(x.items), 0)}><b>{group.part}</b><small>{group.range}</small></th>
+              <th class="spine" rowspan={group.bands.reduce((n, x) => n + total(x.items), 0)}><b>{group.part}</b><small>{group.range}</small><small>{wavelengths(group)}</small></th>
             );
-            const label = i === 0 && <th class="band" rowspan={total(band.items)}>{bandName(r.band)}</th>;
+            const label = i === 0 && <th class="band" rowspan={total(band.items)} set:html={hangingNumber(r.band)} />;
             const limits = (
               <>
-                <td class="power" rowspan={height(r)}>{r.power}</td>
+                <td class="power" rowspan={height(r)}><Power limits={[{ power: r.power }]} /></td>
                 <td class="notes" rowspan={height(r)}>{r.notes.join(' ')}</td>
               </>
             );
@@ -88,7 +89,7 @@ const gaps = rows.some((r) => r.segments.some((s, i) => i > 0 && s.low !== r.seg
               <tr class:list={['line', { cont: k > 0 }]}>
                 {k === 0 && spine}
                 {k === 0 && label}
-                <td class="seg start"><AlignedRange range={s} point={columns[0]!} /></td>
+                <td class="seg start"><AlignedRange range={columns[0]!(placed(r, s))} /></td>
                 <td class="mode"><i class={`key ${s.kind}`}></i>{mode[s.kind]}</td>
                 {k === 0 && limits}
               </tr>
@@ -98,12 +99,12 @@ const gaps = rows.some((r) => r.segments.some((s, i) => i > 0 && s.low !== r.seg
                 {spine}
                 {label}
                 {r.channels ? (
-                  <><td colspan="2" class="seg start">{channels(r.channels)}</td><td class="mode">channel centers</td></>
+                  <><td colspan="2" class="seg start">{r.channels.join(', ')}</td><td class="mode">channel centers</td></>
                 ) : (
                   <>
                     {[0, 1].map((k) => {
                       const s = cells(r)[k];
-                      return <td class:list={['seg', { start: k === 0 }]}>{s ? <AlignedRange range={s} point={columns[k]!} /> : byColumn(r) ? <span class="none">none</span> : ''}</td>;
+                      return <td class:list={['seg', { start: k === 0, split: k === 1 && byColumn(r) }]}>{s ? <AlignedRange range={columns[k]!(placed(r, s))} /> : byColumn(r) ? <span class="none">none</span> : ''}</td>;
                     })}
                     <td class="mode">
                       {byColumn(r) ? <div class="bar">{r.segments.map((s) => <i class={s.kind} style={bar(r, s)} />)}</div> : r.segments.map((s) => mode[s.kind]).join(' · ')}
@@ -118,19 +119,16 @@ const gaps = rows.some((r) => r.segments.some((s, i) => i > 0 && s.low !== r.seg
       </>
     ))}
   </table>
-  <p class="higher">
-    <strong>Higher bands (GHz), all modes:</strong>
-    {higher.bands.map((b) => <span><b>{b.band}</b> <code>{range(b)}</code>{b.power && ` (${b.power})`}</span>)}
-    <span>and everything above {higher.above}</span>
-  </p>
+  <HigherBands who="SHF and EHF: all modes." />
   <div class="legend">
     <p>
+      <strong>CW is allowed on every frequency shown</strong>, except 219–220 MHz.{' '}
       {split && gaps && <span><i class="key off"></i> gap: not for {name}</span>}
-      {split && 'Bars are to scale. '}<strong>CW is allowed on every frequency shown</strong>, except 219–220 MHz. All modes: CW, RTTY, data, phone and image.
+      {split && 'Bars are to scale. '}All modes: CW, RTTY, data, phone and image.
       {split && ' UTC: Utilities Telecom Council.'}
     </p>
     <p>
-      <strong>Secondary</strong>: do not interfere with the primary stations, and accept their interference; this also goes for parts of the higher bands.
+      <strong>Secondary</strong>: do not interfere with the primary stations, and accept their interference; this also goes for parts of SHF and EHF.
       {' '}§§ 97.301–97.313.
     </p>
   </div>

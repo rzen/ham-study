@@ -47,6 +47,12 @@ const inspect = () => {
   const found = [];
   const say = (el, what) => found.push(`<${el.tagName.toLowerCase()} class="${el.className}"> "${el.textContent.trim().slice(0, 40)}" ${what}`);
   const hidden = [];
+  /** Decimals that hang out of their cell on purpose, see hangingNumber(): are they within 3px of the next cell's text?. */
+  const crowds = (hang) => {
+    const next = document.createRange();
+    next.selectNodeContents(hang.parentElement.nextElementSibling);
+    return hang.getBoundingClientRect().right + 3 > next.getBoundingClientRect().left;
+  };
   const style = getComputedStyle(card);
   const right = card.getBoundingClientRect().right - parseFloat(style.borderRightWidth) - parseFloat(style.paddingRight);
   if (document.documentElement.scrollWidth > innerWidth) found.push('the page scrolls sideways');
@@ -60,7 +66,9 @@ const inspect = () => {
     }
     const over = el.getBoundingClientRect().right - right;
     if (el !== card && over > 1) say(el, `runs ${Math.round(over)}px past the card`);
-    else if (el.clientWidth && el.scrollWidth > el.clientWidth + 1) say(el, `is ${el.scrollWidth}px wide in ${el.clientWidth}px`);
+    else if (el.querySelector(':scope > .hang')) {
+      if (crowds(el.querySelector('.hang'))) say(el, 'runs into the next cell');
+    } else if (el.clientWidth && el.scrollWidth > el.clientWidth + 1) say(el, `is ${el.scrollWidth}px wide in ${el.clientWidth}px`);
   }
   return found;
 };

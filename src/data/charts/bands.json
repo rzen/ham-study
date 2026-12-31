@@ -103,6 +103,7 @@
    "unit": "MHz",
    "low": "5.3515",
    "high": "5.3665",
+   "shifted": true,
    "use": {
     "extra": [
      {"kind": "noimage", "low": "5.3515", "high": "5.3665"}

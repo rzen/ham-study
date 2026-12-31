@@ -28,14 +28,17 @@ They are the only way to style a table, are defined under "Card tables" in [glob
 
 | Class | On | Meaning |
 |---|---|---|
-| `spine` | `th` | group label at the left, with `scope="rowgroup"` and a `rowspan` over its group; an `abbr` and a `span` for the detail |
+| `spine` | `th` | group label at the left, with `scope="rowgroup"` and a `rowspan` over its group; an `abbr` and a `span` for the detail (in a `mono` table a second `span` goes under the first, or beside it when narrow) |
 | `name` | `th` | what the row is about, right-aligned |
 | `lo`, `hi` | `th`, `td` | first range; the dash between them is drawn for you |
 | `seg-lo`, `seg-hi` | `th`, `td` | second range |
 | `range`, `seg` | `th`, `td` | one cell across the first or second pair, with `colspan="2"`: a heading, or a statement such as "Entire band" |
 | `note` | `th`, `td` | last column, half the width; leave the cell empty if there is nothing to say |
 | `hang-1`, `hang-d1` | number cells | the number has one more digit, or a point and a digit, than the rest of its column; it hangs out so the decimal points line up |
-| `mono` | `table` | band names and the numbers in `lo`, `hi`, `seg-lo` and `seg-hi` in a fixed-width font. The build pads them with spaces so that the decimal points, and the units of the bands, line up; those cells may hold only a number, and `hang-…` is not needed |
+| `mono` | `table` | a table of bands: names and the numbers in `lo`, `hi`, `seg-lo` and `seg-hi` in a fixed-width font. Names are written with their unit (`70 cm`), which is only read out and searched: put a `divider` where the unit changes. Whole band numbers end on one edge; the whole part of one with decimals (`1.25`) ends two characters before it. The other numbers are padded so that the decimal points line up within each `tbody`, stand under the end of their headings and have no dash. Row headers may hold only a band and number cells only a number; `hang-…` has no effect |
+| `with-above` | `tbody` of a `mono` table | lines up its decimal points with the group before it (a `divider` does not count), as UHF does with VHF |
+| `compact` | `tbody` of a `mono` table | short numbers: moved closer to the band and to each other, out of line with the headings |
+| `shift-1` | number cells of a `mono` table | an exception, for 60 m: the number has one decimal more than its group, is left out of the padding, and ends where the others end, so its point is one place to the left |
 | `cont` | `tr` | second line of the row above, for a band in two pieces |
 | `divider` | `tbody` | a line across the table with its label: one `td` over all columns, holding a `span` with the key part in `strong` |
 | `terms` | `table` | named rules or terms in groups: `spine` (a plain label), a left-aligned `name`, then one to three `text` columns. See [Grouped terms](#grouped-terms) |

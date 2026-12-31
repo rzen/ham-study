@@ -5,14 +5,15 @@
 //
 // Writes public/charts/*.pdf, which are committed: the deploy workflow has no
 // Chrome. Fails, and leaves the old files alone, if anything does not fit its
-// sheet or a PDF does not have the expected number of pages.
+// sheet or a PDF does not have the expected number of pages (but see MAY_SPILL
+// in src/lib/chartList.ts).
 import { execFileSync, spawn } from 'node:child_process';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { tmpdir } from 'node:os';
 import { extname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CHARTS } from '../src/lib/chartList.ts';
+import { CHARTS, MAY_SPILL } from '../src/lib/chartList.ts';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const flag = process.argv.indexOf('--dist');
@@ -40,6 +41,12 @@ const server = createServer((request, response) => {
 /** Runs in the page: what is cut off or runs into its neighbour. */
 const inspect = () => {
   const found = [];
+  /** Decimals that hang out of their cell on purpose, see hangingNumber(): are they within 3px of the next cell's text? */
+  const crowds = (hang) => {
+    const next = document.createRange();
+    next.selectNodeContents(hang.parentElement.nextElementSibling);
+    return hang.getBoundingClientRect().right + 3 > next.getBoundingClientRect().left;
+  };
   if (!document.querySelector('.sheet')) found.push('there is no sheet on the page');
   if ([...document.styleSheets].length === 0) found.push('the stylesheet did not load');
   for (const sheet of document.querySelectorAll('.sheet')) {
@@ -53,14 +60,35 @@ const inspect = () => {
       box.right > right - parseFloat(padding.paddingRight) + 1 || box.left < left + parseFloat(padding.paddingLeft) - 1;
     for (const part of sheet.querySelectorAll('*'))
       if (into(part.getBoundingClientRect())) found.push(`${name}: "${part.textContent.trim().slice(0, 40)}" runs into the margin`);
-    for (const cell of sheet.querySelectorAll('th, td, h1, .sheet-header p'))
-      if (cell.scrollWidth > cell.clientWidth + 1) found.push(`${name}: "${cell.textContent.trim()}" is wider than its cell`);
+    for (const cell of sheet.querySelectorAll('th, td, h1, .sheet-header p')) {
+      const hang = cell.querySelector(':scope > .hang');
+      if (hang) {
+        if (crowds(hang)) found.push(`${name}: "${cell.textContent.trim()}" runs into the next cell`);
+      } else if (cell.scrollWidth > cell.clientWidth + 1) found.push(`${name}: "${cell.textContent.trim()}" is wider than its cell`);
+    }
   }
   return found;
 };
 
+/** Runs in the page: sheets that have grown past a Letter page. */
+const tooTall = () =>
+  [...document.querySelectorAll('.sheet')].flatMap((sheet) => {
+    const over = sheet.getBoundingClientRect().height - (sheet.classList.contains('landscape') ? 8.5 : 11) * 96;
+    return over > 0.5 ? [`${sheet.querySelector('h1').textContent} is ${(over * 0.75).toFixed(1)}pt too tall`] : [];
+  });
+
+/** Runs in the page: how much taller the fullest sheet could be and still fit its page, in points. */
+const spare = () =>
+  Math.min(...[...document.querySelectorAll('.sheet')].map((sheet) => {
+    const footer = sheet.querySelector('.sheet-footer');
+    const above = footer.getBoundingClientRect().top - footer.previousElementSibling.getBoundingClientRect().bottom;
+    const below = (sheet.classList.contains('landscape') ? 8.5 : 11) * 96 - sheet.getBoundingClientRect().height;
+    return (above + below) * 0.75;
+  }));
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const problems = [];
+const spills = [];
 const done = [];
 let chrome;
 let socket;
@@ -115,8 +143,11 @@ try {
     const { data } = await send('Page.printToPDF', { preferCSSPageSize: true, printBackground: true, displayHeaderFooter: false, generateTaggedPDF: true });
     const file = Buffer.from(data, 'base64');
     const count = file.toString('latin1').match(/\/Type\s*\/Page\b/g)?.length ?? 0;
-    if (count !== pages) problems.push(`${pdf}: ${count} pages, expected ${pages}`);
-    console.log(`${pdf}: ${count} ${count === 1 ? 'page' : 'pages'}, ${(file.length / 1024).toFixed(0)} KB`);
+    if (count !== pages) (MAY_SPILL.has(slug) && count > pages ? spills : problems).push(`${pdf}: ${count} pages, expected ${pages}`);
+    const { result: over } = await send('Runtime.evaluate', { expression: `(${tooTall})()`, returnByValue: true });
+    if (over.value.length) (MAY_SPILL.has(slug) ? spills : problems).push(...over.value.map((o) => `${pdf}: ${o}`));
+    const { result: room } = await send('Runtime.evaluate', { expression: `(${spare})()`, returnByValue: true });
+    console.log(`${pdf}: ${count} ${count === 1 ? 'page' : 'pages'}, ${(file.length / 1024).toFixed(0)} KB, ${room.value.toFixed(1)}pt to spare`);
     done.push([pdf, file]);
   }
 } finally {
@@ -137,4 +168,5 @@ if (problems.length) {
   console.error(`${[...new Set(problems)].join('\n')}\npublic/charts/ is unchanged; the failed PDFs are in ${out}`);
   process.exit(1);
 }
+if (spills.length) console.warn(`\n*** DOES NOT FIT ITS PAGE (allowed, see MAY_SPILL) ***\n${spills.join('\n')}\n`);
 console.log('Written to public/charts/');

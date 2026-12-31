@@ -203,7 +203,7 @@ Nine US Letter pages at `/charts/`, meant to be printed: the full band map, a ba
 | Pages | `src/pages/charts/`, `src/components/charts/`, the list in `src/lib/chartList.ts` |
 | Print styles | `src/styles/charts.css`, separate from the site's |
 
-After changing any of these, or the rules, pools or cards behind them, run `npm run charts:pdf` and commit the PDFs. It builds the site, prints each chart with the local Chrome (set `CHROME` if it is not found), and fails if something does not fit or a page count is wrong.
+After changing any of these, or the rules, pools or cards behind them, run `npm run charts:pdf` and commit the PDFs. It builds the site, prints each chart with the local Chrome (set `CHROME` if it is not found), reports the height each has to spare (keep about 10 pt, for printers that leave less room), and fails if something does not fit or a page count is wrong. To try out a band map that runs over, add it to `MAY_SPILL` in `src/lib/chartList.ts`: that is then reported but not an error.
 
 `npm test` works out the band maps again from Part 97. For the exam charts it checks that every number appears in the questions cited; whether a fact matches the keyed answer is for you to read. `npm run charts:candidates -- <pool>` lists every question that mentions a frequency or a band, the starting point for a new pool edition.
 

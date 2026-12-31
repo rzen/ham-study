@@ -7,6 +7,13 @@ import SheetFooter from './SheetFooter.astro';
 const card = cards.find((c) => c.id === 'q-signals-full')!;
 const html = card.blocks.flatMap((b) => (b.type === 'html' ? [b.html] : [])).join('');
 const signals = readSignals(html);
+// Two halves of about the same number of lines. Not CSS columns: when Safari
+// prints, it lays those out wrongly and the second one is lost.
+const lines = signals.map((s) => [s.ask, s.say, s.everyday].filter(Boolean).length);
+const total = lines.reduce((a, b) => a + b, 0);
+let sum = 0;
+const half = lines.findIndex((n) => (sum += n) >= total / 2) + 1;
+const halves = [signals.slice(0, half), signals.slice(half)];
 const notes = card.blocks.flatMap((b) => (b.type === 'text' ? [b.text] : []));
 ---
 
@@ -16,7 +23,7 @@ const notes = card.blocks.flatMap((b) => (b.type === 'text' ? [b.text] : []));
     <p>As a question, as a statement, in everyday use</p>
   </header>
   <div class="signals">
-    {signals.map((s) => (
+    {halves.map((list) => <div>{list.map((s) => (
       <div class:list={['signal', { common: s.common }]}>
         <b class="code">{s.code}</b>
         <span class="dot">{s.common ? '●' : ''}</span>
@@ -27,7 +34,7 @@ const notes = card.blocks.flatMap((b) => (b.type === 'text' ? [b.text] : []));
         </div>
         <b class="mark">{s.exam}</b>
       </div>
-    ))}
+    ))}</div>)}
   </div>
   <div class="legend">
     <p>{readCaption(html)} {notes.map((text) => <><Rich text={text} />{' '}</>)}</p>
