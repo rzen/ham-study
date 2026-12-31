@@ -62,7 +62,7 @@ npm run import:rules  # regenerate the Part 97 data
 
 ## Deploying
 
-The site is published at <https://rouslan.zenetl.com/ham-study/> by GitHub Actions ([deploy.yml](.github/workflows/deploy.yml)): every push to `main`, or a manual run, tests, builds, checks the links and deploys to GitHub Pages. Once per repository, set **Settings → Pages → Source** to **GitHub Actions**.
+The site is published at <https://rzen.github.io/ham-study/> by GitHub Actions ([deploy.yml](.github/workflows/deploy.yml)): every push to `main`, or a manual run, tests, builds, checks the links and deploys to GitHub Pages. Once per repository, set **Settings → Pages → Source** to **GitHub Actions**.
 
 The address is derived from the repository's Pages settings, not configured here. The workflow passes what GitHub reports to the build as two environment variables:
 
