@@ -4,6 +4,12 @@
  "summary": "Common emitter, base, collector and grounded grid, plus bias parts and oscillation cures.",
  "blocks": [
   {
+   "type": "figure",
+   "name": "transistor-amplifier-configurations",
+   "alt": "Three NPN amplifier stages. Common emitter: signal into the base, out of the collector, emitter grounded; the output is inverted. Common base: into the emitter, out of the collector, base grounded; output in phase. Common collector, or emitter follower: into the base, out of the emitter, collector tied straight to the supply; output in phase.",
+   "caption": "Heavy line: the terminal **common** to input and output, at signal ground. Base bias and coupling capacitors are left out."
+  },
+  {
    "type": "table",
    "columns": [
     "Stage (in → out)",
@@ -85,8 +91,5 @@
    ]
   }
  ],
- "sources": [],
- "wanted": [
-  {"kind": "drawing", "what": "common emitter, base and collector stage schematics"}
- ]
+ "sources": []
 }

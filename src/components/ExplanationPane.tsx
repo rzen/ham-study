@@ -1,4 +1,5 @@
 import { label } from '../lib/pool';
+import type { RevealPhase } from '../lib/reveal';
 import type { Explanation, Group, Question, RuleLink, RuleQuote } from '../lib/types';
 import { ReferenceSection, type ShownCard } from './ReferenceCards';
 import { RichText } from './RichText';
@@ -7,8 +8,10 @@ interface Props {
   question: Question;
   group: Group | undefined;
   entry: Explanation | undefined;
-  /** false in practice mode until the answer is committed */
+  /** false in practice mode until the answer is committed, and in study mode while delayed */
   revealed: boolean;
+  /** study only: how far the delayed reveal has got */
+  delayed?: RevealPhase | undefined;
   refLinks: RuleLink[];
   cards: ShownCard[];
 }
@@ -30,15 +33,15 @@ function Regulation({ rule }: { rule: RuleQuote }) {
   );
 }
 
-export function ExplanationPane({ question: q, group, entry, revealed, refLinks, cards }: Props) {
+export function ExplanationPane({ question: q, group, entry, revealed, delayed, refLinks, cards }: Props) {
   return (
     <aside class="pane panel" aria-label="Explanation">
       <h2 class="callsign">Explanation</h2>
       {!revealed ? (
-        <p class="mt-3 text-muted">Commit an answer to see the explanation.</p>
+        delayed !== 'waiting' && <p class="mt-3 text-muted">Commit an answer to see the explanation.</p>
       ) : (
         // keyed so the pane scrolls back to the top on a new question
-        <div key={q.id} class="explanation">
+        <div key={q.id} class={delayed === 'entering' ? 'explanation reveal-in' : 'explanation'}>
           {entry ? (
             <>
               <RichText source={entry.why} />

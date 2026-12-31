@@ -92,12 +92,10 @@
    "type": "photos",
    "items": [
     { "image": "yagi-antenna", "label": "Yagi antenna with four elements (inset: close-up of a fitting)" },
+    { "image": "crossed-yagi", "label": "Crossed Yagi: two sets of elements at 90° on one boom" },
     { "image": "dish-antenna", "label": "Parabolic dish antenna (a large one, 11 m)" }
    ]
   }
  ],
- "sources": [],
- "wanted": [
-  {"kind": "photo", "what": "crossed Yagi for circular polarization"}
- ]
+ "sources": []
 }

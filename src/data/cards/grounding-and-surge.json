@@ -8,8 +8,19 @@
    "name": "grounding-and-surge"
   },
   {
+   "type": "figure",
+   "name": "tower-tie-off",
+   "alt": "Two steps of climbing with 100% tie-off, seen from behind the climber, who wears a full-body harness with two lanyards. Step 1: lanyard A holds, clipped to a tower leg above the climber’s head, while lanyard B moves to a higher point on the other leg. Step 2: B now holds, and A moves up. At least one lanyard is on a tower leg at all times.",
+   "caption": "Clip the next lanyard **before** releasing the last, and always **above your head**."
+  },
+  {
    "type": "photos",
    "items": [
+    {
+     "image": "ground-rod-clamp",
+     "label": "Ground stake with its clamp and ground wire",
+     "row": "ground-rod"
+    },
     {
      "image": "coax-lightning-protector",
      "label": "Coax lightning protector (shorting-stub type)",
@@ -22,15 +33,5 @@
    ]
   }
  ],
- "sources": [],
- "wanted": [
-  {
-   "kind": "photo",
-   "what": "ground rod and clamp"
-  },
-  {
-   "kind": "photo",
-   "what": "climbing harness with lanyards"
-  }
- ]
+ "sources": []
 }

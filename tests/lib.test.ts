@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { keyToAction } from '../src/lib/keys';
-import { editionLine, label, mergeExplanations } from '../src/lib/pool';
+import { editionLine, label, mergeExplanations, placeOf } from '../src/lib/pool';
 import { parseRichText } from '../src/lib/richtext';
 import { buildQueue, sameSettings, shuffle, toggleScope } from '../src/lib/run';
 import * as S from '../src/lib/session';
@@ -314,5 +314,17 @@ describe('text and pool helpers', () => {
     });
     expect(() => mergeExplanations(pool, { a: { E1A01: { tip: 't' } } })).toThrow(/E1A01/);
     expect(() => mergeExplanations(pool, { a: { E1A01: { why: 'w', refs: '97.1' } } })).toThrow(/refs/);
+  });
+});
+
+describe('placeOf', () => {
+  const subelements = [
+    { id: 'E1', title: 'One', examQuestions: 1, groups: [{ id: 'E1A', title: 'First' }] },
+    { id: 'E2', title: 'Two', examQuestions: 1, groups: [{ id: 'E2A', title: '' }] },
+  ];
+
+  it('finds the subelement and group, or nothing', () => {
+    expect(placeOf(subelements, 'E2A')).toEqual({ subelement: subelements[1], group: subelements[1]!.groups[0] });
+    expect(placeOf(subelements, 'E9Z')).toBeUndefined();
   });
 });

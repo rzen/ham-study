@@ -1,8 +1,19 @@
-import type { ExplanationSource, Pool } from './types';
+import type { ExplanationSource, Group, Pool, Subelement } from './types';
 
 /** "E1A: Operating standards", or just "E1A" while the title is empty. */
 export const label = (item: { id: string; title: string }) =>
   item.title ? `${item.id}: ${item.title}` : item.id;
+
+export interface Place { subelement: Subelement; group: Group }
+
+/** The subelement and group a question's group id belongs to. */
+export function placeOf(subelements: readonly Subelement[], groupId: string): Place | undefined {
+  for (const subelement of subelements) {
+    const group = subelement.groups.find((g) => g.id === groupId);
+    if (group) return { subelement, group };
+  }
+  return undefined;
+}
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
   'August', 'September', 'October', 'November', 'December'];

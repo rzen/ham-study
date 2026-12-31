@@ -34,6 +34,12 @@
    ]
   },
   {
+   "type": "figure",
+   "name": "digital-voice-hotspot",
+   "alt": "A hotspot links your handheld to a digital voice network. The handheld talks to the hotspot, close by, over a very low power radio link. The hotspot reaches the digital voice network through the internet. Traffic flows both ways.",
+   "caption": "With a **hotspot** you need no repeater in range."
+  },
+  {
    "type": "list",
    "items": [
     {
@@ -98,8 +104,5 @@
    "label": "EchoLink",
    "url": "https://www.echolink.org/"
   }
- ],
- "wanted": [
-  {"kind": "photo", "what": "hotspot"}
  ]
 }

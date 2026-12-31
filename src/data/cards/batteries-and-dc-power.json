@@ -83,6 +83,11 @@
      "row": "li-ion"
     },
     {
+     "image": "lifepo4-cells",
+     "label": "Lithium iron phosphate (LiFePO4) cells with pack holders",
+     "row": "lifepo4"
+    },
+    {
      "image": "lead-acid-battery",
      "label": "Sealed lead-acid batteries",
      "row": "lead-acid"
@@ -140,8 +145,5 @@
    ]
   }
  ],
- "sources": [],
- "wanted": [
-  {"kind": "photo", "what": "LiFePO4 battery"}
- ]
+ "sources": []
 }

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { keyToAction, type FocusKind } from '../lib/keys';
-import { editionLine } from '../lib/pool';
+import { editionLine, placeOf } from '../lib/pool';
 import { REFERENCE_LAYOUT_KEY, effectiveReferenceLayout, type ReferenceLayout } from '../lib/referenceLayout';
 import { buildQueue } from '../lib/run';
 import { optionOrder } from '../lib/scramble';
@@ -17,6 +17,7 @@ import { Rail } from './Rail';
 import type { SessionProps } from './SessionTools';
 import { Summary } from './Summary';
 import { usePoolSession } from './usePoolSession';
+import { useReveal } from './useReveal';
 
 function focusKind(target: EventTarget | null): FocusKind {
   if (!(target instanceof HTMLElement)) return 'none';
@@ -86,6 +87,10 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
   const shown = peeked ?? question;
   const selected = selection && selection.id === shown?.id ? selection.choice : null;
   const order = shown && session ? optionOrder(shown, session.mode === 'practice' ? session.seed : undefined) : undefined;
+
+  const studying = session?.mode === 'study';
+  const reveal = useReveal(studying ? (shown?.id ?? null) : null);
+  const delayed = studying ? reveal : undefined;
 
   const update = (next: PoolSession, navigates = false) => {
     if (!loaded || next === session) return;
@@ -177,8 +182,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
   const followups = buildQueue(data.questions, { ...followupSettings, order: 'sequential' }, session.flags).length;
   const atEnd = session.index >= session.queue.length;
   const element = shown?.group.slice(0, 2);
-  const groupOf = (id: string) => data.subelements.flatMap((s) => s.groups).find((g) => g.id === id);
-  const group = question && groupOf(question.group);
+  const place = shown && placeOf(data.subelements, shown.group);
 
   const currentStore = (): Store => {
     const store = loadStore(loaded.storage);
@@ -216,11 +220,11 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
   };
 
   const flagged = shown && (peeked || !atEnd) ? session.flags[shown.id]?.flag : undefined;
-  /** in practice mode nothing is explained until the answer is committed */
-  const revealed = session.mode === 'study' || (peeked ? peekCommitted : committed) !== undefined;
+  /** in practice mode nothing is explained until the answer is committed; in study mode, after a moment */
+  const revealed = studying ? reveal !== 'waiting' : (peeked ? peekCommitted : committed) !== undefined;
   const shownCards = shown ? cardsFor(data, shown.id) : [];
   const paneCards = referenceLayout === 'beside' ? shownCards : [];
-  const cardsBelow = shown && referenceLayout === 'below' && revealed && <ReferenceSection key={shown.id} cards={shownCards} below />;
+  const cardsBelow = shown && referenceLayout === 'below' && revealed && <ReferenceSection key={shown.id} cards={shownCards} below fading={delayed === 'entering'} />;
   const noQuestion = !peeked && (atEnd || !question);
   const jumpProps: JumpProps = { session, questions: data.questions, subelements: data.subelements, onJump: jump };
   const actions = (
@@ -293,9 +297,11 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
             <div class="study-panes">
               <QuestionCard
                 question={peeked}
+                place={place}
                 mode={session.mode}
                 committed={session.mode === 'practice' ? peekCommitted : undefined}
                 order={order}
+                delayed={delayed}
                 selected={selected}
                 headingRef={heading}
                 onSelect={(choice) => setSelection({ id: peeked.id, choice })}
@@ -303,9 +309,10 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
               />
               <ExplanationPane
                 question={peeked}
-                group={groupOf(peeked.group)}
+                group={place?.group}
                 entry={data.explanations[peeked.id]}
                 revealed={revealed}
+                delayed={delayed}
                 refLinks={(peeked.refs ?? []).flatMap((cite) => data.refLinks[cite] ?? [])}
                 cards={paneCards}
               />
@@ -318,9 +325,11 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
           <div class="study-panes">
             <QuestionCard
               question={question}
+              place={place}
               mode={session.mode}
               committed={session.mode === 'practice' ? committed : undefined}
               order={order}
+              delayed={delayed}
               selected={selected}
               headingRef={heading}
               onSelect={(choice) => setSelection({ id: question.id, choice })}
@@ -328,9 +337,10 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
             />
             <ExplanationPane
               question={question}
-              group={group}
+              group={place?.group}
               entry={data.explanations[question.id]}
               revealed={revealed}
+              delayed={delayed}
               refLinks={(question.refs ?? []).flatMap((cite) => data.refLinks[cite] ?? [])}
               cards={paneCards}
             />

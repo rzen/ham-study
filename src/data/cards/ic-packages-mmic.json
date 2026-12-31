@@ -66,7 +66,7 @@
    "items": [
     { "image": "dip-ic", "label": "DIP integrated circuit", "row": "dip" },
     { "image": "to220-regulator", "label": "TO-220 package", "row": "to-220" },
-    { "image": "resistor", "label": "Axial leads (on a resistor)", "row": "axial-radial" },
+    { "image": "axial-radial-capacitors", "label": "Capacitors with axial leads (top) and radial leads (bottom)", "row": "axial-radial" },
     { "image": "sot23-transistor", "label": "SOT-23, much enlarged", "row": "sot" },
     { "image": "plcc-ic", "label": "PLCC on a circuit board", "row": "plcc" },
     { "image": "bga-chip", "label": "BGA, seen from underneath", "row": "bga" }
@@ -102,8 +102,5 @@
    ]
   }
  ],
- "sources": [],
- "wanted": [
-  {"kind": "photo", "what": "radial-lead part"}
- ]
+ "sources": []
 }

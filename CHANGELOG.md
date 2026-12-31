@@ -1,5 +1,11 @@
 **December 2026**
 
+In study mode a question now opens with plain options, and the correct answer and explanation fade in a second later.
+
+The study and practice screen now shows which subelement and group the current question belongs to.
+
+Thirteen reference cards gained the photos and drawings they were missing, including tower tie-off, trap and halo antennas, and the three transistor amplifier stages.
+
 Practice mode now shows the answer options in a scrambled order, so you learn the answer and not its position.
 
 The band maps and the bands reference card now cover the SHF and EHF bands, show each range's wavelengths, and line up their frequencies in fixed-width type.

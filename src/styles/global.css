@@ -471,6 +471,9 @@
     color: var(--accent);
     letter-spacing: 0.08em;
   }
+  /* Subelement and group above the question id: context, kept quiet. */
+  .place { margin-bottom: 0.6rem; color: var(--muted); font-size: 0.8125rem; line-height: 1.4; }
+  .place-group { font-size: 0.75rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
   .question {
     margin-top: 0.6rem;
     font-size: clamp(1.2rem, 1rem + 1.2vw, 1.45rem);
@@ -511,8 +514,39 @@
   }
   .answer.selected .letter { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
   .verdict { display: flex; align-items: center; gap: 0.3rem; margin-top: 0.25rem; font-size: 0.85rem; font-weight: 700; }
-  .answer.correct .verdict { color: var(--good); }
+  .answer.correct .verdict, .answer.revealing .verdict { color: var(--good); }
   .answer.wrong .verdict { color: var(--bad); }
+
+  /* Study mode's delayed reveal. The verdict is a tab on the option's lower
+     edge, so that no option grows when it appears. */
+  .delayed .answer { position: relative; isolation: isolate; }
+  .delayed .verdict {
+    position: absolute;
+    right: 0.75rem;
+    bottom: -0.65rem;
+    margin: 0;
+    padding: 0 0.4rem;
+    border: 1px solid var(--good);
+    border-radius: 0.4rem;
+    background: var(--surface);
+    font-size: 0.75rem;
+    line-height: 1.1rem;
+  }
+  .answer.revealing::before {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    z-index: -1;
+    border: 2px solid var(--good);
+    border-radius: inherit;
+    background: var(--good-soft);
+  }
+  /* 350ms: REVEAL_FADE_MS in lib/reveal.ts */
+  .reveal-in, .answer.revealing::before, .answer.revealing .verdict { animation: reveal-in 350ms ease-out both; }
+  @keyframes reveal-in { from { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal-in, .answer.revealing::before, .answer.revealing .verdict { animation: none; }
+  }
 
   .feedback { display: flex; align-items: center; gap: 0.4rem; margin-top: 0.75rem; font-weight: 700; }
   .feedback:empty { margin: 0; }

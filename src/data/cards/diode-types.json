@@ -82,7 +82,8 @@
    "type": "photos",
    "items": [
     { "image": "rectifier-diode", "label": "Rectifier diode; the band marks the cathode", "row": "junction" },
-    { "image": "led-assorted", "label": "LEDs of several sizes, beside a match", "row": "led" }
+    { "image": "led-assorted", "label": "LEDs of several sizes, beside a match", "row": "led" },
+    { "image": "point-contact-diode", "label": "Germanium point-contact diode: a fine wire touches the crystal inside the glass", "row": "point-contact" }
    ]
   },
   {
@@ -115,8 +116,5 @@
    ]
   }
  ],
- "sources": [],
- "wanted": [
-  {"kind": "photo", "what": "germanium point-contact diode"}
- ]
+ "sources": []
 }

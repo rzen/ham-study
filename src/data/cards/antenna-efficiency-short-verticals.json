@@ -5,6 +5,12 @@
  "blocks": [
   {"type": "figure", "name": "antenna-efficiency-short-verticals", "alt": "Current on three short verticals. With a base coil, current tapers from just above the coil to zero at the top, the least current of the three. With a center coil, the best coil position, current stays nearly constant up to the coil and then tapers to zero. With a capacity hat (top loading), current stays high almost to the top and less coil is needed. More current held higher up means more radiation resistance. Efficiency = R_rad / (R_rad + R_loss).", "caption": "Current shapes are qualitative."},
   {
+   "type": "figure",
+   "name": "hf-mobile-whip",
+   "alt": "An HF mobile whip on a car: a mast, a loading coil near the center and a whip above it, with the car body as the other half of the antenna. Beside it, the same antenna as a series circuit: the short whip’s capacitive reactance, the coil’s inductive reactance that cancels it, a small radiation resistance, and the loss resistance of coil and ground.",
+   "caption": "A center-loaded mobile whip. With the reactances cancelled, only R_rad and R_loss are left."
+  },
+  {
    "type": "formulas",
    "items": [
     {
@@ -94,8 +100,5 @@
    "text": "The same 4 Ω of loss costs little with R_rad = 36 Ω (**90%** efficient) but half the power with R_rad = 4 Ω (**50%**)."
   }
  ],
- "sources": [],
- "wanted": [
-  {"kind": "photo", "what": "HF mobile whip with a loading coil"}
- ]
+ "sources": []
 }

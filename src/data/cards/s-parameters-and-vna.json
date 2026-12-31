@@ -53,6 +53,12 @@
    ]
   },
   {
+   "type": "figure",
+   "name": "vna-calibration-standards",
+   "alt": "The three calibration loads as coax cut lengthwise. Short: the center conductor is joined to the shield, so everything reflects, inverted, reflection coefficient −1. Open: the center conductor ends touching nothing, so everything reflects in phase, +1. Load: 50 ohms from center conductor to shield, so nothing reflects, 0.",
+   "caption": "Ideal standards, cut lengthwise: center conductor between two walls of the shield."
+  },
+  {
    "type": "table",
    "columns": [
     "Calibration load (SOL)",
@@ -100,8 +106,5 @@
    ]
   }
  ],
- "sources": [],
- "wanted": [
-  {"kind": "photo", "what": "short, open and load calibration standards"}
- ]
+ "sources": []
 }

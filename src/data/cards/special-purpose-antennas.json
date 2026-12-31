@@ -4,6 +4,12 @@
  "summary": "The one thing to remember about each.",
  "blocks": [
   {
+   "type": "figure",
+   "name": "special-purpose-antennas",
+   "alt": "Three antennas. Trap dipole: a parallel L and C trap in each arm; on the higher band the traps stop the current, so only the wire between them works, and on the lower band the full length does. Halo, seen from above: a half-wave dipole bent into a horizontal circle with a gap opposite the feed, radiating all round in its plane. Screwdriver: a motor slides a coil out of a tube past contacts at its top; the coil above the contacts is in use, the part inside the tube is shorted out, and a whip sits on top.",
+   "caption": "Not to scale."
+  },
+  {
    "type": "table",
    "columns": [
     "Antenna",
@@ -88,10 +94,5 @@
    ]
   }
  ],
- "sources": [],
- "wanted": [
-  {"kind": "photo", "what": "trap antenna"},
-  {"kind": "photo", "what": "screwdriver antenna"},
-  {"kind": "photo", "what": "halo antenna"}
- ]
+ "sources": []
 }

@@ -1,4 +1,6 @@
 import type { RefObject } from 'preact';
+import type { Place } from '../lib/pool';
+import type { RevealPhase } from '../lib/reveal';
 import type { AnswerRecord, Mode, Question } from '../lib/types';
 import { FigureView } from './FigureView';
 import { Icon } from './Icons';
@@ -8,6 +10,10 @@ interface Props {
   mode: Mode;
   /** just the figure and answers, for places that already show id and question */
   headless?: boolean;
+  /** where the question sits in the syllabus, shown above its id */
+  place?: Place | undefined;
+  /** study only: how far the delayed reveal has got; unset shows the answer at once */
+  delayed?: RevealPhase | undefined;
   /** committed answer in this run (practice) */
   committed?: AnswerRecord | undefined;
   /** the pool's option indexes by displayed position (practice); pool order if unset */
@@ -23,7 +29,8 @@ const LETTERS = 'ABCD';
 
 export function QuestionCard(p: Props) {
   const { question: q, mode, committed } = p;
-  const reveal = mode === 'study' || committed !== undefined;
+  const delayed = mode === 'study' ? p.delayed : undefined;
+  const reveal = mode === 'study' ? delayed !== 'waiting' : committed !== undefined;
   const yours = mode === 'practice' ? committed?.choice : undefined;
   const order = (mode === 'practice' && p.order) || q.answers.map((_, i) => i);
 
@@ -54,6 +61,15 @@ export function QuestionCard(p: Props) {
     <article class="card">
       {!p.headless && (
         <>
+          {p.place && (
+            <div class="place">
+              <p>{p.place.subelement.id} · {p.place.subelement.title}</p>
+              {p.place.group.title && (
+                // Cut to two lines; the explanation's footer has all of it.
+                <p class="place-group" title={p.place.group.title}>{p.place.group.id} · {p.place.group.title}</p>
+              )}
+            </div>
+          )}
           <span class="qid">{q.id}</span>
           <h2 class="question" tabIndex={-1} ref={p.headingRef}>{q.question}</h2>
         </>
@@ -61,8 +77,12 @@ export function QuestionCard(p: Props) {
       {q.figure && <FigureView key={q.id} figure={q.figure} />}
 
       {mode === 'study' ? (
-        <ol class="mt-5 space-y-2.5">
-          {order.map((i, position) => <li key={i} class={`answer ${stateOf(i)}`}>{row(i, position)}</li>)}
+        <ol class={`mt-5 space-y-2.5 ${delayed ? 'delayed' : ''}`}>
+          {order.map((i, position) => {
+            // the highlight fades in on a layer of its own, leaving the text alone
+            const state = delayed === 'entering' && stateOf(i) === 'correct' ? 'revealing' : stateOf(i);
+            return <li key={i} class={`answer ${state}`}>{row(i, position)}</li>;
+          })}
         </ol>
       ) : (
         <fieldset class="mt-5 space-y-2.5">

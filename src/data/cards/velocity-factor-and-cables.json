@@ -90,6 +90,7 @@
    "type": "photos",
    "items": [
     { "image": "ladder-line", "label": "Window (ladder) line", "row": "window" },
+    { "image": "twin-lead", "label": "300 Ω twin-lead, its two wires split to reach a TV balun", "row": "twinlead" },
     { "image": "microstrip", "label": "Microstrip filters on a circuit board", "row": "microstrip" }
    ]
   },
@@ -98,8 +99,5 @@
    "text": "The **dielectric** sets VF, not length or impedance. A slower wave makes a line **electrically longer** than it is physically. Values are typical; check the data sheet or measure."
   }
  ],
- "sources": [],
- "wanted": [
-  {"kind": "photo", "what": "twin-lead"}
- ]
+ "sources": []
 }

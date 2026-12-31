@@ -1,0 +1,15 @@
+<svg viewBox="0 0 400 250">
+  <!-- left: whip on a car. right: the same antenna as a series circuit -->
+  <path class="f-faint s-fg" d="M20 214V188Q20 180 30 178L54 174L74 152H128L144 176H164V214Z"/><path class="s-fg thin" d="M62 174L78 157H98V174ZM104 157H124L135 174H104Z"/>
+  <circle class="f-surface s-fg" cx="50" cy="214" r="12"/><circle class="f-surface s-fg" cx="136" cy="214" r="12"/>
+  <line class="s-muted" x1="8" y1="226" x2="180" y2="226"/>
+  <line class="s-fg thick" x1="156" y1="176" x2="156" y2="112"/><rect class="f-accent-soft s-accent" x="148" y="76" width="16" height="36"/><path class="s-accent" d="M148 84L164 80M148 91L164 87M148 98L164 94M148 105L164 101"/>
+  <line class="s-fg" x1="156" y1="76" x2="156" y2="14"/><rect class="f-fg" x="151" y="172" width="10" height="5"/>
+  <text class="t-sm" x="140" y="36" text-anchor="end">whip</text><text class="t-sm b f-accent" x="140" y="98" text-anchor="end">loading coil</text><text class="t-sm" x="140" y="136" text-anchor="end">mast</text><text class="t-sm f-muted" x="100" y="244" text-anchor="middle">car body = other half</text>
+  <line class="s-faint" x1="196" y1="8" x2="196" y2="242"/>
+  <circle class="s-fg" cx="226" cy="118" r="13"/><path class="s-fg" d="M218 118Q222 108 226 118Q230 128 234 118"/>
+  <path class="s-fg" d="M226 105V18H262M226 131V216H262"/>
+  <path class="s-fg" d="M262 18V24"/><path class="s-accent thick" d="M262 24a8 4 0 0 1 0 8a8 4 0 0 1 0 8a8 4 0 0 1 0 8a8 4 0 0 1 0 8"/><path class="s-fg" d="M262 56V80M250 80H274M250 87H274M262 87V104"/>
+  <path class="s-fg" d="M262 104V115L268 118L256 123.6L268 129.2L256 134.8L268 140.4L256 146L262 149V160"/><path class="s-fg" d="M262 160V171L268 174L256 179.6L268 185.2L256 190.8L268 196.4L256 202L262 205V216"/>
+  <text class="t-sm b f-accent" x="282" y="38" text-anchor="start">coil: +X</text><text class="t-sm f-accent" x="282" y="56" text-anchor="start">cancels −X</text><text class="t-sm" x="282" y="88" text-anchor="start">short whip: −X</text><text class="t-sm f-good" x="282" y="136" text-anchor="start">R_rad: small</text><text class="t-sm f-warn" x="282" y="186" text-anchor="start">R_loss: coil</text><text class="t-sm f-warn" x="282" y="202" text-anchor="start">and ground</text><text class="t-sm f-muted" x="296" y="244" text-anchor="middle">the same, as a circuit</text>
+</svg>

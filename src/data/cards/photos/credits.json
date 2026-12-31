@@ -43,6 +43,17 @@
     "width": 960,
     "height": 720
   },
+  "axial-radial-capacitors": {
+    "file": "axial-radial-capacitors.jpg",
+    "title": "File:Capacitors electrolytic.jpg",
+    "author": "Omegatron",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Capacitors_electrolytic.jpg",
+    "changes": "None",
+    "width": 400,
+    "height": 255
+  },
   "bga-chip": {
     "file": "bga-chip.jpg",
     "title": "File:Kl Intel Pentium MMX embedded BGA Bottom.jpg",
@@ -97,6 +108,17 @@
     "changes": "Scaled to 960 px wide",
     "width": 960,
     "height": 765
+  },
+  "crossed-yagi": {
+    "file": "crossed-yagi.jpg",
+    "title": "File:ATS-3 Satellite VHF Ground Station Antenna.jpg",
+    "author": "Gregory Ba aka ampledata on Flickr",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ATS-3_Satellite_VHF_Ground_Station_Antenna.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 1280
   },
   "crystal-filter": {
     "file": "crystal-filter.jpg",
@@ -185,6 +207,16 @@
     "width": 960,
     "height": 559
   },
+  "eme-array": {
+    "file": "eme-array.jpg",
+    "title": "File:EA6VQ EME.jpg",
+    "author": "EA6VQ",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:EA6VQ_EME.jpg",
+    "changes": "None",
+    "width": 600,
+    "height": 800
+  },
   "ferrite-bead": {
     "file": "ferrite-bead.jpg",
     "title": "File:Ferrite bead no shell.jpg",
@@ -238,6 +270,17 @@
     "changes": "Scaled to 500 px wide",
     "width": 500,
     "height": 700
+  },
+  "ground-rod-clamp": {
+    "file": "ground-rod-clamp.jpg",
+    "title": "File:Fil de terre et piquet de terre.jpg",
+    "author": "Cjp24",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fil_de_terre_et_piquet_de_terre.jpg",
+    "changes": "Scaled to 500 px wide",
+    "width": 500,
+    "height": 375
   },
   "guy-wire-turnbuckles": {
     "file": "guy-wire-turnbuckles.jpg",
@@ -315,6 +358,17 @@
     "changes": "Scaled to 960 px wide",
     "width": 960,
     "height": 706
+  },
+  "lifepo4-cells": {
+    "file": "lifepo4-cells.jpg",
+    "title": "File:Headway LiFePo4-Akkus 38120S.jpg",
+    "author": "Hadhuey",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Headway_LiFePo4-Akkus_38120S.jpg",
+    "changes": "None",
+    "width": 800,
+    "height": 600
   },
   "lithium-ion-cells": {
     "file": "lithium-ion-cells.jpg",
@@ -448,6 +502,17 @@
     "width": 703,
     "height": 664
   },
+  "point-contact-diode": {
+    "file": "point-contact-diode.jpg",
+    "title": "File:Germanium Diode 1N60.jpg",
+    "author": "Aomorikuma",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Germanium_Diode_1N60.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
+  },
   "potentiometer": {
     "file": "potentiometer.jpg",
     "title": "File:Potentiometer.jpg",
@@ -546,6 +611,16 @@
     "changes": "Scaled to 960 px wide",
     "width": 960,
     "height": 720
+  },
+  "so239-socket": {
+    "file": "so239-socket.jpg",
+    "title": "File:Uhf-ff.jpg",
+    "author": "Tiiti",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Uhf-ff.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 466
   },
   "solar-cell": {
     "file": "solar-cell.jpg",
@@ -688,6 +763,17 @@
     "changes": "Scaled to 960 px wide",
     "width": 960,
     "height": 785
+  },
+  "twin-lead": {
+    "file": "twin-lead.jpg",
+    "title": "File:Tvbalun.jpg",
+    "author": "Andrew Alder at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tvbalun.jpg",
+    "changes": "None",
+    "width": 600,
+    "height": 228
   },
   "type-n-plug": {
     "file": "type-n-plug.jpg",

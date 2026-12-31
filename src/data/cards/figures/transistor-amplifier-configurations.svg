@@ -1,0 +1,26 @@
+<svg viewBox="0 0 400 268">
+  <!-- NPN stages, AC view: base bias and coupling parts are left out -->
+  <g><!-- common emitter -->
+  <text class="t-sm" x="74" y="20" text-anchor="middle">+V</text><line class="s-fg" x1="74" y1="26" x2="74" y2="30"/><path class="s-fg" d="M74 30V40L80 43L68 48.6L80 54.2L68 59.8L80 65.4L68 71L74 74V84"/><circle class="f-fg" cx="74" cy="84" r="2.6"/><line class="s-fg" x1="74" y1="84" x2="74" y2="104"/>
+  <path class="s-fg thick" d="M56 108V136"/><path class="s-fg" d="M56 116L74 104M56 128L74 140"/><polygon class="f-fg" points="70,137.33 60.0,136.2 65.1,128.5"/><line class="s-fg" x1="20" y1="122" x2="56" y2="122"/>
+  <line class="s-accent thick" x1="74" y1="140" x2="74" y2="196"/><path class="s-accent" d="M64 196H84M68 201H80M71.5 206H76.5"/>
+  <line class="s-fg" x1="74" y1="84" x2="114" y2="84"/><circle class="s-fg" cx="17" cy="122" r="3"/><circle class="s-fg" cx="117" cy="84" r="3"/>
+  <path class="s-fg" d="M14 102Q20 82 26 102Q32 122 38 102"/><path class="s-fg" d="M96 64Q102 84 108 64Q114 44 120 64"/><text class="t-sm" x="26" y="142" text-anchor="middle">in</text><text class="t-sm" x="108" y="104" text-anchor="middle">out</text>
+  </g>
+  <text class="t-sm b" x="66" y="226" text-anchor="middle">Common emitter</text><text class="t-sm f-muted" x="66" y="243" text-anchor="middle">base → collector</text><text class="t-sm b f-warn" x="66" y="260" text-anchor="middle">inverted</text>
+  <g><!-- common base -->
+  <path class="s-fg thick" d="M186 104H214"/><path class="s-fg" d="M194 104L182 84H146M206 104L218 84H254"/><polygon class="f-fg" points="185,89 193.6,94.4 185.7,99.1"/>
+  <line class="s-accent thick" x1="200" y1="104" x2="200" y2="196"/><path class="s-accent" d="M190 196H210M194 201H206M197.5 206H202.5"/>
+  <circle class="f-fg" cx="176" cy="84" r="2.6"/><path class="s-fg" d="M176 84V123L182 126L170 131.6L182 137.2L170 142.8L182 148.4L170 154L176 157V196"/><path class="s-fg" d="M166 196H186M170 201H182M173.5 206H178.5"/><circle class="f-fg" cx="224" cy="84" r="2.6"/><path class="s-fg" d="M224 30V40L230 43L218 48.6L230 54.2L218 59.8L230 65.4L218 71L224 74V84"/><line class="s-fg" x1="224" y1="26" x2="224" y2="30"/><text class="t-sm" x="224" y="20" text-anchor="middle">+V</text>
+  <circle class="s-fg" cx="143" cy="84" r="3"/><circle class="s-fg" cx="257" cy="84" r="3"/>
+  <path class="s-fg" d="M138 64Q144 44 150 64Q156 84 162 64"/><path class="s-fg" d="M238 64Q244 44 250 64Q256 84 262 64"/><text class="t-sm" x="150" y="104" text-anchor="middle">in</text><text class="t-sm" x="250" y="104" text-anchor="middle">out</text>
+  </g>
+  <text class="t-sm b" x="200" y="226" text-anchor="middle">Common base</text><text class="t-sm f-muted" x="200" y="243" text-anchor="middle">emitter → collector</text><text class="t-sm b f-good" x="200" y="260" text-anchor="middle">in phase</text>
+  <g><!-- common collector -->
+  <text class="t-sm" x="342" y="20" text-anchor="middle">+V</text><line class="s-accent thick" x1="342" y1="26" x2="342" y2="66"/>
+  <path class="s-fg thick" d="M324 70V98"/><path class="s-fg" d="M324 78L342 66M324 90L342 102"/><polygon class="f-fg" points="338,99.33 328.0,98.2 333.1,90.5"/><line class="s-fg" x1="288" y1="84" x2="324" y2="84"/><line class="s-fg" x1="342" y1="102" x2="342" y2="126"/><circle class="f-fg" cx="342" cy="126" r="2.6"/><path class="s-fg" d="M342 126V144L348 147L336 152.6L348 158.2L336 163.8L348 169.4L336 175L342 178V196"/><path class="s-fg" d="M332 196H352M336 201H348M339.5 206H344.5"/>
+  <line class="s-fg" x1="342" y1="126" x2="382" y2="126"/><circle class="s-fg" cx="285" cy="84" r="3"/><circle class="s-fg" cx="385" cy="126" r="3"/>
+  <path class="s-fg" d="M282 64Q288 44 294 64Q300 84 306 64"/><path class="s-fg" d="M364 106Q370 86 376 106Q382 126 388 106"/><text class="t-sm" x="294" y="104" text-anchor="middle">in</text><text class="t-sm" x="376" y="146" text-anchor="middle">out</text>
+  </g>
+  <text class="t-sm b" x="334" y="226" text-anchor="middle">Common collector</text><text class="t-sm f-muted" x="334" y="243" text-anchor="middle">base → emitter</text><text class="t-sm b f-good" x="334" y="260" text-anchor="middle">in phase</text>
+  </svg>
