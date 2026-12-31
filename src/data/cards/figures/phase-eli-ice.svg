@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 304">
+<defs><marker id="v" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-fg" d="M0 0L8 4L0 8z"/></marker><marker id="i" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-accent" d="M0 0L8 4L0 8z"/></marker><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-muted" d="M0 0L8 4L0 8z"/></marker></defs>
+<text class="t b" x="66.6667" y="22" text-anchor="middle">Resistor</text>
+<line class="s-fg thick" x1="34.0" y1="122.0" x2="112.0" y2="122.0" marker-end="url(#v)"/>
+<line class="s-accent thick dash" x1="34.0" y1="130.0" x2="88.0" y2="130.0" marker-end="url(#i)"/>
+<text class="t-lg b" x="112" y="112" text-anchor="middle">V</text>
+<text class="t-lg b f-accent" x="86" y="154" text-anchor="middle">I</text>
+<circle class="f-fg" cx="34.0" cy="126" r="3"/>
+<text class="t b" x="66.6667" y="218" text-anchor="middle">in phase</text>
+<text class="t-sm f-muted" x="66.6667" y="240" text-anchor="middle">V and I together</text>
+<text class="t b" x="200" y="22" text-anchor="middle">Inductor</text>
+<line class="s-fg thick" x1="167.3" y1="126.0" x2="167.3" y2="62.0" marker-end="url(#v)"/>
+<line class="s-accent thick dash" x1="167.3" y1="126.0" x2="231.3" y2="126.0" marker-end="url(#i)"/>
+<text class="t-lg b" x="154.333" y="74" text-anchor="middle">V</text>
+<text class="t-lg b f-accent" x="242.333" y="132" text-anchor="middle">I</text>
+<path class="s-muted" d="M201.2 123.0A34 34 0 0 0 171.5 92.3" marker-end="url(#m)"/>
+<text class="t-sm f-muted" x="206.333" y="95" text-anchor="middle">90°</text>
+<circle class="f-fg" cx="167.3" cy="126" r="3"/>
+<text class="t b" x="200" y="218" text-anchor="middle">V leads by 90°</text>
+<text class="t b mono f-accent" x="200" y="240" text-anchor="middle">ELI</text>
+<text class="t-sm f-muted" x="200" y="258" text-anchor="middle">E before I in L</text>
+<text class="t b" x="333.333" y="22" text-anchor="middle">Capacitor</text>
+<line class="s-fg thick" x1="300.7" y1="126.0" x2="300.7" y2="190.0" marker-end="url(#v)"/>
+<line class="s-accent thick dash" x1="300.7" y1="126.0" x2="364.7" y2="126.0" marker-end="url(#i)"/>
+<text class="t-lg b" x="287.667" y="191" text-anchor="middle">V</text>
+<text class="t-lg b f-accent" x="375.667" y="132" text-anchor="middle">I</text>
+<path class="s-muted" d="M303.6 159.9A34 34 0 0 0 334.4 130.1" marker-end="url(#m)"/>
+<text class="t-sm f-muted" x="339.667" y="167" text-anchor="middle">90°</text>
+<circle class="f-fg" cx="300.7" cy="126" r="3"/>
+<text class="t b" x="333.333" y="218" text-anchor="middle">I leads by 90°</text>
+<text class="t b mono f-accent" x="333.333" y="240" text-anchor="middle">ICE</text>
+<text class="t-sm f-muted" x="333.333" y="258" text-anchor="middle">I before E in C</text>
+<line class="s-faint thin" x1="133.3" y1="12.0" x2="133.3" y2="264.0"/>
+<line class="s-faint thin" x1="266.7" y1="12.0" x2="266.7" y2="264.0"/>
+<path class="s-muted" d="M109.7 294.4A10 10 0 1 1 109.7 281.6" marker-start="url(#m)"/>
+<text class="t-sm f-muted" x="122" y="293" text-anchor="start">phasors turn counter-clockwise</text>
+</svg>

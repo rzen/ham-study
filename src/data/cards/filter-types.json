@@ -3,6 +3,7 @@
  "title": "Filter families",
  "summary": "Response shapes, filter technologies and shape factor.",
  "blocks": [
+  {"type": "figure", "name": "filter-types", "alt": "Computed low-pass responses of three 5th-order filters that are all 1 dB down at the cutoff frequency. Butterworth is flat in the passband and rolls off smoothly and most gently. Chebyshev ripples by 1 dB in the passband and falls more steeply. Elliptical ripples by 1 dB in the passband, falls most steeply, has two deep notches just past cutoff, and ripples in the stopband, rising back to about 45 dB down.", "caption": "All 5th order, 1 dB down at cutoff. Passband ripple here is 1 dB."},
   {
    "type": "table",
    "columns": [

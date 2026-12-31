@@ -3,6 +3,7 @@
  "title": "What a stub looks like",
  "summary": "Input impedance of shorted and open lines at 1/8, 1/4, 3/8 and 1/2 wavelength.",
  "blocks": [
+  {"type": "figure", "name": "stub-impedances", "alt": "Graph of stub reactance against electrical length from 0 to ½ wavelength. Shorted stub (solid): 0 at length 0, +jZ0 (inductive) at ⅛, very high at ¼, −jZ0 (capacitive) at ⅜, very low at ½. Open stub (dashed): very high at length 0, −jZ0 (capacitive) at ⅛, very low at ¼, +jZ0 (inductive) at ⅜, very high at ½.", "caption": "Above the axis is inductive, below it capacitive."},
   {
    "type": "table",
    "columns": [

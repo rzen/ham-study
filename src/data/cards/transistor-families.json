@@ -3,6 +3,7 @@
  "title": "BJT and FET families and symbols",
  "summary": "Bipolar and field-effect transistors compared, with symbol clues.",
  "blocks": [
+  {"type": "figure", "name": "transistor-families", "alt": "Six transistor symbols. NPN bipolar: base B, collector C and emitter E, with the emitter arrow pointing out, away from the base. PNP: the emitter arrow points in, toward the base. N-channel JFET: gate G arrow points in toward the channel; drain D and source S on the right. P-channel JFET: gate arrow points out. N-channel enhancement MOSFET: gate separated from a channel line broken in three, arrow pointing in. N-channel dual-gate MOSFET: two gates, G1 and G2, a solid channel line, arrow pointing in.", "caption": "Bipolar: the arrow is on the emitter. FETs: an arrow **in** toward the channel is N-channel. A broken channel line is enhancement mode; solid is depletion mode."},
   {
    "type": "table",
    "columns": [

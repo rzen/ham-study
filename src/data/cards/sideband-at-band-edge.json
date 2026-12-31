@@ -3,6 +3,7 @@
  "title": "Where a signal sits relative to the dial",
  "summary": "Which side of the carrier a signal occupies, and how close to a band edge the dial may go.",
  "blocks": [
+  {"type": "figure", "name": "sideband-at-band-edge", "alt": "Frequency axis from 14.346 to 14.351 MHz with the 20 meter top edge at 14.350. A 3 kHz USB signal with its dial at 14.347 extends up to exactly 14.350 and just fits. An LSB signal with its dial at 14.350 extends down to 14.347. A USB signal with its dial at 14.348 extends to 14.351, so its top 1 kHz is outside the band.", "caption": "Each signal is 3 kHz wide. USB lies above the dial frequency, LSB below it."},
   {
    "type": "table",
    "columns": [

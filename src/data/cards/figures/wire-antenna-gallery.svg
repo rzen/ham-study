@@ -1,0 +1,63 @@
+<svg viewBox="0 0 400 336">
+  <text class="t b" x="100" y="66" text-anchor="middle">Half-wave dipole</text>
+  <text class="t-sm f-muted" x="100" y="81" text-anchor="middle">½ λ, fed at center</text>
+  <line class="s-fg" x1="40" y1="18" x2="96" y2="18"/>
+  <line class="s-fg" x1="104" y1="18" x2="160" y2="18"/>
+  <line class="s-accent" x1="96" y1="18" x2="96" y2="44"/>
+  <line class="s-accent" x1="104" y1="18" x2="104" y2="44"/>
+  <text class="t b" x="300" y="66" text-anchor="middle">Folded dipole</text>
+  <text class="t-sm f-muted" x="300" y="81" text-anchor="middle">two wires, ends joined</text>
+  <path class="s-fg" d="M296 28H240V14H360V28H304"/>
+  <line class="s-accent" x1="296" y1="28" x2="296" y2="46"/>
+  <line class="s-accent" x1="304" y1="28" x2="304" y2="46"/>
+  <text class="t b" x="100" y="150" text-anchor="middle">Off-center-fed</text>
+  <text class="t-sm f-muted" x="100" y="165" text-anchor="middle">fed off the middle</text>
+  <line class="s-fg" x1="30" y1="102" x2="72" y2="102"/>
+  <line class="s-fg" x1="80" y1="102" x2="170" y2="102"/>
+  <line class="s-muted thin dash" x1="100" y1="92" x2="100" y2="112"/>
+  <text class="t-sm f-muted" x="105" y="121" text-anchor="start">center</text>
+  <line class="s-accent" x1="72" y1="102" x2="72" y2="128"/>
+  <line class="s-accent" x1="80" y1="102" x2="80" y2="128"/>
+  <text class="t b" x="300" y="150" text-anchor="middle">G5RV</text>
+  <text class="t-sm f-muted" x="300" y="165" text-anchor="middle">102 ft; ladder line, balun, coax</text>
+  <line class="s-fg" x1="230" y1="102" x2="296" y2="102"/>
+  <line class="s-fg" x1="304" y1="102" x2="370" y2="102"/>
+  <line class="s-accent" x1="296" y1="102" x2="296" y2="124"/>
+  <line class="s-accent" x1="304" y1="102" x2="304" y2="124"/>
+  <line class="s-accent thin" x1="296" y1="107" x2="304" y2="107"/>
+  <line class="s-accent thin" x1="296" y1="112" x2="304" y2="112"/>
+  <line class="s-accent thin" x1="296" y1="117" x2="304" y2="117"/>
+  <rect class="f-faint s-fg" x="292" y="124" width="16" height="10"/>
+  <line class="s-fg thick" x1="308" y1="129" x2="348" y2="129"/>
+  <text class="t b" x="100" y="234" text-anchor="middle">Zepp</text>
+  <text class="t-sm f-muted" x="100" y="249" text-anchor="middle">½ λ, fed at one end</text>
+  <line class="s-fg" x1="54" y1="186" x2="162" y2="186"/>
+  <line class="s-accent" x1="54" y1="186" x2="54" y2="214"/>
+  <line class="s-accent" x1="44" y1="189" x2="44" y2="214"/>
+  <circle class="s-accent" cx="44" cy="186" r="3"/>
+  <circle class="f-accent" cx="54" cy="186" r="4"/>
+  <text class="t b" x="300" y="234" text-anchor="middle">Extended double Zepp</text>
+  <text class="t-sm f-muted" x="300" y="249" text-anchor="middle">1.25 λ, fed at center</text>
+  <line class="s-fg" x1="208" y1="186" x2="296" y2="186"/>
+  <line class="s-fg" x1="304" y1="186" x2="392" y2="186"/>
+  <text class="t-sm f-muted" x="252" y="203" text-anchor="middle">⅝ λ</text>
+  <text class="t-sm f-muted" x="348" y="203" text-anchor="middle">⅝ λ</text>
+  <line class="s-accent" x1="296" y1="186" x2="296" y2="212"/>
+  <line class="s-accent" x1="304" y1="186" x2="304" y2="212"/>
+  <text class="t b" x="100" y="318" text-anchor="middle">Long wire</text>
+  <text class="t-sm f-muted" x="100" y="333" text-anchor="middle">several λ, unterminated</text>
+  <line class="s-fg" x1="10" y1="270" x2="190" y2="270"/>
+  <line class="s-accent" x1="10" y1="270" x2="10" y2="298"/>
+  <circle class="f-accent" cx="10" cy="270" r="4"/>
+  <text class="t b" x="300" y="318" text-anchor="middle">Terminated rhombic</text>
+  <text class="t-sm f-muted" x="300" y="333" text-anchor="middle">resistor makes it one-way</text>
+  <path class="s-fg" d="M216 274L286 256L356 270"/>
+  <path class="s-fg" d="M216 282L286 300L356 286"/>
+  <line class="s-accent" x1="202" y1="274" x2="216" y2="274"/>
+  <line class="s-accent" x1="202" y1="282" x2="216" y2="282"/>
+  <rect class="f-surface s-fg" x="352" y="270" width="8" height="16"/>
+  <circle class="f-accent" cx="216" cy="274" r="3"/>
+  <circle class="f-accent" cx="216" cy="282" r="3"/>
+  <line class="s-accent thick" x1="366" y1="278" x2="392" y2="278"/>
+  <path class="f-accent" d="M398 278l-9 -5v10z"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg viewBox="0 0 400 296">
+  <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-fg" d="M0 0L8 4L0 8z"/></marker><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-muted" d="M0 0L8 4L0 8z"/></marker><marker id="c" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-accent" d="M0 0L8 4L0 8z"/></marker></defs>
+  <text class="t-sm b" x="8" y="18">Time (oscilloscope)</text>
+  <text class="t-sm b" x="216" y="18">Frequency (analyzer)</text>
+  <text class="b" x="8" y="44">Sine</text>
+  <line class="s-muted thin" x1="14" y1="98" x2="188" y2="98" marker-end="url(#m)"/>
+  <line class="s-muted thin" x1="20" y1="146" x2="20" y2="50"/>
+  <path class="s-fg" d="M20.00 98.00L21.00 94.86L22.00 91.74L23.00 88.66L24.00 85.64L25.00 82.69L26.00 79.84L27.00 77.10L28.00 74.49L29.00 72.02L30.00 69.72L31.00 67.58L32.00 65.64L33.00 63.89L34.00 62.36L35.00 61.04L36.00 59.96L37.00 59.11L38.00 58.49L39.00 58.12L40.00 58.00L41.00 58.12L42.00 58.49L43.00 59.11L44.00 59.96L45.00 61.04L46.00 62.36L47.00 63.89L48.00 65.64L49.00 67.58L50.00 69.72L51.00 72.02L52.00 74.49L53.00 77.10L54.00 79.84L55.00 82.69L56.00 85.64L57.00 88.66L58.00 91.74L59.00 94.86L60.00 98.00L61.00 101.14L62.00 104.26L63.00 107.34L64.00 110.36L65.00 113.31L66.00 116.16L67.00 118.90L68.00 121.51L69.00 123.98L70.00 126.28L71.00 128.42L72.00 130.36L73.00 132.11L74.00 133.64L75.00 134.96L76.00 136.04L77.00 136.89L78.00 137.51L79.00 137.88L80.00 138.00L81.00 137.88L82.00 137.51L83.00 136.89L84.00 136.04L85.00 134.96L86.00 133.64L87.00 132.11L88.00 130.36L89.00 128.42L90.00 126.28L91.00 123.98L92.00 121.51L93.00 118.90L94.00 116.16L95.00 113.31L96.00 110.36L97.00 107.34L98.00 104.26L99.00 101.14L100.00 98.00L101.00 94.86L102.00 91.74L103.00 88.66L104.00 85.64L105.00 82.69L106.00 79.84L107.00 77.10L108.00 74.49L109.00 72.02L110.00 69.72L111.00 67.58L112.00 65.64L113.00 63.89L114.00 62.36L115.00 61.04L116.00 59.96L117.00 59.11L118.00 58.49L119.00 58.12L120.00 58.00L121.00 58.12L122.00 58.49L123.00 59.11L124.00 59.96L125.00 61.04L126.00 62.36L127.00 63.89L128.00 65.64L129.00 67.58L130.00 69.72L131.00 72.02L132.00 74.49L133.00 77.10L134.00 79.84L135.00 82.69L136.00 85.64L137.00 88.66L138.00 91.74L139.00 94.86L140.00 98.00L141.00 101.14L142.00 104.26L143.00 107.34L144.00 110.36L145.00 113.31L146.00 116.16L147.00 118.90L148.00 121.51L149.00 123.98L150.00 126.28L151.00 128.42L152.00 130.36L153.00 132.11L154.00 133.64L155.00 134.96L156.00 136.04L157.00 136.89L158.00 137.51L159.00 137.88L160.00 138.00L161.00 137.88L162.00 137.51L163.00 136.89L164.00 136.04L165.00 134.96L166.00 133.64L167.00 132.11L168.00 130.36L169.00 128.42L170.00 126.28L171.00 123.98L172.00 121.51L173.00 118.90L174.00 116.16L175.00 113.31L176.00 110.36L177.00 107.34L178.00 104.26L179.00 101.14L180.00 98.00"/>
+  <line class="s-muted" x1="216" y1="126" x2="392" y2="126" marker-end="url(#m)"/>
+  <rect class="f-accent" x="241" y="70.0" width="6" height="56.0"/>
+  <text class="t-sm" x="244" y="143" text-anchor="middle">f</text>
+  <text class="t-sm" x="268" y="96">one line only</text>
+  <text class="b" x="8" y="186">Square</text>
+  <line class="s-muted thin" x1="14" y1="240" x2="188" y2="240" marker-end="url(#m)"/>
+  <line class="s-muted thin" x1="20" y1="288" x2="20" y2="192"/>
+  <path class="s-fg" d="M20.00 200.00L20.00 200.00L60.00 200.00L60.00 280.00L100.00 280.00L100.00 200.00L140.00 200.00L140.00 280.00L180.00 280.00"/>
+  <line class="s-muted" x1="216" y1="268" x2="392" y2="268" marker-end="url(#m)"/>
+  <rect class="f-accent" x="241" y="196.7" width="6" height="71.3"/>
+  <text class="t-sm" x="244" y="285" text-anchor="middle">f</text>
+  <text class="t-sm b" x="244" y="190.699" text-anchor="middle">1</text>
+  <rect class="f-accent" x="281" y="244.2" width="6" height="23.8"/>
+  <text class="t-sm" x="284" y="285" text-anchor="middle">3f</text>
+  <text class="t-sm b" x="284" y="238.233" text-anchor="middle">1/3</text>
+  <rect class="f-accent" x="321" y="253.7" width="6" height="14.3"/>
+  <text class="t-sm" x="324" y="285" text-anchor="middle">5f</text>
+  <text class="t-sm b" x="324" y="247.74" text-anchor="middle">1/5</text>
+  <rect class="f-accent" x="361" y="257.8" width="6" height="10.2"/>
+  <text class="t-sm" x="364" y="285" text-anchor="middle">7f</text>
+  <text class="t-sm b" x="364" y="251.814" text-anchor="middle">1/7</text>
+  <text class="b" x="392" y="259" text-anchor="end">…</text>
+  <text class="t-sm" x="392" y="212" text-anchor="end">odd harmonics only</text>
+</svg>

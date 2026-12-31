@@ -1,7 +1,8 @@
+import { useId } from 'preact/hooks';
 import { withBase } from '../lib/url';
 import type { Inline } from '../lib/richtext';
 import { parseRichText } from '../lib/richtext';
-import type { CardData, PoolData } from '../lib/types';
+import type { CardData, PoolData, ServedBlock } from '../lib/types';
 import { RichText, render } from './RichText';
 
 export interface ShownCard { card: CardData; row?: string | undefined }
@@ -12,6 +13,26 @@ export const cardsFor = (data: PoolData, questionId: string): ShownCard[] =>
 
 const inline = (source: string) =>
   parseRichText(source).flatMap((p: Inline[], i) => (i ? [' ', ...render(p)] : render(p)));
+
+function CardFigure({ block }: { block: Extract<ServedBlock, { type: 'figure' }> }) {
+  // The same card can be on the page twice; each copy needs its own ids.
+  const copy = useId().replace(/[^\w-]/g, '');
+  const own = `fig-${block.name}-${copy}-`;
+  const svg = block.svg
+    .replaceAll(`id="fig-${block.name}-`, `id="${own}`)
+    .replaceAll(`url(#fig-${block.name}-`, `url(#${own}`);
+  return (
+    <figure class="card-figure">
+      {svg ? (
+        // Markup from src/lib/figure.ts, which lets nothing but drawing through.
+        <div role="img" aria-label={block.alt} dangerouslySetInnerHTML={{ __html: svg }} />
+      ) : (
+        <p>{block.alt}</p>
+      )}
+      {block.caption && <figcaption>{inline(block.caption)}</figcaption>}
+    </figure>
+  );
+}
 
 /** A card's content; `row` marks the table row the current question is about. */
 export function CardBody({ card, row }: ShownCard) {
@@ -73,7 +94,7 @@ export function CardBody({ card, row }: ShownCard) {
           case 'text':
             return <div key={i} class="card-text"><RichText source={block.text} /></div>;
           case 'figure':
-            return <img key={i} class="card-figure" src={block.src} alt={block.alt} />;
+            return <CardFigure key={i} block={block} />;
         }
       })}
       {card.sources.length > 0 && (

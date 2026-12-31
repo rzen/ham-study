@@ -3,6 +3,7 @@
  "title": "Reading a radiation pattern",
  "summary": "The terms on a polar plot and how to measure them.",
  "blocks": [
+  {"type": "figure", "name": "radiation-pattern-anatomy", "alt": "Example azimuth pattern of a directional antenna on rings marked 0, −10 and −20 dB. The main lobe points up and reaches 0 dB; its two −3 dB points are 63 degrees apart, the 3 dB beamwidth. A smaller side lobe lies to each side and a rear lobe behind. The response at 90 degrees is 13 dB below the peak (front-to-side ratio) and the response at 180 degrees is 16 dB below it (front-to-back ratio).", "caption": "An illustrative pattern, not one of the pool figures."},
   {
    "type": "table",
    "columns": [

@@ -1,0 +1,20 @@
+<svg viewBox="0 0 400 280">
+  <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-fg" d="M0 0L8 4L0 8z"/></marker><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-muted" d="M0 0L8 4L0 8z"/></marker><marker id="c" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-accent" d="M0 0L8 4L0 8z"/></marker></defs>
+  <rect class="f-faint s-fg" x="130" y="48" width="140" height="196" rx="6"/>
+  <text class="b" x="200" y="140" text-anchor="middle">device</text>
+  <text class="b" x="200" y="160" text-anchor="middle">under test</text>
+  <text class="b" x="200" y="20" text-anchor="middle">S21: forward gain or loss</text>
+  <line class="s-accent thick" x1="20" y1="68" x2="380" y2="68" marker-end="url(#c)"/>
+  <line class="s-fg dash" x1="380" y1="224" x2="20" y2="224" marker-end="url(#a)"/>
+  <text class="b" x="200" y="268" text-anchor="middle">S12: reverse gain or isolation</text>
+  <path class="s-fg" d="M20 100H110C128 100 128 128 110 128H20" marker-end="url(#a)"/>
+  <path class="s-fg" d="M380 100H290C272 100 272 128 290 128H380" marker-end="url(#a)"/>
+  <text class="t-lg b" x="20" y="156">S11</text>
+  <text class="t-sm" x="20" y="174">input reflection</text>
+  <text class="t-sm" x="20" y="190">return loss, SWR</text>
+  <text class="t-lg b" x="380" y="156" text-anchor="end">S22</text>
+  <text class="t-sm" x="380" y="174" text-anchor="end">output</text>
+  <text class="t-sm" x="380" y="190" text-anchor="end">reflection</text>
+  <text class="b" x="20" y="52">port 1</text>
+  <text class="b" x="380" y="52" text-anchor="end">port 2</text>
+</svg>

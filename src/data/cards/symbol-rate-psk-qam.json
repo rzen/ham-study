@@ -4,6 +4,12 @@
  "summary": "Symbol rate against bit rate, PSK and QAM, character codes and error handling.",
  "blocks": [
   {
+   "type": "figure",
+   "name": "symbol-rate-psk-qam",
+   "alt": "Three constellation diagrams on I and Q axes. BPSK: 2 points on the I axis, labelled 0 and 1, 2 states, 1 bit per symbol. QPSK: 4 points, one in each quadrant, Gray coded 00, 01, 11, 10 so that neighbours differ in one bit, 4 states, 2 bits per symbol. 16-QAM: a 4 by 4 grid of 16 points, 16 states, 4 bits per symbol. Bits per symbol equals log₂ of the number of states.",
+   "caption": "Each dot is one symbol state on the I and Q axes. QPSK labels are Gray coded."
+  },
+  {
    "type": "formulas",
    "items": [
     {

@@ -1,0 +1,35 @@
+<svg viewBox="0 0 400 336">
+  <!-- three short verticals; current magnitude is drawn to the right of each radiator -->
+  <path class="f-accent-soft" d="M44 232L98 232L98 215.2L44 64L44 64z"/>
+  <path class="s-accent" d="M44 232L98 232L98 215.2L44 64"/>
+  <line class="s-fg thick" x1="44" y1="232" x2="44" y2="231.7"/>
+  <line class="s-fg thick" x1="44" y1="203.7" x2="44" y2="64"/>
+  <path class="s-fg thick" d="M44 203.7a5 3.5 0 0 0 0 7a5 3.5 0 0 0 0 7a5 3.5 0 0 0 0 7a5 3.5 0 0 0 0 7"/>
+  <line class="s-muted" x1="20" y1="232" x2="104" y2="232"/>
+  <path class="s-muted" d="M36 238L52 238"/><path class="s-muted" d="M41 243L47 243"/>
+  <text class="t b" x="64" y="268" text-anchor="middle">base coil</text>
+  <text class="t-sm f-muted" x="64" y="285" text-anchor="middle">least current</text>
+  <path class="f-accent-soft" d="M176 232L230 232L226.2 148L176 64L176 64z"/>
+  <path class="s-accent" d="M176 232L230 232L226.2 148L176 64"/>
+  <line class="s-fg thick" x1="176" y1="232" x2="176" y2="162"/>
+  <line class="s-fg thick" x1="176" y1="134" x2="176" y2="64"/>
+  <path class="s-fg thick" d="M176 134a5 3.5 0 0 0 0 7a5 3.5 0 0 0 0 7a5 3.5 0 0 0 0 7a5 3.5 0 0 0 0 7"/>
+  <line class="s-muted" x1="152" y1="232" x2="236" y2="232"/>
+  <path class="s-muted" d="M168 238L184 238"/><path class="s-muted" d="M173 243L179 243"/>
+  <text class="t b" x="196" y="268" text-anchor="middle">centre coil</text>
+  <text class="t-sm f-muted" x="196" y="285" text-anchor="middle">best coil spot</text>
+  <path class="f-accent-soft" d="M308 232L362 232L354.4 94.2L346.9 64L308 64z"/>
+  <path class="s-accent" d="M308 232L362 232L354.4 94.2L346.9 64"/>
+  <line class="s-fg thick" x1="308" y1="232" x2="308" y2="104.9"/>
+  <line class="s-fg thick" x1="308" y1="76.9" x2="308" y2="64"/>
+  <path class="s-fg thick" d="M308 76.9a5 3.5 0 0 0 0 7a5 3.5 0 0 0 0 7a5 3.5 0 0 0 0 7a5 3.5 0 0 0 0 7"/>
+  <line class="s-fg thick" x1="284" y1="64" x2="332" y2="64"/>
+  <line class="s-muted" x1="284" y1="232" x2="368" y2="232"/>
+  <path class="s-muted" d="M300 238L316 238"/><path class="s-muted" d="M305 243L311 243"/>
+  <text class="t b" x="328" y="268" text-anchor="middle">capacity hat</text>
+  <text class="t-sm f-muted" x="328" y="285" text-anchor="middle">less coil needed</text>
+  <text class="t f-accent" x="8" y="20">shaded = current along the radiator</text>
+  <text class="t-sm" x="8" y="40">more current held higher up → more R_rad</text>
+  <line class="s-faint" x1="8" y1="298" x2="392" y2="298"/>
+  <text class="t b" x="200" y="324" text-anchor="middle">efficiency = R_rad / (R_rad + R_loss)</text>
+</svg>

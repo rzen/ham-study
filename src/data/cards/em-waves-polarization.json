@@ -3,6 +3,7 @@
  "title": "Electromagnetic waves and polarization",
  "summary": "Field directions, wave speed, and what polarization means.",
  "blocks": [
+  {"type": "figure", "name": "em-waves-polarization", "alt": "A wave travelling to the right. The electric field E swings up and down and the magnetic field H swings in the horizontal plane, at right angles to E and to the direction of travel; both peak together. Below, seen head-on above the Earth: in vertical polarization the E field is vertical, in horizontal polarization the E field is parallel to the ground.", "caption": "E and H are at right angles in space and in phase in time."},
   {
    "type": "list",
    "items": [

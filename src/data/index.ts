@@ -1,5 +1,6 @@
 // Build-time access to the committed pools and explanation files.
 import { toRef, validateCard, type AttachFile } from '../lib/cards';
+import { sanitizeFigure } from '../lib/figure';
 import { mergeExplanations } from '../lib/pool';
 import { withBase } from '../lib/url';
 import { ruleLink, ruleQuote, type Rules } from '../lib/rules';
@@ -12,11 +13,28 @@ const pools = import.meta.glob<Pool>('./pools/*.json', { eager: true, import: 'd
 const explanations = import.meta.glob<unknown>('./explanations/*/*.json', { eager: true, import: 'default' });
 
 const cardFiles = import.meta.glob<unknown>('./cards/*.json', { eager: true, import: 'default' });
+const figureFiles = import.meta.glob<string>('./cards/figures/*.svg', { eager: true, query: '?raw', import: 'default' });
 const attachFiles = import.meta.glob<AttachFile>('./cards/attach/*.json', { eager: true, import: 'default' });
 
 export const availablePools: Pool[] = Object.values(pools).sort(
   (a, b) => POOL_IDS.indexOf(a.pool) - POOL_IDS.indexOf(b.pool),
 );
+
+/**
+ * A drawing, ready to inline. A broken one fails the build; while developing it
+ * only shows as a note, so a drawing in progress does not take the site down.
+ */
+function figure(name: string, card: string): string {
+  try {
+    const source = figureFiles[`./cards/figures/${name}.svg`];
+    if (source === undefined) throw new Error(`${card}: there is no figures/${name}.svg`);
+    return sanitizeFigure(source, name);
+  } catch (e) {
+    if (!import.meta.env.DEV) throw e;
+    console.warn((e as Error).message);
+    return '';
+  }
+}
 
 /** Every written reference card, by title. */
 export const cards: CardData[] = Object.entries(cardFiles)
@@ -29,7 +47,7 @@ export const cards: CardData[] = Object.entries(cardFiles)
       if (!href) throw new Error(`${path}: cite "${cite}" is not in the local rules`);
       return { label, href: withBase(href), external: false };
     });
-    const blocks = card.blocks.map((b) => (b.type === 'figure' ? { ...b, src: withBase(b.src) } : b));
+    const blocks = card.blocks.map((b) => (b.type === 'figure' ? { ...b, svg: figure(b.name, path) } : b));
     return { ...card, blocks, sources };
   })
   .sort((a, b) => a.title.localeCompare(b.title));

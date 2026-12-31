@@ -3,6 +3,7 @@
  "title": "Antenna matching systems",
  "summary": "How each match connects and what it asks of the antenna.",
  "blocks": [
+  {"type": "figure", "name": "matching-systems", "alt": "Six ways to match a driven element. Gamma: unbroken element, coax shield to its center, center conductor through a series capacitor to a rod tapped onto one side. Delta: unbroken element, the two feed wires fan out to points either side of center. T-match: unbroken element with a rod tapped on each side of center, like a double gamma. Hairpin or beta: split element, insulated from the boom, with a U-shaped shorted conductor across the feed point. Stub: a short line, shown shorted, connected in parallel with the feed line near the feed point. Q-section: a quarter-wavelength line in series between the feed line and the feed point.", "caption": "The stub may be open or shorted; a shorted one is shown."},
   {
    "type": "table",
    "columns": [

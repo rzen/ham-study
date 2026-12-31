@@ -3,6 +3,7 @@
  "title": "Diode types and their uses",
  "summary": "What sets each diode apart and what it is used for.",
  "blocks": [
+  {"type": "figure", "name": "diode-types", "alt": "Six diode symbols, each a triangle pointing from the anode on the left to the cathode on the right; the cathode mark tells them apart. Rectifier (PN junction): straight bar. Zener: bar with short angled ends. Schottky: bar with squared hooks, like an S. Varactor: bar followed by a curved capacitor plate. LED: straight bar with two arrows pointing away. Tunnel: bar with both ends turned back toward the anode."},
   {
    "type": "table",
    "columns": [

@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 296">
+  <!-- x = 20 + 52 * (frequency - 14.345 MHz, in kHz) -->
+  <rect class="f-faint" x="280" y="28" width="112" height="224"/>
+  <text class="t-sm b" x="272" y="20" text-anchor="end">20 m top edge 14.350</text>
+  <text class="t-sm f-muted" x="290" y="20">outside</text>
+
+  <text class="t-sm f-good b" x="8" y="44">USB, dial 14.347: just fits</text>
+  <rect class="f-good-soft s-good" x="124" y="56" width="156" height="32"/>
+  <line class="s-good thick" x1="124" y1="54" x2="124" y2="92"/>
+  <text class="t-sm mono" x="202" y="77" text-anchor="middle">14.347 →</text>
+
+  <text class="t-sm f-good b" x="8" y="108">LSB, dial 14.350: extends down</text>
+  <rect class="f-good-soft s-good" x="124" y="120" width="156" height="32"/>
+  <line class="s-good thick" x1="280" y1="118" x2="280" y2="156"/>
+  <text class="t-sm mono" x="202" y="141" text-anchor="middle">← 14.350</text>
+
+  <text class="t-sm f-warn b" x="8" y="172">USB, dial 14.348: 1 kHz over</text>
+  <rect class="f-faint s-warn dash" x="176" y="184" width="104" height="32"/>
+  <rect class="f-warn-soft s-warn" x="280" y="184" width="52" height="32"/>
+  <line class="s-warn thick" x1="176" y1="182" x2="176" y2="220"/>
+  <text class="t-sm mono" x="228" y="205" text-anchor="middle">14.348 →</text>
+  <text class="t-sm f-warn b" x="288" y="236">1 kHz out</text>
+
+  <line class="s-fg thick" x1="280" y1="28" x2="280" y2="252"/>
+
+  <line class="s-muted" x1="20" y1="252" x2="392" y2="252"/>
+  <path class="s-muted thin" d="M72 252v6M124 252v6M176 252v6M228 252v6M280 252v6M332 252v6M384 252v6"/>
+  <g>
+    <text class="t-sm mono f-muted" x="72" y="272" text-anchor="middle">.346</text>
+    <text class="t-sm mono f-muted" x="124" y="272" text-anchor="middle">.347</text>
+    <text class="t-sm mono f-muted" x="176" y="272" text-anchor="middle">.348</text>
+    <text class="t-sm mono f-muted" x="228" y="272" text-anchor="middle">.349</text>
+    <text class="t-sm mono b" x="280" y="272" text-anchor="middle">.350</text>
+    <text class="t-sm mono f-muted" x="332" y="272" text-anchor="middle">.351</text>
+  </g>
+  <text class="t-sm f-muted" x="8" y="290">MHz: .350 = 14.350. Thick mark = dial (carrier).</text>
+</svg>

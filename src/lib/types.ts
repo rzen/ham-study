@@ -1,4 +1,4 @@
-import type { CardFile, CardRef } from './cards';
+import type { CardBlock, CardFile, CardRef } from './cards';
 
 export type PoolId = 'technician' | 'general' | 'extra';
 export const POOL_IDS: readonly PoolId[] = ['technician', 'general', 'extra'];
@@ -47,8 +47,14 @@ export interface RuleQuote {
 }
 
 /** A reference card as served: source links already resolved. */
-export interface CardData extends Omit<CardFile, 'sources'> {
-  /** hrefs and figure srcs in served data already carry the base path */
+export type ServedBlock =
+  | Exclude<CardBlock, { type: 'figure' }>
+  /** svg: the sanitized drawing, to be inlined */
+  | (Extract<CardBlock, { type: 'figure' }> & { svg: string });
+
+export interface CardData extends Omit<CardFile, 'sources' | 'blocks'> {
+  blocks: ServedBlock[];
+  /** hrefs in served data already carry the base path */
   sources: { label: string; href: string; external: boolean }[];
 }
 

@@ -1,0 +1,31 @@
+<svg viewBox="0 0 400 328">
+<defs><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-muted" d="M0 0L8 4L0 8z"/></marker></defs>
+<line class="s-muted" x1="56.0" y1="174.0" x2="382.0" y2="174.0" marker-end="url(#m)"/>
+<line class="s-muted" x1="56.0" y1="174.0" x2="56.0" y2="18.0" marker-end="url(#m)"/>
+<line class="s-muted" x1="56.0" y1="174.0" x2="56.0" y2="318.0" marker-end="url(#m)"/>
+<text class="t-sm b" x="392" y="164" text-anchor="end">R (Ω)</text>
+<text class="t-sm f-muted" x="392" y="194" text-anchor="end">resistance</text>
+<text class="t-sm b" x="66" y="20" text-anchor="start">+jX inductive</text>
+<text class="t-sm b" x="66" y="320" text-anchor="start">−jX capacitive</text>
+<line class="s-muted thin dash" x1="158.0" y1="174.0" x2="158.0" y2="38.0"/>
+<line class="s-muted thin dash" x1="56.0" y1="38.0" x2="158.0" y2="38.0"/>
+<line class="s-accent thick" x1="56.0" y1="174.0" x2="158.0" y2="38.0"/>
+<circle class="f-accent" cx="158.0" cy="38.0" r="5"/>
+<path class="s-fg" d="M90.0 174.0A34 34 0 0 0 76.4 146.8"/>
+<text class="t-sm" x="92.6715" y="160.664" text-anchor="start">53.1°</text>
+<text class="t-sm f-muted" x="49" y="43" text-anchor="end">+j400</text>
+<text class="t-sm f-muted" x="158" y="192" text-anchor="middle">300</text>
+<text class="t b" x="172" y="40" text-anchor="start">300 + j400 Ω</text>
+<text class="t" x="172" y="60" text-anchor="start">= 500 Ω ∠ 53.1°</text>
+<line class="s-muted thin dash" x1="192.0" y1="174.0" x2="192.0" y2="276.0"/>
+<line class="s-muted thin dash" x1="56.0" y1="276.0" x2="192.0" y2="276.0"/>
+<line class="s-fg thick" x1="56.0" y1="174.0" x2="192.0" y2="276.0"/>
+<circle class="f-fg" cx="192.0" cy="276.0" r="5"/>
+<path class="s-fg" d="M83.2 194.4A34 34 0 0 0 90.0 174.0"/>
+<text class="t-sm" x="94.896" y="193.965" text-anchor="start">−36.9°</text>
+<text class="t-sm f-muted" x="49" y="281" text-anchor="end">−j300</text>
+<text class="t-sm f-muted" x="192" y="166" text-anchor="middle">400</text>
+<text class="t b" x="206" y="260" text-anchor="start">400 − j300 Ω</text>
+<text class="t" x="206" y="280" text-anchor="start">= 500 Ω ∠ −36.9°</text>
+<circle class="f-fg" cx="56" cy="174" r="3"/>
+</svg>

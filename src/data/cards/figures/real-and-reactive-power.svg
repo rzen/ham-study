@@ -1,0 +1,19 @@
+<svg viewBox="0 0 400 320">
+<defs></defs>
+<text class="t-sm f-muted" x="8" y="20" text-anchor="start">Series: 100 Ω R and 100 Ω inductive X, 1 A</text>
+<path class="f-accent-soft" d="M50 232H230V52z"/>
+<line class="s-fg thick" x1="50.0" y1="232.0" x2="230.0" y2="232.0"/>
+<line class="s-fg thick dash" x1="230.0" y1="232.0" x2="230.0" y2="52.0"/>
+<line class="s-accent thick" x1="50.0" y1="232.0" x2="230.0" y2="52.0"/>
+<path class="s-muted thin" d="M218 232v-12h12"/>
+<path class="s-fg" d="M90.0 232.0A40 40 0 0 0 78.3 203.7"/>
+<text class="t-lg b" x="106" y="217" text-anchor="middle">θ</text>
+<text class="t b" x="140" y="254" text-anchor="middle">real power P = 100 W</text>
+<text class="t b" x="242" y="134" text-anchor="start">reactive</text>
+<text class="t b" x="242" y="153" text-anchor="start">power Q</text>
+<text class="t b" x="242" y="173" text-anchor="start">= 100 VAR</text>
+<text class="t b f-accent" x="128" y="96" text-anchor="end">apparent power</text>
+<text class="t b f-accent" x="128" y="115" text-anchor="end">S = 141.4 VA</text>
+<text class="t-lg b" x="200" y="286" text-anchor="middle">power factor = cos θ = P / S</text>
+<text class="t f-muted" x="200" y="308" text-anchor="middle">θ = 45°:  100 / 141.4 = 0.707</text>
+</svg>

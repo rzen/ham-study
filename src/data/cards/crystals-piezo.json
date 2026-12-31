@@ -3,6 +3,7 @@
  "title": "Quartz crystals and piezoelectricity",
  "summary": "The piezoelectric effect, the crystal equivalent circuit and where crystals are used.",
  "blocks": [
+  {"type": "figure", "name": "crystals-piezo", "alt": "A crystal symbol equals this equivalent circuit: a series branch of R, L and C (the vibrating quartz) in parallel with a shunt capacitance (electrodes, holder, strays). On a frequency axis, series resonance gives minimum impedance, and parallel resonance, slightly higher in frequency, gives maximum impedance.", "caption": "Frequency spacing is not to scale."},
   {
    "type": "list",
    "items": [

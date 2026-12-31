@@ -3,6 +3,7 @@
  "title": "60 meter segment and channels",
  "summary": "The 60 m segment and four channels, with dial settings, power and emission rules.",
  "blocks": [
+  {"type": "figure", "name": "60m-rules", "alt": "The 60 meter band drawn to scale from 5330 to 5407 kHz. Four 2.8 kHz wide channels are centered at 5332.0, 5348.0, 5373.0 and 5405.0 kHz, each limited to 100 W ERP. A continuous segment from 5351.5 to 5366.5 kHz, between the second and third channels, is limited to 9.15 W ERP.", "caption": "Channels are 2.8 kHz wide; the segment is 15 kHz."},
   {
    "type": "table",
    "columns": [

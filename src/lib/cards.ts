@@ -6,7 +6,8 @@ export type CardBlock =
   | { type: 'formulas'; items: { expr: string; label: string }[] }
   | { type: 'list'; items: { term: string; text: string }[] }
   | { type: 'text'; text: string }
-  | { type: 'figure'; src: string; alt: string };
+  /** a drawing, src/data/cards/figures/<name>.svg; see docs/card-figures.md */
+  | { type: 'figure'; name: string; alt: string; caption?: string };
 
 export interface CardSource { label: string; cite?: string; url?: string }
 
@@ -77,8 +78,9 @@ export function validateCard(value: unknown, path: string): CardFile {
         string(b.text, `${at}.text`);
         break;
       case 'figure':
-        if (!/^\/cards\/[a-z0-9-]+\.(svg|png)$/.test(string(b.src, `${at}.src`))) fail(`${at}.src must be /cards/<name>.svg or .png`);
+        if (!/^[a-z0-9-]+$/.test(string(b.name, `${at}.name`))) fail(`${at}.name must be lower-case words joined by hyphens`);
         string(b.alt, `${at}.alt`);
+        if (b.caption !== undefined) string(b.caption, `${at}.caption`);
         break;
       default:
         fail(`${at} has unknown type "${String(b.type)}"`);

@@ -3,6 +3,7 @@
  "title": "S parameters and VNA calibration",
  "summary": "What each S parameter means, and the three calibration loads.",
  "blocks": [
+  {"type": "figure", "name": "s-parameters-and-vna", "alt": "A device under test with port 1 on the left and port 2 on the right. S21 goes from port 1 through to port 2: forward gain or loss. S12 goes from port 2 back to port 1: reverse gain or isolation. S11 is reflected back out of port 1: input reflection, giving return loss and SWR. S22 is reflected back out of port 2: output reflection.", "caption": "S(out)(in): the first digit is the measured port, the second the driven port."},
   {
    "type": "table",
    "columns": [

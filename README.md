@@ -44,6 +44,7 @@ npm test              # unit tests
 npm run check:links   # build under /ham-study/ and verify every internal link
 npm run import:pool   # regenerate pool data and figures
 npm run import:rules  # regenerate the Part 97 data
+npm run cards:figure -- <name>   # check and preview a card figure
 ```
 
 ## Layout
@@ -122,12 +123,16 @@ decide what happens to old progress before replacing a pool.
 
 Cards are shared between license pools and live in `src/data/cards/<id>.json`; the file name is the id. `data/cards/catalog.json` lists the planned cards and the questions each belongs to (its outlines are sketches, not checked facts).
 
-1. Write the card: `id`, `title`, `summary`, `blocks` and `sources`. Block types are `table` (`columns`, `rows` of `{ key?, cells }`), `formulas` (`items` of `{ expr, label }`), `list` (`items` of `{ term, text }`), `text` and `figure` (`src` under `/cards/`, plus `alt`). Text takes the same `**bold**` and `` `code` `` subset as explanations; there is no raw HTML. A source is `{ label, cite }` for Part 97 or `{ label, url }`.
+1. Write the card: `id`, `title`, `summary`, `blocks` and `sources`. Block types are `table` (`columns`, `rows` of `{ key?, cells }`), `formulas` (`items` of `{ expr, label }`), `list` (`items` of `{ term, text }`), `text` and `figure` (`name`, `alt`, optional `caption`; see Card figures below). Text takes the same `**bold**` and `` `code` `` subset as explanations; there is no raw HTML. A source is `{ label, cite }` for Part 97 or `{ label, url }`.
 2. If the card is not in the catalog, add it there with its `questions`, then run `npm run cards:attach`. This rewrites `src/data/cards/attach/<pool>.json`.
 3. To highlight a table row for a question, edit its entry in the attach file from `"card-id"` to `{ "card": "card-id", "row": "<row key>" }`. Re-running the script keeps these.
 4. `npm test` checks the files, question ids, row keys and rule citations.
 
 Attachments to cards that are not written yet are ignored. The band table is also checked against `src/data/rules/part97.json`, so a rules update that moves a band edge fails the tests.
+
+## Card figures
+
+A card can carry drawings: hand-written SVG files in `src/data/cards/figures/`, inlined into the page so they follow the light and dark themes. A strict allowlist is applied at build time, and `npm run cards:figure -- <name>` checks one and renders it to PNG in both themes. Read [docs/card-figures.md](docs/card-figures.md) before drawing one.
 
 ## Licensing
 

@@ -1,0 +1,27 @@
+<svg viewBox="0 0 400 322">
+  <!-- downlink x = 400 - uplink x (f_down = f_LO - f_up) -->
+<defs>
+<marker id="ac" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-accent" d="M0 0L8 4L0 8z"/></marker>
+<marker id="mu" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-muted" d="M0 0L8 4L0 8z"/></marker>
+</defs>
+<text class="b" x="8.0" y="18.0" text-anchor="start">Uplink passband</text>
+<text class="t-sm f-muted" x="392.0" y="18.0" text-anchor="end">higher frequency →</text>
+<line class="s-accent" x1="70" y1="100" x2="330" y2="172" marker-end="url(#ac)"/>
+<line class="s-muted dash" x1="330" y1="100" x2="70" y2="172" marker-end="url(#mu)"/>
+<rect class="f-faint" x="16" y="44" width="368" height="48"/>
+<line class="s-fg" x1="16" y1="92" x2="384" y2="92"/>
+<polygon class="f-accent-soft s-accent" points="40,92 40,52 100,78 100,92"/>
+<line class="s-fg thick" x1="330" y1="92" x2="330" y2="56"/>
+<rect class="f-faint" x="16" y="188" width="368" height="48"/>
+<line class="s-fg" x1="16" y1="236" x2="384" y2="236"/>
+<polygon class="f-accent-soft s-accent" points="360,236 360,196 300,222 300,236"/>
+<line class="s-fg thick" x1="70" y1="236" x2="70" y2="200"/>
+<text class="t-sm b f-accent" x="108.0" y="66.0" text-anchor="start">A: USB</text>
+<text class="t-sm b" x="320.0" y="66.0" text-anchor="end">B: CW</text>
+<text class="t-sm b f-accent" x="292.0" y="210.0" text-anchor="end">A: LSB</text>
+<text class="t-sm b" x="80.0" y="210.0" text-anchor="start">B: CW</text>
+<text class="b" x="8.0" y="262.0" text-anchor="start">Downlink passband</text>
+<text class="t-sm f-muted" x="392.0" y="262.0" text-anchor="end">higher frequency →</text>
+<text class="t mono" x="200.0" y="292.0" text-anchor="middle">f_down = f_LO − f_up</text>
+<text class="t b" x="200.0" y="314.0" text-anchor="middle">USB up comes down as LSB</text>
+</svg>

@@ -3,6 +3,7 @@
  "title": "SDR sampling chain and Nyquist",
  "summary": "A direct-sampling signal path and what limits each stage.",
  "blocks": [
+  {"type": "figure", "name": "sdr-sampling-chain", "alt": "Direct-sampling SDR signal path, in order: antenna; input filter (stops aliasing); ADC at sample rate f_s, where f_s is at least 2 times f_max; DSP decimator (filters, then drops samples); DSP (tunes, filters, demodulates); DAC (samples back to voltage); output low-pass filter (smooths the staircase); audio. There is no mixer or local oscillator.", "caption": "Shaded stages handle digital samples. No mixer or LO comes before the ADC."},
   {
    "type": "table",
    "columns": [

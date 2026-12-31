@@ -3,6 +3,7 @@
  "title": "Wire antenna gallery",
  "summary": "Common wire antennas: how each is built and what it does.",
  "blocks": [
+  {"type": "figure", "name": "wire-antenna-gallery", "alt": "Eight wire antenna outlines with their feed points. Half-wave dipole: fed at the center. Folded dipole: two parallel wires joined at the ends, one of them fed at its center. Off-center-fed dipole: feed point between the center and one end. G5RV: 102 foot wire, center-fed through open-wire ladder line to a balun and coax. Zepp: half-wave wire fed at one end by one side of a two-wire line, the other side left unconnected. Extended double Zepp: center-fed, 5/8 wavelength each side, 1.25 wavelengths in all. Long wire: several wavelengths, unterminated. Terminated rhombic: diamond fed at one end with a resistor at the far end, radiating in one direction, toward the resistor."},
   {
    "type": "table",
    "columns": [

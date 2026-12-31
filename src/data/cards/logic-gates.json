@@ -3,6 +3,7 @@
  "title": "Logic gates and truth tables",
  "summary": "Basic gates: symbol shape, outputs and rule.",
  "blocks": [
+  {"type": "figure", "name": "logic-gates", "alt": "Seven logic gate symbols, inputs on the left and output on the right. AND has a flat back and a round front. OR has a curved back and a pointed front. XOR is the OR shape with a second curved line behind the back. NOT is a triangle with one input and a small circle at its tip. NAND, NOR and XNOR are AND, OR and XOR with a small circle on the output, meaning the output is inverted."},
   {
    "type": "table",
    "columns": [

@@ -4,6 +4,12 @@
  "summary": "Where the limits of a receiver sit, and where mixing products land.",
  "blocks": [
   {
+   "type": "figure",
+   "name": "receiver-dynamic-range-imd",
+   "alt": "Output against input, both in dB at the same scale. The fundamental rises from the noise floor (MDS) at −120 dBm input with slope 1, and bends over at the top; at −10 dBm input its gain is down 1 dB (1 dB compression). The third-order intermodulation product rises with slope 3, reaching the noise floor at −40 dBm input. Dashed extensions of the two lines cross at the third-order intercept point, IP3, at 0 dBm. IMD3 dynamic range runs from −120 to −40 dBm, 80 dB, two thirds of the 120 dB from noise floor to IP3. Blocking dynamic range runs from −120 to −10 dBm, 110 dB.",
+   "caption": "Example numbers: noise floor −120 dBm, IP3 0 dBm, gain drawn as 0 dB. Dashed lines are the ideal extensions."
+  },
+  {
    "type": "table",
    "columns": [
     "Level, weakest first",

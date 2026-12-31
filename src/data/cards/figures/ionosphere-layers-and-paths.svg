@@ -1,0 +1,25 @@
+<svg viewBox="0 0 400 282">
+  <!-- Earth and layers are concentric arcs; heights schematic -->
+<defs>
+<marker id="ac" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-accent" d="M0 0L8 4L0 8z"/></marker>
+<marker id="fg" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-fg" d="M0 0L8 4L0 8z"/></marker>
+</defs>
+<path class="s-muted dash" d="M8.0 215.9A560 560 0 0 1 392.0 215.9"/>
+<path class="s-muted thin" d="M8.0 184.1A590 590 0 0 1 392.0 184.1"/>
+<path class="s-muted thin" d="M8.0 137.8A634 634 0 0 1 392.0 137.8"/>
+<path class="s-muted thin" d="M8.0 73.0A696 696 0 0 1 392.0 73.0"/>
+<path class="s-fg thick" d="M8.0 258.7A520 520 0 0 1 392.0 258.7"/>
+<path class="s-accent thick" d="M35.0 248.9L186.7 63.5Q215.6 28.2 242.9 64.7L386.4 256.5" marker-end="url(#ac)"/>
+<path class="s-fg dash" d="M35.0 248.9L74.9 77.8Q84.9 35.0 107.9 72.4L200.0 222.0" marker-end="url(#fg)"/>
+<path class="s-warn thick" d="M60.3 248.4A513 513 0 0 1 191.0 229.1"/>
+<path class="s-warn" d="M59.0 243.6L61.7 253.2M191.0 224.1L191.1 234.1"/>
+<text class="t-sm b f-warn" x="131.8" y="256.8" text-anchor="middle">skip zone</text>
+<circle class="f-fg" cx="35.0" cy="248.9" r="4"/>
+<text class="t-sm b" x="35.0" y="270.9" text-anchor="middle">TX</text>
+<text class="t-sm" x="232.0" y="175.9" text-anchor="middle">D  35–55 mi</text>
+<text class="t-sm" x="232.0" y="145.9" text-anchor="middle">E  55–75 mi</text>
+<text class="t-sm" x="213.0" y="104.1" text-anchor="middle">F1  90–150 mi</text>
+<text class="t-sm b" x="214.0" y="39.1" text-anchor="middle">F2  above 150 mi (day)</text>
+<text class="t-sm b" x="8.0" y="18.0" text-anchor="start">high angle: short hop</text>
+<text class="t-sm b f-accent" x="392.0" y="18.0" text-anchor="end">low angle: long hop</text>
+</svg>

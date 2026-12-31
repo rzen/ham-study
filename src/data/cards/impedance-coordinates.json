@@ -3,6 +3,7 @@
  "title": "Impedance and admittance coordinates",
  "summary": "Rectangular and polar forms, the impedance plane and the admittance family.",
  "blocks": [
+  {"type": "figure", "name": "impedance-coordinates", "alt": "Impedance plane with resistance R on the horizontal axis to the right and reactance on the vertical axis, +j (inductive) up and −j (capacitive) down. The point 300 + j400 ohms is above the axis: 500 ohms at an angle of 53.1°. The point 400 − j300 ohms is below: 500 ohms at −36.9°. Each magnitude is the line from the origin and each angle is measured from the R axis."},
   {
    "type": "formulas",
    "items": [

@@ -1,0 +1,42 @@
+<svg viewBox="0 0 400 262">
+  <!-- x = 12 + (f - 5328 kHz) * 376/81 : to scale -->
+<text class="t-sm f-muted" x="8.0" y="18.0" text-anchor="start">Channels: center frequency (kHz)</text>
+<rect class="f-faint s-fg" x="24.07" y="90" width="13.00" height="50"/>
+<text class="t-sm mono b" x="30.6" y="44.0" text-anchor="middle">5332.0</text>
+<text class="t-sm" x="30.6" y="62.0" text-anchor="middle">100 W</text>
+<text class="t-sm" x="30.6" y="78.0" text-anchor="middle">ERP</text>
+<rect class="f-faint s-fg" x="98.34" y="90" width="13.00" height="50"/>
+<text class="t-sm mono b" x="104.8" y="44.0" text-anchor="middle">5348.0</text>
+<text class="t-sm" x="104.8" y="62.0" text-anchor="middle">100 W</text>
+<text class="t-sm" x="104.8" y="78.0" text-anchor="middle">ERP</text>
+<rect class="f-faint s-fg" x="214.39" y="90" width="13.00" height="50"/>
+<text class="t-sm mono b" x="220.9" y="44.0" text-anchor="middle">5373.0</text>
+<text class="t-sm" x="220.9" y="62.0" text-anchor="middle">100 W</text>
+<text class="t-sm" x="220.9" y="78.0" text-anchor="middle">ERP</text>
+<rect class="f-faint s-fg" x="362.93" y="90" width="13.00" height="50"/>
+<text class="t-sm mono b" x="369.4" y="44.0" text-anchor="middle">5405.0</text>
+<text class="t-sm" x="369.4" y="62.0" text-anchor="middle">100 W</text>
+<text class="t-sm" x="369.4" y="78.0" text-anchor="middle">ERP</text>
+<rect class="f-accent-soft s-accent" x="121.09" y="90" width="69.63" height="50"/>
+<text class="t-sm mono b" x="155.9" y="162.0" text-anchor="middle">5351.5–5366.5</text>
+<text class="t-sm" x="155.9" y="180.0" text-anchor="middle">segment</text>
+<text class="t-sm b f-accent" x="155.9" y="198.0" text-anchor="middle">9.15 W ERP</text>
+<line class="s-muted" x1="8" y1="212" x2="392" y2="212"/>
+<path class="s-muted thin" d="M21.28 212v6"/>
+<text class="t-sm mono f-muted" x="21.3" y="234.0" text-anchor="middle">5330</text>
+<path class="s-muted thin" d="M67.70 212v6"/>
+<text class="t-sm mono f-muted" x="67.7" y="234.0" text-anchor="middle">5340</text>
+<path class="s-muted thin" d="M114.12 212v6"/>
+<text class="t-sm mono f-muted" x="114.1" y="234.0" text-anchor="middle">5350</text>
+<path class="s-muted thin" d="M160.54 212v6"/>
+<text class="t-sm mono f-muted" x="160.5" y="234.0" text-anchor="middle">5360</text>
+<path class="s-muted thin" d="M206.96 212v6"/>
+<text class="t-sm mono f-muted" x="207.0" y="234.0" text-anchor="middle">5370</text>
+<path class="s-muted thin" d="M253.38 212v6"/>
+<text class="t-sm mono f-muted" x="253.4" y="234.0" text-anchor="middle">5380</text>
+<path class="s-muted thin" d="M299.80 212v6"/>
+<text class="t-sm mono f-muted" x="299.8" y="234.0" text-anchor="middle">5390</text>
+<path class="s-muted thin" d="M346.22 212v6"/>
+<text class="t-sm mono f-muted" x="346.2" y="234.0" text-anchor="middle">5400</text>
+<text class="t-sm f-muted" x="392.0" y="254.0" text-anchor="end">kHz, drawn to scale</text>
+</svg>

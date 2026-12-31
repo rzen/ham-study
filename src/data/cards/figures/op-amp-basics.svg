@@ -1,0 +1,25 @@
+<svg viewBox="0 0 400 290">
+  <circle class="s-fg f-surface" cx="36" cy="128" r="4"/>
+  <path class="s-fg" d="M40 128L60 128"/>
+  <path class="s-fg" d="M60 128l5 -9l10 18l10 -18l10 18l10 -18l10 18l5 -9"/>
+  <path class="s-fg" d="M120 128L188 128"/>
+  <path class="s-fg" d="M150 128L150 46L200 46"/>
+  <path class="s-fg" d="M200 46l5 -9l10 18l10 -18l10 18l10 -18l10 18l5 -9"/>
+  <path class="s-fg" d="M260 46L326 46L326 158"/>
+  <path class="s-fg thick" d="M188 98L288 158L188 218z"/>
+  <path class="s-fg" d="M188 188L150 188L150 210"/>
+  <path class="s-fg" d="M150 210L150 218"/><path class="s-fg" d="M140 218h20M144 222h12M148 226h4"/>
+  <path class="s-fg" d="M288 158L362 158"/>
+  <circle class="s-fg f-surface" cx="366" cy="158" r="4"/>
+  <circle class="f-fg" cx="150" cy="128" r="3"/>
+  <circle class="f-fg" cx="326" cy="158" r="3"/>
+  <text class="t-lg b" x="204" y="134" text-anchor="middle">−</text>
+  <text class="t-lg b" x="204" y="194" text-anchor="middle">+</text>
+  <text class="t b" x="90" y="108" text-anchor="middle">R1</text>
+  <text class="t b" x="230" y="26" text-anchor="middle">R<tspan class="t-sm" dy="4">F</tspan></text>
+  <text class="t-sm" x="36" y="110" text-anchor="middle">V<tspan dy="4">in</tspan></text>
+  <text class="t-sm" x="366" y="140" text-anchor="middle">V<tspan dy="4">out</tspan></text>
+  <text class="t-sm f-muted" x="366" y="182" text-anchor="middle">inverted</text>
+  <rect class="f-accent-soft s-accent" x="110" y="240" width="180" height="40" rx="6"/>
+  <text class="t-lg b" x="200" y="266" text-anchor="middle">gain = −R<tspan class="t-sm" dy="4">F</tspan><tspan dy="-4"> / R1</tspan></text>
+</svg>

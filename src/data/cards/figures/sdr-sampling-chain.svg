@@ -1,0 +1,32 @@
+<svg viewBox="0 0 400 340">
+  <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-fg" d="M0 0L8 4L0 8z"/></marker><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-muted" d="M0 0L8 4L0 8z"/></marker><marker id="c" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path class="f-accent" d="M0 0L8 4L0 8z"/></marker></defs>
+  <path class="s-fg" d="M20 26V60M10 12L20 26L30 12M20 12V26"/>
+  <path class="s-fg" d="M20.00 60.00L32.00 60.00" marker-end="url(#a)"/>
+  <text class="t-sm" x="38" y="22">antenna</text>
+  <rect class="s-fg" x="33" y="44" width="166" height="32" rx="4"/>
+  <text class="b" x="116" y="65" text-anchor="middle">Input filter</text>
+  <text class="t-sm" x="210" y="65">stops aliasing</text>
+  <rect class="f-accent-soft s-accent" x="33" y="90" width="166" height="32" rx="4"/>
+  <text class="b" x="116" y="111" text-anchor="middle">ADC</text>
+  <line class="s-fg" x1="116" y1="76" x2="116" y2="90" marker-end="url(#a)"/>
+  <rect class="f-accent-soft s-accent" x="33" y="136" width="166" height="32" rx="4"/>
+  <text class="b" x="116" y="157" text-anchor="middle">DSP decimator</text>
+  <line class="s-fg" x1="116" y1="122" x2="116" y2="136" marker-end="url(#a)"/>
+  <text class="t-sm" x="210" y="157">filters, drops samples</text>
+  <rect class="f-accent-soft s-accent" x="33" y="182" width="166" height="32" rx="4"/>
+  <text class="b" x="116" y="203" text-anchor="middle">DSP</text>
+  <line class="s-fg" x1="116" y1="168" x2="116" y2="182" marker-end="url(#a)"/>
+  <text class="t-sm" x="210" y="203">tunes, filters, demodulates</text>
+  <rect class="s-fg" x="33" y="228" width="166" height="32" rx="4"/>
+  <text class="b" x="116" y="249" text-anchor="middle">DAC</text>
+  <line class="s-fg" x1="116" y1="214" x2="116" y2="228" marker-end="url(#a)"/>
+  <text class="t-sm" x="210" y="249">samples → voltage</text>
+  <rect class="s-fg" x="33" y="274" width="166" height="32" rx="4"/>
+  <text class="b" x="116" y="295" text-anchor="middle">Output low-pass filter</text>
+  <line class="s-fg" x1="116" y1="260" x2="116" y2="274" marker-end="url(#a)"/>
+  <text class="t-sm" x="210" y="295">smooths the staircase</text>
+  <text class="t-sm b" x="210" y="97">sample rate f_s</text>
+  <text class="t-sm b f-accent" x="210" y="115">f_s ≥ 2 × f_max</text>
+  <line class="s-fg" x1="116" y1="306" x2="116" y2="324" marker-end="url(#a)"/>
+  <text class="t-sm" x="116" y="336" text-anchor="middle">audio</text>
+</svg>

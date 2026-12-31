@@ -3,6 +3,7 @@
  "title": "Anatomy of a Smith chart",
  "summary": "The parts of a Smith chart and how to read them.",
  "blocks": [
+  {"type": "figure", "name": "smith-chart-anatomy", "alt": "Simplified Smith chart. The only straight line is the horizontal resistance axis: 0 ohms (short) at the left, infinity (open) at the right, with 0.5, 1.0 and 2 marked on it and the prime center at 1.0 in the middle. Full resistance circles for 0.5, 1 and 2 all touch at the right-hand point. Reactance arcs for 0.5, 1 and 2 fan out from that point to the outer circle, the reactance axis: +jX, inductive, above the line and −jX, capacitive, below. A dashed SWR 2 circle centered on the prime center crosses the axis right of center at 2; an arrow shows clockwise movement around it.", "caption": "Normalized values. Around the dashed circle, **clockwise** is toward the generator."},
   {
    "type": "table",
    "columns": [

@@ -3,6 +3,7 @@
  "title": "Height and ground effects",
  "summary": "How ground, height and slope shape the elevation pattern.",
  "blocks": [
+  {"type": "figure", "name": "ground-and-height-effects", "alt": "Elevation patterns of a horizontal half-wave dipole over perfect ground, seen end-on to the wire. At 1/4 wavelength high there is one broad lobe peaking at 90 degrees, straight up. At 1/2 wavelength the lowest lobe peaks at 30 degrees on each side. At 1 wavelength the lowest lobe peaks at 14 degrees and a second, higher lobe appears on each side.", "caption": "Horizontal dipole over perfect ground, looking along the wire. Higher antenna, lower takeoff angle."},
   {
    "type": "table",
    "columns": [

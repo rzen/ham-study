@@ -4,6 +4,12 @@
  "summary": "FDM, TDM, OFDM and the two common spread spectrum methods.",
  "blocks": [
   {
+   "type": "figure",
+   "name": "multiplexing-and-spread-spectrum",
+   "alt": "Four charts of frequency (vertical) against time (horizontal). FDM: streams A, B and C each have their own frequency band, all the time. TDM: A, B and C take turns in time slots, each using the whole band. Frequency hopping: one signal jumps between frequencies from slot to slot in a pseudorandom order. Direct sequence: one signal is spread thinly over the whole band, all the time.",
+   "caption": "A, B, C are separate data streams. **OFDM** (not drawn) is frequency division with many closely spaced, overlapping but orthogonal subcarriers."
+  },
+  {
    "type": "table",
    "columns": [
     "Technique",

@@ -3,6 +3,7 @@
  "title": "Voltage and current phase (ELI the ICE man)",
  "summary": "Who leads in L, C and R, and the phase angle of a series RLC circuit.",
  "blocks": [
+  {"type": "figure", "name": "phase-eli-ice", "alt": "Three phasor diagrams with current I as the reference, pointing right (solid arrow is voltage V, dashed arrow is current I). Resistor: V and I point the same way, in phase. Inductor: V points 90° counter-clockwise from I, so V leads I by 90° (ELI: E before I in L). Capacitor: V points 90° clockwise from I, so I leads V by 90° (ICE: I before E in C). Phasors turn counter-clockwise.", "caption": "Current is drawn as the reference in all three."},
   {
    "type": "table",
    "columns": [

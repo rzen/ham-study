@@ -3,6 +3,7 @@
  "title": "Real, reactive and apparent power",
  "summary": "The three kinds of AC power and power factor.",
  "blocks": [
+  {"type": "figure", "name": "real-and-reactive-power", "alt": "Power triangle for 1 A through a 100 ohm resistor in series with 100 ohms of inductive reactance. Real power P = 100 W is the horizontal side, reactive power Q = 100 VAR is the vertical side, and apparent power S = 141.4 VA is the hypotenuse. θ is the angle between P and S. Power factor = cos θ = P / S; here θ = 45° and 100 / 141.4 = 0.707."},
   {
    "type": "table",
    "columns": [
@@ -53,8 +54,8 @@
      "label": "apparent power: the hypotenuse of the power triangle"
     },
     {
-     "expr": "PF = P / S = cos φ",
-     "label": "power factor; φ is the angle between V and I"
+     "expr": "PF = P / S = cos θ",
+     "label": "power factor; θ is the angle between V and I"
     }
    ]
   },

@@ -3,6 +3,7 @@
  "title": "L, Pi, T and Pi-L networks",
  "summary": "How each network is arranged and what it is for.",
  "blocks": [
+  {"type": "figure", "name": "matching-networks", "alt": "Four schematics between source and load terminals, each with a common ground line. L, low-pass: a series inductor and one capacitor to ground, here at the load end. Pi, low-pass: a series inductor with a capacitor to ground at the input and at the output. T, high-pass: two series capacitors with an inductor to ground between them. Pi-L, low-pass: a Pi network followed by an added series inductor at the output.", "caption": "L, Pi and Pi-L are shown low-pass; the T is the **high-pass** form."},
   {
    "type": "table",
    "columns": [

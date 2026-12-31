@@ -3,6 +3,7 @@
  "title": "Ionosphere layers and ray paths",
  "summary": "The D, E and F layers, and how takeoff angle and hops behave.",
  "blocks": [
+  {"type": "figure", "name": "ionosphere-layers-and-paths", "alt": "Side view over a curved Earth with four layers, lowest first: D at 35 to 55 miles, E at 55 to 75 miles, F1 at 90 to 150 miles and F2 above 150 miles by day. From one transmitter, a low angle ray bends back at F2 and lands far away, a long hop. A high angle ray bends back at F2 and lands much closer, a short hop. The skip zone is the stretch of ground beyond ground-wave range and short of where the nearest sky wave lands.", "caption": "Schematic, not to scale. The skip zone lies past ground-wave range, short of the first sky-wave return."},
   {
    "type": "table",
    "columns": [

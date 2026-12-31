@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import './figures.css';
 
 /* Warm paper by day, lit radio dial by night. One accent: amber.
    Each colour is light-dark(day, night): the system decides, unless data-theme
@@ -570,7 +571,6 @@
   .card-formulas dd { color: var(--muted); }
   .card-list dt { font-weight: 600; }
   .card-text p { margin-top: 0.6rem; }
-  .card-figure { max-width: 100%; margin-top: 0.6rem; }
   .card-sources { display: flex; flex-wrap: wrap; gap: 0 0.75rem; margin-top: 0.6rem; font-size: 0.75rem; color: var(--muted); }
   .explanation .card-sources { margin-top: 0.6rem; }
 

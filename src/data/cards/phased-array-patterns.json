@@ -3,6 +3,7 @@
  "title": "Two-element vertical array patterns",
  "summary": "Pattern of two quarter-wave verticals for common spacings and phasing.",
  "blocks": [
+  {"type": "figure", "name": "phased-array-patterns", "alt": "Top views of the pattern of two vertical elements, drawn on a horizontal array axis, each panel scaled to its own maximum. At 1/4 wavelength spacing: fed in phase, a slightly oval pattern, stronger broadside; 90 degrees phasing, a cardioid with its maximum toward the lagging element (the right one) and its null on the other side; 180 degrees, an end-fire figure-eight along the axis. At 1/2 wavelength spacing: in phase, a figure-eight broadside to the axis; 180 degrees, an end-fire figure-eight along the axis.", "caption": "Computed patterns; each is scaled to its own maximum, so sizes do not compare gain."},
   {
    "type": "table",
    "columns": [

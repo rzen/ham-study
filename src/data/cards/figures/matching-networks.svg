@@ -1,0 +1,87 @@
+<svg viewBox="0 0 400 320">
+  <path class="s-fg" d="M28 38L60 38"/>
+  <path class="s-fg" d="M60 38a5 6 0 0 1 10 0a5 6 0 0 1 10 0a5 6 0 0 1 10 0a5 6 0 0 1 10 0"/>
+  <path class="s-fg" d="M100 38L172 38"/>
+  <path class="s-fg" d="M28 104L172 104"/>
+  <path class="s-fg" d="M128 38L128 67"/>
+  <path class="s-fg" d="M116 67h24M116 75h24"/>
+  <path class="s-fg" d="M128 75L128 104"/>
+  <circle class="f-fg" cx="128" cy="38" r="3"/>
+  <circle class="f-fg" cx="128" cy="104" r="3"/>
+  <circle class="s-fg f-surface" cx="28" cy="38" r="4"/>
+  <circle class="s-fg f-surface" cx="28" cy="104" r="4"/>
+  <text class="t-sm f-muted" x="28" y="75" text-anchor="middle">source</text>
+  <circle class="s-fg f-surface" cx="172" cy="38" r="4"/>
+  <circle class="s-fg f-surface" cx="172" cy="104" r="4"/>
+  <text class="t-sm f-muted" x="172" y="75" text-anchor="middle">load</text>
+  <path class="s-fg" d="M100 104L100 112"/><path class="s-fg" d="M90 112h20M94 116h12M98 120h4"/>
+  <text x="100" y="142" text-anchor="middle"><tspan class="b">L</tspan><tspan class="f-muted"> · low-pass</tspan></text>
+  <path class="s-fg" d="M228 38L280 38"/>
+  <path class="s-fg" d="M280 38a5 6 0 0 1 10 0a5 6 0 0 1 10 0a5 6 0 0 1 10 0a5 6 0 0 1 10 0"/>
+  <path class="s-fg" d="M320 38L372 38"/>
+  <path class="s-fg" d="M228 104L372 104"/>
+  <path class="s-fg" d="M266 38L266 67"/>
+  <path class="s-fg" d="M254 67h24M254 75h24"/>
+  <path class="s-fg" d="M266 75L266 104"/>
+  <circle class="f-fg" cx="266" cy="38" r="3"/>
+  <circle class="f-fg" cx="266" cy="104" r="3"/>
+  <path class="s-fg" d="M334 38L334 67"/>
+  <path class="s-fg" d="M322 67h24M322 75h24"/>
+  <path class="s-fg" d="M334 75L334 104"/>
+  <circle class="f-fg" cx="334" cy="38" r="3"/>
+  <circle class="f-fg" cx="334" cy="104" r="3"/>
+  <circle class="s-fg f-surface" cx="228" cy="38" r="4"/>
+  <circle class="s-fg f-surface" cx="228" cy="104" r="4"/>
+  <text class="t-sm f-muted" x="228" y="75" text-anchor="middle">source</text>
+  <circle class="s-fg f-surface" cx="372" cy="38" r="4"/>
+  <circle class="s-fg f-surface" cx="372" cy="104" r="4"/>
+  <text class="t-sm f-muted" x="372" y="75" text-anchor="middle">load</text>
+  <path class="s-fg" d="M300 104L300 112"/><path class="s-fg" d="M290 112h20M294 116h12M298 120h4"/>
+  <text x="300" y="142" text-anchor="middle"><tspan class="b">Pi</tspan><tspan class="f-muted"> · low-pass</tspan></text>
+  <path class="s-fg" d="M28 203L64 203"/>
+  <path class="s-fg" d="M64 191v24M72 191v24"/>
+  <path class="s-fg" d="M72 203L128 203"/>
+  <path class="s-fg" d="M128 191v24M136 191v24"/>
+  <path class="s-fg" d="M136 203L172 203"/>
+  <path class="s-fg" d="M28 269L172 269"/>
+  <path class="s-fg" d="M100 203L100 216"/>
+  <path class="s-fg" d="M100 216a6 5 0 0 1 0 10a6 5 0 0 1 0 10a6 5 0 0 1 0 10a6 5 0 0 1 0 10"/>
+  <path class="s-fg" d="M100 256L100 269"/>
+  <circle class="f-fg" cx="100" cy="203" r="3"/>
+  <circle class="f-fg" cx="100" cy="269" r="3"/>
+  <circle class="s-fg f-surface" cx="28" cy="203" r="4"/>
+  <circle class="s-fg f-surface" cx="28" cy="269" r="4"/>
+  <text class="t-sm f-muted" x="28" y="240" text-anchor="middle">source</text>
+  <circle class="s-fg f-surface" cx="172" cy="203" r="4"/>
+  <circle class="s-fg f-surface" cx="172" cy="269" r="4"/>
+  <text class="t-sm f-muted" x="172" y="240" text-anchor="middle">load</text>
+  <path class="s-fg" d="M100 269L100 277"/><path class="s-fg" d="M90 277h20M94 281h12M98 285h4"/>
+  <text x="100" y="307" text-anchor="middle"><tspan class="b">T</tspan><tspan class="f-muted"> · high-pass</tspan></text>
+  <path class="s-fg" d="M224 203L270 203"/>
+  <path class="s-fg" d="M270 203a5 6 0 0 1 10 0a5 6 0 0 1 10 0a5 6 0 0 1 10 0a5 6 0 0 1 10 0"/>
+  <path class="s-fg" d="M310 203L326 203"/>
+  <path class="s-accent" d="M326 203a5 6 0 0 1 10 0a5 6 0 0 1 10 0a5 6 0 0 1 10 0a5 6 0 0 1 10 0"/>
+  <path class="s-fg" d="M366 203L380 203"/>
+  <path class="s-fg" d="M224 269L380 269"/>
+  <path class="s-fg" d="M264 203L264 232"/>
+  <path class="s-fg" d="M252 232h24M252 240h24"/>
+  <path class="s-fg" d="M264 240L264 269"/>
+  <circle class="f-fg" cx="264" cy="203" r="3"/>
+  <circle class="f-fg" cx="264" cy="269" r="3"/>
+  <path class="s-fg" d="M316 203L316 232"/>
+  <path class="s-fg" d="M304 232h24M304 240h24"/>
+  <path class="s-fg" d="M316 240L316 269"/>
+  <circle class="f-fg" cx="316" cy="203" r="3"/>
+  <circle class="f-fg" cx="316" cy="269" r="3"/>
+  <circle class="s-fg f-surface" cx="224" cy="203" r="4"/>
+  <circle class="s-fg f-surface" cx="224" cy="269" r="4"/>
+  <text class="t-sm f-muted" x="224" y="240" text-anchor="middle">source</text>
+  <circle class="s-fg f-surface" cx="380" cy="203" r="4"/>
+  <circle class="s-fg f-surface" cx="380" cy="269" r="4"/>
+  <text class="t-sm f-muted" x="380" y="240" text-anchor="middle">load</text>
+  <path class="s-fg" d="M300 269L300 277"/><path class="s-fg" d="M290 277h20M294 281h12M298 285h4"/>
+  <text x="300" y="307" text-anchor="middle"><tspan class="b">Pi-L</tspan><tspan class="f-muted"> · low-pass</tspan></text>
+  <text class="t-sm f-accent b" x="346" y="185" text-anchor="middle">added L</text>
+  <line class="s-faint" x1="200" y1="12" x2="200" y2="312"/>
+  <line class="s-faint" x1="8" y1="158" x2="392" y2="158"/>
+</svg>

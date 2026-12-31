@@ -3,6 +3,7 @@
  "title": "Amplifier classes",
  "summary": "Conduction angle, ideal efficiency and linearity of classes A, AB, B, C and D.",
  "blocks": [
+  {"type": "figure", "name": "amplifier-classes", "alt": "One input sine-wave cycle for each of four classes, with the part where the device conducts shaded above a dashed cutoff level. Class A conducts for the whole 360°, class AB for more than 180° but less than 360°, class B for exactly 180°, and class C for less than 180°.", "caption": "AB is drawn at 240° and C at 120° as examples. Class **D** is not shown: it switches fully on or off."},
   {
    "type": "table",
    "columns": [

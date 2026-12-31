@@ -1,0 +1,44 @@
+<svg viewBox="0 0 400 340">
+  <circle class="s-fg f-surface" cx="56" cy="22" r="4"/>
+  <path class="s-fg" d="M56 26L56 112"/>
+  <path class="s-fg" d="M40 112h32M40 148h32"/>
+  <rect class="s-fg f-none" x="44" y="118" width="24" height="24"/>
+  <path class="s-fg" d="M56 148L56 228"/>
+  <circle class="s-fg f-surface" cx="56" cy="232" r="4"/>
+  <text class="t b" x="56" y="256" text-anchor="middle">crystal</text>
+  <text class="t-lg b" x="112" y="137" text-anchor="middle">=</text>
+  <circle class="s-fg f-surface" cx="240" cy="14" r="4"/>
+  <path class="s-fg" d="M240 18L240 30"/>
+  <path class="s-fg" d="M190 48L190 30L280 30L280 48"/>
+  <circle class="f-fg" cx="240" cy="30" r="3"/>
+  <path class="s-fg" d="M190 48l7 3.33l-14 6.67l14 6.67l-14 6.67l14 6.67l-14 6.67l7 3.33"/>
+  <path class="s-fg" d="M190 88L190 100"/>
+  <path class="s-fg" d="M190 100a6 5 0 0 1 0 10a6 5 0 0 1 0 10a6 5 0 0 1 0 10a6 5 0 0 1 0 10"/>
+  <path class="s-fg" d="M190 140L190 166"/>
+  <path class="s-fg" d="M178 166h24M178 174h24"/>
+  <path class="s-fg" d="M190 174L190 206L280 206L280 174"/>
+  <path class="s-fg" d="M280 48L280 122"/>
+  <path class="s-fg" d="M268 122h24M268 130h24"/>
+  <path class="s-fg" d="M280 130L280 174"/>
+  <circle class="f-fg" cx="240" cy="206" r="3"/>
+  <path class="s-fg" d="M240 206L240 218"/>
+  <circle class="s-fg f-surface" cx="240" cy="222" r="4"/>
+  <text class="t b" x="170" y="73" text-anchor="end">R</text>
+  <text class="t b" x="170" y="125" text-anchor="end">L</text>
+  <text class="t b" x="170" y="175" text-anchor="end">C</text>
+  <text class="t b" x="299" y="131" text-anchor="start">shunt C</text>
+  <text class="t-sm" x="190" y="246" text-anchor="middle">series R-L-C:</text>
+  <text class="t-sm f-muted" x="190" y="262" text-anchor="middle">the quartz</text>
+  <text class="t-sm f-muted" x="299" y="150" text-anchor="start">electrodes,</text>
+  <text class="t-sm f-muted" x="299" y="166" text-anchor="start">holder, strays</text>
+  <line class="s-muted" x1="12" y1="308" x2="378" y2="308"/>
+  <path class="f-muted" d="M388 308l-10 -4v8z"/>
+  <line class="s-accent thick" x1="184" y1="298" x2="184" y2="318"/>
+  <line class="s-accent thick" x1="214" y1="298" x2="214" y2="318"/>
+  <text class="t-sm b" x="176" y="286" text-anchor="end">series resonance</text>
+  <text class="t-sm" x="176" y="300" text-anchor="end">minimum Z</text>
+  <text class="t-sm b" x="222" y="286" text-anchor="start">parallel resonance</text>
+  <text class="t-sm" x="222" y="300" text-anchor="start">maximum Z</text>
+  <text class="t-sm f-muted" x="388" y="328" text-anchor="end">frequency</text>
+  <text class="t-sm f-muted" x="199" y="332" text-anchor="middle">slightly higher →</text>
+</svg>
