@@ -1,6 +1,6 @@
 **December 2026**
 
-In study mode a question now opens with plain options, and the correct answer is marked a second later.
+In study mode the highlight on the correct answer now fades in a moment after the question opens, to draw your eye to it.
 
 The study and practice screen now shows which subelement and group the current question belongs to.
 
