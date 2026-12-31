@@ -10,7 +10,7 @@
     "tip": "The reflector is the big one at the back."
   },
   "G9C04": {
-    "why": "Gain is always a comparison with a reference antenna. **dBi** compares with an isotropic radiator, an imaginary antenna that radiates equally in all directions. **dBd** compares with a half-wave dipole.\n\nA dipole already has 2.15 dB of gain over isotropic, so the same antenna's figure is **2.15 dB higher** in dBi: `dBi = dBd + 2.15`."
+    "why": "Gain is always a comparison with a reference antenna. **dBi** compares with an isotropic radiator, an imaginary antenna that radiates equally in all directions. **dBd** compares with a half-wave dipole.\n\nA dipole already has 2.15 dB of gain over isotropic, so the same antenna's figure is **2.15 dB higher** in dBi: $\\text{dBi} = \\text{dBd} + 2.15$."
   },
   "G9C05": {
     "why": "Adding directors on a longer boom focuses the energy into a narrower beam in the forward direction, which means **more gain**.\n\nBeamwidth therefore gets smaller, not larger. The resonant frequency is set mainly by element lengths."
@@ -22,7 +22,7 @@
     "why": "A radiation pattern usually has several bulges, called lobes. The **main lobe** is the biggest one: the **direction in which the antenna's radiated field is strongest**. It is where you point a beam."
   },
   "G9C09": {
-    "why": "Two identical antennas fed together can at best **double** the power sent in the favored direction, and a doubling is:\n\n`10 × log10(2) = 3 dB`\n\nSo stacking gives **about 3 dB** more than one Yagi. At only half a wavelength spacing, a real stack often achieves a little less than this ideal."
+    "why": "Two identical antennas fed together can at best **double** the power sent in the favored direction, and a doubling is:\n\n$$10 \\times \\log_{10}(2) = 3\\,\\text{dB}$$\n\nSo stacking gives **about 3 dB** more than one Yagi. At only half a wavelength spacing, a real stack often achieves a little less than this ideal."
   },
   "G9C10": {
     "why": "A Yagi's performance comes from how its elements interact. **Boom length**, the **number of elements** and the **spacing** between them all change that interaction, so each can be adjusted to favor gain, front-to-back ratio or SWR bandwidth.\n\nThe best setting for one is usually not the best for the others, so design involves trade-offs."

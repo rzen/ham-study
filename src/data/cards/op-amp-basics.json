@@ -64,16 +64,16 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "gain = −R_F / R1",
-     "label": "Figure E7-3, inverting: R1 to the − input, R_F as feedback, + input grounded"
+     "expr": "gain = −R_F / R1", "tex": "\\text{gain} = -\\frac{R_\\text{F}}{R_1}",
+     "label": "Figure E7-3, inverting: $R_1$ to the − input, $R_\\text{F}$ as feedback, + input grounded"
     },
     {
-     "expr": "V_out = −(R_F / R1) × V_in",
+     "expr": "V_out = −(R_F / R1) × V_in", "tex": "V_\\text{out} = -\\frac{R_\\text{F}}{R_1} \\times V_\\text{in}",
      "label": "output is inverted; “absolute gain” drops the sign"
     },
     {
-     "expr": "f_c = 1 / (2π R_F C)",
-     "label": "capacitor C across R_F makes a low-pass filter with this cutoff"
+     "expr": "f_c = 1 / (2π R_F C)", "tex": "f_\\text{c} = \\frac{1}{2\\pi R_\\text{F} C}",
+     "label": "capacitor $C$ across $R_\\text{F}$ makes a low-pass filter with this cutoff"
     }
    ]
   },

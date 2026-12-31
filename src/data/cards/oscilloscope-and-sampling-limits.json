@@ -42,19 +42,19 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "f_sample > 2 × f_max",
+     "expr": "f_sample > 2 × f_max", "tex": "f_\\text{sample} > 2 \\times f_\\text{max}",
      "label": "Nyquist limit"
     },
     {
-     "expr": "R_in = (Ω/V) × full-scale volts",
+     "expr": "R_in = (Ω/V) × full-scale volts", "tex": "R_\\text{in} = (\\Omega/\\text{V}) \\times \\text{full-scale volts}",
      "label": "voltmeter input resistance on that range"
     },
     {
-     "expr": "P_load = P_forward − P_reflected",
+     "expr": "P_load = P_forward − P_reflected", "tex": "P_\\text{load} = P_\\text{forward} - P_\\text{reflected}",
      "label": "power absorbed by the load"
     },
     {
-     "expr": "Q = f₀ / BW",
+     "expr": "Q = f₀ / BW", "tex": "Q = \\frac{f_0}{\\text{BW}}",
      "label": "from the half-power (−3 dB) bandwidth of the response"
     }
    ]

@@ -1,47 +1,47 @@
 {
   "G5B01": {
-    "why": "Decibels compare two power levels:\n\n`dB = 10 × log10(P2 / P1)`\n\nFor double the power, `10 × log10(2) = 10 × 0.301 = 3.01 dB`. Halving gives `-3 dB`.\n\n6 dB is a factor of four in power, and about 9 dB is a factor of eight.",
+    "why": "Decibels compare two power levels:\n\n$$\\text{dB} = 10 \\times \\log_{10}(P_2 / P_1)$$\n\nFor double the power, $10 \\times \\log_{10}(2) = 10 \\times 0.301 = 3.01\\,\\text{dB}$. Halving gives `-3 dB`.\n\n6 dB is a factor of four in power, and about 9 dB is a factor of eight.",
     "tip": "3 dB is double, 10 dB is ten times."
   },
   "G5B02": {
     "why": "Parallel branches are separate paths, like extra checkout lanes. Current splits at the junction and joins again, so the total is the **sum** of the branch currents (Kirchhoff's current law).\n\nAdding another branch adds another path, so total current goes up, not down."
   },
   "G5B03": {
-    "why": "Power is `P = E² / R`, where `E` is voltage and `R` is resistance.\n\n`E² = 400 V × 400 V = 160,000`\n\n`P = 160,000 / 800 Ω = 200 W`\n\nCheck: the current is `400 / 800 = 0.5 A`, and `400 V × 0.5 A = 200 W`. The 0.5 is amperes, not watts."
+    "why": "Power is $P = E^2 / R$, where $E$ is voltage and $R$ is resistance.\n\n$$E^2 = 400\\,\\text{V} \\times 400\\,\\text{V} = 160{,}000$$\n\n$$P = \\frac{160{,}000}{800\\,\\Omega} = 200\\,\\text{W}$$\n\nCheck: the current is $400 / 800 = 0.5\\,\\text{A}$, and $400\\,\\text{V} \\times 0.5\\,\\text{A} = 200\\,\\text{W}$. The 0.5 is amperes, not watts."
   },
   "G5B04": {
-    "why": "Power is voltage times current:\n\n`P = E × I`\n\n`P = 12 V × 0.2 A = 2.4 W`"
+    "why": "Power is voltage times current:\n\n$$P = E \\times I$$\n\n$$P = 12\\,\\text{V} \\times 0.2\\,\\text{A} = 2.4\\,\\text{W}$$"
   },
   "G5B05": {
-    "why": "With current and resistance known, use `P = I² × R`.\n\nConvert milliamperes to amperes: `7.0 mA = 0.007 A`\n\n`I² = 0.007 × 0.007 = 0.000049`\n\n`P = 0.000049 × 1,250 Ω = 0.06125 W`\n\n`0.06125 W = 61.25 mW`, about 61 milliwatts."
+    "why": "With current and resistance known, use $P = I^2 \\times R$.\n\nConvert milliamperes to amperes: $7.0\\,\\text{mA} = 0.007\\,\\text{A}$\n\n$$I^2 = 0.007 \\times 0.007 = 0.000049$$\n\n$$P = 0.000049 \\times 1{,}250\\,\\Omega = 0.06125\\,\\text{W}$$\n\n$0.06125\\,\\text{W} = 61.25\\,\\text{mW}$, about 61 milliwatts."
   },
   "G5B06": {
-    "why": "**PEP** (peak envelope power) is the average power during one RF cycle at the crest of the signal, so it uses the RMS voltage of that cycle.\n\nPeak is half of peak-to-peak: `200 V / 2 = 100 V`\n\nRMS: `100 V × 0.707 = 70.7 V`\n\nPower: `P = E² / R = 70.7² / 50 = 5,000 / 50 = 100 W`\n\nSkipping the conversion to RMS gives a wrong, much larger figure.",
+    "why": "**PEP** (peak envelope power) is the average power during one RF cycle at the crest of the signal, so it uses the RMS voltage of that cycle.\n\nPeak is half of peak-to-peak: $200\\,\\text{V} / 2 = 100\\,\\text{V}$\n\nRMS: $100\\,\\text{V} \\times 0.707 = 70.7\\,\\text{V}$\n\nPower: $P = E^2 / R = 70.7^2 / 50 = 5{,}000 / 50 = 100\\,\\text{W}$\n\nSkipping the conversion to RMS gives a wrong, much larger figure.",
     "tip": "Peak-to-peak → halve → × 0.707 → square → divide by R."
   },
   "G5B07": {
-    "why": "AC voltage keeps changing, so which single number compares fairly with DC? The **RMS** (root mean square) value: it is defined as the AC voltage that heats a resistor exactly as much as the same DC voltage.\n\nFor a sine wave, `RMS = 0.707 × peak`. The peak is reached only for an instant, so it overstates the heating."
+    "why": "AC voltage keeps changing, so which single number compares fairly with DC? The **RMS** (root mean square) value: it is defined as the AC voltage that heats a resistor exactly as much as the same DC voltage.\n\nFor a sine wave, $\\text{RMS} = 0.707 \\times \\text{peak}$. The peak is reached only for an instant, so it overstates the heating."
   },
   "G5B08": {
-    "why": "For a sine wave, peak is `RMS × √2`, and peak-to-peak is twice the peak (from the top of the wave to the bottom).\n\n`peak = 120 V × 1.414 = 169.7 V`\n\n`peak-to-peak = 2 × 169.7 V = 339.4 V`\n\n169.7 V is only the peak, a common trap."
+    "why": "For a sine wave, peak is $\\text{RMS} \\times \\sqrt{2}$, and peak-to-peak is twice the peak (from the top of the wave to the bottom).\n\n$$\\text{peak} = 120\\,\\text{V} \\times 1.414 = 169.7\\,\\text{V}$$\n\n$$\\text{peak-to-peak} = 2 \\times 169.7\\,\\text{V} = 339.4\\,\\text{V}$$\n\n169.7 V is only the peak, a common trap."
   },
   "G5B09": {
-    "why": "For a sine wave, `RMS = peak / √2`, or `peak × 0.707`.\n\n`RMS = 17 V / 1.414 = 12.0 V`\n\nThe value given is already the peak, so there is no halving to do first."
+    "why": "For a sine wave, $\\text{RMS} = \\text{peak} / \\sqrt{2}$, or $\\text{peak} \\times 0.707$.\n\n$$\\text{RMS} = \\frac{17\\,\\text{V}}{1.414} = 12.0\\,\\text{V}$$\n\nThe value given is already the peak, so there is no halving to do first."
   },
   "G5B10": {
-    "why": "First turn the loss into a power ratio. A loss is a negative number of decibels:\n\n`ratio = 10^(dB / 10) = 10^(-1 / 10) = 10^(-0.1) = 0.794`\n\nSo 79.4 percent of the power gets through, and the part lost is:\n\n`100% - 79.4% = 20.6%`",
+    "why": "First turn the loss into a power ratio. A loss is a negative number of decibels:\n\n$$\\text{ratio} = 10^{\\text{dB} / 10} = 10^{-1 / 10} = 10^{-0.1} = 0.794$$\n\nSo 79.4 percent of the power gets through, and the part lost is:\n\n$$100\\% - 79.4\\% = 20.6\\%$$",
     "tip": "1 dB loses about a fifth; 3 dB loses half."
   },
   "G5B11": {
     "why": "An unmodulated carrier is a steady sine wave: every RF cycle is the same size. The crest of the envelope is therefore no bigger than the average, so PEP equals average power and the ratio is **1.00**.\n\n0.707 and 1.414 relate RMS and peak **voltage**, not these two powers."
   },
   "G5B12": {
-    "why": "Rearrange `P = E² / R` to solve for voltage:\n\n`E = √(P × R)`\n\n`P × R = 1200 W × 50 Ω = 60,000`\n\n`E = √60,000 = 244.9 V`, about 245 volts RMS.\n\nThe peak would be `245 × 1.414 = 346 V`, which is one of the traps."
+    "why": "Rearrange $P = E^2 / R$ to solve for voltage:\n\n$$E = \\sqrt{P \\times R}$$\n\n$$P \\times R = 1200\\,\\text{W} \\times 50\\,\\Omega = 60{,}000$$\n\n$E = \\sqrt{60{,}000} = 244.9\\,\\text{V}$, about 245 volts RMS.\n\nThe peak would be $245 \\times 1.414 = 346\\,\\text{V}$, which is one of the traps."
   },
   "G5B13": {
     "why": "An unmodulated carrier has a constant amplitude, so its peak envelope power and its average power are the same: **1060 watts**.\n\nNo doubling, halving or 1.414 factor applies. PEP and average differ only when modulation makes the signal's size vary, as with SSB voice."
   },
   "G5B14": {
-    "why": "PEP uses the RMS voltage at the crest of the envelope.\n\nPeak: `500 V / 2 = 250 V`\n\nRMS: `250 V × 0.707 = 176.8 V`\n\nPower: `P = E² / R = 176.8² / 50 = 31,250 / 50 = 625 W`"
+    "why": "PEP uses the RMS voltage at the crest of the envelope.\n\nPeak: $500\\,\\text{V} / 2 = 250\\,\\text{V}$\n\nRMS: $250\\,\\text{V} \\times 0.707 = 176.8\\,\\text{V}$\n\nPower: $P = E^2 / R = 176.8^2 / 50 = 31{,}250 / 50 = 625\\,\\text{W}$"
   }
 }

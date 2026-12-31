@@ -13,15 +13,15 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "f₁, f₂, f₁ + f₂, |f₁ − f₂|",
+     "expr": "f₁, f₂, f₁ + f₂, |f₁ − f₂|", "tex": "f_1,\\ f_2,\\ f_1 + f_2,\\ \\lvert f_1 - f_2 \\rvert",
      "label": "principal mixer outputs; 14 and 5 MHz also give 19 and 9 MHz"
     },
     {
-     "expr": "2f₁ − f₂, 2f₂ − f₁",
+     "expr": "2f₁ − f₂, 2f₂ − f₁", "tex": "2f_1 - f_2,\\ 2f_2 - f_1",
      "label": "third-order products; they fall close to the original signals"
     },
     {
-     "expr": "f_down = f_LO − f_up",
+     "expr": "f_down = f_LO − f_up", "tex": "f_\\text{down} = f_\\text{LO} - f_\\text{up}",
      "label": "inverting linear transponder: the difference product is transmitted"
     }
    ]

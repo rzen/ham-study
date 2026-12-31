@@ -15,14 +15,14 @@
     ]
   },
   "T1B03": {
-    "why": "The 6-meter band runs from `50` to `54 MHz` in the Americas, so `52.525 MHz` is inside it.\n\nA band's name is roughly its wavelength: `300 ÷ 52.525 MHz ≈ 5.7 m`. `49.00 MHz` is just below the band, `28.50 MHz` is on 10 meters and `222.15 MHz` is on 1.25 meters.",
+    "why": "The 6-meter band runs from `50` to `54 MHz` in the Americas, so `52.525 MHz` is inside it.\n\nA band's name is roughly its wavelength: $300 \\div 52.525\\,\\text{MHz} \\approx 5.7\\,\\text{m}$. `49.00 MHz` is just below the band, `28.50 MHz` is on 10 meters and `222.15 MHz` is on 1.25 meters.",
     "tip": "6 m = 50 to 54 MHz.",
     "refs": [
       "97.301(a)"
     ]
   },
   "T1B04": {
-    "why": "The 2-meter band runs from `144` to `148 MHz` in the US, so `146.52 MHz` is in it. That frequency is well worth remembering: it is the national calling frequency for FM simplex (radio to radio, no repeater) on 2 meters.\n\nWavelength check: `300 ÷ 146.52 MHz ≈ 2.05 m`.",
+    "why": "The 2-meter band runs from `144` to `148 MHz` in the US, so `146.52 MHz` is in it. That frequency is well worth remembering: it is the national calling frequency for FM simplex (radio to radio, no repeater) on 2 meters.\n\nWavelength check: $300 \\div 146.52\\,\\text{MHz} \\approx 2.05\\,\\text{m}$.",
     "tip": "2 m = 144 to 148 MHz.",
     "refs": [
       "97.301(a)"

@@ -12,10 +12,10 @@
     "why": "A changing magnetic field induces circulating **eddy currents** in a conductive core, which waste power as heat. Building the core from thin layers (**laminations**) insulated from each other breaks up the current paths, so the eddy currents and the loss are much smaller."
   },
   "E6D05": {
-    "why": "Ferrite generally has a much **higher permeability** than powdered iron. Inductance is proportional to permeability times turns squared (`L ∝ µN²`), so for the same core size and inductance, higher `µ` needs **fewer turns**.\n\nPowdered iron's strengths are better temperature stability and resistance to saturation."
+    "why": "Ferrite generally has a much **higher permeability** than powdered iron. Inductance is proportional to permeability times turns squared ($L \\propto \\mu N^2$), so for the same core size and inductance, higher $\\mu$ needs **fewer turns**.\n\nPowdered iron's strengths are better temperature stability and resistance to saturation."
   },
   "E6D06": {
-    "why": "**Permeability** (`µ`) measures how readily a material supports magnetic flux. More flux for the same current and turns means more inductance, so inductance rises in proportion to the core's permeability. Size, shape and turns matter too.\n\nPermittivity is the corresponding property for electric fields, which affects capacitance.",
+    "why": "**Permeability** ($\\mu$) measures how readily a material supports magnetic flux. More flux for the same current and turns means more inductance, so inductance rises in proportion to the core's permeability. Size, shape and turns matter too.\n\nPermittivity is the corresponding property for electric fields, which affects capacitance.",
     "tip": "**Perme**ability for inductors, **permit**tivity for capacitors."
   },
   "E6D08": {

@@ -120,7 +120,7 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "shape factor = BW(−60 dB) / BW(−6 dB)",
+     "expr": "shape factor = BW(−60 dB) / BW(−6 dB)", "tex": "\\text{shape factor} = \\frac{\\text{BW}(-60\\,\\text{dB})}{\\text{BW}(-6\\,\\text{dB})}",
      "label": "closer to 1 = steeper skirts, better adjacent-channel rejection"
     }
    ]

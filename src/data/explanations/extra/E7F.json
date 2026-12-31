@@ -16,8 +16,8 @@
     "why": "The sampling theorem says the sample rate must be at least **twice** the highest frequency present in the signal (the Nyquist rate). That gives at least two samples per cycle of the fastest component, enough to reconstruct it.\n\nFor example, audio up to 3 kHz needs at least 6,000 samples per second. Sampling more slowly causes aliasing, where high frequencies masquerade as lower ones. In practice the rate is set somewhat above twice, to leave room for real filters."
   },
   "E7F06": {
-    "why": "First find how many distinct steps are needed:\n\n`1 V / 1 mV = 1000 mV / 1 mV = 1000 levels`\n\n`N` bits give `2^N` levels, so we need `2^N ≥ 1000`.\n\n`2^8 = 256` (too few; each step would be about 3.9 mV)\n`2^10 = 1024` (enough; each step is `1000 mV / 1024 ≈ 0.98 mV`)\n\nThe minimum is **10 bits**.",
-    "tip": "2^10 = 1024, about a thousand."
+    "why": "First find how many distinct steps are needed:\n\n$$\\frac{1\\,\\text{V}}{1\\,\\text{mV}} = \\frac{1000\\,\\text{mV}}{1\\,\\text{mV}} = 1000\\,\\text{levels}$$\n\n$N$ bits give $2^N$ levels, so we need $2^N \\ge 1000$.\n\n$2^8 = 256$ (too few; each step would be about 3.9 mV)\n$2^{10} = 1024$ (enough; each step is $1000\\,\\text{mV} / 1024 \\approx 0.98\\,\\text{mV}$)\n\nThe minimum is **10 bits**.",
+    "tip": "$2^{10} = 1024$, about a thousand."
   },
   "E7F07": {
     "why": "A Fourier transform breaks a signal into the frequencies that make it up. The FFT is an efficient algorithm that takes samples of amplitude over time (**time domain**) and returns the amplitude and phase at each frequency (**frequency domain**). This is how an SDR draws its spectrum scope and waterfall.\n\nGoing the other way is the inverse FFT. Converting between analog and digital is the job of ADCs and DACs."
@@ -33,7 +33,7 @@
     "tip": "Rate sets width of spectrum; bits set depth."
   },
   "E7F11": {
-    "why": "The ADC cannot register changes much smaller than one step. The step size is set by the full-scale **reference voltage** divided by the number of levels:\n\n`step = V_ref / 2^N`\n\nwhere `N` is the **sample width** in bits. A lower reference voltage or more bits gives a smaller step, so weaker signals can be detected. In real receivers, processing techniques such as decimation and noise can push below a single step, but these two set the basic limit the exam asks about."
+    "why": "The ADC cannot register changes much smaller than one step. The step size is set by the full-scale **reference voltage** divided by the number of levels:\n\n$$\\text{step} = \\frac{V_\\text{ref}}{2^N}$$\n\nwhere $N$ is the **sample width** in bits. A lower reference voltage or more bits gives a smaller step, so weaker signals can be detected. In real receivers, processing techniques such as decimation and noise can push below a single step, but these two set the basic limit the exam asks about."
   },
   "E7F12": {
     "why": "An FIR filter with symmetrical coefficients has **linear phase**: every frequency is delayed by the same time, so the shape of the waveform is preserved. That matters for data signals.\n\nThe other claims are not true. For a given sharpness, FIR filters generally need more taps and computation than IIR (infinite impulse response) filters, and they usually respond with more delay, not less."

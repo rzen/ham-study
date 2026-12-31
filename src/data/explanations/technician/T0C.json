@@ -11,7 +11,7 @@
     ]
   },
   "T0C03": {
-    "why": "Exposure limits apply to the **average** over a period of time. **Duty cycle** is the share of that time you are transmitting. At 50 percent you are on only half as long, so the level while transmitting can be twice as high for the same average:\n\n`100% / 50% = 2`\n\nStrictly, the limit on the average stays the same; what doubles is the allowable level during transmissions.",
+    "why": "Exposure limits apply to the **average** over a period of time. **Duty cycle** is the share of that time you are transmitting. At 50 percent you are on only half as long, so the level while transmitting can be twice as high for the same average:\n\n$$\\frac{100\\%}{50\\%} = 2$$\n\nStrictly, the limit on the average stays the same; what doubles is the allowable level during transmissions.",
     "tip": "Half the on time, twice the allowed level."
   },
   "T0C04": {
@@ -47,7 +47,7 @@
     "why": "Harm from RF comes mainly from heating, which builds up over time, so limits are based on **average** exposure. A transmitter that is on only part of the time delivers less average energy than one on continuously at the same power. The peak level is not changed by duty cycle."
   },
   "T0C11": {
-    "why": "**Duty cycle** is the percentage of the averaging period during which you are actually transmitting. For example, transmitting for 3 minutes out of 6 is a 50 percent duty cycle:\n\n`3 min / 6 min = 0.5 = 50%`"
+    "why": "**Duty cycle** is the percentage of the averaging period during which you are actually transmitting. For example, transmitting for 3 minutes out of 6 is a 50 percent duty cycle:\n\n$$\\frac{3\\,\\text{min}}{6\\,\\text{min}} = 0.5 = 50\\%$$"
   },
   "T0C12": {
     "why": "**Ionizing** radiation, such as X-rays or gamma rays, has enough energy to strip electrons from atoms, which can break chemical bonds and damage DNA. **RF** radiation does not have that much energy. It can still hurt you by **heating** tissue, so it is not perfectly safe at high levels."

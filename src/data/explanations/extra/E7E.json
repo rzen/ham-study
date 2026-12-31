@@ -25,7 +25,7 @@
     "why": "A mixer is a deliberately nonlinear circuit that effectively multiplies two signals. Multiplying sine waves produces their **sum** and **difference** frequencies, and in a practical unbalanced mixer the two original inputs also appear at the output.\n\nFor example, 14 MHz mixed with 5 MHz gives 5, 14, 9 and 19 MHz. A filter then picks the wanted one. Balanced mixers are designed to suppress one or both inputs."
   },
   "E7E09": {
-    "why": "A mixer is meant to produce a controlled set of products. Overdriving it pushes the devices further into nonlinear operation, creating many extra combinations of the inputs and their harmonics, such as `2f1 - f2`.\n\nThese **spurious products** can land on the wanted frequency, where later filtering cannot remove them."
+    "why": "A mixer is meant to produce a controlled set of products. Overdriving it pushes the devices further into nonlinear operation, creating many extra combinations of the inputs and their harmonics, such as $2f_1 - f_2$.\n\nThese **spurious products** can land on the wanted frequency, where later filtering cannot remove them."
   },
   "E7E10": {
     "why": "The diode conducts on only one half of each RF cycle (**rectification**). A capacitor and resistor then smooth out the rapid RF pulses (**filtering**), leaving a voltage that follows the outline, or envelope, of the signal.\n\nFor an AM signal that envelope is the audio."

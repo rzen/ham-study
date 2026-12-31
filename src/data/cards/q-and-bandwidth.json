@@ -13,23 +13,23 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "Q = X / R",
+     "expr": "Q = X / R", "tex": "Q = \\frac{X}{R}",
      "label": "series circuit: reactance of L or C at resonance over series R"
     },
     {
-     "expr": "Q = R / X",
+     "expr": "Q = R / X", "tex": "Q = \\frac{R}{X}",
      "label": "parallel circuit: parallel R over reactance"
     },
     {
-     "expr": "BW = f₀ / Q",
-     "label": "half-power (−3 dB) bandwidth, full width; so Q = f₀ / BW"
+     "expr": "BW = f₀ / Q", "tex": "\\text{BW} = \\frac{f_0}{Q}",
+     "label": "half-power (−3 dB) bandwidth, full width; so $Q = f_0 / \\text{BW}$"
     },
     {
-     "expr": "V_L = V_C ≈ Q × V",
+     "expr": "V_L = V_C ≈ Q × V", "tex": "V_\\text{L} = V_\\text{C} \\approx Q \\times V",
      "label": "series resonance: voltage across each reactance"
     },
     {
-     "expr": "I_circ ≈ Q × I",
+     "expr": "I_circ ≈ Q × I", "tex": "I_\\text{circ} \\approx Q \\times I",
      "label": "parallel resonance: circulating current, I = line current"
     }
    ]

@@ -66,12 +66,12 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "f_s ≥ 2 × f_max",
+     "expr": "f_s ≥ 2 × f_max", "tex": "f_\\text{s} \\ge 2 \\times f_\\text{max}",
      "label": "Nyquist: sample rate at least twice the highest frequency present"
     },
     {
-     "expr": "f_alias = |f − f_s|",
-     "label": "for f between f_s/2 and 1.5 f_s: 10 MHz sampled at 9 MS/s looks like 1 MHz"
+     "expr": "f_alias = |f − f_s|", "tex": "f_\\text{alias} = \\lvert f - f_\\text{s} \\rvert",
+     "label": "for $f$ between $f_\\text{s}/2$ and $1.5 f_\\text{s}$: 10 MHz sampled at 9 MS/s looks like 1 MHz"
     }
    ]
   },

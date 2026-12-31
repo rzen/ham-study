@@ -9,10 +9,10 @@
     "why": "Every point on the chart is an impedance, and its distance from the center shows how badly that impedance is mismatched to the line. So the chart gives **impedance and SWR** along a transmission line without complex arithmetic. It has no information about directions or propagation."
   },
   "E9G04": {
-    "why": "The complete circles that touch at the right-hand edge each mark one value of **resistance**. The curved arcs spreading from that same point each mark one value of **reactance**: inductive above the center line, capacitive below. Where one of each crosses is an impedance `R ± jX`."
+    "why": "The complete circles that touch at the right-hand edge each mark one value of **resistance**. The curved arcs spreading from that same point each mark one value of **reactance**: inductive above the center line, capacitive below. Where one of each crosses is an impedance $R \\pm jX$."
   },
   "E9G05": {
-    "why": "Stub matching asks where along the line the resistive part equals `Z0`, and what stub reactance cancels what is left. Both can be read off the chart, giving the **position and length** of the stub directly.\n\nImpedance from physical dimensions, antenna gain and loss per 100 feet come from geometry, materials and measurements, not from a Smith chart."
+    "why": "Stub matching asks where along the line the resistive part equals $Z_0$, and what stub reactance cancels what is left. Both can be read off the chart, giving the **position and length** of the stub directly.\n\nImpedance from physical dimensions, antenna gain and loss per 100 feet come from geometry, materials and measurements, not from a Smith chart."
   },
   "E9G06": {
     "why": "In Figure E9-3, the curved arcs run from the point marked `∞` at the right out to the large outer circle, where each is labeled with its value (0.2, 0.5, 1.0, 2.0, 5.0), above and below the center line. Those labels are reactance values, so the outer circle serves as the scale for them: the **reactance axis**.\n\n“Prime” belongs to the prime center, the 1.0 point in the middle."
@@ -21,7 +21,7 @@
     "why": "Figure E9-3 has a single straight line, running horizontally from `0` at the left, through `1.0` at the center, to `∞` at the right. The numbers along it are the values of the resistance circles that cross it, so it is the **resistance axis**. Reactance is zero everywhere on this line.\n\nReactance is read on the curved arcs and outer circle."
   },
   "E9G08": {
-    "why": "To normalize, every impedance is divided by a reference, usually the line's characteristic impedance, so the **prime center** (marked 1.0) stands for that value. On a 50 Ω system the center means 50 Ω, and a load of `100 + j50 Ω` is plotted at `(100 + j50) / 50 = 2 + j1`.\n\nMultiply chart readings by 50 to get ohms again. One printed chart then serves any line impedance."
+    "why": "To normalize, every impedance is divided by a reference, usually the line's characteristic impedance, so the **prime center** (marked 1.0) stands for that value. On a 50 Ω system the center means 50 Ω, and a load of $100 + j50\\,\\Omega$ is plotted at $(100 + j50) / 50 = 2 + j1$.\n\nMultiply chart readings by 50 to get ohms again. One printed chart then serves any line impedance."
   },
   "E9G09": {
     "why": "Circles centered on the prime center are **constant-SWR circles**. Every point on one has the same mismatch, and moving along a lossless line carries you around that circle. When designing a matching network you can see the impedances available at different line positions and how far each step is from a match (the center)."

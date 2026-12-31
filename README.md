@@ -37,7 +37,7 @@ Reference cards (117) are attached to questions in all three pools: 393 Technici
 
 - **Study mode**: question and answers beside an explanation pane; the highlight on the correct answer fades in a second after the question opens, to draw the eye to it. The question's subelement and group are named above it, in practice mode too.
 - **Practice mode**: choose, then commit; answers lock, are marked right or wrong, and the score is tracked on screen. The explanation appears after committing. Answer options are shown in a scrambled order that stays put for the run; "All these choices are correct" keeps its place.
-- **Explanations** with memory aids, and the exact FCC rule paragraph quoted where a rule is the answer.
+- **Explanations** with memory aids, and the exact FCC rule paragraph quoted where a rule is the answer. Formulas in explanations and on reference cards are typeset (fractions, roots, superscripts) with KaTeX at build time; no maths script runs in the browser. Authoring rules are in [docs/explanation-math.md](docs/explanation-math.md), and `npm run check:math` compares converted formulas with their originals.
 - **Local copy of FCC Part 97**, linked from questions and explanations, with a link to the official eCFR text.
 - **Options always in view**: a right-hand rail (below the content on smaller screens) holds mode, progress, order, filter, scope, session tools, theme and shortcuts.
 - **Progress chart**: a slim column per subelement showing how much you know and how much needs follow-up, in the study screen and on each license card on the home page, with when you started and how your last practice run went.

@@ -7,15 +7,15 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "m = Δf / f_m",
+     "expr": "m = Δf / f_m", "tex": "m = \\frac{\\Delta f}{f_\\text{m}}",
      "label": "modulation index: peak deviation ÷ modulating frequency"
     },
     {
-     "expr": "DR = Δf_max / f_max",
+     "expr": "DR = Δf_max / f_max", "tex": "\\text{DR} = \\frac{\\Delta f_\\text{max}}{f_\\text{max}}",
      "label": "deviation ratio: maximum deviation ÷ highest audio frequency"
     },
     {
-     "expr": "m_PM = peak phase shift (radians)",
+     "expr": "m_PM = peak phase shift (radians)", "tex": "m_\\text{PM} = \\text{peak phase shift (radians)}",
      "label": "does not depend on the RF carrier frequency"
     }
    ]

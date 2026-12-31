@@ -6,7 +6,7 @@
     "why": "A **sudden ionospheric disturbance** is caused by a burst of X-rays from a solar flare. It abruptly increases ionization in the low D region on the sunlit side of Earth, and the D region **absorbs** radio energy.\n\nAbsorption is strongest at low frequencies, so **lower-frequency signals suffer more** than higher ones. Moving to a higher band can help."
   },
   "G3A03": {
-    "why": "Ultraviolet and X-rays are electromagnetic radiation, so they travel at the speed of light. Sunlight needs about **8 minutes** to reach Earth, and so does a flare’s radiation:\n\n`t = d / c = 150,000,000 km / 300,000 km/s = 500 s ≈ 8.3 minutes`\n\nThe longer delays of hours to days belong to matter thrown off by the Sun, which travels far more slowly."
+    "why": "Ultraviolet and X-rays are electromagnetic radiation, so they travel at the speed of light. Sunlight needs about **8 minutes** to reach Earth, and so does a flare’s radiation:\n\n$$t = \\frac{d}{c} = \\frac{150{,}000{,}000\\,\\text{km}}{300{,}000\\,\\text{km/s}} = 500\\,\\text{s} \\approx 8.3\\,\\text{minutes}$$\n\nThe longer delays of hours to days belong to matter thrown off by the Sun, which travels far more slowly."
   },
   "G3A04": {
     "why": "Long-distance contacts need the ionosphere to bend your frequency back to Earth. When solar activity is low the ionosphere is weakly ionized, and the **highest frequencies pass through** instead of returning. So **15, 12 and 10 meters** are the least reliable.\n\nThe lower bands keep working."

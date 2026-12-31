@@ -24,19 +24,19 @@
     "tip": "Big M, big H, small z."
   },
   "T5C08": {
-    "why": "Power is current times voltage:\n\n`P = I × E`\n\n`P` is power in watts, `I` is current in amperes and `E` is voltage in volts (E stands for electromotive force). More push or more flow means more power.",
-    "tip": "Say it as \"PIE\": P = I × E."
+    "why": "Power is current times voltage:\n\n$$P = I \\times E$$\n\n$P$ is power in watts, $I$ is current in amperes and $E$ is voltage in volts (E stands for electromotive force). More push or more flow means more power.",
+    "tip": "Say it as \"PIE\": $P = I \\times E$."
   },
   "T5C09": {
-    "why": "`P = E × I`\n\n`P = 13.8 V × 10 A = 138 W`\n\n13.8 volts is the usual supply voltage for mobile and base transceivers."
+    "why": "$$P = E \\times I$$\n\n$$P = 13.8\\,\\text{V} \\times 10\\,\\text{A} = 138\\,\\text{W}$$\n\n13.8 volts is the usual supply voltage for mobile and base transceivers."
   },
   "T5C10": {
-    "why": "`P = E × I`\n\n`P = 12 V × 2.5 A = 30 W`\n\nThe wrong values come from dividing instead: `12 ÷ 2.5 = 4.8`."
+    "why": "$$P = E \\times I$$\n\n$$P = 12\\,\\text{V} \\times 2.5\\,\\text{A} = 30\\,\\text{W}$$\n\nThe wrong values come from dividing instead: $12 \\div 2.5 = 4.8$."
   },
   "T5C11": {
-    "why": "Start from `P = E × I` and solve for current by dividing both sides by voltage:\n\n`I = P / E`\n\n`I = 120 W ÷ 12 V = 10 A`"
+    "why": "Start from $P = E \\times I$ and solve for current by dividing both sides by voltage:\n\n$$I = \\frac{P}{E}$$\n\n$$I = \\frac{120\\,\\text{W}}{12\\,\\text{V}} = 10\\,\\text{A}$$"
   },
   "T5C12": {
-    "why": "**Impedance** (symbol `Z`) is everything in a circuit that holds back **alternating current**. It combines ordinary resistance with **reactance**, the extra opposition from capacitors and inductors, which changes with frequency. It is measured in ohms."
+    "why": "**Impedance** (symbol $Z$) is everything in a circuit that holds back **alternating current**. It combines ordinary resistance with **reactance**, the extra opposition from capacitors and inductors, which changes with frequency. It is measured in ohms."
   }
 }

@@ -14,11 +14,11 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "efficiency = R_rad / (R_rad + R_loss)",
+     "expr": "efficiency = R_rad / (R_rad + R_loss)", "tex": "\\text{efficiency} = \\frac{R_\\text{rad}}{R_\\text{rad} + R_\\text{loss}}",
      "label": "radiation resistance ÷ total resistance"
     },
     {
-     "expr": "Q = X / R",
+     "expr": "Q = X / R", "tex": "Q = \\frac{X}{R}",
      "label": "loading coil: high Q means little loss"
     }
    ]

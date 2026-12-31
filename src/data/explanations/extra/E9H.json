@@ -27,7 +27,7 @@
     "why": "A **terminated** loop such as a pennant or flag receives much better from one side than the other. With the right resistor value, the pattern is heart-shaped: a **cardioid**, with one broad lobe and a single null in the opposite direction.\n\nAn unterminated small loop is the bidirectional figure eight."
   },
   "E9H10": {
-    "why": "By Faraday's law, the voltage induced in a small loop is proportional to the rate of change of magnetic flux through it, summed over all turns. So the output is proportional to **N × A**: more turns, more enclosed area, or both.\n\nHigh-resistance wire or changes to the shield do not add captured flux."
+    "why": "By Faraday's law, the voltage induced in a small loop is proportional to the rate of change of magnetic flux through it, summed over all turns. So the output is proportional to **$N \\times A$**: more turns, more enclosed area, or both.\n\nHigh-resistance wire or changes to the shield do not add captured flux."
   },
   "E9H11": {
     "why": "A cardioid has **one null**, so rotating the antenna until the signal drops into it points to a unique direction, with no front/back ambiguity. The null is also much sharper than the broad peak, so it gives a more precise bearing than looking for maximum signal.",

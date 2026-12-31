@@ -45,11 +45,11 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "v = c / n",
-     "label": "speed in a medium with index of refraction n; c ≈ 300,000 km/s in vacuum"
+     "expr": "v = c / n", "tex": "v = \\frac{c}{n}",
+     "label": "speed in a medium with index of refraction n; $c \\approx 300{,}000\\,\\text{km/s}$ in vacuum"
     },
     {
-     "expr": "λ = v / f",
+     "expr": "λ = v / f", "tex": "\\lambda = \\frac{v}{f}",
      "label": "wavelength; shorter in a medium than in vacuum"
     }
    ]

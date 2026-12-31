@@ -89,7 +89,7 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "f_image = f_wanted ± 2 × IF",
+     "expr": "f_image = f_wanted ± 2 × IF", "tex": "f_\\text{image} = f_\\text{wanted} \\pm 2 \\times \\text{IF}",
      "label": "IF 455 kHz: 0.91 MHz away; IF 9 MHz: 18 MHz away"
     }
    ]

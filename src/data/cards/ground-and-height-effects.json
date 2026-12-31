@@ -52,8 +52,8 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "sin θ ≈ λ / (4h)",
-     "label": "first elevation peak, horizontal antenna over flat ground, h ≥ λ/4"
+     "expr": "sin θ ≈ λ / (4h)", "tex": "\\sin\\theta \\approx \\frac{\\lambda}{4h}",
+     "label": "first elevation peak, horizontal antenna over flat ground, $h \\ge \\lambda/4$"
     }
    ]
   },

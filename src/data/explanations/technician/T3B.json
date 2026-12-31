@@ -17,11 +17,11 @@
     "tip": "Frequency up, wavelength down."
   },
   "T3B06": {
-    "why": "Wavelength is speed divided by frequency: `λ = c / f`. With `c` about `300,000,000 m/s` and `f` in megahertz, the millions cancel, leaving\n\n`λ (meters) = 300 / f (MHz)`\n\nFor example, at `146 MHz`: `300 / 146 ≈ 2.05 m`, which is why that is called the 2-meter band.",
+    "why": "Wavelength is speed divided by frequency: $\\lambda = c / f$. With $c$ about `300,000,000 m/s` and $f$ in megahertz, the millions cancel, leaving\n\n$$\\lambda\\,\\text{(meters)} = \\frac{300}{f\\,\\text{(MHz)}}$$\n\nFor example, at `146 MHz`: $300 / 146 \\approx 2.05\\,\\text{m}$, which is why that is called the 2-meter band.",
     "tip": "`300` over MHz gives meters."
   },
   "T3B07": {
-    "why": "Bands are often named by their approximate **wavelength**: the 2-meter band, the 70-centimeter band, the 10-meter band. You can estimate it from the frequency with `300 / f (MHz)`. For example, `300 / 446 ≈ 0.67 m`, part of the “70 cm” band. The names are rounded labels, not exact lengths."
+    "why": "Bands are often named by their approximate **wavelength**: the 2-meter band, the 70-centimeter band, the 10-meter band. You can estimate it from the frequency with $300 / f\\,\\text{(MHz)}$. For example, $300 / 446 \\approx 0.67\\,\\text{m}$, part of the “70 cm” band. The names are rounded labels, not exact lengths."
   },
   "T3B08": {
     "why": "**VHF** means Very High Frequency and covers `30 MHz` to `300 MHz`. The 6-meter, 2-meter and 1.25-meter ham bands fall in this range.\n\nThe ranges step up by factors of ten: HF `3–30 MHz`, VHF `30–300 MHz`, UHF `300–3000 MHz`.",

@@ -7,27 +7,27 @@
       "type": "formulas",
       "items": [
         {
-          "expr": "E = I × R",
+          "expr": "E = I × R", "tex": "E = I \\times R",
           "label": "voltage = current × resistance"
         },
         {
-          "expr": "I = E / R",
+          "expr": "I = E / R", "tex": "I = \\frac{E}{R}",
           "label": "current"
         },
         {
-          "expr": "R = E / I",
+          "expr": "R = E / I", "tex": "R = \\frac{E}{I}",
           "label": "resistance"
         },
         {
-          "expr": "P = E × I",
-          "label": "power; also I = P / E and E = P / I"
+          "expr": "P = E × I", "tex": "P = E \\times I",
+          "label": "power; also $I = P / E$ and $E = P / I$"
         },
         {
-          "expr": "P = I² × R = E² / R",
+          "expr": "P = I² × R = E² / R", "tex": "P = I^2 \\times R = \\frac{E^2}{R}",
           "label": "power when resistance is known"
         },
         {
-          "expr": "E = √(P × R)",
+          "expr": "E = √(P × R)", "tex": "E = \\sqrt{P \\times R}",
           "label": "voltage from power and resistance"
         }
       ]

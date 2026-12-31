@@ -55,7 +55,7 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "Q = √(R_high / R_low − 1)",
+     "expr": "Q = √(R_high / R_low − 1)", "tex": "Q = \\sqrt{\\frac{R_\\text{high}}{R_\\text{low}} - 1}",
      "label": "L network matching two resistances"
     }
    ]

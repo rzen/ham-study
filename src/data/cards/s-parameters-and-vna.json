@@ -92,16 +92,16 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "S_ab : a = measured port, b = driven port",
+     "expr": "S_ab : a = measured port, b = driven port", "tex": "S_{ab} : a = \\text{measured port},\\ b = \\text{driven port}",
      "label": "subscripts name ports, output first"
     },
     {
-     "expr": "SWR = (1 + |Γ|) / (1 − |Γ|)",
-     "label": "|Γ| = 0.2 is SWR 1.5"
+     "expr": "SWR = (1 + |Γ|) / (1 − |Γ|)", "tex": "\\text{SWR} = \\frac{1 + \\lvert\\Gamma\\rvert}{1 - \\lvert\\Gamma\\rvert}",
+     "label": "$\\lvert\\Gamma\\rvert = 0.2$ is SWR 1.5"
     },
     {
-     "expr": "return loss = −20 log₁₀ |Γ|",
-     "label": "|Γ| = 0.2 is 14 dB; more is a better match"
+     "expr": "return loss = −20 log₁₀ |Γ|", "tex": "\\text{return loss} = -20 \\log_{10} \\lvert\\Gamma\\rvert",
+     "label": "$\\lvert\\Gamma\\rvert = 0.2$ is 14 dB; more is a better match"
     }
    ]
   }

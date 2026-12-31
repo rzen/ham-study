@@ -50,15 +50,15 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "Z_in = +j Z₀ tan θ",
-     "label": "shorted lossless line; θ = 360° × length in wavelengths"
+     "expr": "Z_in = +j Z₀ tan θ", "tex": "Z_\\text{in} = +j Z_0 \\tan\\theta",
+     "label": "shorted lossless line; $\\theta = 360^\\circ \\times \\text{length}$ in wavelengths"
     },
     {
-     "expr": "Z_in = −j Z₀ / tan θ",
+     "expr": "Z_in = −j Z₀ / tan θ", "tex": "Z_\\text{in} = -\\frac{j Z_0}{\\tan\\theta}",
      "label": "open lossless line"
     },
     {
-     "expr": "Z_in = Z₀² / Z_load",
+     "expr": "Z_in = Z₀² / Z_load", "tex": "Z_\\text{in} = \\frac{Z_0^2}{Z_\\text{load}}",
      "label": "¼ λ line inverts; a ½ λ line repeats the load"
     }
    ]

@@ -103,15 +103,15 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "BW_CW ≈ 4 × WPM",
-     "label": "from baud ≈ 0.8 × WPM and BW ≈ 5 × baud"
+     "expr": "BW_CW ≈ 4 × WPM", "tex": "\\text{BW}_\\text{CW} \\approx 4 \\times \\text{WPM}",
+     "label": "from $\\text{baud} \\approx 0.8 \\times \\text{WPM}$ and $\\text{BW} \\approx 5 \\times \\text{baud}$"
     },
     {
-     "expr": "BW_FSK ≈ 1.2 × shift + baud",
+     "expr": "BW_FSK ≈ 1.2 × shift + baud", "tex": "\\text{BW}_\\text{FSK} \\approx 1.2 \\times \\text{shift} + \\text{baud}",
      "label": "FSK data"
     },
     {
-     "expr": "BW_FM ≈ 2 × (Δf + f_max)",
+     "expr": "BW_FM ≈ 2 × (Δf + f_max)", "tex": "\\text{BW}_\\text{FM} \\approx 2 \\times (\\Delta f + f_\\text{max})",
      "label": "FM voice (Carson's rule)"
     }
    ]

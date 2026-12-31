@@ -42,19 +42,19 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "P = I²R",
+     "expr": "P = I²R", "tex": "P = I^2 R",
      "label": "real power: current through the resistance"
     },
     {
-     "expr": "Q = I²X",
+     "expr": "Q = I²X", "tex": "Q = I^2 X",
      "label": "reactive power: current through the net reactance (not quality factor)"
     },
     {
-     "expr": "S = V × I = √(P² + Q²)",
+     "expr": "S = V × I = √(P² + Q²)", "tex": "S = V \\times I = \\sqrt{P^2 + Q^2}",
      "label": "apparent power: the hypotenuse of the power triangle"
     },
     {
-     "expr": "PF = P / S = cos θ",
+     "expr": "PF = P / S = cos θ", "tex": "\\text{PF} = \\frac{P}{S} = \\cos\\theta",
      "label": "power factor; θ is the angle between V and I"
     }
    ]

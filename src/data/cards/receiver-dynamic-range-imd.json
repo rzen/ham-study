@@ -50,15 +50,15 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "BDR = compression level − noise floor",
+     "expr": "BDR = compression level − noise floor", "tex": "\\text{BDR} = \\text{compression level} - \\text{noise floor}",
      "label": "blocking dynamic range, in dB"
     },
     {
-     "expr": "IMD3 DR ≈ ⅔ (IP3 − noise floor)",
+     "expr": "IMD3 DR ≈ ⅔ (IP3 − noise floor)", "tex": "\\text{IMD3 DR} \\approx \\tfrac{2}{3}\\,(\\text{IP3} - \\text{noise floor})",
      "label": "spur-free range for two signals, in dB"
     },
     {
-     "expr": "2f₁ − f₂  and  2f₂ − f₁",
+     "expr": "2f₁ − f₂  and  2f₂ − f₁", "tex": "2f_1 - f_2 \\quad\\text{and}\\quad 2f_2 - f_1",
      "label": "third-order products: 14.200 and 14.210 MHz give 14.190 and 14.220 MHz"
     }
    ]

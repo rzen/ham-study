@@ -7,19 +7,19 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "dBi = dBd + 2.15",
+     "expr": "dBi = dBd + 2.15", "tex": "\\text{dBi} = \\text{dBd} + 2.15",
      "label": "gain over isotropic vs over a half-wave dipole"
     },
     {
-     "expr": "ERP = TPO × 10^((gain_dBd − losses_dB) / 10)",
+     "expr": "ERP = TPO × 10^((gain_dBd − losses_dB) / 10)", "tex": "\\text{ERP} = \\text{TPO} \\times 10^{(\\text{gain}_\\text{dBd} - \\text{losses}_\\text{dB}) / 10}",
      "label": "referred to a dipole"
     },
     {
-     "expr": "EIRP = TPO × 10^((gain_dBi − losses_dB) / 10)",
+     "expr": "EIRP = TPO × 10^((gain_dBi − losses_dB) / 10)", "tex": "\\text{EIRP} = \\text{TPO} \\times 10^{(\\text{gain}_\\text{dBi} - \\text{losses}_\\text{dB}) / 10}",
      "label": "referred to isotropic"
     },
     {
-     "expr": "EIRP ≈ 1.64 × ERP",
+     "expr": "EIRP ≈ 1.64 × ERP", "tex": "\\text{EIRP} \\approx 1.64 \\times \\text{ERP}",
      "label": "the same 2.15 dB as a power ratio"
     }
    ]

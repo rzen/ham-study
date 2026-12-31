@@ -7,24 +7,24 @@
     "why": "**Reactance** is the opposition that capacitors and inductors give to **alternating** current. It comes from storing energy (in a capacitor's electric field or an inductor's magnetic field) and handing it back each cycle.\n\nResistance is different: it turns energy into heat and behaves the same for DC and AC."
   },
   "G5A03": {
-    "why": "An inductor's opposition to AC is **reactance** (inductive reactance, `X_L`). A changing current makes a changing magnetic field, which creates a voltage that resists the change.\n\nThe other terms mean something else: conductance is how easily DC-type resistance passes current, admittance is how easily AC flows, and reluctance belongs to magnetic circuits."
+    "why": "An inductor's opposition to AC is **reactance** (inductive reactance, $X_\\text{L}$). A changing current makes a changing magnetic field, which creates a voltage that resists the change.\n\nThe other terms mean something else: conductance is how easily DC-type resistance passes current, admittance is how easily AC flows, and reluctance belongs to magnetic circuits."
   },
   "G5A04": {
-    "why": "A capacitor's opposition to AC is also called **reactance** (capacitive reactance, `X_C`). As the capacitor charges, voltage builds up on its plates and pushes back against the current.\n\nAdmittance is the opposite idea (ease of flow), and reluctance applies to magnetic circuits."
+    "why": "A capacitor's opposition to AC is also called **reactance** (capacitive reactance, $X_\\text{C}$). As the capacitor charges, voltage builds up on its plates and pushes back against the current.\n\nAdmittance is the opposite idea (ease of flow), and reluctance applies to magnetic circuits."
   },
   "G5A05": {
-    "why": "An inductor resists **changes** in current. The higher the frequency, the faster the current tries to change, so the more the inductor pushes back:\n\n`X_L = 2πfL`\n\nDouble the frequency and the reactance doubles. The size (amplitude) of the signal does not appear in the formula, so it has no effect on reactance.",
+    "why": "An inductor resists **changes** in current. The higher the frequency, the faster the current tries to change, so the more the inductor pushes back:\n\n$$X_\\text{L} = 2\\pi f L$$\n\nDouble the frequency and the reactance doubles. The size (amplitude) of the signal does not appear in the formula, so it has no effect on reactance.",
     "tip": "Inductors pass DC easily and choke off high frequencies."
   },
   "G5A06": {
-    "why": "A capacitor blocks steady DC, but AC keeps charging and discharging it. The faster the AC reverses, the less time there is for voltage to build up and oppose the current:\n\n`X_C = 1 / (2πfC)`\n\nFrequency is on the bottom, so as frequency goes up, reactance goes down. Signal amplitude is not in the formula.",
+    "why": "A capacitor blocks steady DC, but AC keeps charging and discharging it. The faster the AC reverses, the less time there is for voltage to build up and oppose the current:\n\n$$X_\\text{C} = \\frac{1}{2\\pi f C}$$\n\nFrequency is on the bottom, so as frequency goes up, reactance goes down. Signal amplitude is not in the formula.",
     "tip": "A capacitor is the mirror image of an inductor."
   },
   "G5A07": {
-    "why": "**Admittance** is `1 / impedance`: it measures how easily AC flows rather than how much it is opposed. It is symbolized `Y` and measured in siemens.\n\nThe related inverses are narrower: conductance is the inverse of resistance, and susceptance is the imaginary (reactive) part of admittance."
+    "why": "**Admittance** is $1 / \\text{impedance}$: it measures how easily AC flows rather than how much it is opposed. It is symbolized $Y$ and measured in siemens.\n\nThe related inverses are narrower: conductance is the inverse of resistance, and susceptance is the imaginary (reactive) part of admittance."
   },
   "G5A08": {
-    "why": "**Impedance** is the total opposition to current in an AC circuit, combining resistance and reactance. It follows Ohm's law, `Z = V / I`: the voltage needed for each ampere of current.\n\nCurrent divided by voltage is the inverse, admittance. Voltage times current gives power."
+    "why": "**Impedance** is the total opposition to current in an AC circuit, combining resistance and reactance. It follows Ohm's law, $Z = V / I$: the voltage needed for each ampere of current.\n\nCurrent divided by voltage is the inverse, admittance. Voltage times current gives power."
   },
   "G5A09": {
     "why": "Reactance is an opposition to current, the same kind of quantity as resistance (volts per ampere), so it is measured in **ohms**.\n\nFarads measure capacitance itself, amperes measure current, and siemens measure how easily current flows."
@@ -33,9 +33,9 @@
     "why": "**Impedance matching** means making a load look like the impedance the source wants, so power transfers well. All three devices can do that:\n\nA **transformer** changes impedance by its turns ratio. A **Pi-network** (two capacitors and an inductor, or the reverse, drawn like the Greek letter π) is common in transmitter outputs and tuners. A **length of transmission line**, such as a quarter-wave section, transforms one impedance into another."
   },
   "G5A11": {
-    "why": "**X** is the symbol for reactance: `X_L` for inductors and `X_C` for capacitors.\n\nThe other letters: `Z` is impedance, `Y` is admittance and `B` is susceptance."
+    "why": "**X** is the symbol for reactance: $X_\\text{L}$ for inductors and $X_\\text{C}$ for capacitors.\n\nThe other letters: $Z$ is impedance, $Y$ is admittance and $B$ is susceptance."
   },
   "G5A12": {
-    "why": "Inductive reactance rises with frequency and capacitive reactance falls, so at one particular frequency they are equal. Because they act in opposite directions, they **cancel**. That frequency is the resonant frequency:\n\n`f = 1 / (2π√(LC))`\n\nResistance is not affected: it remains after the reactances cancel."
+    "why": "Inductive reactance rises with frequency and capacitive reactance falls, so at one particular frequency they are equal. Because they act in opposite directions, they **cancel**. That frequency is the resonant frequency:\n\n$$f = \\frac{1}{2\\pi\\sqrt{LC}}$$\n\nResistance is not affected: it remains after the reactances cancel."
   }
 }

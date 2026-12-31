@@ -42,15 +42,15 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "PEP = (0.707 × V_peak)² / R",
-     "label": "V_peak at the crest of the RF envelope, resistive load"
+     "expr": "PEP = (0.707 × V_peak)² / R", "tex": "\\text{PEP} = \\frac{(0.707 \\times V_\\text{peak})^2}{R}",
+     "label": "$V_\\text{peak}$ at the crest of the RF envelope, resistive load"
     },
     {
-     "expr": "PEP / average ≈ 2.5 : 1",
+     "expr": "PEP / average ≈ 2.5 : 1", "tex": "\\frac{\\text{PEP}}{\\text{average}} \\approx 2.5 : 1",
      "label": "unprocessed SSB voice; depends on speech characteristics"
     },
     {
-     "expr": "PEP / average = 1 : 1",
+     "expr": "PEP / average = 1 : 1", "tex": "\\frac{\\text{PEP}}{\\text{average}} = 1 : 1",
      "label": "steady carrier, such as FM; speech processing lowers the SSB ratio"
     }
    ]

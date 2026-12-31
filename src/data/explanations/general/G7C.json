@@ -25,7 +25,7 @@
   },
   "G7C09": {
     "why": "**I** (in-phase) and **Q** (quadrature) are two copies of the signal a quarter cycle apart, or **90 degrees**. Like the two axes of a graph, they let software work out both the amplitude and the phase of a signal at every moment.",
-    "tip": "Quadrature means a quarter: 360 / 4 = 90."
+    "tip": "Quadrature means a quarter: $360 / 4 = 90$."
   },
   "G7C10": {
     "why": "I and Q together describe any combination of amplitude and phase. Every kind of modulation (AM, FM, SSB, digital modes) is just a pattern of changes in those two, so with suitable software **any of them can be created** or decoded using the same hardware."

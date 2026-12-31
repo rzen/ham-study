@@ -18,7 +18,7 @@
     "tip": "South is trouble."
   },
   "E3C06": {
-    "why": "The atmosphere's density, and so its refractive index, decreases with height. This bends VHF/UHF waves slightly downward, so they reach a little past what you could see.\n\nThe usual model treats the Earth as having `4/3` of its real radius. Horizon distance grows with the square root of radius, and `√(4/3) = 1.155`, so the radio horizon is about **15 percent farther**."
+    "why": "The atmosphere's density, and so its refractive index, decreases with height. This bends VHF/UHF waves slightly downward, so they reach a little past what you could see.\n\nThe usual model treats the Earth as having $4/3$ of its real radius. Horizon distance grows with the square root of radius, and $\\sqrt{4/3} = 1.155$, so the radio horizon is about **15 percent farther**."
   },
   "E3C07": {
     "why": "Solar flares are classified by their peak X-ray output using the letters **A, B, C, M, X**, from weakest to strongest. Each letter is ten times the one before, so **class X** is the most intense. There is no class Z.",

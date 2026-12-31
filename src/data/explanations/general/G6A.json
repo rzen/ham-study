@@ -1,9 +1,9 @@
 {
   "G6A01": {
-    "why": "A standard 12-volt lead-acid battery, like a car battery, is six cells in series. Draining it too far causes chemical changes on the plates (sulfation) that shorten its life. The usual floor is `1.75 V` per cell:\n\n`6 × 1.75 V = 10.5 V`\n\nStopping at `12 V` would leave much of the capacity unused, while `8.5 V` or `6 V` is damaging over-discharge."
+    "why": "A standard 12-volt lead-acid battery, like a car battery, is six cells in series. Draining it too far causes chemical changes on the plates (sulfation) that shorten its life. The usual floor is `1.75 V` per cell:\n\n$$6 \\times 1.75\\,\\text{V} = 10.5\\,\\text{V}$$\n\nStopping at `12 V` would leave much of the capacity unused, while `8.5 V` or `6 V` is damaging over-discharge."
   },
   "G6A02": {
-    "why": "**Internal resistance** is resistance inside the battery itself, in series with its output. When current flows, some voltage is lost across it (`V = I × R`).\n\nWith a low internal resistance that loss stays small even at large currents, so the battery can deliver a **high discharge current**, useful for the current peaks of a transmitter. It does not set the battery's voltage or lifetime."
+    "why": "**Internal resistance** is resistance inside the battery itself, in series with its output. When current flows, some voltage is lost across it ($V = I \\times R$).\n\nWith a low internal resistance that loss stays small even at large currents, so the battery can deliver a **high discharge current**, useful for the current peaks of a transmitter. It does not set the battery's voltage or lifetime."
   },
   "G6A03": {
     "why": "A diode barely conducts in the forward direction until the voltage across it reaches a **threshold**, a bit like pushing a door hard enough to overcome its spring. For a **germanium** diode this is about **0.3 volts**.\n\nSilicon diodes need about 0.7 volts. The low germanium threshold is useful for detecting weak signals.",
@@ -17,7 +17,7 @@
     "tip": "Silicon 0.7 V, germanium 0.3 V."
   },
   "G6A06": {
-    "why": "A wire-wound resistor is literally a length of resistance wire wound into a coil, and a coil is an **inductor**. Its inductive reactance grows with frequency (`X_L = 2πfL`), so at radio frequencies its total opposition to current can differ greatly from the marked resistance, making the circuit behave unpredictably.\n\nThe problem is inductance, not heating or tolerance."
+    "why": "A wire-wound resistor is literally a length of resistance wire wound into a coil, and a coil is an **inductor**. Its inductive reactance grows with frequency ($X_\\text{L} = 2\\pi f L$), so at radio frequencies its total opposition to current can differ greatly from the marked resistance, making the circuit behave unpredictably.\n\nThe problem is inductance, not heating or tolerance."
   },
   "G6A07": {
     "why": "A switch should be fully on or fully off. For a bipolar transistor, fully on is **saturation**: it conducts as much as the circuit allows, with very little voltage across it. Fully off is **cutoff**: almost no current flows.\n\nEither way it wastes little power. The active region in between is where amplifiers work.",

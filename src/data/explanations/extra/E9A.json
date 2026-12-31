@@ -3,7 +3,7 @@
     "why": "An **isotropic radiator** is a mathematical idea, not a piece of hardware: a point source with no losses that radiates equally in every direction, filling a perfect sphere. No real antenna can do this.\n\nIt is useful because it gives a fixed, unambiguous yardstick. Gain measured against it is written `dBi`. An \"omnidirectional\" antenna is not the same thing: it is uniform only around the horizon, not above and below."
   },
   "E9A02": {
-    "why": "ERP is transmitter power after all losses and gains, with antenna gain measured against a dipole (`dBd`). Decibels simply add, with losses negative:\n\n`net = -2 dB - 2.2 dB + 7 dBd = +2.8 dB`\n\nConvert to a power ratio and multiply:\n\n`ratio = 10^(2.8 / 10) = 1.905`\n\n`ERP = 150 W × 1.905 = 286 W`",
+    "why": "ERP is transmitter power after all losses and gains, with antenna gain measured against a dipole (`dBd`). Decibels simply add, with losses negative:\n\n$$\\text{net} = -2\\,\\text{dB} - 2.2\\,\\text{dB} + 7\\,\\text{dBd} = +2.8\\,\\text{dB}$$\n\nConvert to a power ratio and multiply:\n\n$$\\text{ratio} = 10^{2.8 / 10} = 1.905$$\n\n$$\\text{ERP} = 150\\,\\text{W} \\times 1.905 = 286\\,\\text{W}$$",
     "tip": "Add the dB first, convert to a ratio once."
   },
   "E9A03": {
@@ -16,18 +16,18 @@
     "why": "Waves leaving an antenna near the ground reach a distant station by two routes: directly, and after reflecting from the ground. Where the two arrive in phase their fields add, giving a stronger signal at those angles than the same antenna would produce in free space. That increase is **ground gain**.\n\nIt has nothing to do with the electrical grounding of the equipment. At other angles the two waves arrive out of phase and partly cancel."
   },
   "E9A06": {
-    "why": "Add the losses and the gain in decibels:\n\n`net = -4 dB - 3.2 dB - 0.8 dB + 10 dBd = +2 dB`\n\nConvert to a power ratio and multiply:\n\n`ratio = 10^(2 / 10) = 1.585`\n\n`ERP = 200 W × 1.585 = 317 W`\n\nForgetting the losses would give `200 × 10 = 2000 W`, which is one of the traps."
+    "why": "Add the losses and the gain in decibels:\n\n$$\\text{net} = -4\\,\\text{dB} - 3.2\\,\\text{dB} - 0.8\\,\\text{dB} + 10\\,\\text{dBd} = +2\\,\\text{dB}$$\n\nConvert to a power ratio and multiply:\n\n$$\\text{ratio} = 10^{2 / 10} = 1.585$$\n\n$$\\text{ERP} = 200\\,\\text{W} \\times 1.585 = 317\\,\\text{W}$$\n\nForgetting the losses would give $200 \\times 10 = 2000\\,\\text{W}$, which is one of the traps."
   },
   "E9A07": {
-    "why": "EIRP is worked like ERP, but the antenna gain is referred to an isotropic radiator (`dBi`). Since the gain is already given in dBi, no 2.15 dB adjustment is needed.\n\n`net = -2 dB - 2.8 dB - 1.2 dB + 7 dBi = +1 dB`\n\n`ratio = 10^(1 / 10) = 1.259`\n\n`EIRP = 200 W × 1.259 = 252 W`",
+    "why": "EIRP is worked like ERP, but the antenna gain is referred to an isotropic radiator (`dBi`). Since the gain is already given in dBi, no 2.15 dB adjustment is needed.\n\n$$\\text{net} = -2\\,\\text{dB} - 2.8\\,\\text{dB} - 1.2\\,\\text{dB} + 7\\,\\text{dBi} = +1\\,\\text{dB}$$\n\n$$\\text{ratio} = 10^{1 / 10} = 1.259$$\n\n$$\\text{EIRP} = 200\\,\\text{W} \\times 1.259 = 252\\,\\text{W}$$",
     "tip": "EIRP goes with dBi, ERP with dBd."
   },
   "E9A08": {
-    "why": "The **Fresnel zone** is an elongated, football-shaped region around the straight line between two antennas. Obstructions inside the first zone weaken the signal even when you can see the other antenna.\n\nIts radius at any point along the path is `r = √(λ × d1 × d2 / (d1 + d2))`, where d1 and d2 are the distances to the two ends. For a given path, a shorter wavelength means a narrower zone. The highest frequency listed, **5.8 GHz**, has the shortest wavelength, about `5.2 cm`.",
+    "why": "The **Fresnel zone** is an elongated, football-shaped region around the straight line between two antennas. Obstructions inside the first zone weaken the signal even when you can see the other antenna.\n\nIts radius at any point along the path is $r = \\sqrt{\\lambda \\times d_1 \\times d_2 / (d_1 + d_2)}$, where d1 and d2 are the distances to the two ends. For a given path, a shorter wavelength means a narrower zone. The highest frequency listed, **5.8 GHz**, has the shortest wavelength, about `5.2 cm`.",
     "tip": "Higher frequency, skinnier Fresnel zone."
   },
   "E9A09": {
-    "why": "Power delivered to an antenna ends up in one of two places. Some is radiated, which we represent as power in the **radiation resistance**. The rest is lost as heat in conductors, loading coils and the ground (loss resistance).\n\n`efficiency = R_rad / (R_rad + R_loss) = R_rad / R_total`\n\nBecause the same current flows through both, the ratio of resistances equals the ratio of radiated power to input power."
+    "why": "Power delivered to an antenna ends up in one of two places. Some is radiated, which we represent as power in the **radiation resistance**. The rest is lost as heat in conductors, loading coils and the ground (loss resistance).\n\n$$\\text{efficiency} = \\frac{R_\\text{rad}}{R_\\text{rad} + R_\\text{loss}} = \\frac{R_\\text{rad}}{R_\\text{total}}$$\n\nBecause the same current flows through both, the ratio of resistances equals the ratio of radiated power to input power."
   },
   "E9A10": {
     "why": "A ground-mounted quarter-wave vertical uses the ground as the other half of the antenna, so return currents flow through the soil near the base. Soil is a poor conductor and turns much of that power into heat.\n\nA **ground radial system** gives the current a low-resistance path, reducing loss resistance and raising efficiency. Shortening the radiator does the opposite: it lowers radiation resistance, so losses take a bigger share."
@@ -36,7 +36,7 @@
     "why": "Ground loss is heat produced by antenna return currents flowing through the earth near the antenna. How much is lost depends on how well that earth conducts: that is, on **soil conductivity**.\n\nSWR describes the match on the feed line and take-off angle describes where the signal goes; neither sets the resistance of the soil."
   },
   "E9A12": {
-    "why": "A half-wave dipole itself has `2.15 dB` of gain over an isotropic radiator. To compare the antenna with a dipole instead, subtract that:\n\n`dBd = dBi - 2.15`\n\n`dBd = 6.0 - 2.15 = 3.85 dB`\n\nAdding instead of subtracting gives 8.15, a common mistake. The number against a dipole is always the smaller one, because the dipole is the tougher reference.",
-    "tip": "dBd = dBi − 2.15"
+    "why": "A half-wave dipole itself has `2.15 dB` of gain over an isotropic radiator. To compare the antenna with a dipole instead, subtract that:\n\n$$\\text{dBd} = \\text{dBi} - 2.15$$\n\n$$\\text{dBd} = 6.0 - 2.15 = 3.85\\,\\text{dB}$$\n\nAdding instead of subtracting gives 8.15, a common mistake. The number against a dipole is always the smaller one, because the dipole is the tougher reference.",
+    "tip": "$\\text{dBd} = \\text{dBi} - 2.15$"
   }
 }

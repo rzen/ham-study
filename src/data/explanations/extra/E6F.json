@@ -31,7 +31,7 @@
     "why": "**Silicon** is abundant, well understood from the semiconductor industry, and has a band gap reasonably well suited to sunlight, so it is used in most solar panels.\n\nSelenium and cadmium sulfide appear in older or specialized light-sensing devices."
   },
   "E6F11": {
-    "why": "A silicon cell is essentially a large PN junction, and in full light with nothing connected it produces only about **0.5 V** (roughly `0.5` to `0.6 V` in practice). Higher voltages come from wiring cells in series: a nominal 12 V panel typically has about 36 of them, `36 × 0.5 V = 18 V` open circuit, or a little more.",
+    "why": "A silicon cell is essentially a large PN junction, and in full light with nothing connected it produces only about **0.5 V** (roughly `0.5` to `0.6 V` in practice). Higher voltages come from wiring cells in series: a nominal 12 V panel typically has about 36 of them, $36 \\times 0.5\\,\\text{V} = 18\\,\\text{V}$ open circuit, or a little more.",
     "tip": "One silicon cell is about half a volt."
   }
 }

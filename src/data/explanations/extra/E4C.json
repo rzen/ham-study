@@ -12,11 +12,11 @@
     "why": "Any resistance at a given temperature produces a certain unavoidable thermal noise. A real receiver adds noise of its own on top. **Noise figure** says how much worse the receiver is than a perfect one, expressed in dB above that theoretical minimum.\n\nA noise figure of 0 dB would be ideal. Atmospheric noise arrives from outside and is not part of the measure."
   },
   "E4C05": {
-    "why": "Thermal noise power is `P = kTB`, where k is Boltzmann's constant, T the temperature in kelvins and B the bandwidth.\n\n`P = 1.38×10^-23 J/K × 290 K × 1 Hz = 4.00×10^-21 W`\n\nConvert to dBm: `10 × log10(4.00×10^-18 mW) = -174 dBm`\n\nSo -174 dBm is the noise in a **1 Hz** bandwidth at room temperature, the floor of a perfect receiver. A real one is higher by its noise figure.",
+    "why": "Thermal noise power is $P = kTB$, where k is Boltzmann's constant, T the temperature in kelvins and B the bandwidth.\n\n$$P = 1.38 \\times 10^{-23}\\,\\text{J/K} \\times 290\\,\\text{K} \\times 1\\,\\text{Hz} = 4.00 \\times 10^{-21}\\,\\text{W}$$\n\nConvert to dBm:\n\n$$10 \\times \\log_{10}(4.00 \\times 10^{-18}\\,\\text{mW}) = -174\\,\\text{dBm}$$\n\nSo -174 dBm is the noise in a **1 Hz** bandwidth at room temperature, the floor of a perfect receiver. A real one is higher by its noise figure.",
     "tip": "-174 dBm/Hz is the physics limit."
   },
   "E4C06": {
-    "why": "Thermal noise power is proportional to bandwidth, so the change in noise floor is a power ratio expressed in dB.\n\n`Δ = 10 × log10(BW_2 / BW_1)`\n\n`Δ = 10 × log10(1000 Hz / 50 Hz) = 10 × log10(20) = 13.0 dB`\n\nUse 10 log, not 20 log, because these are powers.",
+    "why": "Thermal noise power is proportional to bandwidth, so the change in noise floor is a power ratio expressed in dB.\n\n$$\\Delta = 10 \\times \\log_{10}\\left(\\frac{\\text{BW}_2}{\\text{BW}_1}\\right)$$\n\n$$\\Delta = 10 \\times \\log_{10}\\left(\\frac{1000\\,\\text{Hz}}{50\\,\\text{Hz}}\\right) = 10 \\times \\log_{10}(20) = 13.0\\,\\text{dB}$$\n\nUse 10 log, not 20 log, because these are powers.",
     "tip": "×10 bandwidth = +10 dB, ×2 = +3 dB; ×20 = 13 dB."
   },
   "E4C07": {
@@ -26,7 +26,7 @@
     "why": "An analog-to-digital converter can only represent voltages within a range set by its **reference voltage**. An input that goes beyond it is clipped to the largest code, which distorts the signal badly and creates spurious products across the spectrum.\n\nThe exam's point is that the limit is an input **voltage** level. A maximum count is a digital result rather than an input level, and sample rate concerns frequency, not strength."
   },
   "E4C09": {
-    "why": "An image is a second input frequency that mixes to the same IF, located twice the IF away from the wanted one. A **high IF** puts the image far from the desired frequency, where the front-end filters can easily remove it.\n\nWith a 455 kHz IF the image is only `2 × 0.455 = 0.91 MHz` away. With a 9 MHz IF it is `2 × 9 = 18 MHz` away.",
+    "why": "An image is a second input frequency that mixes to the same IF, located twice the IF away from the wanted one. A **high IF** puts the image far from the desired frequency, where the front-end filters can easily remove it.\n\nWith a 455 kHz IF the image is only $2 \\times 0.455 = 0.91\\,\\text{MHz}$ away. With a 9 MHz IF it is $2 \\times 9 = 18\\,\\text{MHz}$ away.",
     "tip": "Image = 2 × IF away."
   },
   "E4C10": {

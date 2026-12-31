@@ -40,6 +40,6 @@
     "why": "A **link budget** is bookkeeping for a radio signal on its way from one station to another, done in decibels so that everything simply adds and subtracts.\n\nStart with transmit power, add the antenna gains, and subtract the losses (feed lines, the path through space, and so on). The total is the signal level arriving at the receiver. Leaving out transmit power would leave you with no signal level to work with."
   },
   "G8A14": {
-    "why": "**Link margin** is your cushion: how much stronger the received signal is than the weakest signal the receiver needs to work properly.\n\nFor example, if `−90 dBm` arrives and the receiver needs at least `−110 dBm`, the margin is `(−90) − (−110) = 20 dB`. The signal could fade by that much before the link fails. Transmit power minus sensitivity ignores all the losses along the way."
+    "why": "**Link margin** is your cushion: how much stronger the received signal is than the weakest signal the receiver needs to work properly.\n\nFor example, if `−90 dBm` arrives and the receiver needs at least `−110 dBm`, the margin is $(-90) - (-110) = 20\\,\\text{dB}$. The signal could fade by that much before the link fails. Transmit power minus sensitivity ignores all the losses along the way."
   }
 }

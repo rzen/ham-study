@@ -48,7 +48,7 @@
     ]
   },
   "E1C09": {
-    "why": "This is a fixed regulatory limit. §97.307(f)(1) says no angle-modulated emission (FM or PM) may have a modulation index greater than **1** at the highest modulation frequency, and the band table in §97.305(c) attaches that standard to the phone and image segments below 29.0 MHz (the 29.0–29.7 MHz segment does not carry it).\n\nModulation index is the peak deviation divided by the modulating frequency: `index = deviation / modulating frequency`. Holding it to 1 keeps an FM or PM phone signal about as wide as an AM signal carrying the same audio, which is the point of the rule on the crowded HF bands.",
+    "why": "This is a fixed regulatory limit. §97.307(f)(1) says no angle-modulated emission (FM or PM) may have a modulation index greater than **1** at the highest modulation frequency, and the band table in §97.305(c) attaches that standard to the phone and image segments below 29.0 MHz (the 29.0–29.7 MHz segment does not carry it).\n\nModulation index is the peak deviation divided by the modulating frequency:\n\n$$\\text{index} = \\frac{\\text{deviation}}{\\text{modulating frequency}}.$$\n\nHolding it to 1 keeps an FM or PM phone signal about as wide as an AM signal carrying the same audio, which is the point of the rule on the crowded HF bands.",
     "tip": "Below 29 MHz, the index is 1.",
     "refs": [
       "97.307(f)(1)"

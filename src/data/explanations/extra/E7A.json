@@ -10,7 +10,7 @@
     "why": "A flip-flop wired to toggle changes state once for each input pulse, on the same edge every time. It takes two input pulses to go high and back low again, so the output completes one cycle for every two input cycles: **half the frequency**.\n\nGates and multiplexers have no memory of the previous pulse, so by themselves they cannot do this."
   },
   "E7A04": {
-    "why": "Each toggling flip-flop divides the frequency by 2, and flip-flops in a chain multiply their division ratios:\n\n`division = 2^n`\n\nFor 16: `2^n = 16`, and `2 × 2 × 2 × 2 = 16`, so `n = 4`.\n\nEight flip-flops would divide by `2^8 = 256`, not 16."
+    "why": "Each toggling flip-flop divides the frequency by 2, and flip-flops in a chain multiply their division ratios:\n\n$$\\text{division} = 2^n$$\n\nFor 16: $2^n = 16$, and $2 \\times 2 \\times 2 \\times 2 = 16$, so $n = 4$.\n\nEight flip-flops would divide by $2^8 = 256$, not 16."
   },
   "E7A05": {
     "why": "**Astable** means having no stable state. The circuit can rest in neither condition, so it keeps switching back and forth on its own, with the timing set by resistors and capacitors. It is a free-running square-wave oscillator.\n\nA monostable waits for a trigger, and J-K and T flip-flops change state only when clocked or driven.",
@@ -30,7 +30,7 @@
     "tip": "XNOR = equality detector: same inputs give 1."
   },
   "E7A10": {
-    "why": "A digital device has only two logic levels, so every possible combination of inputs can be listed along with the output each one produces. That complete list is the truth table, and it fully defines what a gate or combinational circuit does. With n inputs there are `2^n` rows.\n\nOp-amps are analog devices with continuously variable voltages, so a truth table does not describe them."
+    "why": "A digital device has only two logic levels, so every possible combination of inputs can be listed along with the output each one produces. That complete list is the truth table, and it fully defines what a gate or combinational circuit does. With n inputs there are $2^n$ rows.\n\nOp-amps are analog devices with continuously variable voltages, so a truth table does not describe them."
   },
   "E7A11": {
     "why": "Logic devices deal in two voltage levels, and someone has to decide which one stands for 1. In **positive logic** the higher voltage is 1 and the lower is 0. Negative logic is the opposite assignment.\n\nThe word positive refers to this convention, not to both levels being positive voltages or to any particular state being true."

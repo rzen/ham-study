@@ -13,7 +13,7 @@
     "why": "In **Class A** the device is biased so that current flows during the whole signal cycle: **100%** of the time. It never switches off, which gives low distortion but wastes power as heat.\n\nMore than half but not all is Class AB, half is Class B, and less than half is Class C."
   },
   "G7B05": {
-    "why": "Each bit can be 0 or 1, so every added bit doubles the number of combinations:\n\n`states = 2^n = 2^3 = 2 × 2 × 2 = 8`\n\nThe counter runs from `000` through `111` (0 to 7), then starts over."
+    "why": "Each bit can be 0 or 1, so every added bit doubles the number of combinations:\n\n$$\\text{states} = 2^n = 2^3 = 2 \\times 2 \\times 2 = 8$$\n\nThe counter runs from `000` through `111` (0 to 7), then starts over."
   },
   "G7B06": {
     "why": "A **shift register** is a chain of one-bit memory cells (flip-flops) sharing a **clock** signal. On each tick, every cell hands its bit to the next one, like a bucket brigade, so data moves along the row step by step."
@@ -22,10 +22,10 @@
     "why": "An oscillator makes its own signal by sending part of its output back to its input, called **feedback**. An **amplifier** makes up the energy lost on each trip, and a **filter** lets only the wanted frequency come round in step, so a single sine wave builds up."
   },
   "G7B08": {
-    "why": "Efficiency compares what you get with what you pay:\n\n`efficiency = RF output power / DC input power × 100%`\n\nFor example, 100 W of RF from 200 W of DC input is 50 percent; the other 100 W becomes heat."
+    "why": "Efficiency compares what you get with what you pay:\n\n$$\\text{efficiency} = \\frac{\\text{RF output power}}{\\text{DC input power}} \\times 100\\%$$\n\nFor example, 100 W of RF from 200 W of DC input is 50 percent; the other 100 W becomes heat."
   },
   "G7B09": {
-    "why": "The inductor and capacitor form a **tank circuit**: energy sloshes back and forth between the capacitor's electric field and the inductor's magnetic field at a natural rate, the resonant frequency:\n\n`f = 1 / (2π√(LC))`\n\nChange `L` or `C` and the frequency changes."
+    "why": "The inductor and capacitor form a **tank circuit**: energy sloshes back and forth between the capacitor's electric field and the inductor's magnetic field at a natural rate, the resonant frequency:\n\n$$f = \\frac{1}{2\\pi\\sqrt{LC}}$$\n\nChange $L$ or $C$ and the frequency changes."
   },
   "G7B10": {
     "why": "**Linear** means the output is a faithful, larger copy of the input: the **waveform is preserved**. That matters for signals such as SSB, whose information is in their changing amplitude.\n\nClass C is efficient but clips the waveform, so it is not linear."

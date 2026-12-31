@@ -7,16 +7,16 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "VF = v_line / c ≈ 1 / √ε",
+     "expr": "VF = v_line / c ≈ 1 / √ε", "tex": "\\text{VF} = \\frac{v_\\text{line}}{c} \\approx \\frac{1}{\\sqrt{\\varepsilon}}",
      "label": "velocity factor; ε = dielectric constant of the insulation"
     },
     {
-     "expr": "½ λ length (m) ≈ 150 × VF / f(MHz)",
+     "expr": "½ λ length (m) ≈ 150 × VF / f(MHz)", "tex": "\\tfrac{1}{2}\\lambda\\ \\text{length (m)} \\approx \\frac{150 \\times \\text{VF}}{f\\,\\text{(MHz)}}",
      "label": "physical length; use 75 for ¼ λ"
     },
     {
-     "expr": "Γ = (Z_L − Z₀) / (Z_L + Z₀)",
-     "label": "reflection coefficient: how load Z_L interacts with line Z₀"
+     "expr": "Γ = (Z_L − Z₀) / (Z_L + Z₀)", "tex": "\\Gamma = \\frac{Z_\\text{L} - Z_0}{Z_\\text{L} + Z_0}",
+     "label": "reflection coefficient: how load $Z_\\text{L}$ interacts with line $Z_0$"
     }
    ]
   },

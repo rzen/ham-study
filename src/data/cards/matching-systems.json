@@ -66,11 +66,11 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "Z₀ = √(Z₁ × Z₂)",
+     "expr": "Z₀ = √(Z₁ × Z₂)", "tex": "Z_0 = \\sqrt{Z_1 \\times Z_2}",
      "label": "quarter-wave section; 50 Ω to 100 Ω needs 70.7 Ω, so use 75 Ω"
     },
     {
-     "expr": "Z ≈ 4 × 73 Ω ≈ 300 Ω",
+     "expr": "Z ≈ 4 × 73 Ω ≈ 300 Ω", "tex": "Z \\approx 4 \\times 73\\,\\Omega \\approx 300\\,\\Omega",
      "label": "two-wire folded half-wave dipole (equal conductors), a built-in step-up"
     }
    ]

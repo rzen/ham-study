@@ -16,13 +16,13 @@
     "why": "An FET gate is either a reverse-biased junction (JFET) or a metal electrode insulated by a thin oxide layer (MOSFET). In both cases almost no DC gate current flows, so the input impedance is **very high**.\n\nA bipolar transistor is controlled by current into a forward-biased base-emitter junction, so it draws input current and has a much lower input impedance."
   },
   "E6A06": {
-    "why": "Beta is the **current gain** of a bipolar transistor in the common-emitter arrangement: how much the collector current changes for a given change in base current.\n\n`β = ΔI_C / ΔI_B`\n\nFor example, if a 10 µA change in base current causes a 1 mA change in collector current, `β = 1000 µA / 10 µA = 100`."
+    "why": "Beta is the **current gain** of a bipolar transistor in the common-emitter arrangement: how much the collector current changes for a given change in base current.\n\n$$\\beta = \\frac{\\Delta I_\\text{C}}{\\Delta I_\\text{B}}$$\n\nFor example, if a 10 µA change in base current causes a 1 mA change in collector current, $\\beta = 1000\\,\\text{µA} / 10\\,\\text{µA} = 100$."
   },
   "E6A07": {
     "why": "The base-emitter junction of a transistor is a PN diode. A silicon junction begins to conduct substantially with about **0.6 to 0.7 V** of forward voltage, so measuring that between base and emitter shows the transistor is turned on.\n\nThe test is a voltage, not a resistance: a junction is nonlinear and has no single fixed resistance."
   },
   "E6A08": {
-    "why": "**Alpha** is the current gain in the grounded-base (common-base) connection, collector current divided by emitter current. It falls as frequency rises. The frequency where it has dropped to `0.707` (`1/√2`) of its 1 kHz value is the **alpha cutoff frequency**.\n\nThe beta cutoff is the matching idea for the common-emitter connection.",
+    "why": "**Alpha** is the current gain in the grounded-base (common-base) connection, collector current divided by emitter current. It falls as frequency rises. The frequency where it has dropped to `0.707` ($1/\\sqrt{2}$) of its 1 kHz value is the **alpha cutoff frequency**.\n\nThe beta cutoff is the matching idea for the common-emitter connection.",
     "tip": "Grounded **base** goes with **alpha**."
   },
   "E6A09": {

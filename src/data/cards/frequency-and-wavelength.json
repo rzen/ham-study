@@ -7,11 +7,11 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "λ (m) ≈ 300 ÷ f (MHz)",
+     "expr": "λ (m) ≈ 300 ÷ f (MHz)", "tex": "\\lambda\\,\\text{(m)} \\approx \\frac{300}{f\\,\\text{(MHz)}}",
      "label": "wavelength; higher frequency means shorter wave"
     },
     {
-     "expr": "c ≈ 300,000,000 m/s",
+     "expr": "c ≈ 300,000,000 m/s", "tex": "c \\approx 300{,}000{,}000\\,\\text{m/s}",
      "label": "speed of every radio wave in free space, whatever the frequency"
     }
    ]

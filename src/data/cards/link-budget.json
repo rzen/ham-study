@@ -7,31 +7,31 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "P_rx = P_tx − L_tx + G_tx − L_path + G_rx − L_rx",
+     "expr": "P_rx = P_tx − L_tx + G_tx − L_path + G_rx − L_rx", "tex": "P_\\text{rx} = P_\\text{tx} - L_\\text{tx} + G_\\text{tx} - L_\\text{path} + G_\\text{rx} - L_\\text{rx}",
      "label": "dBm for powers, dB for gains and losses"
     },
     {
-     "expr": "margin = P_rx − (MDS + required SNR)",
+     "expr": "margin = P_rx − (MDS + required SNR)", "tex": "\\text{margin} = P_\\text{rx} - (\\text{MDS} + \\text{required SNR})",
      "label": "positive means the link should work"
     },
     {
-     "expr": "EIRP = P_tx − losses + gain (dBi)",
+     "expr": "EIRP = P_tx − losses + gain (dBi)", "tex": "\\text{EIRP} = P_\\text{tx} - \\text{losses} + \\text{gain (dBi)}",
      "label": "effective isotropic radiated power"
     },
     {
-     "expr": "ERP = P_tx − losses + gain (dBd)",
-     "label": "referred to a dipole; dBi = dBd + 2.15"
+     "expr": "ERP = P_tx − losses + gain (dBd)", "tex": "\\text{ERP} = P_\\text{tx} - \\text{losses} + \\text{gain (dBd)}",
+     "label": "referred to a dipole; $\\text{dBi} = \\text{dBd} + 2.15$"
     },
     {
-     "expr": "P (mW) = 10^(dBm / 10)",
+     "expr": "P (mW) = 10^(dBm / 10)", "tex": "P\\,\\text{(mW)} = 10^{\\text{dBm} / 10}",
      "label": "dBm back to power: −100 dBm is 0.1 pW"
     },
     {
-     "expr": "watts out = watts in × 10^(net dB / 10)",
+     "expr": "watts out = watts in × 10^(net dB / 10)", "tex": "\\text{watts out} = \\text{watts in} \\times 10^{\\text{net dB} / 10}",
      "label": "turns a net gain or loss back into watts"
     },
     {
-     "expr": "L_path ≈ 32.45 + 20 log₁₀ f(MHz) + 20 log₁₀ d(km)",
+     "expr": "L_path ≈ 32.45 + 20 log₁₀ f(MHz) + 20 log₁₀ d(km)", "tex": "L_\\text{path} \\approx 32.45 + 20 \\log_{10} f\\,\\text{(MHz)} + 20 \\log_{10} d\\,\\text{(km)}",
      "label": "free-space path loss between isotropic antennas"
     }
    ]

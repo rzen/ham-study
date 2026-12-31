@@ -63,11 +63,11 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "levels = 2ᴺ",
+     "expr": "levels = 2ᴺ", "tex": "\\text{levels} = 2^N",
      "label": "each added bit doubles them, adding about 6 dB"
     },
     {
-     "expr": "step = V_ref / 2ᴺ",
+     "expr": "step = V_ref / 2ᴺ", "tex": "\\text{step} = \\frac{V_\\text{ref}}{2^N}",
      "label": "smaller step = weaker signals detectable"
     }
    ]

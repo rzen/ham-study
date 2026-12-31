@@ -27,14 +27,14 @@
     "why": "A vertical antenna sends strong current into the lossy earth near its base, and vertically polarized waves lose more energy in the ground. A **horizontally polarized** antenna, such as a dipole up in the air, couples less power into the soil, so it has **lower ground losses**.\n\nIt also needs no radial system, but that is not the same as having shorter radials."
   },
   "G9B10": {
-    "why": "A practical rule for a half-wave wire dipole, which includes a small shortening for end effects:\n\n`length (feet) = 468 / f (MHz)`\n\n`468 / 14.250 = 32.8 ft`\n\nThat rounds to **33 feet**, total end to end, about 16.5 feet on each side of the center.",
+    "why": "A practical rule for a half-wave wire dipole, which includes a small shortening for end effects:\n\n$$\\text{length (feet)} = \\frac{468}{f\\,\\text{(MHz)}}$$\n\n$$\\frac{468}{14.250} = 32.8\\,\\text{ft}$$\n\nThat rounds to **33 feet**, total end to end, about 16.5 feet on each side of the center.",
     "tip": "Half wave: 468 ÷ MHz."
   },
   "G9B11": {
-    "why": "Use the half-wave dipole rule:\n\n`length (feet) = 468 / f (MHz)`\n\n`468 / 3.550 = 131.8 ft`\n\nThat rounds to **132 feet**. It is about four times the length of a 20-meter dipole, since the frequency is about one quarter as high."
+    "why": "Use the half-wave dipole rule:\n\n$$\\text{length (feet)} = \\frac{468}{f\\,\\text{(MHz)}}$$\n\n$$\\frac{468}{3.550} = 131.8\\,\\text{ft}$$\n\nThat rounds to **132 feet**. It is about four times the length of a 20-meter dipole, since the frequency is about one quarter as high."
   },
   "G9B12": {
-    "why": "A quarter-wave monopole is half the length of a half-wave dipole, so the rule becomes:\n\n`length (feet) = 234 / f (MHz)`\n\n`234 / 28.5 = 8.2 ft`\n\nThat rounds to **8 feet**. 16 feet would be a half wave.",
+    "why": "A quarter-wave monopole is half the length of a half-wave dipole, so the rule becomes:\n\n$$\\text{length (feet)} = \\frac{234}{f\\,\\text{(MHz)}}$$\n\n$$\\frac{234}{28.5} = 8.2\\,\\text{ft}$$\n\nThat rounds to **8 feet**. 16 feet would be a half wave.",
     "tip": "Quarter wave: 234 ÷ MHz."
   }
 }

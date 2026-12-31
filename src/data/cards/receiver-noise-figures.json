@@ -7,15 +7,15 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "P = kTB",
+     "expr": "P = kTB", "tex": "P = kTB",
      "label": "thermal noise power; at 290 K it is −174 dBm in 1 Hz"
     },
     {
-     "expr": "floor (dBm) = −174 + 10 log₁₀(BW) + NF",
+     "expr": "floor (dBm) = −174 + 10 log₁₀(BW) + NF", "tex": "\\text{floor (dBm)} = -174 + 10 \\log_{10}(\\text{BW}) + \\text{NF}",
      "label": "BW in hertz, NF = noise figure in dB"
     },
     {
-     "expr": "Δ floor = 10 log₁₀(BW₂ / BW₁)",
+     "expr": "Δ floor = 10 log₁₀(BW₂ / BW₁)", "tex": "\\Delta\\,\\text{floor} = 10 \\log_{10}\\left(\\frac{\\text{BW}_2}{\\text{BW}_1}\\right)",
      "label": "50 Hz to 1,000 Hz raises it 13 dB"
     }
    ]

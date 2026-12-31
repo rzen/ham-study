@@ -25,8 +25,8 @@
     "why": "The figure shows a Zener diode D1 providing a reference voltage, fed through R1, and a transistor Q1 in series between the +25 V input and the +12 V output. Q1 conducts continuously and absorbs the difference, which is what a **linear voltage regulator** does.\n\nA switching regulator would need something generating pulses and an inductor in its output filter, and neither is present. There is no signal input or output as there would be in an amplifier."
   },
   "E7D09": {
-    "why": "Battery capacity in amp-hours is current multiplied by time, so dividing by the current leaves time:\n\n`hours = capacity (Ah) / average current (A)`\n\nFor example, a 20 Ah battery supplying an average 2 A lasts `20 / 2 = 10 hours`. Real batteries deliver somewhat less than the rated figure at high current, so treat the result as an estimate.",
-    "tip": "Check the units: Ah / A = h."
+    "why": "Battery capacity in amp-hours is current multiplied by time, so dividing by the current leaves time:\n\n$$\\text{hours} = \\frac{\\text{capacity (Ah)}}{\\text{average current (A)}}$$\n\nFor example, a 20 Ah battery supplying an average 2 A lasts $20 / 2 = 10\\,\\text{hours}$. Real batteries deliver somewhat less than the rated figure at high current, so treat the result as an estimate.",
+    "tip": "Check the units: $\\text{Ah} / \\text{A} = \\text{h}$."
   },
   "E7D10": {
     "why": "A linear supply's transformer works at the 60 Hz line frequency, which needs a large, heavy iron core, and its ripple needs large filter capacitors. A switching supply rectifies the line and then converts it to a **high frequency**, tens of kilohertz or more. At that frequency each cycle carries only a little energy, so the transformer and filter parts can be far smaller and cheaper for the same output power.\n\nIt still needs an output filter."
@@ -35,10 +35,10 @@
     "why": "A solar panel produces **DC**. Household appliances and the utility grid use AC, and an **inverter** is the device that converts DC to AC.\n\nPreventing discharge through an unlit panel is the job of a blocking diode, and holding voltage steady as light changes is the job of a regulator or charge controller."
   },
   "E7D12": {
-    "why": "A linear regulator can only reduce voltage, and its pass element needs some voltage across it to keep controlling. The **dropout voltage** is the smallest input-to-output difference at which it still regulates. Below that, the output falls along with the input.\n\nFor example, a 12 V regulator with a 2 V dropout needs at least `12 + 2 = 14 V` in. It is a difference between input and output, not a minimum input voltage by itself."
+    "why": "A linear regulator can only reduce voltage, and its pass element needs some voltage across it to keep controlling. The **dropout voltage** is the smallest input-to-output difference at which it still regulates. Below that, the output falls along with the input.\n\nFor example, a 12 V regulator with a 2 V dropout needs at least $12 + 2 = 14\\,\\text{V}$ in. It is a difference between input and output, not a minimum input voltage by itself."
   },
   "E7D13": {
-    "why": "Power dissipated in a part is the voltage across it times the current through it. A series pass element has the difference between input and output across it and carries the load current:\n\n`P = (V_in - V_out) × I_out`\n\nFor example, `(25 V - 12 V) × 2 A = 26 W` of heat. `V_out × I_out` is the power delivered to the load, not the power lost in the regulator."
+    "why": "Power dissipated in a part is the voltage across it times the current through it. A series pass element has the difference between input and output across it and carries the load current:\n\n$$P = (V_\\text{in} - V_\\text{out}) \\times I_\\text{out}$$\n\nFor example, $(25\\,\\text{V} - 12\\,\\text{V}) \\times 2\\,\\text{A} = 26\\,\\text{W}$ of heat. $V_\\text{out} \\times I_\\text{out}$ is the power delivered to the load, not the power lost in the regulator."
   },
   "E7D14": {
     "why": "Each of the three purposes is real, so the combined choice is correct.\n\nCapacitors in series have unequal leakage, so their voltages can split unevenly and overstress one of them; equal resistors force an **equal** split. The same resistors give the stored charge a path to **discharge** after power is removed, which is a safety measure. And because they always draw a little current, they act as a **minimum load** that helps keep the voltage from soaring when nothing else is drawing power.",

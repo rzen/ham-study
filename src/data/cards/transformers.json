@@ -7,19 +7,19 @@
       "type": "formulas",
       "items": [
         {
-          "expr": "Vₛ = Vₚ × (Nₛ / Nₚ)",
+          "expr": "Vₛ = Vₚ × (Nₛ / Nₚ)", "tex": "V_\\text{s} = V_\\text{p} \\times \\frac{N_\\text{s}}{N_\\text{p}}",
           "label": "secondary voltage from primary voltage and turns"
         },
         {
-          "expr": "Iₛ = Iₚ × (Nₚ / Nₛ)",
+          "expr": "Iₛ = Iₚ × (Nₚ / Nₛ)", "tex": "I_\\text{s} = I_\\text{p} \\times \\frac{N_\\text{p}}{N_\\text{s}}",
           "label": "current goes the opposite way"
         },
         {
-          "expr": "Zₚ / Zₛ = (Nₚ / Nₛ)²",
+          "expr": "Zₚ / Zₛ = (Nₚ / Nₛ)²", "tex": "\\frac{Z_\\text{p}}{Z_\\text{s}} = \\left(\\frac{N_\\text{p}}{N_\\text{s}}\\right)^2",
           "label": "impedance ratio is the turns ratio squared"
         },
         {
-          "expr": "Nₚ / Nₛ = √(Zₚ / Zₛ)",
+          "expr": "Nₚ / Nₛ = √(Zₚ / Zₛ)", "tex": "\\frac{N_\\text{p}}{N_\\text{s}} = \\sqrt{\\frac{Z_\\text{p}}{Z_\\text{s}}}",
           "label": "turns ratio needed for an impedance match"
         }
       ]

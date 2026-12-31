@@ -47,15 +47,15 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "P = (V_in − V_out) × I_out",
+     "expr": "P = (V_in − V_out) × I_out", "tex": "P = (V_\\text{in} - V_\\text{out}) \\times I_\\text{out}",
      "label": "heat in a series linear regulator"
     },
     {
-     "expr": "V_in(min) = V_out + V_dropout",
+     "expr": "V_in(min) = V_out + V_dropout", "tex": "V_\\text{in(min)} = V_\\text{out} + V_\\text{dropout}",
      "label": "dropout: smallest input-to-output difference that still regulates"
     },
     {
-     "expr": "hours ≈ Ah / average A",
+     "expr": "hours ≈ Ah / average A", "tex": "\\text{hours} \\approx \\frac{\\text{Ah}}{\\text{average A}}",
      "label": "battery operating time"
     }
    ]

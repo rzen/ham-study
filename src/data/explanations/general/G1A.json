@@ -51,7 +51,7 @@
   },
   "G1A09": {
     "why": "The 15-meter band runs from `21.000` to `21.450 MHz`. General privileges are `21.025–21.200` and `21.275–21.450 MHz`, and `21300 kHz` (`21.300 MHz`) falls in the upper one.\n\nThe other frequencies are on different bands: `14250 kHz` is 20 meters, `18155 kHz` is 17 meters and `24900 kHz` is 12 meters.",
-    "tip": "Divide kHz by 1000 to get MHz: 21300 kHz = 21.3 MHz.",
+    "tip": "Divide kHz by 1000 to get MHz: $21300\\,\\text{kHz} = 21.3\\,\\text{MHz}$.",
     "refs": [
       "97.301(d)"
     ]

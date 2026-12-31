@@ -83,7 +83,7 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "G = η (πD / λ)²",
+     "expr": "G = η (πD / λ)²", "tex": "G = \\eta \\left(\\frac{\\pi D}{\\lambda}\\right)^2",
      "label": "ideal parabolic dish gain (ratio over isotropic); η = efficiency, D = diameter"
     }
    ]

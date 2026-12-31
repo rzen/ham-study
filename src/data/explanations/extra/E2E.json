@@ -31,7 +31,7 @@
     "tip": "Varicode goes with PSK31."
   },
   "E2E10": {
-    "why": "**FT8** occupies only about `50 Hz`: eight tones spaced 6.25 Hz apart, `8 × 6.25 Hz = 50 Hz`.\n\nRTTY with 170 Hz shift takes a few hundred hertz, MFSK16 about 300 Hz, and PACTOR IV about 2.4 kHz."
+    "why": "**FT8** occupies only about `50 Hz`: eight tones spaced 6.25 Hz apart, $8 \\times 6.25\\,\\text{Hz} = 50\\,\\text{Hz}$.\n\nRTTY with 170 Hz shift takes a few hundred hertz, MFSK16 about 300 Hz, and PACTOR IV about 2.4 kHz."
   },
   "E2E11": {
     "why": "With **direct FSK**, the data signal shifts the transmitter's own oscillator (VFO) between the mark and space frequencies. With **audio FSK**, a computer or modem produces two audio tones that are fed into an SSB transmitter.\n\nThe transmitted signals can be equivalent, so neither is inherently narrower or faster. Audio FSK does need care with audio levels to avoid a distorted, wide signal."

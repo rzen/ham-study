@@ -98,11 +98,11 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "hours ≈ Ah / average A",
+     "expr": "hours ≈ Ah / average A", "tex": "\\text{hours} \\approx \\frac{\\text{Ah}}{\\text{average A}}",
      "label": "run time: 7 Ah at an average 1 A is about 7 hours"
     },
     {
-     "expr": "voltage drop = I × R",
+     "expr": "voltage drop = I × R", "tex": "\\text{voltage drop} = I \\times R",
      "label": "why DC power leads are short and heavy"
     }
    ]

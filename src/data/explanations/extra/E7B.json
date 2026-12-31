@@ -22,7 +22,7 @@
     "why": "**Class C** conducts for less than half of each cycle, so it is highly nonlinear. SSB carries its information in a continuously varying amplitude, and Class C cannot follow that faithfully. The result is distorted audio and intermodulation products that spread the signal well beyond its normal bandwidth (splatter).\n\nClass C is fine for CW or FM, where the amplitude is constant while transmitting."
   },
   "E7B08": {
-    "why": "Heat in a transistor is `P = V × I`, the voltage across it times the current through it. In **cutoff** the current is nearly zero, and in **saturation** the voltage is nearly zero, so either way the product is small. A switching amplifier spends almost all its time in one of those two states.\n\nA linear amplifier holds its device in between, with voltage and current both present, so it dissipates much more."
+    "why": "Heat in a transistor is $P = V \\times I$, the voltage across it times the current through it. In **cutoff** the current is nearly zero, and in **saturation** the voltage is nearly zero, so either way the product is small. A switching amplifier spends almost all its time in one of those two states.\n\nA linear amplifier holds its device in between, with voltage and current both present, so it dissipates much more."
   },
   "E7B09": {
     "why": "In an emitter follower the output is taken from the emitter, which **follows** the base voltage: when the input rises, the output rises. So the two are **in phase**. Voltage gain is just under 1, but current gain is large.\n\nIts input impedance is high and its output impedance low, which makes it a good buffer. Phase inversion belongs to the common emitter stage."

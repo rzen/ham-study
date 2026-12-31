@@ -66,12 +66,12 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "X = X_L − X_C",
+     "expr": "X = X_L − X_C", "tex": "X = X_\\text{L} - X_\\text{C}",
      "label": "net series reactance"
     },
     {
-     "expr": "tan φ = X / R",
-     "label": "series phase angle: φ = arctan(X / R); positive means voltage leads"
+     "expr": "tan φ = X / R", "tex": "\\tan\\phi = \\frac{X}{R}",
+     "label": "series phase angle: $\\phi = \\arctan(X / R)$; positive means voltage leads"
     }
    ]
   },

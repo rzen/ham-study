@@ -13,11 +13,11 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "bit rate = symbol rate × bits per symbol",
+     "expr": "bit rate = symbol rate × bits per symbol", "tex": "\\text{bit rate} = \\text{symbol rate} \\times \\text{bits per symbol}",
      "label": "baud is symbols per second"
     },
     {
-     "expr": "bits per symbol = log₂(states)",
+     "expr": "bits per symbol = log₂(states)", "tex": "\\text{bits per symbol} = \\log_2(\\text{states})",
      "label": "BPSK 1, QPSK 2, 16-QAM 4, 64-QAM 6"
     }
    ]

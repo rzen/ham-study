@@ -8,11 +8,11 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "τ = R × C",
+     "expr": "τ = R × C", "tex": "\\tau = R \\times C",
      "label": "RC time constant: ohms × farads = seconds (MΩ × µF = s)"
     },
     {
-     "expr": "τ = L / R",
+     "expr": "τ = L / R", "tex": "\\tau = \\frac{L}{R}",
      "label": "RL time constant: henries ÷ ohms = seconds"
     }
    ]

@@ -1,6 +1,6 @@
 {
   "E2B01": {
-    "why": "The coding rate is the fraction of transmitted bits that carry actual information. At `3/4`, three of every four bits are data and one is **forward error correction**: `1 − 3/4 = 1/4 = 25%`.\n\nIt is not a compression ratio or a guard interval."
+    "why": "The coding rate is the fraction of transmitted bits that carry actual information. At $3/4$, three of every four bits are data and one is **forward error correction**: $1 - 3/4 = 1/4 = 25\\%$.\n\nIt is not a compression ratio or a guard interval."
   },
   "E2B02": {
     "why": "An NTSC frame has **525 lines**, sent as two fields of 262.5 lines each, about 30 frames per second. Not all of them show picture, since some are used during vertical retrace.\n\n1080 is a high-definition digital format, not NTSC.",

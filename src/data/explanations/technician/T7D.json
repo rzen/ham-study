@@ -13,7 +13,7 @@
     "why": "An **ammeter** measures current, in amperes (\"amps\"). The name comes from **am**pere meter. A multimeter includes this function on its current settings."
   },
   "T7D05": {
-    "why": "An ohmmeter uses its own battery to push a **small current** through the part, measures the **voltage** that appears across it, and applies Ohm's law: `R = V / I`. For example, `0.5 V / 0.001 A = 500 Ω`.\n\nBecause the meter supplies the current itself, the circuit under test must be switched off."
+    "why": "An ohmmeter uses its own battery to push a **small current** through the part, measures the **voltage** that appears across it, and applies Ohm's law: $R = V / I$. For example, $0.5\\,\\text{V} / 0.001\\,\\text{A} = 500\\,\\Omega$.\n\nBecause the meter supplies the current itself, the circuit under test must be switched off."
   },
   "T7D06": {
     "why": "On a **resistance** setting the meter expects to supply its own tiny current to an unpowered part. Connecting it to a live voltage forces outside current into that sensitive circuit and can damage the meter. Always check the dial before touching the probes to anything powered.\n\nThe reverse mistake, reading resistance on a voltage setting, just gives no useful reading."

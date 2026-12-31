@@ -1,5 +1,7 @@
 **December 2026**
 
+Formulas in explanations and on reference cards are now typeset as proper maths, with real fractions, roots and superscripts.
+
 In study mode the highlight on the correct answer now fades in a moment after the question opens, to draw your eye to it.
 
 The study and practice screen now shows which subelement and group the current question belongs to.

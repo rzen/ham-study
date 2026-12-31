@@ -7,15 +7,15 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "dB = 10 log₁₀(P₂ / P₁)",
+     "expr": "dB = 10 log₁₀(P₂ / P₁)", "tex": "\\text{dB} = 10 \\log_{10}\\left(\\frac{P_2}{P_1}\\right)",
      "label": "from a power ratio"
     },
     {
-     "expr": "dB = 20 log₁₀(V₂ / V₁)",
+     "expr": "dB = 20 log₁₀(V₂ / V₁)", "tex": "\\text{dB} = 20 \\log_{10}\\left(\\frac{V_2}{V_1}\\right)",
      "label": "from a voltage ratio, same impedance"
     },
     {
-     "expr": "dBm = 10 log₁₀(P / 1 mW)",
+     "expr": "dBm = 10 log₁₀(P / 1 mW)", "tex": "\\text{dBm} = 10 \\log_{10}\\left(\\frac{P}{1\\,\\text{mW}}\\right)",
      "label": "absolute power"
     }
    ]

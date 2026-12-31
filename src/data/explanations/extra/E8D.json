@@ -30,10 +30,10 @@
     "tip": "PSK IMD: -30 dB or better."
   },
   "E8D10": {
-    "why": "**Baudot** uses 5 data bits, which allows only `2^5 = 32` codes. That is too few for letters, digits and punctuation, so two special characters, LTRS and FIGS, switch the meaning of the codes that follow.\n\n**ASCII** uses 7 or 8 bits, giving `2^7 = 128` or `2^8 = 256` codes. Every character has its own code, so no letters/figures shift is needed.",
+    "why": "**Baudot** uses 5 data bits, which allows only $2^5 = 32$ codes. That is too few for letters, digits and punctuation, so two special characters, LTRS and FIGS, switch the meaning of the codes that follow.\n\n**ASCII** uses 7 or 8 bits, giving $2^7 = 128$ or $2^8 = 256$ codes. Every character has its own code, so no letters/figures shift is needed.",
     "tip": "Baudot: 5 bits and two shift characters."
   },
   "E8D11": {
-    "why": "ASCII's 7 bits give `2^7 = 128` codes, enough for separate **uppercase and lowercase** letters along with digits and punctuation. Baudot's 5-bit code has only a single case.\n\nThe cost is more bits per character, not fewer. Plain ASCII has no error correction, and it does not need a shift code to send numbers."
+    "why": "ASCII's 7 bits give $2^7 = 128$ codes, enough for separate **uppercase and lowercase** letters along with digits and punctuation. Baudot's 5-bit code has only a single case.\n\nThe cost is more bits per character, not fewer. Plain ASCII has no error correction, and it does not need a shift code to send numbers."
   }
 }

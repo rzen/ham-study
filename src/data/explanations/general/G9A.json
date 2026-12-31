@@ -1,6 +1,6 @@
 {
   "G9A01": {
-    "why": "**Characteristic impedance** comes from the capacitance and inductance in each bit of the line, and those are set by its cross-section. For two parallel wires in air:\n\n`Z0 ≈ 276 × log10(D / r)`\n\nwhere `D` is the distance between wire centers and `r` is the wire radius. Wider spacing raises the impedance, thicker wire lowers it (the insulating material matters too). Line length and frequency do not appear."
+    "why": "**Characteristic impedance** comes from the capacitance and inductance in each bit of the line, and those are set by its cross-section. For two parallel wires in air:\n\n$$Z_0 \\approx 276 \\times \\log_{10}(D / r)$$\n\nwhere $D$ is the distance between wire centers and $r$ is the wire radius. Wider spacing raises the impedance, thicker wire lowers it (the insulating material matters too). Line length and frequency do not appear."
   },
   "G9A02": {
     "why": "**SWR** (standing wave ratio) measures how much of the signal is reflected by a mismatched load. Reflected power travels back and forth along the line.\n\nEvery trip through a real, lossy line turns some of the power into heat, so the more that bounces, the **more total loss** you get. In a perfect lossless line there would be no extra loss."
@@ -25,10 +25,10 @@
     "tip": "A tuner in the shack fixes the radio's view, not the line."
   },
   "G9A09": {
-    "why": "For a purely resistive load, SWR is the ratio of the two resistances, written with the larger one on top:\n\n`SWR = 200 Ω / 50 Ω = 4`\n\nThat is **4:1**. SWR is never quoted as less than 1, so 1:4 is not used."
+    "why": "For a purely resistive load, SWR is the ratio of the two resistances, written with the larger one on top:\n\n$$\\text{SWR} = \\frac{200\\,\\Omega}{50\\,\\Omega} = 4$$\n\nThat is **4:1**. SWR is never quoted as less than 1, so 1:4 is not used."
   },
   "G9A10": {
-    "why": "For a purely resistive load, SWR is the larger resistance divided by the smaller:\n\n`SWR = 50 Ω / 10 Ω = 5`\n\nThat is **5:1**. Here the load is below the line impedance, but the larger number still goes on top, so 1:5 is not used.",
+    "why": "For a purely resistive load, SWR is the larger resistance divided by the smaller:\n\n$$\\text{SWR} = \\frac{50\\,\\Omega}{10\\,\\Omega} = 5$$\n\nThat is **5:1**. Here the load is below the line impedance, but the larger number still goes on top, so 1:5 is not used.",
     "tip": "Bigger ÷ smaller."
   },
   "G9A11": {

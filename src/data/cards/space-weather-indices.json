@@ -155,11 +155,11 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "d (mi) ≈ 1.41 √h (ft)",
-     "label": "VHF/UHF radio horizon (4/3 Earth), about 15% past the geometric 1.22 √h"
+     "expr": "d (mi) ≈ 1.41 √h (ft)", "tex": "d\\,\\text{(mi)} \\approx 1.41 \\sqrt{h}\\,\\text{(ft)}",
+     "label": "VHF/UHF radio horizon (4/3 Earth), about 15% past the geometric $1.22 \\sqrt{h}$"
     },
     {
-     "expr": "d (km) ≈ 4.12 √h (m)",
+     "expr": "d (km) ≈ 4.12 √h (m)", "tex": "d\\,\\text{(km)} \\approx 4.12 \\sqrt{h}\\,\\text{(m)}",
      "label": "the same in metric; add both antennas’ horizons for path range"
     }
    ]

@@ -14,7 +14,7 @@
     "why": "A **fuse** is a deliberately weak link. If too much current flows, it melts and **disconnects the power** before wires or equipment overheat. It does not smooth ripple, and it does not protect you from shock: a current far too small to blow a fuse can still injure a person."
   },
   "T0A05": {
-    "why": "The fuse rating matches what the wiring and equipment can safely carry. With a **20 amp** fuse in a **5 amp** circuit, a fault could draw four times the intended current (`20 A / 5 A = 4`) without blowing it. Wires overheat and can start a **fire**. A larger fuse is less likely to blow, not more."
+    "why": "The fuse rating matches what the wiring and equipment can safely carry. With a **20 amp** fuse in a **5 amp** circuit, a fault could draw four times the intended current ($20\\,\\text{A} / 5\\,\\text{A} = 4$) without blowing it. Wires overheat and can start a **fire**. A larger fuse is less likely to blow, not more."
   },
   "T0A06": {
     "why": "Each measure covers a different danger. **Three-wire cords** connect metal cases to ground, so a fault trips the breaker instead of waiting for you to touch it. A **common safety ground** keeps your equipment at the same voltage. **Discharging capacitors** matters because high-voltage ones can hold a dangerous charge after power is off."

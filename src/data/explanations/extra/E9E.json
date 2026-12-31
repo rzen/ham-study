@@ -17,10 +17,10 @@
     "tip": "Hairpin is a coil, so the element must look like a capacitor: cut it short."
   },
   "E9E06": {
-    "why": "A quarter-wave section transforms impedance according to `Z_in = Z0² / Z_load`. To match two resistances, its impedance must be their geometric mean:\n\n`Z0 = √(Z_in × Z_load) = √(50 Ω × 100 Ω) = √5000 = 70.7 Ω`\n\nThe closest standard choice is **75 Ω** coax. It presents `75² / 100 = 56 Ω` to the 50 Ω line, an SWR of only about 1.1:1."
+    "why": "A quarter-wave section transforms impedance according to $Z_\\text{in} = Z_0^2 / Z_\\text{load}$. To match two resistances, its impedance must be their geometric mean:\n\n$$Z_0 = \\sqrt{Z_\\text{in} \\times Z_\\text{load}} = \\sqrt{50\\,\\Omega \\times 100\\,\\Omega} = \\sqrt{5000} = 70.7\\,\\Omega$$\n\nThe closest standard choice is **75 Ω** coax. It presents $75^2 / 100 = 56\\,\\Omega$ to the 50 Ω line, an SWR of only about 1.1:1."
   },
   "E9E07": {
-    "why": "The **reflection coefficient** says how much of the wave arriving at the load bounces back. It depends on both the load and the line: `Γ = (Z_L - Z0) / (Z_L + Z0)`. A matched load gives zero; an open or short gives a magnitude of 1.\n\nCharacteristic impedance, velocity factor and dielectric constant describe the line alone, whatever is connected to it."
+    "why": "The **reflection coefficient** says how much of the wave arriving at the load bounces back. It depends on both the load and the line: $\\Gamma = (Z_\\text{L} - Z_0) / (Z_\\text{L} + Z_0)$. A matched load gives zero; an open or short gives a magnitude of 1.\n\nCharacteristic impedance, velocity factor and dielectric constant describe the line alone, whatever is connected to it."
   },
   "E9E08": {
     "why": "A **Wilkinson divider** splits one input into two equal, in-phase outputs while every port stays matched to 50 Ω. It uses two quarter-wave sections of about 70.7 Ω and a 100 Ω resistor between the outputs, which also isolates the two loads from each other. Typical use: feeding two antennas in phase.\n\nIt divides **power**, not frequency."

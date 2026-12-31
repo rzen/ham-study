@@ -1,12 +1,12 @@
 {
   "E9F01": {
-    "why": "**Velocity factor** compares how fast a wave travels in the line with how fast light travels in a vacuum:\n\n`VF = v_line / c`\n\nIt is a number below 1. For example, `VF = 0.66` means the wave moves at 66% of the speed of light. It is a division of speeds and has nothing to do with characteristic or termination impedance."
+    "why": "**Velocity factor** compares how fast a wave travels in the line with how fast light travels in a vacuum:\n\n$$\\text{VF} = \\frac{v_\\text{line}}{c}$$\n\nIt is a number below 1. For example, $\\text{VF} = 0.66$ means the wave moves at 66% of the speed of light. It is a division of speeds and has nothing to do with characteristic or termination impedance."
   },
   "E9F02": {
-    "why": "The wave travels in the fields in the space **between** the conductors, so whatever fills that space sets its speed. Ideally `VF = 1 / √ε_r`, where `ε_r` is the dielectric constant. Solid polyethylene (about 2.3) gives about 0.66; foam, which is partly gas, gives about 0.8.\n\nLength and characteristic impedance do not set the speed of the wave."
+    "why": "The wave travels in the fields in the space **between** the conductors, so whatever fills that space sets its speed. Ideally $\\text{VF} = 1 / \\sqrt{\\varepsilon_\\text{r}}$, where $\\varepsilon_\\text{r}$ is the dielectric constant. Solid polyethylene (about 2.3) gives about 0.66; foam, which is partly gas, gives about 0.8.\n\nLength and characteristic impedance do not set the speed of the wave."
   },
   "E9F03": {
-    "why": "Electrical length is length measured in wavelengths. In coax the dielectric **slows the wave**, so each cycle covers less distance and the wavelength is shorter than in air. More cycles of phase fit into the same piece of cable, making it look electrically longer than it physically is.\n\nThat is why a tuned section must be cut shorter: `physical length = free-space length × VF`."
+    "why": "Electrical length is length measured in wavelengths. In coax the dielectric **slows the wave**, so each cycle covers less distance and the wavelength is shorter than in air. More cycles of phase fit into the same piece of cable, making it look electrically longer than it physically is.\n\nThat is why a tuned section must be cut shorter: $\\text{physical length} =$ $\\text{free-space length} \\times \\text{VF}$."
   },
   "E9F04": {
     "why": "A half-wavelength line **repeats** whatever is at its far end. The wave travels down and back, a full wavelength in all, so the input sees the same voltage-to-current ratio as the load. A short at the far end therefore looks like a **very low impedance** at the generator (nearly zero, apart from line loss). The line's characteristic impedance drops out.",
@@ -16,8 +16,8 @@
     "why": "**Microstrip** is a flat copper trace of carefully controlled width on an insulating board, with a continuous ground plane on the other side. Trace width, board thickness and dielectric constant set its characteristic impedance, so it works as a transmission line built into the circuit board for microwave frequencies. It is not a form of coax or shielding."
   },
   "E9F06": {
-    "why": "Half a free-space wavelength:\n\n`f = 14.10 MHz = 14.10 × 10^6 Hz`\n\n`λ = c / f = 3 × 10^8 m/s / 14.10 × 10^6 Hz = 21.28 m`\n\n`λ / 2 = 10.64 m`\n\nAn air-insulated parallel line has a velocity factor close to 1, so the answer is about **10.6 meters**. Real open-wire line has spacers and a velocity factor of roughly 0.95 to 0.99, which would give about 10.1 to 10.5 m; the exam treats it as approximately 1.",
-    "tip": "Half wave in meters ≈ `150 / f(MHz)`, then multiply by VF."
+    "why": "Half a free-space wavelength:\n\n$$f = 14.10\\,\\text{MHz} = 14.10 \\times 10^{6}\\,\\text{Hz}$$\n\n$$\\lambda = \\frac{c}{f} = \\frac{3 \\times 10^{8}\\,\\text{m/s}}{14.10 \\times 10^{6}\\,\\text{Hz}} = 21.28\\,\\text{m}$$\n\n$$\\frac{\\lambda}{2} = 10.64\\,\\text{m}$$\n\nAn air-insulated parallel line has a velocity factor close to 1, so the answer is about **10.6 meters**. Real open-wire line has spacers and a velocity factor of roughly 0.95 to 0.99, which would give about 10.1 to 10.5 m; the exam treats it as approximately 1.",
+    "tip": "Half wave in meters ≈ $150 / f\\,\\text{(MHz)}$, then multiply by VF."
   },
   "E9F07": {
     "why": "Parallel conductor line is mostly air between widely spaced wires. Air wastes almost no energy, and the line's high impedance means less current for the same power, so conductor heating is smaller too. The result is **lower loss** than plastic-dielectric coax, especially with high SWR.\n\nIts velocity factor is higher, not lower, and SWR and reflection coefficient depend on the load match."
@@ -26,16 +26,16 @@
     "why": "Foam is polyethylene full of gas bubbles, so it behaves partway between solid plastic and air:\n\nIts lower dielectric constant gives a **higher velocity factor**. It dissipates less energy, and for the same outside size and impedance allows a thicker center conductor, so **loss is lower**. But gas breaks down more easily than solid plastic, so the **maximum safe voltage is lower**.\n\nAll three statements are true."
   },
   "E9F09": {
-    "why": "A quarter-wavelength line **inverts** the impedance at its far end: `Z_in = Z0² / Z_load`. With a short, `Z_load` is nearly zero, so the input impedance becomes **very high**. The reflected wave returns to the input having made a half-cycle round trip plus the reversal at the short, so it cancels the input current.\n\nThis is why a shorted quarter-wave stub can sit across a line without loading it at that frequency."
+    "why": "A quarter-wavelength line **inverts** the impedance at its far end: $Z_\\text{in} = Z_0^2 / Z_\\text{load}$. With a short, $Z_\\text{load}$ is nearly zero, so the input impedance becomes **very high**. The reflected wave returns to the input having made a half-cycle round trip plus the reversal at the short, so it cancels the input current.\n\nThis is why a shorted quarter-wave stub can sit across a line without loading it at that frequency."
   },
   "E9F10": {
-    "why": "For a shorted lossless line, `Z_in = jZ0 × tan(βl)`. At 1/8 wavelength `βl = 45°` and `tan 45° = 1`, so `Z_in = +jZ0`.\n\nThe plus sign means an **inductive reactance**, equal in ohms to `Z0` but not resistive. A shorted line shorter than a quarter wave looks like an inductor.",
+    "why": "For a shorted lossless line, $Z_\\text{in} = jZ_0 \\times \\tan(\\beta l)$. At 1/8 wavelength $\\beta l = 45^\\circ$ and $\\tan 45^\\circ = 1$, so $Z_\\text{in} = +jZ_0$.\n\nThe plus sign means an **inductive reactance**, equal in ohms to $Z_0$ but not resistive. A shorted line shorter than a quarter wave looks like an inductor.",
     "tip": "Short stub: shorted = inductor, open = capacitor (under 1/4 wave)."
   },
   "E9F11": {
-    "why": "For an open lossless line, `Z_in = -jZ0 / tan(βl)`. At 1/8 wavelength `βl = 45°` and `tan 45° = 1`, so `Z_in = -jZ0`.\n\nThe minus sign means a **capacitive reactance**. That makes sense: a short open-ended line is two conductors separated by an insulator, which is a capacitor."
+    "why": "For an open lossless line, $Z_\\text{in} = -jZ_0 / \\tan(\\beta l)$. At 1/8 wavelength $\\beta l = 45^\\circ$ and $\\tan 45^\\circ = 1$, so $Z_\\text{in} = -jZ_0$.\n\nThe minus sign means a **capacitive reactance**. That makes sense: a short open-ended line is two conductors separated by an insulator, which is a capacitor."
   },
   "E9F12": {
-    "why": "A quarter-wavelength line **inverts** the impedance at its far end: `Z_in = Z0² / Z_load`. An open end is an extremely high `Z_load`, so the input impedance is **very low**, nearly a short circuit apart from line loss.\n\nIt is the mirror image of the shorted quarter-wave line, which looks like an open circuit."
+    "why": "A quarter-wavelength line **inverts** the impedance at its far end: $Z_\\text{in} = Z_0^2 / Z_\\text{load}$. An open end is an extremely high $Z_\\text{load}$, so the input impedance is **very low**, nearly a short circuit apart from line loss.\n\nIt is the mirror image of the shorted quarter-wave line, which looks like an open circuit."
   }
 }

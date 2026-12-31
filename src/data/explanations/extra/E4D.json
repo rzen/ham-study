@@ -7,7 +7,7 @@
     "why": "Dynamic range is the span between the weakest signal a receiver can detect and the strongest it can handle. When it is poor, strong nearby signals push stages into nonlinear operation. That produces **cross modulation** and spurious products, and lowers sensitivity (**desensitization**).\n\nOscillator instability is a different fault and has nothing to do with strong-signal handling."
   },
   "E4D03": {
-    "why": "A transmitter's final amplifier is nonlinear. When the antennas are close, energy from one transmitter travels back into the other's **final amplifier**, where the two **output** signals mix and create new frequencies that are then radiated.\n\nThe new frequencies are sums and differences such as `2f1 - f2`. The two signals do not need to be harmonically related."
+    "why": "A transmitter's final amplifier is nonlinear. When the antennas are close, energy from one transmitter travels back into the other's **final amplifier**, where the two **output** signals mix and create new frequencies that are then radiated.\n\nThe new frequencies are sums and differences such as $2f_1 - f_2$. The two signals do not need to be harmonically related."
   },
   "E4D04": {
     "why": "A **circulator** is a one-way device with three ports. Transmitter power passes through to the antenna, but energy coming back from the antenna, including a neighbor's signal, is steered to a dummy load on the third port. It never reaches the final amplifier, so it cannot mix there.\n\nThe third port must be properly terminated for this to work. Class C and D amplifiers are very nonlinear and would not help."
@@ -28,17 +28,17 @@
     "why": "The third-order intercept point is a figure of merit found by extrapolation. As two equal input signals rise by 1 dB, the third-order products rise by 3 dB, so on paper the lines eventually meet. The **intercept** is the input level where the product would equal each of the original signals.\n\nHere that is `+40 dBm`, or 10 W per signal. It is theoretical: the receiver would compress long before. A higher number means better strong-signal performance."
   },
   "E4D11": {
-    "why": "Take two signals at 14.200 and 14.210 MHz. The third-order products are `2f1 - f2 = 14.190 MHz` and `2f2 - f1 = 14.220 MHz`, right next to the originals, where filters cannot separate them from wanted signals.\n\nEven-order products such as `f1 + f2 = 28.410 MHz` or `f2 - f1 = 10 kHz` fall far outside the band and are easily filtered."
+    "why": "Take two signals at 14.200 and 14.210 MHz. The third-order products are $2f_1 - f_2 = 14.190\\,\\text{MHz}$ and $2f_2 - f_1 = 14.220\\,\\text{MHz}$, right next to the originals, where filters cannot separate them from wanted signals.\n\nEven-order products such as $f_1 + f_2 = 28.410\\,\\text{MHz}$ or $f_2 - f_1 = 10\\,\\text{kHz}$ fall far outside the band and are easily filtered."
   },
   "E4D12": {
-    "why": "Link margin is how much the received signal exceeds the weakest level that gives the needed quality.\n\nReceived power, adding gains and subtracting losses:\n\n`P_rx = 40 dBm + 10 dBi - 3 dB - 136 dB = -89 dBm`\n\nMinimum needed is the MDS plus the required SNR:\n\n`-103 dBm + 6 dB = -97 dBm`\n\n`Margin = -89 dBm - (-97 dBm) = +8 dB`\n\nA positive margin means the link should work with 8 dB to spare.",
+    "why": "Link margin is how much the received signal exceeds the weakest level that gives the needed quality.\n\nReceived power, adding gains and subtracting losses:\n\n$$P_\\text{rx} = 40\\,\\text{dBm} + 10\\,\\text{dBi} - 3\\,\\text{dB} - 136\\,\\text{dB} = -89\\,\\text{dBm}$$\n\nMinimum needed is the MDS plus the required SNR:\n\n$$-103\\,\\text{dBm} + 6\\,\\text{dB} = -97\\,\\text{dBm}$$\n\n$$\\text{Margin} = -89\\,\\text{dBm} - (-97\\,\\text{dBm}) = +8\\,\\text{dB}$$\n\nA positive margin means the link should work with 8 dB to spare.",
     "tip": "Margin = received - (MDS + SNR)."
   },
   "E4D13": {
-    "why": "In decibel units a radio link is just addition: start with transmit power, add antenna gains, subtract losses.\n\n`P_rx = P_tx + G_tx + G_rx - path loss`\n\n`P_rx = 40 dBm + 6 dBi + 3 dBi - 100 dB = -51 dBm`\n\nBoth antennas count. No cable losses are given, so none are subtracted."
+    "why": "In decibel units a radio link is just addition: start with transmit power, add antenna gains, subtract losses.\n\n$$P_\\text{rx} = P_\\text{tx} + G_\\text{tx} + G_\\text{rx} - \\text{path loss}$$\n\n$$P_\\text{rx} = 40\\,\\text{dBm} + 6\\,\\text{dBi} + 3\\,\\text{dBi} - 100\\,\\text{dB} = -51\\,\\text{dBm}$$\n\nBoth antennas count. No cable losses are given, so none are subtracted."
   },
   "E4D14": {
-    "why": "dBm is decibels relative to 1 milliwatt:\n\n`P = 1 mW × 10^(dBm / 10)`\n\n`P = 1 mW × 10^(-100 / 10) = 10^-10 mW`\n\nConvert to watts: `10^-10 mW = 10^-13 W`\n\nOne picowatt is `10^-12 W`, so `10^-13 W = 0.1 pW`.\n\nThe microwatt choices are far too large: 0.001 µW would be -60 dBm.",
+    "why": "dBm is decibels relative to 1 milliwatt:\n\n$$P = 1\\,\\text{mW} \\times 10^{\\text{dBm} / 10}$$\n\n$$P = 1\\,\\text{mW} \\times 10^{-100 / 10} = 10^{-10}\\,\\text{mW}$$\n\nConvert to watts: $10^{-10}\\,\\text{mW} = 10^{-13}\\,\\text{W}$\n\nOne picowatt is $10^{-12}\\,\\text{W}$, so $10^{-13}\\,\\text{W} = 0.1\\,\\text{pW}$.\n\nThe microwatt choices are far too large: 0.001 µW would be -60 dBm.",
     "tip": "0 dBm = 1 mW, -90 dBm = 1 pW, -100 dBm = 0.1 pW."
   }
 }

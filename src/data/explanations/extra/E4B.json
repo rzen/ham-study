@@ -1,9 +1,9 @@
 {
   "E4B01": {
-    "why": "A frequency counter counts input cycles during a gate interval timed by its internal **time base**, a reference oscillator. If the time base is off, the gate is too long or too short and every reading is off by the same proportion.\n\nFor example, a time base error of 1 part per million is `146 MHz × 1×10^-6 = 146 Hz` at 2 meters. Decade dividers count exactly, so they are not the weak point."
+    "why": "A frequency counter counts input cycles during a gate interval timed by its internal **time base**, a reference oscillator. If the time base is off, the gate is too long or too short and every reading is off by the same proportion.\n\nFor example, a time base error of 1 part per million is $146\\,\\text{MHz} \\times 1 \\times 10^{-6} = 146\\,\\text{Hz}$ at 2 meters. Decade dividers count exactly, so they are not the weak point."
   },
   "E4B02": {
-    "why": "A voltmeter draws a little current from the circuit it measures, and its ohms-per-volt rating tells how much it loads that circuit. Multiply the rating by the **full-scale** voltage of the selected range to get the meter's input resistance. The exam calls this input impedance.\n\nA 20,000 Ω/V meter on its 10 V range: `20,000 Ω/V × 10 V = 200,000 Ω`. It is the range that counts, not the voltage being read. Higher resistance means less loading.",
+    "why": "A voltmeter draws a little current from the circuit it measures, and its ohms-per-volt rating tells how much it loads that circuit. Multiply the rating by the **full-scale** voltage of the selected range to get the meter's input resistance. The exam calls this input impedance.\n\nA 20,000 Ω/V meter on its 10 V range: $20{,}000\\,\\Omega/\\text{V} \\times 10\\,\\text{V} = 200{,}000\\,\\Omega$. It is the range that counts, not the voltage being read. Higher resistance means less loading.",
     "tip": "Ohms per volt × full-scale volts = meter resistance."
   },
   "E4B03": {
@@ -18,13 +18,13 @@
     "tip": "SOL: short, open, load."
   },
   "E4B06": {
-    "why": "A directional power meter reads the power traveling toward the load and the power coming back. What the load keeps is the difference.\n\n`P_load = P_forward - P_reflected`\n\n`P_load = 100 W - 25 W = 75 W`\n\nThe reflected power is not extra output, so adding the two readings is wrong."
+    "why": "A directional power meter reads the power traveling toward the load and the power coming back. What the load keeps is the difference.\n\n$$P_\\text{load} = P_\\text{forward} - P_\\text{reflected}$$\n\n$$P_\\text{load} = 100\\,\\text{W} - 25\\,\\text{W} = 75\\,\\text{W}$$\n\nThe reflected power is not extra output, so adding the two readings is wrong."
   },
   "E4B07": {
     "why": "The S stands for scattering parameters, which describe how signals are reflected by and passed through a device. The two subscript digits identify the **ports**: first the port where the response is measured, then the port where the signal is applied.\n\nSo `S21` is measured at port 2 with port 1 driven. The numbers say nothing about time, data quality or frequency order."
   },
   "E4B08": {
-    "why": "Q describes how sharply a tuned circuit responds. It can be found from the frequency response:\n\n`Q = f_0 / BW`\n\nHere `f_0` is the resonant frequency and BW is the width between the half-power (-3 dB) points. A narrower **bandwidth** means higher Q.\n\nThe ratio of the two reactances is no help, since at resonance it is always 1, and the resonant frequency alone says nothing about sharpness."
+    "why": "Q describes how sharply a tuned circuit responds. It can be found from the frequency response:\n\n$$Q = \\frac{f_0}{\\text{BW}}$$\n\nHere $f_0$ is the resonant frequency and BW is the width between the half-power (-3 dB) points. A narrower **bandwidth** means higher Q.\n\nThe ratio of the two reactances is no help, since at resonance it is always 1, and the resonant frequency alone says nothing about sharpness."
   },
   "E4B09": {
     "why": "A two-port vector network analyzer drives one port with a swept test signal and measures, in both magnitude and phase, what comes through to the other. Connect a filter between the ports and `S21` traces its **frequency response**: passband, insertion loss and rejection.\n\nPhase noise, pulse rise time and transmitter forward power involve signals the analyzer does not generate, and they need other instruments."

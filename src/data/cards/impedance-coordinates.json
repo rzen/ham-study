@@ -8,23 +8,23 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "Z = R + jX",
+     "expr": "Z = R + jX", "tex": "Z = R + jX",
      "label": "rectangular impedance, ohms (+j inductive, −j capacitive)"
     },
     {
-     "expr": "|Z| = √(R² + X²),  θ = arctan(X / R)",
+     "expr": "|Z| = √(R² + X²),  θ = arctan(X / R)", "tex": "\\lvert Z \\rvert = \\sqrt{R^2 + X^2},\\quad \\theta = \\arctan\\left(\\frac{X}{R}\\right)",
      "label": "rectangular to polar (magnitude and phase angle)"
     },
     {
-     "expr": "R = |Z| cos θ,  X = |Z| sin θ",
+     "expr": "R = |Z| cos θ,  X = |Z| sin θ", "tex": "R = \\lvert Z \\rvert \\cos\\theta,\\quad X = \\lvert Z \\rvert \\sin\\theta",
      "label": "polar to rectangular"
     },
     {
-     "expr": "Y = 1 / Z = G + jB",
+     "expr": "Y = 1 / Z = G + jB", "tex": "Y = \\frac{1}{Z} = G + jB",
      "label": "admittance, siemens"
     },
     {
-     "expr": "Y = (1 / |Z|) at angle −θ",
+     "expr": "Y = (1 / |Z|) at angle −θ", "tex": "Y = \\frac{1}{\\lvert Z \\rvert}\\ \\text{at angle}\\ {-\\theta}",
      "label": "reciprocal in polar form"
     }
    ]

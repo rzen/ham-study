@@ -12,15 +12,15 @@
     "why": "PSK31 sends data by reversing the carrier phase. Instead of flipping it abruptly, the transmitter shapes the amplitude with a **sinusoidal** (raised cosine) envelope that falls smoothly to zero at each phase reversal and rises again.\n\nWith no sharp edges there are few high-frequency components, so the signal stays very narrow. Straight-line (linear) ramps would still have corners that spread energy."
   },
   "E8C05": {
-    "why": "The exam uses a rule of thumb. For Morse code, the symbol rate in baud is about `0.8 × WPM`, and the bandwidth of a normally shaped keyed signal is about 5 times that.\n\n`baud = 0.8 × 13 = 10.4`\n\n`BW ≈ 5 × 10.4 = 52 Hz`\n\nIn short, bandwidth is about `4 × WPM`. The true figure depends on the rise and fall times of the keying.",
-    "tip": "CW bandwidth in Hz ≈ 4 × WPM."
+    "why": "The exam uses a rule of thumb. For Morse code, the symbol rate in baud is about $0.8 \\times \\text{WPM}$, and the bandwidth of a normally shaped keyed signal is about 5 times that.\n\n$$\\text{baud} = 0.8 \\times 13 = 10.4$$\n\n$$\\text{BW} \\approx 5 \\times 10.4 = 52\\,\\text{Hz}$$\n\nIn short, bandwidth is about $4 \\times \\text{WPM}$. The true figure depends on the rise and fall times of the keying.",
+    "tip": "$\\text{CW bandwidth in Hz} \\approx 4 \\times \\text{WPM}$."
   },
   "E8C06": {
-    "why": "FT8 uses frequency shift keying with **8 tones** spaced **6.25 Hz** apart, so the whole signal occupies about\n\n`8 × 6.25 Hz = 50 Hz`\n\nThat is why many FT8 stations fit side by side within a single SSB-width slice of a band. The 2.4 kHz figure is the passband of the SSB transceiver, not the width of one FT8 signal."
+    "why": "FT8 uses frequency shift keying with **8 tones** spaced **6.25 Hz** apart, so the whole signal occupies about\n\n$$8 \\times 6.25\\,\\text{Hz} = 50\\,\\text{Hz}$$\n\nThat is why many FT8 stations fit side by side within a single SSB-width slice of a band. The 2.4 kHz figure is the passband of the SSB transceiver, not the width of one FT8 signal."
   },
   "E8C07": {
-    "why": "For frequency shift keyed data the exam formula is\n\n`BW = (K × shift) + B`\n\nwhere `B` is the symbol rate in baud and `K` is a constant of about 1.2.\n\n`K × shift = 1.2 × 4800 Hz = 5760 Hz`\n\n`BW = 5760 Hz + 9600 Hz = 15,360 Hz = 15.36 kHz`\n\nStopping after the first step gives 5.76 kHz, one of the wrong choices. The result is an engineering approximation.",
-    "tip": "FSK bandwidth = 1.2 × shift + baud."
+    "why": "For frequency shift keyed data the exam formula is\n\n$$\\text{BW} = (K \\times \\text{shift}) + B$$\n\nwhere $B$ is the symbol rate in baud and $K$ is a constant of about 1.2.\n\n$$K \\times \\text{shift} = 1.2 \\times 4800\\,\\text{Hz} = 5760\\,\\text{Hz}$$\n\n$$\\text{BW} = 5760\\,\\text{Hz} + 9600\\,\\text{Hz} = 15{,}360\\,\\text{Hz} = 15.36\\,\\text{kHz}$$\n\nStopping after the first step gives 5.76 kHz, one of the wrong choices. The result is an engineering approximation.",
+    "tip": "$\\text{FSK bandwidth} = 1.2 \\times \\text{shift} + \\text{baud}$."
   },
   "E8C08": {
     "why": "**ARQ** stands for Automatic Repeat reQuest. The sender adds error-detecting information to each block. The receiver checks it, acknowledges good blocks, and asks for bad ones to be **retransmitted**.\n\nThis differs from forward error correction, where enough redundancy is sent in advance for the receiver to repair errors by itself. ARQ needs a two-way link.",

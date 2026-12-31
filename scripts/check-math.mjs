@@ -19,7 +19,7 @@ const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8'
 
 const SYMBOLS = {
   times: '×', cdot: '·', div: '/', approx: '≈', pm: '±', le: '≤', ge: '≥', ne: '≠', to: '→', rightarrow: '→', circ: '°', infty: '∞', propto: '∝', lvert: '|', rvert: '|', sqrt: '√',
-  pi: 'π', Omega: 'Ω', omega: 'ω', mu: 'µ', lambda: 'λ', theta: 'θ', phi: 'φ', Delta: 'Δ', Gamma: 'Γ', rho: 'ρ', epsilon: 'ε', beta: 'β', alpha: 'α', eta: 'η', tau: 'τ', angle: '∠',
+  pi: 'π', Omega: 'Ω', omega: 'ω', mu: 'µ', lambda: 'λ', theta: 'θ', phi: 'φ', Delta: 'Δ', Gamma: 'Γ', rho: 'ρ', epsilon: 'ε', varepsilon: 'ε', beta: 'β', alpha: 'α', eta: 'η', tau: 'τ', angle: '∠',
   log: 'log', ln: 'ln', sin: 'sin', cos: 'cos', tan: 'tan', arctan: 'arctan', left: '', right: '', text: '', mathrm: '', operatorname: '', quad: '', qquad: '',
 };
 /** Characters of the plain notation that LaTeX builds from ordinary ones. */

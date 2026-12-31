@@ -7,7 +7,7 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "L ∝ µN²",
+     "expr": "L ∝ µN²", "tex": "L \\propto \\mu N^2",
      "label": "for a given core shape: µ = permeability, N = turns"
     }
    ]

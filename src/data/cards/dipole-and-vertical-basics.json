@@ -7,11 +7,11 @@
    "type": "formulas",
    "items": [
     {
-     "expr": "½ λ dipole (ft) ≈ 468 / f(MHz)",
+     "expr": "½ λ dipole (ft) ≈ 468 / f(MHz)", "tex": "\\tfrac{1}{2}\\lambda\\ \\text{dipole (ft)} \\approx \\frac{468}{f\\,\\text{(MHz)}}",
      "label": "end to end: 132 ft at 3.550 MHz, 33 ft at 14.250 MHz"
     },
     {
-     "expr": "¼ λ vertical (ft) ≈ 234 / f(MHz)",
+     "expr": "¼ λ vertical (ft) ≈ 234 / f(MHz)", "tex": "\\tfrac{1}{4}\\lambda\\ \\text{vertical (ft)} \\approx \\frac{234}{f\\,\\text{(MHz)}}",
      "label": "8 ft at 28.5 MHz; about 19 in at 146 MHz (2 m)"
     }
    ]

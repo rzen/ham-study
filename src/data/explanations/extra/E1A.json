@@ -15,7 +15,7 @@
     ]
   },
   "E1A03": {
-    "why": "A USB signal extends **upward** from its carrier, so the carrier plus the signal width must not pass the top of the data segment. On 20 meters, RTTY and data are authorized from `14.000` to `14.150 MHz`.\n\n`14.150 MHz − 0.0028 MHz = 14.1472 MHz`\n\nThe `14.3490 MHz` choice is in the phone and image segment, where data is not allowed. The two lower frequencies would be legal but are not the highest.",
+    "why": "A USB signal extends **upward** from its carrier, so the carrier plus the signal width must not pass the top of the data segment. On 20 meters, RTTY and data are authorized from `14.000` to `14.150 MHz`.\n\n$$14.150\\,\\text{MHz} - 0.0028\\,\\text{MHz} = 14.1472\\,\\text{MHz}$$\n\nThe `14.3490 MHz` choice is in the phone and image segment, where data is not allowed. The two lower frequencies would be legal but are not the highest.",
     "refs": [
       "97.305(c)",
       "97.307(b)"
