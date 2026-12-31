@@ -1,6 +1,6 @@
 **December 2026**
 
-Twenty-five reference cards were reorganized for easier reading, and seventeen more gained drawings.
+Fourteen reference cards were reorganized for easier reading, and seventeen more gained drawings.
 
 The reference card list can be filtered to cards with drawings or photos, or to those still waiting for an illustration.
 
