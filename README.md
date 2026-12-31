@@ -41,7 +41,7 @@ Reference cards (115) are attached to questions in all three pools: 393 Technici
 - **Local copy of FCC Part 97**, linked from questions and explanations, with a link to the official eCFR text.
 - **Options always in view**: a right-hand rail (below the content on smaller screens) holds mode, progress, order, filter, scope, session tools, theme and shortcuts.
 - **Progress chart**: a slim column per subelement showing how much you know and how much needs follow-up, in the study screen and on each license card on the home page, with when you started and how your last practice run went.
-- **Reference cards** (`/reference/`): band plan, formulas, decibels and other background shown under an explanation, with the row the question is about highlighted. Hidden in practice mode until you commit an answer.
+- **Reference cards** (`/reference/`): band plan, formulas, decibels and other background shown under an explanation, with the row the question is about highlighted. Hidden in practice mode until you commit an answer. The list of cards can be searched by any word on a card, and the search is kept in the URL.
 - **Question list** (`/<pool>/questions/`): search, filter and sort every question, see your status and last practice result, expand a row for answers and explanation, flag it there, or open it in study. The view is kept in the URL.
 - **Buttons stay put**: Back, Next and the two flag buttons sit above the question and stick to the top; the set flag shows as pressed (press it again to clear).
 - **Footer** on every page: license, utility links (the list is `UTILITY_LINKS` in `src/lib/links.ts`; add an entry there to show another), a disclaimer, and an [acknowledgements](src/pages/acknowledgements.astro) page listing the sources.
