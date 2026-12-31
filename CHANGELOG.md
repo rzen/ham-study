@@ -1,6 +1,14 @@
 **December 2026**
 
-The coax and connectors reference card now shows photos of each connector type; tap one to enlarge it.
+Printable wall charts show the full US amateur band map, the frequencies each license exam asks about, the Q signals, and CW codes with the phonetic alphabet.
+
+The reference list now has a full table of Q signals with the common ones marked, and a card of CW prosigns, abbreviations, RST reports and phonetics.
+
+The US amateur bands card has a redesigned table with bands grouped from LF to UHF, separate low and high edges, and definitions of phone, image and data.
+
+Reference cards now appear at full width below the question and explanation, and the new Reference option in the rail moves them back beside the question.
+
+Reference cards now show photos of real hardware, from connectors and components to antennas and test gear; tap one to enlarge it.
 
 Saved session files now carry the time as well as the date in their name.
 

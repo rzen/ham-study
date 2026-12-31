@@ -120,6 +120,12 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "ferrite-clamp", "label": "Clamp-on ferrite choke, opened around a wire", "row": "common-mode" }
+   ]
+  },
+  {
    "type": "text",
    "text": "Interference can come from **fundamental overload** (the victim cannot reject your strong signal), **harmonics** or other **spurious emissions**."
   }

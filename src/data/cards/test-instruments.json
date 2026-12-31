@@ -78,6 +78,16 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "oscilloscope", "label": "Oscilloscope", "row": "oscilloscope" },
+    { "image": "spectrum-analyzer", "label": "Spectrum analyzer", "row": "spectrum-analyzer" },
+    { "image": "antenna-analyzer", "label": "Antenna analyzer", "row": "antenna-analyzer" },
+    { "image": "nanovna", "label": "Small vector network analyzer", "row": "vna" },
+    { "image": "swr-meter", "label": "Directional wattmeter and SWR meter", "row": "wattmeter" }
+   ]
+  },
+  {
    "type": "text",
    "text": "**Two-tone test** of an SSB transmitter: feed it two audio tones that are **not harmonically related** and view the RF output on a spectrum analyzer."
   }

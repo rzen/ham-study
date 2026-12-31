@@ -62,6 +62,13 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "gfci-receptacle", "label": "GFCI outlet (US), with test and reset buttons", "row": "gfci" },
+    { "image": "glass-fuses", "label": "Cartridge fuses: glass, sand-filled and ceramic", "row": "fuse" }
+   ]
+  },
+  {
    "type": "list",
    "items": [
     {

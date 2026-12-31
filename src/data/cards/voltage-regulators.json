@@ -38,6 +38,12 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "to220-regulator", "label": "Three-terminal regulator IC (7809, 9 V output)", "row": "series" }
+   ]
+  },
+  {
    "type": "formulas",
    "items": [
     {

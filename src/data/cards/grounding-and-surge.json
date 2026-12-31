@@ -131,6 +131,20 @@
      "text": "A safety wire stops vibration loosening guy lines"
     }
    ]
+  },
+  {
+   "type": "photos",
+   "items": [
+    {
+     "image": "coax-lightning-protector",
+     "label": "Coax lightning protector (shorting-stub type)",
+     "row": "protectors"
+    },
+    {
+     "image": "guy-wire-turnbuckles",
+     "label": "Turnbuckles (without their safety wire)"
+    }
+   ]
   }
  ],
  "sources": []

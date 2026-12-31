@@ -46,6 +46,13 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "digital-multimeter", "label": "Digital multimeter with test leads" },
+    { "image": "analog-multimeter", "label": "Analog multimeter" }
+   ]
+  },
+  {
    "type": "list",
    "items": [
     {

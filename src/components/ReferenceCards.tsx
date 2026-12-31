@@ -1,4 +1,6 @@
 import { useId, useRef } from 'preact/hooks';
+import { fullRows } from '../lib/referenceLayout';
+import { markRow } from '../lib/tableMarkup';
 import { withBase } from '../lib/url';
 import type { Inline } from '../lib/richtext';
 import { parseRichText } from '../lib/richtext';
@@ -106,6 +108,13 @@ export function CardBody({ card, row }: ShownCard) {
                 </table>
               </div>
             );
+          case 'html':
+            return block.html ? (
+              // Markup from src/lib/cardTable.ts, which lets nothing but a table through.
+              <div key={i} class="card-html" dangerouslySetInnerHTML={{ __html: markRow(block.html, row) }} />
+            ) : (
+              <p key={i} class="card-text">This table is not available.</p>
+            );
           case 'formulas':
             return (
               <dl key={i} class="card-formulas">
@@ -164,16 +173,20 @@ export function CardBody({ card, row }: ShownCard) {
   );
 }
 
-export function ReferenceSection({ cards }: { cards: ShownCard[] }) {
+/** `below`: on its own at full width, rather than inside the explanation pane. */
+export function ReferenceSection({ cards, below = false }: { cards: ShownCard[]; below?: boolean }) {
   if (!cards.length) return null;
+  const Heading = below ? 'h2' : 'h3';
+  const Title = below ? 'h3' : 'h4';
+  const full = fullRows(cards.map((c) => c.card));
   return (
-    <section class="reference" aria-label="Reference">
-      <h3 class="callsign">Reference</h3>
-      {cards.map(({ card, row }) => (
-        <article key={card.id} class="ref-card">
-          <h4>
+    <section class={below ? 'reference below' : 'reference'} aria-label="Reference">
+      <Heading class="callsign">Reference</Heading>
+      {cards.map(({ card, row }, i) => (
+        <article key={card.id} class={below && full[i] ? 'ref-card full' : 'ref-card'}>
+          <Title class="ref-title">
             <a href={withBase(`/reference/${card.id}/`)}>{card.title}</a>
-          </h4>
+          </Title>
           <CardBody card={card} row={row} />
         </article>
       ))}

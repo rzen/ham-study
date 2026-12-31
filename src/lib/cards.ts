@@ -8,6 +8,8 @@ export type CardBlock =
   | { type: 'text'; text: string }
   /** a drawing, src/data/cards/figures/<name>.svg; see docs/card-figures.md */
   | { type: 'figure'; name: string; alt: string; caption?: string }
+  /** a hand-written table, src/data/cards/tables/<name>.html; see docs/card-tables.md */
+  | { type: 'html'; name: string }
   /** photographs, src/data/cards/photos/; see docs/card-photos.md */
   | { type: 'photos'; items: PhotoItem[]; caption?: string };
 
@@ -32,11 +34,21 @@ export const toRef = (entry: string | CardRef): CardRef => (typeof entry === 'st
 
 const PHOTO_NAME = /^[a-z0-9-]+$/;
 
-export const rowKeys = (card: CardFile): string[] =>
-  card.blocks.flatMap((b) => (b.type === 'table' ? b.rows.flatMap((r) => (r.key ? [r.key] : [])) : []));
+/** The data-row keys of tables/<name>.html; throws if there is no such file. */
+export type TableRows = (name: string) => readonly string[];
 
-/** Throws, naming the file, unless the value is a well-formed card. */
-export function validateCard(value: unknown, path: string): CardFile {
+/** Every key a question can highlight. `html` blocks hold theirs in their own file, which `tableRows` reads. */
+export const rowKeys = (card: CardFile, tableRows: TableRows = () => []): string[] =>
+  card.blocks.flatMap((b) => {
+    if (b.type === 'html') return [...tableRows(b.name)];
+    return b.type === 'table' ? b.rows.flatMap((r) => (r.key ? [r.key] : [])) : [];
+  });
+
+/**
+ * Throws, naming the file, unless the value is a well-formed card. Without
+ * `tableRows` the contents of `html` blocks are not looked at.
+ */
+export function validateCard(value: unknown, path: string, tableRows?: TableRows): CardFile {
   const fail = (what: string): never => {
     throw new Error(`${path}: ${what}`);
   };
@@ -54,7 +66,12 @@ export function validateCard(value: unknown, path: string): CardFile {
 
   const keys = new Set<string>();
   // checked after the blocks, since a table may follow the photos
+  let unread = false;
   const photoRows: { row: string; at: string }[] = [];
+  const addKey = (key: string) => {
+    if (keys.has(key)) fail(`row key "${key}" is used twice`);
+    keys.add(key);
+  };
   list(card.blocks, 'blocks').forEach((raw, i) => {
     const at = `blocks[${i}]`;
     const b = object(raw, at);
@@ -68,9 +85,7 @@ export function validateCard(value: unknown, path: string): CardFile {
           if (cells.length !== columns.length) fail(`${at}.rows[${n}] needs ${columns.length} cells`);
           cells.forEach((c) => string(c, `${at}.rows[${n}] cell`, true));
           if (row.key === undefined) return;
-          const key = string(row.key, `${at}.rows[${n}].key`);
-          if (keys.has(key)) fail(`row key "${key}" is used twice`);
-          keys.add(key);
+          addKey(string(row.key, `${at}.rows[${n}].key`));
         });
         break;
       }
@@ -91,6 +106,13 @@ export function validateCard(value: unknown, path: string): CardFile {
         string(b.alt, `${at}.alt`);
         if (b.caption !== undefined) string(b.caption, `${at}.caption`);
         break;
+      case 'html': {
+        const name = string(b.name, `${at}.name`);
+        if (!/^[a-z0-9-]+$/.test(name)) fail(`${at}.name must be lower-case words joined by hyphens`);
+        if (tableRows) tableRows(name).forEach(addKey);
+        else unread = true;
+        break;
+      }
       case 'photos': {
         const items = list(b.items, `${at}.items`);
         if (items.length > 6) fail(`${at}.items takes at most 6 photos`);
@@ -109,7 +131,7 @@ export function validateCard(value: unknown, path: string): CardFile {
     }
   });
 
-  for (const { row, at } of photoRows) if (!keys.has(row)) fail(`${at}.row "${row}" is not a row key of this card`);
+  for (const { row, at } of photoRows) if (!keys.has(row) && !unread) fail(`${at}.row "${row}" is not a row key of this card`);
 
   if (!Array.isArray(card.sources)) fail('sources must be a list');
   (card.sources as unknown[]).forEach((raw, i) => {

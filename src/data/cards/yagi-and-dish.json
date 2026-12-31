@@ -79,6 +79,13 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "yagi-antenna", "label": "Yagi antenna with four elements (inset: close-up of a fitting)" },
+    { "image": "dish-antenna", "label": "Parabolic dish antenna (a large one, 11 m)" }
+   ]
+  },
+  {
    "type": "formulas",
    "items": [
     {

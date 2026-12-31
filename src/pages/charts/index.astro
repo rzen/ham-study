@@ -1,0 +1,24 @@
+---
+import { withBase } from '../../lib/url';
+import { CHARTS } from '../../lib/chartList';
+import Base from '../../layouts/Base.astro';
+---
+
+<Base title="Wall charts · Ham Study">
+  <a class="callsign hover:underline" href={withBase('/')}>&larr; All licenses</a>
+  <h1 class="mt-2 text-2xl font-semibold tracking-tight">Wall charts</h1>
+  <p class="mt-1 text-muted">Printable charts, one US Letter page each. They read in black and white too.</p>
+  <ul class="mt-6 grid gap-3">
+    {CHARTS.map(({ slug, title, summary, pdf, pages }) => (
+      <li class="panel">
+        <h2 class="text-lg font-semibold">{title}</h2>
+        <p class="mt-1 text-muted">{summary}</p>
+        <p class="mt-3 flex flex-wrap gap-2">
+          <a class="btn" href={withBase(`/charts/${slug}/`)}>View<span class="sr-only"> {title}</span></a>
+          <a class="btn" href={withBase(`/charts/${pdf}`)} download>Download PDF<span class="sr-only"> of {title}</span> ({pages} {pages === 1 ? 'page' : 'pages'})</a>
+        </p>
+      </li>
+    ))}
+  </ul>
+  <p class="mt-6 text-muted">The band table is also on the <a class="link" href={withBase('/reference/us-amateur-bands/')}>US amateur bands</a> reference card.</p>
+</Base>

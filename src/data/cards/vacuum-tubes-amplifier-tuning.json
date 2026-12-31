@@ -71,6 +71,13 @@
      "text": "Cancels internal feedback to stop self-oscillation"
     }
    ]
+  },
+  {
+   "type": "photos",
+   "items": [
+    { "image": "transmitting-triode-tube", "label": "Glass transmitting triode tube" },
+    { "image": "tube-linear-amplifier", "label": "Tube amplifier with plate current meter, LOAD and PLATE (tune) knobs" }
+   ]
   }
  ],
  "sources": []

@@ -42,6 +42,12 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "bridge-rectifier", "label": "Bridge rectifiers: four diodes in one package", "row": "bridge" }
+   ]
+  },
+  {
    "type": "list",
    "items": [
     {

@@ -62,6 +62,16 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "solar-cell", "label": "Silicon solar cell, front and back", "row": "photovoltaic" },
+    { "image": "photoresistor", "label": "Photoconductors (light-dependent resistors)", "row": "photoconductive" },
+    { "image": "optocoupler", "label": "Optocoupler in an IC package", "row": "optoisolator" },
+    { "image": "shaft-encoder-disk", "label": "Slotted encoder wheel and light sensor", "row": "encoder" },
+    { "image": "solid-state-relay", "label": "Solid-state relay", "row": "ssr" }
+   ]
+  },
+  {
    "type": "list",
    "items": [
     {

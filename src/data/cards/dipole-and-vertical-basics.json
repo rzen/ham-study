@@ -75,6 +75,14 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "ground-plane-antenna", "label": "Homemade ¼ λ ground plane", "row": "ground-plane" },
+    { "image": "yagi-antenna", "label": "Yagi beam", "row": "beam" },
+    { "image": "handheld-transceiver", "label": "Handheld with its short flexible antenna" }
+   ]
+  },
+  {
    "type": "list",
    "items": [
     {

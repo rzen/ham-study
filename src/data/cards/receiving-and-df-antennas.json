@@ -46,6 +46,12 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "df-loop-receivers", "label": "Direction-finding receivers; the left one has a small loop and a whip", "row": "loop" }
+   ]
+  },
+  {
    "type": "list",
    "items": [
     {

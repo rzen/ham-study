@@ -110,6 +110,17 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "resistor", "label": "Resistor", "row": "resistor" },
+    { "image": "potentiometer", "label": "Potentiometer", "row": "potentiometer" },
+    { "image": "electrolytic-capacitor", "label": "Capacitors, mostly electrolytic", "row": "capacitor" },
+    { "image": "toroid-inductor", "label": "Inductor wound on a toroid", "row": "inductor" },
+    { "image": "to92-transistor", "label": "Small transistors", "row": "transistor" },
+    { "image": "relay", "label": "Relay in a clear case: coil and contacts", "row": "relay" }
+   ]
+  },
+  {
    "type": "list",
    "items": [
     {

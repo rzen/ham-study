@@ -1,5 +1,6 @@
 // Build-time access to the committed pools and explanation files.
 import { toRef, validateCard, type AttachFile, type PhotoItem } from '../lib/cards';
+import { parseCardTable, type CardTable } from '../lib/cardTable';
 import { sanitizeFigure } from '../lib/figure';
 import { validateCredit } from '../lib/photos';
 import { mergeExplanations } from '../lib/pool';
@@ -16,6 +17,7 @@ const explanations = import.meta.glob<unknown>('./explanations/*/*.json', { eage
 
 const cardFiles = import.meta.glob<unknown>('./cards/*.json', { eager: true, import: 'default' });
 const figureFiles = import.meta.glob<string>('./cards/figures/*.svg', { eager: true, query: '?raw', import: 'default' });
+const tableFiles = import.meta.glob<string>('./cards/tables/*.html', { eager: true, query: '?raw', import: 'default' });
 // Vite emits these as assets; their URLs already carry the base path.
 const photoFiles = import.meta.glob<string>('./cards/photos/*.{jpg,png,webp}', { eager: true, query: '?url&no-inline', import: 'default' });
 const attachFiles = import.meta.glob<AttachFile>('./cards/attach/*.json', { eager: true, import: 'default' });
@@ -40,6 +42,19 @@ function figure(name: string, card: string): string {
   }
 }
 
+/** A hand-written table, ready to inline. Fails like a drawing does. */
+function table(name: string): CardTable {
+  try {
+    const source = tableFiles[`./cards/tables/${name}.html`];
+    if (source === undefined) throw new Error(`there is no tables/${name}.html`);
+    return parseCardTable(source, name);
+  } catch (e) {
+    if (!import.meta.env.DEV) throw e;
+    console.warn((e as Error).message);
+    return { html: '', rows: [] };
+  }
+}
+
 /** A photo with its file and credit. Fails like a drawing does: the build stops, dev skips it. */
 function photo(item: PhotoItem, card: string): ServedPhoto[] {
   try {
@@ -59,7 +74,7 @@ function photo(item: PhotoItem, card: string): ServedPhoto[] {
 /** Every written reference card, by title. */
 export const cards: CardData[] = Object.entries(cardFiles)
   .map(([path, file]) => {
-    const card = validateCard(file, path);
+    const card = validateCard(file, path, (name) => table(name).rows);
     if (!path.endsWith(`/${card.id}.json`)) throw new Error(`${path}: file name must match id "${card.id}"`);
     const sources = card.sources.map(({ label, cite, url }) => {
       if (url !== undefined) return { label, href: url, external: true };
@@ -69,6 +84,7 @@ export const cards: CardData[] = Object.entries(cardFiles)
     });
     const blocks = card.blocks.map((b) => {
       if (b.type === 'figure') return { ...b, svg: figure(b.name, path) };
+      if (b.type === 'html') return { ...b, html: table(b.name).html };
       if (b.type === 'photos') return { ...b, items: b.items.flatMap((item) => photo(item, path)) };
       return b;
     });

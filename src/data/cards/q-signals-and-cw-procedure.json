@@ -145,6 +145,13 @@
      "text": "C = chirp (unstable pitch); K = key clicks"
     }
    ]
+  },
+  {
+   "type": "photos",
+   "items": [
+    { "image": "straight-key", "label": "Straight key: you time each dot and dash by hand" },
+    { "image": "morse-paddle", "label": "Paddle: works with an electronic keyer that times the dots and dashes" }
+   ]
   }
  ],
  "sources": [

@@ -1,0 +1,262 @@
+{
+ "pool": "general",
+ "rows": [
+  {
+   "band": "160 m",
+   "fact": "1500 W PEP is the limit (asked as the “1.8 MHz band”)",
+   "questions": ["G1C06"]
+  },
+  {
+   "band": "80 m",
+   "freq": "3.550",
+   "unit": "MHz",
+   "fact": "A half-wave dipole is about 132 feet long",
+   "questions": ["G9B11"]
+  },
+  {
+   "band": "60 m",
+   "fact": "Signals no wider than 2.8 kHz",
+   "questions": ["G1C03"]
+  },
+  {
+   "band": "60 m",
+   "fact": "Antenna other than a dipole: keep a record of its gain",
+   "questions": ["G1C04"]
+  },
+  {
+   "band": "40 m",
+   "fact": "Daytime NVIS: horizontal dipole, 1/10 to 1/4 wavelength high",
+   "questions": ["G9D01"]
+  },
+  {
+   "band": "40 m",
+   "low": "7.125",
+   "high": "7.175",
+   "unit": "MHz",
+   "fact": "Not open to General",
+   "questions": ["G1A05"]
+  },
+  {
+   "band": "40 m",
+   "low": "7.175",
+   "high": "7.178",
+   "unit": "MHz",
+   "fact": "Occupied by a 3 kHz LSB signal with the dial at 7.178",
+   "questions": ["G4D08"]
+  },
+  {
+   "high": "10",
+   "edge": "below",
+   "unit": "MHz",
+   "fact": "The D region is the most absorbent by day",
+   "questions": ["G3C11"]
+  },
+  {
+   "band": "30 m",
+   "fact": "No phone and no image",
+   "questions": ["G1A02", "G1A03"]
+  },
+  {
+   "band": "30 m",
+   "freq": "10.140",
+   "unit": "MHz",
+   "fact": "200 W PEP is the limit",
+   "questions": ["G1C01"]
+  },
+  {
+   "band": "20 m",
+   "fact": "Worldwide by day at any point in the solar cycle",
+   "questions": ["G3A07"]
+  },
+  {
+   "band": "20 m",
+   "low": "14.070",
+   "high": "14.100",
+   "unit": "MHz",
+   "fact": "Most digital operation",
+   "questions": ["G2E08"]
+  },
+  {
+   "band": "20 m",
+   "low": "14.074",
+   "high": "14.077",
+   "unit": "MHz",
+   "fact": "FT8 (approximate)",
+   "questions": ["G2E15"]
+  },
+  {
+   "band": "20 m",
+   "freq": "14.100",
+   "unit": "MHz",
+   "fact": "Propagation beacons: avoid transmitting",
+   "questions": ["G1E10"]
+  },
+  {
+   "band": "20 m",
+   "freq": "14.250",
+   "unit": "MHz",
+   "fact": "A half-wave dipole is about 33 feet long",
+   "questions": ["G9B10"]
+  },
+  {
+   "band": "20 m",
+   "low": "14.347",
+   "high": "14.350",
+   "unit": "MHz",
+   "fact": "Occupied by a 3 kHz USB signal with the dial at 14.347",
+   "questions": ["G4D09"]
+  },
+  {
+   "band": "17 m",
+   "freq": "18.110",
+   "unit": "MHz",
+   "fact": "Propagation beacons: avoid transmitting",
+   "questions": ["G1E10"]
+  },
+  {
+   "band": "15 m",
+   "freq": "21.150",
+   "unit": "MHz",
+   "fact": "Propagation beacons: avoid transmitting",
+   "questions": ["G1E10"]
+  },
+  {
+   "band": "15 m",
+   "freq": "21.300",
+   "unit": "MHz",
+   "fact": "In the General part of the band (asked as 21300 kHz)",
+   "questions": ["G1A09"]
+  },
+  {
+   "band": "12 m",
+   "fact": "1500 W PEP is the limit",
+   "questions": ["G1C02"]
+  },
+  {
+   "band": "12 m",
+   "freq": "24.930",
+   "unit": "MHz",
+   "fact": "Propagation beacons: avoid transmitting",
+   "questions": ["G1E10"]
+  },
+  {
+   "band": "10 m",
+   "fact": "General may send CW on the entire band",
+   "questions": ["G1A07"]
+  },
+  {
+   "band": "10 m",
+   "fact": "1500 W PEP is the limit for General (asked as the “28 MHz band”)",
+   "questions": ["G1C05"]
+  },
+  {
+   "band": "10 m",
+   "freq": "28.200",
+   "unit": "MHz",
+   "fact": "Propagation beacons: avoid transmitting",
+   "questions": ["G1E10"]
+  },
+  {
+   "band": "10 m",
+   "low": "28.20",
+   "high": "28.30",
+   "unit": "MHz",
+   "fact": "Automatically controlled beacons",
+   "questions": ["G1B09"]
+  },
+  {
+   "band": "10 m",
+   "freq": "28.5",
+   "unit": "MHz",
+   "fact": "A quarter-wave monopole is about 8 feet long",
+   "questions": ["G9B12"]
+  },
+  {
+   "band": "10 m",
+   "low": "29.5",
+   "edge": "above",
+   "unit": "MHz",
+   "fact": "Repeaters. To relay a Technician’s 2 m signal here, the repeater’s control operator needs General or higher",
+   "questions": ["G1A10", "G1E02"]
+  },
+  {
+   "band": "6 m",
+   "fact": "Here and on shorter wavelengths, automatic RTTY and data stations may contact each other anywhere; on HF only in limited segments",
+   "questions": ["G1E11"]
+  },
+  {
+   "band": "6 m",
+   "low": "50.1",
+   "high": "50.125",
+   "unit": "MHz",
+   "fact": "Lower 48: only contacts with stations outside the lower 48 (voluntary)",
+   "questions": ["G2B08"]
+  },
+  {
+   "band": "2 m",
+   "freq": "146.52",
+   "unit": "MHz",
+   "fact": "5 kHz deviation here is 416.7 Hz at the 12.21 MHz oscillator",
+   "questions": ["G8B07"]
+  },
+  {
+   "band": "13 cm",
+   "freq": "2.4",
+   "unit": "GHz",
+   "fact": "No part may be used to contact unlicensed Wi-Fi stations",
+   "questions": ["G1E07"]
+  },
+  {
+   "freq": "2800",
+   "unit": "MHz",
+   "fact": "Solar flux index: solar radiation at a wavelength of 10.7 cm",
+   "questions": ["G3A05"]
+  },
+  {
+   "high": "4",
+   "edge": "upTo",
+   "unit": "GHz",
+   "fact": "Usual limit of 50-ohm BNC connectors for low SWR",
+   "questions": ["G6B04"]
+  },
+  {
+   "high": "10",
+   "edge": "upTo",
+   "unit": "GHz",
+   "fact": "Type N connectors are useful to here; they resist moisture",
+   "questions": ["G6B07"]
+  }
+ ],
+ "across": [
+  {
+   "bands": "80, 40, 20 and 15 m",
+   "fact": "Parts are closed to General; the same four have segments only for Extra",
+   "questions": ["G1A01", "G1A08"]
+  },
+  {
+   "bands": "160, 80, 60 and 40 m",
+   "fact": "Long distance is harder by day: the D region absorbs the signals",
+   "questions": ["G3C05"]
+  },
+  {
+   "bands": "160, 75 and 40 m",
+   "fact": "Lower sideband for voice, by accepted practice",
+   "questions": ["G2A02", "G2A09"]
+  },
+  {
+   "bands": "14 MHz and up",
+   "fact": "Upper sideband for voice, including 17 m, 12 m, VHF and UHF",
+   "questions": ["G2A01", "G2A03", "G2A04"]
+  },
+  {
+   "bands": "15, 12 and 10 m",
+   "fact": "Least reliable for long distance when solar activity is low",
+   "questions": ["G3A04"]
+  },
+  {
+   "bands": "Phone segment edges",
+   "fact": "3 kHz wide LSB: dial at least 3 kHz above the lower edge. USB: 3 kHz below the upper",
+   "questions": ["G4D10", "G4D11"]
+  }
+ ]
+}

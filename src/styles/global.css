@@ -177,22 +177,26 @@
 
   /* One column: question, explanation, actions. Two panes from 1024px. */
   /* min-height: a short question must never force the page to scroll back. */
-  .study-layout { display: flex; flex-direction: column; gap: 1rem; margin-top: 0.5rem; min-height: calc(100dvh - 4rem); align-content: start; }
+  .study-layout { margin-top: 0.5rem; min-height: calc(100dvh - 4rem); }
+  /* The panes have a box of their own: the sticky one must stop where it ends. */
+  .study-panes { display: flex; flex-direction: column; gap: 1rem; }
   .card { min-width: 0; scroll-margin-top: 1rem; }
   .pane { min-width: 0; }
   @media (min-width: 1024px) {
-    .study-layout {
+    .study-panes {
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
       column-gap: 2rem;
       align-items: start;
     }
     .card { grid-column: 1; grid-row: 1; }
-    .study-layout > .pane {
+    .study-panes > .pane {
       grid-column: 2;
       grid-row: 1;
       position: sticky;
       top: 1rem;
+      /* over the button row, whose background spans both columns */
+      z-index: 3;
       max-height: calc(100dvh - 2rem);
       overflow-y: auto;
       overscroll-behavior: contain;
@@ -510,7 +514,7 @@
   .explanation { margin-top: 0.75rem; max-width: 68ch; font-size: 1.0625rem; line-height: 1.65; }
   .explanation p { margin-top: 0.75rem; white-space: pre-line; }
   .explanation > p:first-child { margin-top: 0; }
-  .explanation code {
+  .explanation code, .reference code {
     font-family: var(--font-mono);
     font-size: 0.9em;
     background: var(--accent-soft);
@@ -549,8 +553,8 @@
   .reference { margin-top: 1.5rem; }
   .ref-card { margin-top: 0.5rem; min-width: 0; font-size: 0.875rem; line-height: 1.45; }
   .reference .ref-card { border: 1px solid var(--line); border-radius: 0.6rem; padding: 0.7rem 0.75rem; }
-  .ref-card h4 { font-size: 1rem; font-weight: 600; }
-  .ref-card h4 a:hover { text-decoration: underline; }
+  .ref-title { font-size: 1rem; font-weight: 600; }
+  .ref-title a:hover { text-decoration: underline; }
   .ref-full { margin-top: 1.25rem; font-size: 0.9375rem; }
   .ref-card > :first-child { margin-top: 0; }
   .card-scroll { overflow-x: auto; margin-top: 0.6rem; }
@@ -558,6 +562,7 @@
   .card-table th, .card-table td { padding: 0.25rem 0.4rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
   .card-table thead th { font-size: 0.75rem; color: var(--muted); }
   .card-table tbody th { font-weight: 600; white-space: nowrap; }
+  .card-table.cols-2 { max-width: 54rem; }
   .card-table.cols-3 tbody th { white-space: normal; }
   /* The band table: notes get a readable width; the card scrolls if it must. */
   .card-table.cols-4 { min-width: 26rem; }
@@ -571,6 +576,116 @@
   .card-formulas dd { color: var(--muted); }
   .card-list dt { font-weight: 600; }
   .card-text p { margin-top: 0.6rem; }
+  /* Lines of prose stay readable however wide the card is. */
+  .card-text, .card-list, .card-formulas { max-width: 72ch; }
+  /* Below the two panes, at their full width: narrow cards two to a row. */
+  .reference.below { display: grid; gap: 0.75rem; margin-top: 1.5rem; }
+  .below .ref-card { margin-top: 0; background: var(--surface); padding: 1rem 1.25rem; }
+  .below .ref-title { font-size: 1.125rem; }
+  @media (min-width: 1024px) {
+    .reference.below { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+    .below > .callsign, .below > .full { grid-column: 1 / -1; }
+  }
+
+  /* Card tables: hand-written HTML in src/data/cards/tables. These classes are
+     the whole vocabulary; a new one also goes into TABLE_CLASSES in
+     src/lib/cardTable.ts and docs/card-tables.md. */
+  .card-html { container-type: inline-size; margin-top: 0.6rem; }
+  .card-html table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .card-html caption { padding-bottom: 0.5rem; text-align: left; font-size: 0.8125rem; color: var(--muted); }
+  .card-html :is(th, td) { padding: 0.35rem 0.75rem; text-align: left; vertical-align: baseline; font-weight: 400; }
+  .card-html thead th { padding-block: 0 0.2rem; vertical-align: bottom; font-size: 0.75rem; line-height: 1.3; color: var(--muted); }
+  .card-html thead :is(.range, .seg) { padding-bottom: 0; font-weight: 600; }
+  .card-html thead :is(.name, .note) { font-weight: 600; }
+  .card-html tbody tr > * { border-top: 1px solid var(--line); }
+  .card-html tbody tr.cont > * { border-top: 0; padding-top: 0; }
+  .card-html tbody tr:first-child > * { border-top-color: var(--muted); }
+  .card-html abbr { text-decoration: none; }
+
+  .card-html .spine { width: 1%; padding-inline: 0.6rem 0.9rem; white-space: nowrap; }
+  .card-html tbody .spine { border-right: 1px solid var(--line); }
+  .card-html .spine abbr { display: block; font-family: var(--font-mono); font-weight: 700; letter-spacing: 0.08em; }
+  .card-html .spine span { font-size: 0.75rem; color: var(--muted); }
+  .card-html .name { width: 1%; text-align: right; white-space: nowrap; }
+  .card-html tbody .name { font-weight: 600; }
+  /* low – high: two right-aligned columns with the dash between them */
+  .card-html :is(.lo, .hi, .seg-lo, .seg-hi) { width: 1%; padding-right: var(--pad); text-align: right; white-space: nowrap; }
+  .card-html :is(.lo, .seg-lo) { --pad: 1.75em; padding-left: 1.25em; }
+  .card-html :is(.hi, .seg-hi) { --pad: 1.25em; position: relative; padding-left: 0.65em; }
+  .card-html td:is(.hi, .seg-hi)::before { content: '–' / ''; position: absolute; left: -0.5em; color: var(--muted); }
+  .card-html :is(.range, .seg) { text-align: center; white-space: nowrap; }
+  .card-html tbody .seg { color: var(--muted); }
+  /* digits past the column's usual precision hang out, so the points line up */
+  .card-html .hang-1 { padding-right: calc(var(--pad) - 1ch); }
+  .card-html .hang-d1 { padding-right: calc(var(--pad) - 1.45ch); }
+  .card-html .note { width: 50%; }
+  .card-html tbody .note { font-size: 0.9333em; }
+  .card-html tbody:last-child { border-bottom: 1px solid var(--muted); }
+
+  /* the question's row; not the spine, which belongs to the whole group */
+  .card-html tr[data-hit] > :not(.spine) { background: var(--accent-soft); font-weight: 700; }
+  .card-html tr[data-hit] > .name { box-shadow: inset 3px 0 0 var(--accent); }
+  .card-html tr[data-hit] > .seg { color: inherit; }
+
+  /* a line right across, with its label sitting on it */
+  .card-html .divider td { position: relative; padding: 0.35rem 0.6rem 0.35rem 3rem; border: 0; font-size: 0.75rem; color: var(--muted); }
+  .card-html .divider td::before { content: ''; position: absolute; inset: 50% 0 auto; border-top: 2px solid var(--accent); }
+  .card-html .divider span { position: relative; padding-inline: 0.6rem; background: var(--surface); }
+  .card-html .divider strong { margin-inline: 0.35rem; font-family: var(--font-mono); font-size: 0.8125rem; color: var(--accent); }
+  .card-html .divider + tbody tr:first-child > * { border-top: 0; }
+
+  /* signal lists: question and statement, with the common ones dotted */
+  .card-html .codes .name { text-align: left; font-family: var(--font-mono); }
+  .card-html .codes tbody .name { font-weight: 400; color: var(--muted); }
+  .card-html .codes tbody .common > .name { font-weight: 700; color: var(--ink); }
+  .card-html .codes .common > .name::after { content: ' ●' / ' (common)'; color: var(--accent); font-size: 0.625rem; vertical-align: middle; }
+  .card-html .codes .ask { width: 36%; }
+  .card-html .codes em { display: block; font-size: 0.8125em; color: var(--muted); }
+  .card-html .codes .say br { display: none; }
+  .card-html .codes .exam { width: 1%; white-space: nowrap; font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent); }
+  .card-html .codes thead .exam { font-family: inherit; color: var(--muted); }
+
+  /* Narrow (the explanation pane, phones): the spine becomes a heading over its
+     group, and each note goes under its row. */
+  @container (max-width: 46rem) {
+    .card-html :is(table, caption, thead, tbody) { display: block; }
+    .card-html table { font-size: 0.8125rem; }
+    .card-html tr { display: grid; grid-template-columns: 4em repeat(2, minmax(0, 1fr) 4.6em); }
+    .card-html :is(th, td) { padding: 0.3rem 0; }
+    .card-html :is(.spine, .name, .lo, .hi, .seg-lo, .seg-hi, .note) { width: auto; }
+    .card-html .name { grid-column: 1; }
+    .card-html .lo { grid-column: 2; }
+    .card-html .hi { grid-column: 3; }
+    .card-html .range { grid-column: 2 / 4; }
+    .card-html .seg-lo { grid-column: 4; }
+    .card-html .seg-hi { grid-column: 5; }
+    .card-html .seg { grid-column: 4 / 6; }
+    .card-html :is(.lo, .seg-lo) { --pad: 1.7em; padding-left: 0; }
+    .card-html :is(.hi, .seg-hi) { --pad: 0.65em; padding-left: 0; }
+    .card-html td:is(.hi, .seg-hi)::before { left: -0.65em; }
+    .card-html .seg { padding-left: 0.6em; white-space: normal; }
+    .card-html thead :is(.name, .range, .seg) { align-self: end; padding-bottom: 0; }
+    .card-html tbody .spine { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 0.6rem; padding: 0.7rem 0 0.2rem; border: 0; }
+    .card-html tbody .note { grid-column: 1 / -1; padding: 0 0.5rem 0.4rem 1.1em; border: 0; font-size: 1em; color: var(--muted); }
+    .card-html .note:empty { display: none; }
+    .card-html tr[data-hit] > .note { color: inherit; font-weight: 400; }
+    .card-html .divider tr { display: block; margin-top: 0.4rem; }
+    .card-html .divider td { display: block; padding-inline: 0; text-align: center; }
+    .card-html .codes tr { grid-template-columns: 4em minmax(0, 1fr) 3em; }
+    .card-html .codes .name { grid-column: 1; grid-row: 1 / span 2; }
+    .card-html .codes .ask { grid-column: 2; grid-row: 1; width: auto; padding: 0.3rem 0.5rem 0 0; color: var(--muted); }
+    .card-html .codes .say { grid-column: 2; grid-row: 2; padding-top: 0.1rem; }
+    .card-html .codes .exam { grid-column: 3; grid-row: 1; width: auto; text-align: right; }
+    .card-html .codes tbody :is(.ask, .say, .exam) { border: 0; }
+    .card-html .codes tbody .exam { border-top: 1px solid var(--line); }
+    .card-html .codes tbody .ask { border-top: 1px solid var(--line); }
+    .card-html .codes tbody tr:first-child > * { border-top-color: var(--muted); }
+    .card-html .codes tbody .say { padding-right: 0.5rem; }
+    .card-html .codes thead .exam { align-self: end; padding-bottom: 0.2rem; }
+    .card-html .codes thead :is(.ask, .say) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    /* the headings that no longer have a column of their own */
+    .card-html thead :is(.spine, .note) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  }
   /* Photos: 2 across in the card pane, at most 4. The backing stays light in both
      themes, since photographs often have white grounds. */
   .card-photos { margin-top: 0.6rem; }
@@ -655,15 +770,14 @@
     position: sticky;
     top: 0;
     z-index: 2;
-    container-type: inline-size;
-    max-width: 36rem;
     padding: 0.5rem 0;
     background: var(--paper);
   }
+  .nav-fit { container-type: inline-size; max-width: 36rem; }
   .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
   .actions .btn { padding-inline: 0.4rem; white-space: nowrap; }
   /* Beside the sticky explanation pane: stay within the question column. */
-  @media (min-width: 1024px) { .nav-row { max-width: min(36rem, calc((100% - 2rem) / 2.05)); } }
+  @media (min-width: 1024px) { .nav-fit { max-width: min(36rem, calc((100% - 2rem) / 2.05)); } }
   /* Fixed fractions: widths never depend on which flag is set. */
   @container (min-width: 29rem) {
     .actions { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.4fr) minmax(0, 1.1fr); }

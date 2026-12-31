@@ -1,0 +1,23 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BandMap from '../../components/charts/BandMap.astro';
+import Codes from '../../components/charts/Codes.astro';
+import Exam from '../../components/charts/Exam.astro';
+import QSignals from '../../components/charts/QSignals.astro';
+import Chart from '../../layouts/Chart.astro';
+import { CHARTS } from '../../lib/chartList';
+import { POOL_IDS } from '../../lib/types';
+
+export const getStaticPaths = (() =>
+  CHARTS.map((chart) => ({ params: { chart: chart.slug }, props: { chart } }))) satisfies GetStaticPaths;
+
+const { chart } = Astro.props;
+const shows = (slug: string) => chart.slug === slug || chart.slug === 'all';
+---
+
+<Chart chart={chart}>
+  {shows('bands') && <BandMap />}
+  {POOL_IDS.filter(shows).map((pool) => <Exam pool={pool} />)}
+  {shows('q-signals') && <QSignals />}
+  {shows('codes') && <Codes />}
+</Chart>

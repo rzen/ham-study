@@ -47,6 +47,12 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "transistor-packages", "label": "Transistors in four package sizes, from tiny surface-mount to a metal power case" }
+   ]
+  },
+  {
    "type": "list",
    "items": [
     {

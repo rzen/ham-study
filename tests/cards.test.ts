@@ -3,13 +3,14 @@ import { describe, expect, it } from 'vitest';
 import part97 from '../src/data/rules/part97.json';
 import { buildAttach, rowKeys, toRef, validateCard, type AttachFile } from '../src/lib/cards';
 import { parseCitation, resolveCitation } from '../src/lib/cite';
+import { readTable, tableRows } from './cardTables';
 import { indexSections, type Rules } from '../src/lib/rules';
 
 const rules = part97 as Rules;
 const dir = new URL('../src/data/cards/', import.meta.url);
 const read = (path: string) => JSON.parse(readFileSync(new URL(path, dir), 'utf8'));
 const json = (sub: string) => readdirSync(new URL(sub, dir)).filter((f) => f.endsWith('.json'));
-const cards = new Map(json('./').map((f) => [f.slice(0, -5), validateCard(read(f), f)]));
+const cards = new Map(json('./').map((f) => [f.slice(0, -5), validateCard(read(f), f, tableRows)]));
 
 describe('reference card files', () => {
   it('are named after their id and cite rules we have locally', () => {
@@ -32,7 +33,7 @@ describe('reference card files', () => {
         for (const { card, row } of entries.map(toRef)) {
           const known = cards.get(card);
           // cards in the catalog that are not written yet have no file
-          if (known && row !== undefined) expect(rowKeys(known), `${id} ${card}`).toContain(row);
+          if (known && row !== undefined) expect(rowKeys(known, tableRows), `${id} ${card}`).toContain(row);
         }
       }
     }
@@ -43,7 +44,11 @@ describe('reference card files', () => {
     expect(() => validateCard(good, 'a')).not.toThrow();
     const table = { type: 'table', columns: ['a', 'b'], rows: [{ cells: ['1'] }] };
     expect(() => validateCard({ ...good, blocks: [table] }, 'a')).toThrow(/2 cells/);
-    expect(() => validateCard({ ...good, blocks: [{ type: 'html', html: '<b>' }] }, 'a')).toThrow(/unknown type/);
+    expect(() => validateCard({ ...good, blocks: [{ type: 'video' }] }, 'a')).toThrow(/unknown type/);
+    expect(() => validateCard({ ...good, blocks: [{ type: 'html', html: '<b>' }] }, 'a')).toThrow(/name/);
+    expect(() => validateCard({ ...good, blocks: [{ type: 'html', name: 'nope' }] }, 'a', tableRows)).toThrow(/nope/);
+    const twice = [{ type: 'html', name: 'x' }, { type: 'table', columns: ['a'], rows: [{ key: 'k', cells: ['1'] }] }];
+    expect(() => validateCard({ ...good, blocks: twice }, 'a', () => ['k'])).toThrow(/used twice/);
     expect(() => validateCard({ ...good, sources: [{ label: 'x', url: 'javascript:alert(1)' }] }, 'a')).toThrow(/https/);
   });
 
@@ -58,16 +63,16 @@ describe('reference card files', () => {
   });
 });
 
-// The band table was generated from the rules; this keeps it honest when they change.
+// The band table is written by hand; the rules are what it has to agree with.
 describe('US amateur band card against Part 97', () => {
   const card = cards.get('us-amateur-bands')!;
-  const table = card.blocks.find((b) => b.type === 'table')!;
-  const section = rules.sections.find((s) => s.id === '97.301')!;
+  const section = (id: string) => rules.sections.find((s) => s.id === id)!;
+  const clean = (range: string) => range.replace(/ [kMG]Hz$/, '').replace('-', '–');
 
   /** ITU Region 2 ranges an Extra gets: the tables of 97.301 (a) and (b). */
   const region2 = new Map<string, string[]>();
   let paragraph: string | undefined;
-  for (const block of section.blocks) {
+  for (const block of section('97.301').blocks) {
     if (block.type === 'p' && block.level === 1) paragraph = block.path;
     if (block.type !== 'table' || (paragraph !== '(a)' && paragraph !== '(b)')) continue;
     let last = '';
@@ -76,23 +81,70 @@ describe('US amateur band card against Part 97', () => {
       const band = name === 'Do' ? last : name;
       if (!/^[\d.]+ c?m$/.test(band)) continue;
       last = band;
-      if (range) region2.set(band, [...(region2.get(band) ?? []), range.replace('-', '–')]);
+      if (range) region2.set(band, [...(region2.get(band) ?? []), clean(range)]);
     }
   }
 
+  /** Where 97.305(c) allows phone, joined up where ranges touch. */
+  const phone = new Map<string, string[]>();
+  for (const block of section('97.305').blocks) {
+    if (block.type !== 'table') continue;
+    for (const [name, range, emissions] of block.body.map((row) => row.map((c) => c.text))) {
+      if (!/phone/i.test(emissions!)) continue;
+      const band = name!.replace(/^\(\w+\) /, '').replace(/(\d)(c?m)$/, '$1 $2');
+      const [low, high] = clean(range!).split('–');
+      const list = phone.get(band) ?? [];
+      const before = list.at(-1)?.split('–');
+      if (before && Number(before[1]) === Number(low)) list[list.length - 1] = `${before[0]}–${high}`;
+      else list.push(clean(range!));
+      phone.set(band, list);
+    }
+  }
+
+  /** One entry per table line, the band and spectrum part carried down. */
+  const lines: Record<string, string>[] = [];
+  let carried: Record<string, string> = {};
+  for (const [, key, body] of readTable('us-amateur-bands').html.matchAll(/<tr data-row="([^"]*)"[^>]*>(.*?)<\/tr>/g)) {
+    const cells = Object.fromEntries(
+      [...body!.matchAll(/<t[hd] class="([\w-]+)[^>]*>(.*?)<\/t[hd]>/g)].map(([, name, html]) => [name, html!.replace(/<[^>]*>/g, '')]),
+    );
+    carried = { spine: cells.spine ?? carried.spine!, name: cells.name ?? carried.name! };
+    lines.push({ ...carried, ...cells, key: key! });
+  }
+  const bands = [...new Set(lines.map((l) => l.name!))];
+  const same = (ranges: string[]) => ranges.map((r) => r.split('–').map(Number));
+
   it('lists every band up to 13 cm with the ranges in the rule', () => {
-    expect(table.rows).toHaveLength(20);
-    for (const { key, cells } of table.rows) {
-      const [band, range] = cells as [string, string];
-      expect(key).toBe(band.replace(' ', ''));
-      expect(range.replace(/ [kMG]Hz$/, '').split(', '), band).toEqual(region2.get(band));
+    expect(bands).toHaveLength(20);
+    for (const { name, key } of lines) expect(key).toBe(name!.replace(' ', ''));
+    for (const band of bands) {
+      expect(lines.filter((l) => l.name === band).map((l) => `${l.lo}–${l.hi}`), band).toEqual(region2.get(band));
+    }
+  });
+
+  it('gives the phone segments in the rule', () => {
+    for (const { name, lo, hi, seg, 'seg-lo': low, 'seg-hi': high } of lines) {
+      const allowed = phone.get(name!) ?? [];
+      if (low) expect(same(allowed), name).toContainEqual(same([`${low}–${high}`])[0]);
+      else if (seg === 'Entire band') expect(allowed, name).toEqual(['Entire band']);
+      else if (seg === 'None') expect(allowed, name).not.toContain(`${lo}–${hi}`);
+      else expect(name).toBe('60 m');
+    }
+  });
+
+  it('puts each band in its part of the spectrum', () => {
+    for (const { name, spine, lo, hi } of lines) {
+      const [, from, to, unit] = /([\d]+)–([\d]+) (kHz|MHz)$/.exec(spine!)!;
+      expect(unit, name).toBe(/^(LF|MF)/.test(spine!) ? 'kHz' : 'MHz');
+      expect(Number(lo), name).toBeGreaterThanOrEqual(Number(from));
+      expect(Number(hi), name).toBeLessThanOrEqual(Number(to));
     }
   });
 
   it('mentions every higher band', () => {
     const text = JSON.stringify(card.blocks);
     for (const [band, ranges] of region2) {
-      if (table.rows.some((r) => r.cells[0] === band)) continue;
+      if (bands.includes(band)) continue;
       for (const range of ranges) expect(text, band).toContain(range);
     }
   });

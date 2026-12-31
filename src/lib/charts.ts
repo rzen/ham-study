@@ -1,0 +1,102 @@
+// The printable wall charts: /charts/. Their data is in src/data/charts/.
+import bandsJson from '../data/charts/bands.json';
+import type { PoolId } from './types';
+
+export type Part = 'LF' | 'MF' | 'HF' | 'VHF' | 'UHF' | 'SHF';
+export type License = 'extra' | 'general' | 'technician';
+
+/** What may be sent on a segment. CW is allowed in all of them but `dataonly`. */
+export type Kind = 'cw' | 'data' | 'phone' | 'ssb' | 'noimage' | 'dataonly' | 'all';
+
+export interface Segment { kind: Kind; low: string; high: string }
+
+export interface Band {
+  band: string;
+  part: Part;
+  unit: 'kHz' | 'MHz';
+  low: string;
+  high: string;
+  use: Record<License, Segment[]>;
+  /** 60 m: center frequencies of the channels outside the segment */
+  channels?: string[];
+  power: string;
+  note?: string;
+}
+
+export interface BandChart {
+  region: string;
+  bands: Band[];
+  higher: { unit: 'GHz'; above: string; bands: { band: string; low: string; high: string; power?: string }[] };
+}
+
+export const bandChart = bandsJson as BandChart;
+
+/** A tested fact about one place in the spectrum; neither range nor `freq` means the whole band. */
+export interface ExamRow {
+  /** a band ("20 m") or a part of the spectrum ("VHF") */
+  band?: string;
+  low?: string;
+  high?: string;
+  freq?: string;
+  /** how a row with only `low` or only `high` reads */
+  edge?: Edge;
+  unit?: 'kHz' | 'MHz' | 'GHz';
+  fact: string;
+  questions: string[];
+}
+type Edge = 'above' | 'below' | 'upTo';
+
+export interface ExamChart {
+  pool: PoolId;
+  /** in frequency order */
+  rows: ExamRow[];
+  /** facts the pool asks about several bands at once */
+  across: { bands: string; fact: string; questions: string[] }[];
+}
+
+export const PARTS: { part: Part; name: string; range: string; from: number; to: number }[] = [
+  { part: 'LF', name: 'low frequency', range: '30–300 kHz', from: 0.03, to: 0.3 },
+  { part: 'MF', name: 'medium frequency', range: '300–3000 kHz', from: 0.3, to: 3 },
+  { part: 'HF', name: 'high frequency', range: '3–30 MHz', from: 3, to: 30 },
+  { part: 'VHF', name: 'very high frequency', range: '30–300 MHz', from: 30, to: 300 },
+  { part: 'UHF', name: 'ultra high frequency', range: '300–3000 MHz', from: 300, to: 3000 },
+  { part: 'SHF', name: 'super high frequency', range: '3–30 GHz', from: 3000, to: 30000 },
+];
+
+const PER_MHZ = { kHz: 0.001, MHz: 1, GHz: 1000 };
+
+/** Where a row sits in the spectrum, in MHz. "Below 30" sits just under 30. */
+export function position(row: ExamRow): number {
+  const own = row.low ?? row.freq ?? row.high;
+  if (own !== undefined) return Number(own) * PER_MHZ[row.unit!] - (row.low ?? row.freq ? 0 : 1e-6);
+  const band = bandChart.bands.find((b) => b.band === row.band);
+  if (!band) throw new Error(`"${row.band}" is not a band`);
+  return Number(band.low) * PER_MHZ[band.unit];
+}
+
+export function partOf(row: ExamRow): Part {
+  const mhz = position(row);
+  return PARTS.find((p) => mhz >= p.from && mhz < p.to)!.part;
+}
+
+const EDGE: Record<Edge, string> = { above: 'Above', below: 'Below', upTo: 'Up to' };
+
+/** The frequency of a row that is not a low–high pair. The table is in kHz above 3000 kHz, MHz below; anything else says its unit. Undefined for the whole band. */
+export function frequencyLabel(row: ExamRow): string | undefined {
+  const value = row.freq ?? row.low ?? row.high;
+  if (value === undefined) return undefined;
+  const unit = row.unit === 'GHz' || row.edge ? ` ${row.unit}` : '';
+  return `${row.edge ? `${EDGE[row.edge]} ` : ''}${value}${unit}`;
+}
+
+/** Split into runs of neighbours with the same key. */
+export function runs<T, K>(items: readonly T[], key: (item: T) => K): { key: K; items: T[] }[] {
+  const out: { key: K; items: T[] }[] = [];
+  for (const item of items) {
+    const k = key(item);
+    const last = out.at(-1);
+    if (last && last.key === k) last.items.push(item);
+    else out.push({ key: k, items: [item] });
+  }
+  return out;
+}

@@ -3738,6 +3738,30 @@
         "technician",
         "general"
       ]
+    },
+    {
+      "id": "q-signals-full",
+      "title": "Q signals: the full amateur list",
+      "kind": "table",
+      "summary": "Every Q signal on the ARRL operating card and a few more, as question and as statement, with the common ones marked.",
+      "questions": [],
+      "pools": [
+        "technician",
+        "general",
+        "extra"
+      ]
+    },
+    {
+      "id": "cw-codes-and-phonetics",
+      "title": "Prosigns, abbreviations, RST and phonetics",
+      "kind": "table",
+      "summary": "CW procedure signals, common abbreviations, the RST signal report and the phonetic alphabet.",
+      "questions": [],
+      "pools": [
+        "technician",
+        "general",
+        "extra"
+      ]
     }
   ],
   "uncovered": {

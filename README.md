@@ -42,6 +42,8 @@ Reference cards (115) are attached to questions in all three pools: 393 Technici
 - **Options always in view**: a right-hand rail (below the content on smaller screens) holds mode, progress, order, filter, scope, session tools, theme and shortcuts.
 - **Progress chart**: a slim column per subelement showing how much you know and how much needs follow-up, in the study screen and on each license card on the home page, with when you started and how your last practice run went.
 - **Reference cards** (`/reference/`): band plan, formulas, decibels and other background shown under an explanation, with the row the question is about highlighted. Some carry openly licensed photographs, credited under each one. Hidden in practice mode until you commit an answer. The list of cards can be searched by any word on a card, and the search is kept in the URL.
+- **Reference cards** below the question and explanation at full width, or beside the question in the explanation pane: choose with **Reference** in the rail.
+- **Wall charts** (`/charts/`): the US amateur band map with what each license class may use, one chart per license of the frequencies its questions ask about, the Q signals, and CW codes with phonetics, each a one-page PDF.
 - **Question list** (`/<pool>/questions/`): search, filter and sort every question, see your status and last practice result, expand a row for answers and explanation, flag it there, or open it in study. The view is kept in the URL.
 - **Buttons stay put**: Back, Next and the two flag buttons sit above the question and stick to the top; the set flag shows as pressed (press it again to clear).
 - **Changelog** (`/changelog/`), generated from [CHANGELOG.md](CHANGELOG.md).
@@ -88,6 +90,7 @@ npm run import:pool   # regenerate pool data and figures
 npm run import:rules  # regenerate the Part 97 data
 npm run cards:figure -- <name>   # check and preview a card figure
 npm run cards:photo -- <name> "File:…"   # fetch a card photo from Wikimedia Commons
+npm run charts:pdf    # print the wall charts to public/charts/ (needs Chrome)
 ```
 
 ## Layout
@@ -166,7 +169,7 @@ decide what happens to old progress before replacing a pool.
 
 Cards are shared between license pools and live in `src/data/cards/<id>.json`; the file name is the id. `data/cards/catalog.json` lists the planned cards and the questions each belongs to (its outlines are sketches, not checked facts).
 
-1. Write the card: `id`, `title`, `summary`, `blocks` and `sources`. Block types are `table` (`columns`, `rows` of `{ key?, cells }`), `formulas` (`items` of `{ expr, label }`), `list` (`items` of `{ term, text }`), `text` and `figure` (`name`, `alt`, optional `caption`; see Card figures below). Text takes the same `**bold**` and `` `code` `` subset as explanations; there is no raw HTML. A source is `{ label, cite }` for Part 97 or `{ label, url }`.
+1. Write the card: `id`, `title`, `summary`, `blocks` and `sources`. Block types are `table` (`columns`, `rows` of `{ key?, cells }`), `formulas` (`items` of `{ expr, label }`), `list` (`items` of `{ term, text }`), `text`, `figure` (`name`, `alt`, optional `caption`; see Card figures below), `photos` and `html` (`name`; see Card tables below). Text takes the same `**bold**` and `` `code` `` subset as explanations; HTML in it shows as literal text. A source is `{ label, cite }` for Part 97 or `{ label, url }`.
 2. If the card is not in the catalog, add it there with its `questions`, then run `npm run cards:attach`. This rewrites `src/data/cards/attach/<pool>.json`.
 3. To highlight a table row for a question, edit its entry in the attach file from `"card-id"` to `{ "card": "card-id", "row": "<row key>" }`. Re-running the script keeps these.
 4. `npm test` checks the files, question ids, row keys and rule citations.
@@ -177,9 +180,27 @@ Attachments to cards that are not written yet are ignored. The band table is als
 
 `npm run cards:photo -- --search "<terms>"` finds openly licensed photographs on Wikimedia Commons; `npm run cards:photo -- <name> "File:…"` copies one into `src/data/cards/photos/` with its credit. Add a `photos` block naming it to the card. Read [docs/card-photos.md](docs/card-photos.md) first: it covers the licences allowed and what makes a usable picture.
 
+## Card tables
+
+A table that needs more than rows of cells (merged cells, groups, a divider) is written by hand as `src/data/cards/tables/<name>.html` and shown with `{ "type": "html", "name": "<name>" }`. Tags, attributes and classes are limited to a short allowlist, and anything else fails the build. Rows are highlighted by their `data-row` key. Read [docs/card-tables.md](docs/card-tables.md) before writing one; `us-amateur-bands` is the example.
+
 ## Card figures
 
 A card can carry drawings: hand-written SVG files in `src/data/cards/figures/`, inlined into the page so they follow the light and dark themes. A strict allowlist is applied at build time, and `npm run cards:figure -- <name>` checks one and renders it to PNG in both themes. Read [docs/card-figures.md](docs/card-figures.md) before drawing one.
+
+## Wall charts
+
+Six US Letter pages at `/charts/`, meant to be printed: a band map, the frequencies on each exam, the Q signals, and CW codes with phonetics. The PDFs are in `public/charts/` and **are committed**, because the deploy workflow has no Chrome.
+
+| What | Where |
+|---|---|
+| Data | `src/data/charts/bands.json` and `<pool>.json`; the last two charts read the cards `q-signals-full` and `cw-codes-and-phonetics` through `src/lib/codeCharts.ts` |
+| Pages | `src/pages/charts/`, `src/components/charts/`, the list in `src/lib/chartList.ts` |
+| Print styles | `src/styles/charts.css`, separate from the site's |
+
+After changing any of these, or the rules, pools or cards behind them, run `npm run charts:pdf` and commit the PDFs. It builds the site, prints each chart with the local Chrome (set `CHROME` if it is not found), and fails if something does not fit or a page count is wrong.
+
+`npm test` works out the band map again from Part 97. For the exam charts it checks that every number appears in the questions cited; whether a fact matches the keyed answer is for you to read. `npm run charts:candidates -- <pool>` lists every question that mentions a frequency or a band, the starting point for a new pool edition.
 
 ## Licensing
 

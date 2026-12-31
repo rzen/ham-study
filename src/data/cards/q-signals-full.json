@@ -1,0 +1,37 @@
+{
+ "id": "q-signals-full",
+ "title": "Q signals: the full amateur list",
+ "summary": "Every Q signal on the ARRL operating card and a few more, as question and as statement, with the common ones marked.",
+ "blocks": [
+  {
+   "type": "html",
+   "name": "q-signals-full"
+  },
+  {
+   "type": "text",
+   "text": "A Q signal followed by `?` asks; without it, it answers or tells. The ● marking is a judgement of common on-air use, not an official ranking. Lines in italics are everyday informal uses."
+  },
+  {
+   "type": "text",
+   "text": "Traffic nets on CW use a separate set of **QN** signals, not listed here."
+  }
+ ],
+ "sources": [
+  {
+   "label": "ARRL FSD-218: Q signals and operating abbreviations",
+   "url": "https://www.arrl.org/files/file/Public%20Service/fsd218.pdf"
+  },
+  {
+   "label": "ARRL: Communicating with Other Hams, Q signals",
+   "url": "https://www.arrl.org/files/file/Get%20on%20the%20Air/Comm%20w%20Other%20Hams-Q%20Signals.pdf"
+  },
+  {
+   "label": "ARRL: Ethics and Operating Procedures for the Radio Amateur",
+   "url": "https://www.arrl.org/files/file/DXCC/Eth-operating-EN-ARRL-CORR-JAN-2011.pdf"
+  },
+  {
+   "label": "ITU-R M.1172, the origin of the Q code",
+   "url": "https://www.itu.int/rec/R-REC-M.1172/en"
+  }
+ ]
+}

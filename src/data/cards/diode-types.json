@@ -79,6 +79,13 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "rectifier-diode", "label": "Rectifier diode; the band marks the cathode", "row": "junction" },
+    { "image": "led-assorted", "label": "LEDs of several sizes, beside a match", "row": "led" }
+   ]
+  },
+  {
    "type": "list",
    "items": [
     {

@@ -1,0 +1,32 @@
+---
+// A page that is a sheet of paper. It does not use Base or global.css, so a
+// change to the site's look cannot change the printed charts.
+import { withBase } from '../lib/url';
+import type { ChartInfo } from '../lib/chartList';
+import '../styles/charts.css';
+
+interface Props { chart: ChartInfo }
+const { chart } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
+    <title>{chart.title} · Ham Study</title>
+  </head>
+  <body>
+    <nav class="toolbar" aria-label="Chart">
+      <a href={withBase('/charts/')}>&larr; Wall charts</a>
+      <a class="button" href={withBase(`/charts/${chart.pdf}`)} download>Download PDF</a>
+      <button class="button" type="button" id="print">Print</button>
+    </nav>
+    <main><slot /></main>
+    <script>
+      document.querySelector('#print')!.addEventListener('click', () => print());
+    </script>
+  </body>
+</html>

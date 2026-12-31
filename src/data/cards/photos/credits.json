@@ -1,4 +1,59 @@
 {
+  "air-core-inductor": {
+    "file": "air-core-inductor.jpg",
+    "title": "File:Air core inductor.jpg",
+    "author": "MetaNest",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Air_core_inductor.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
+  },
+  "analog-multimeter": {
+    "file": "analog-multimeter.jpg",
+    "title": "File:Analog multimeter.jpg",
+    "author": "Zamanological",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Analog_multimeter.jpg",
+    "changes": "None",
+    "width": 612,
+    "height": 612
+  },
+  "antenna-analyzer": {
+    "file": "antenna-analyzer.jpg",
+    "title": "File:SWR analyzer measuring a dummy load.jpg",
+    "author": "User:しまでん",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SWR_analyzer_measuring_a_dummy_load.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 1280
+  },
+  "antenna-tuner": {
+    "file": "antenna-tuner.jpg",
+    "title": "File:Kenwood AT-230.JPG",
+    "author": "Palatinatian",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kenwood_AT-230.JPG",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
+  },
+  "bga-chip": {
+    "file": "bga-chip.jpg",
+    "title": "File:Kl Intel Pentium MMX embedded BGA Bottom.jpg",
+    "author": "Konstantin Lanzet",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kl_Intel_Pentium_MMX_embedded_BGA_Bottom.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 963
+  },
   "bnc-plug": {
     "file": "bnc-plug.jpg",
     "title": "File:BNC connector (male).jpg",
@@ -9,6 +64,367 @@
     "changes": "Scaled to 960 px wide",
     "width": 960,
     "height": 720
+  },
+  "bridge-rectifier": {
+    "file": "bridge-rectifier.jpg",
+    "title": "File:25A,600V noname rectifier bridge 01.jpg",
+    "author": "Retired electrician",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:25A,600V_noname_rectifier_bridge_01.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 640
+  },
+  "cavity-filters": {
+    "file": "cavity-filters.jpg",
+    "title": "File:IMG 3725b six 6 inch VHF Hi-Band cavities.jpg",
+    "author": "AlanVK2ZIW",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IMG_3725b_six_6_inch_VHF_Hi-Band_cavities.jpg",
+    "changes": "None",
+    "width": 486,
+    "height": 648
+  },
+  "coax-lightning-protector": {
+    "file": "coax-lightning-protector.jpg",
+    "title": "File:EMP protector - quarter-wave shorting stub.jpg",
+    "author": "Photograph: wdwd",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:EMP_protector_-_quarter-wave_shorting_stub.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 765
+  },
+  "crystal-filter": {
+    "file": "crystal-filter.jpg",
+    "title": "File:TOYOCOM HCM Filter S4B01.jpg",
+    "author": "Mister rf",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TOYOCOM_HCM_Filter_S4B01.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 873
+  },
+  "df-loop-receivers": {
+    "file": "df-loop-receivers.jpg",
+    "title": "File:80sets.jpg",
+    "author": "Lz1adf",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:80sets.jpg",
+    "changes": "None",
+    "width": 588,
+    "height": 550
+  },
+  "digital-multimeter": {
+    "file": "digital-multimeter.jpg",
+    "title": "File:Digital Multimeter.jpg",
+    "author": "oomlout",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_Multimeter.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 640
+  },
+  "dip-ic": {
+    "file": "dip-ic.jpg",
+    "title": "File:74LS08 AND Gate DIL Chip.jpg",
+    "author": "RetroEditor",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:74LS08_AND_Gate_DIL_Chip.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 960
+  },
+  "dip-op-amp": {
+    "file": "dip-op-amp.jpg",
+    "title": "File:UA741PC T1.jpg",
+    "author": "Mister rf",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:UA741PC_T1.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 582
+  },
+  "dish-antenna": {
+    "file": "dish-antenna.jpg",
+    "title": "File:11 meter antenna.jpg",
+    "author": "Angela R. Allen",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:11_meter_antenna.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 849
+  },
+  "dummy-load": {
+    "file": "dummy-load.jpg",
+    "title": "File:Dummy load.jpg",
+    "author": "Karl-Martin Skontorp",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dummy_load.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
+  },
+  "electrolytic-capacitor": {
+    "file": "electrolytic-capacitor.jpg",
+    "title": "File:Electrolytic capacitors-P1090328.JPG",
+    "author": "Elcap",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Electrolytic_capacitors-P1090328.JPG",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 559
+  },
+  "ferrite-bead": {
+    "file": "ferrite-bead.jpg",
+    "title": "File:Ferrite bead no shell.jpg",
+    "author": "Omegatron",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrite_bead_no_shell.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 690
+  },
+  "ferrite-clamp": {
+    "file": "ferrite-clamp.jpg",
+    "title": "File:Ferrite clamp-on.jpg",
+    "author": "Karl-Martin Skontorp",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrite_clamp-on.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
+  },
+  "gfci-receptacle": {
+    "file": "gfci-receptacle.jpg",
+    "title": "File:Residential GFCI receptacle.jpg",
+    "author": "Ben Kurtovic",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Residential_GFCI_receptacle.jpg",
+    "changes": "Scaled to 500 px wide",
+    "width": 500,
+    "height": 708
+  },
+  "glass-fuses": {
+    "file": "glass-fuses.jpg",
+    "title": "File:Different Types of 5x20 Fuses.jpg",
+    "author": "Medvedev",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Different_Types_of_5x20_Fuses.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 768
+  },
+  "ground-plane-antenna": {
+    "file": "ground-plane-antenna.jpg",
+    "title": "File:GP-70cm.jpg",
+    "author": "D.Derigs at German Wikipedia",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:GP-70cm.jpg",
+    "changes": "Scaled to 500 px wide",
+    "width": 500,
+    "height": 700
+  },
+  "guy-wire-turnbuckles": {
+    "file": "guy-wire-turnbuckles.jpg",
+    "title": "File:Turnbuckles.jpg",
+    "author": "Ted Major from Tuscaloosa, Ala., USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Turnbuckles.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
+  },
+  "handheld-transceiver": {
+    "file": "handheld-transceiver.jpg",
+    "title": "File:Wouxun KG-UV6D original Antenna 4m-2m version.jpg",
+    "author": "Mehmetuchilal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wouxun_KG-UV6D_original_Antenna_4m-2m_version.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 982
+  },
+  "hf-transceiver": {
+    "file": "hf-transceiver.jpg",
+    "title": "File:IC-7300.jpg",
+    "author": "Hp.Baumeler",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IC-7300.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 640
+  },
+  "ladder-line": {
+    "file": "ladder-line.jpg",
+    "title": "File:Ladder line.jpg",
+    "author": "Gerry Ashton",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ladder_line.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
+  },
+  "laminated-core-transformer": {
+    "file": "laminated-core-transformer.jpg",
+    "title": "File:Grundig TM8 - transformer BV 9005-506-8511.jpg",
+    "author": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grundig_TM8_-_transformer_BV_9005-506-8511.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 960
+  },
+  "lead-acid-battery": {
+    "file": "lead-acid-battery.jpg",
+    "title": "File:Akku Pb-Sonnenschein-dryfit A500 02.JPG",
+    "author": "J. Hammerschmidt",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Akku_Pb-Sonnenschein-dryfit_A500_02.JPG",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
+  },
+  "led-assorted": {
+    "file": "led-assorted.jpg",
+    "title": "File:LEDs 8 5 3mm.JPG",
+    "author": "user:afrank99",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:LEDs_8_5_3mm.JPG",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 706
+  },
+  "lithium-ion-cells": {
+    "file": "lithium-ion-cells.jpg",
+    "title": "File:18650 and 21700 lithium ion battery cell.jpg",
+    "author": "Sevenethics",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:18650_and_21700_lithium_ion_battery_cell.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
+  },
+  "log-periodic-antenna": {
+    "file": "log-periodic-antenna.jpg",
+    "title": "File:LPDA-Antenna.jpg",
+    "author": "BAZ Antennas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:LPDA-Antenna.jpg",
+    "changes": "None",
+    "width": 737,
+    "height": 512
+  },
+  "microstrip": {
+    "file": "microstrip.jpg",
+    "title": "File:Microstrip Hairpin Filter And Low Pass Stub Filter.jpg",
+    "author": "Binarysequence",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Microstrip_Hairpin_Filter_And_Low_Pass_Stub_Filter.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 363
+  },
+  "morse-paddle": {
+    "file": "morse-paddle.jpg",
+    "title": "File:パドル (電鍵).jpg",
+    "author": "しまでん",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%E3%83%91%E3%83%89%E3%83%AB_(%E9%9B%BB%E9%8D%B5).jpg",
+    "changes": "None",
+    "width": 300,
+    "height": 225
+  },
+  "nanovna": {
+    "file": "nanovna.jpg",
+    "title": "File:NanoVNA.jpg",
+    "author": "Elgull",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:NanoVNA.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
+  },
+  "nimh-battery": {
+    "file": "nimh-battery.jpg",
+    "title": "File:Energizer NiMH rechargeable AA batteries (four) (various positions).jpg",
+    "author": "Multicherry",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Energizer_NiMH_rechargeable_AA_batteries_(four)_(various_positions).jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 640
+  },
+  "optocoupler": {
+    "file": "optocoupler.jpg",
+    "title": "File:4N27 optocouple 01.jpg",
+    "author": "Retired electrician",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:4N27_optocouple_01.jpg",
+    "changes": "None",
+    "width": 810,
+    "height": 810
+  },
+  "oscilloscope": {
+    "file": "oscilloscope.jpg",
+    "title": "File:GW Instek Oscilloscope GOS-620 (Front View).jpg",
+    "author": "BekundaOff",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:GW_Instek_Oscilloscope_GOS-620_(Front_View).jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 697
+  },
+  "oscilloscope-probe": {
+    "file": "oscilloscope-probe.jpg",
+    "title": "File:Tastkopf HAMEG.jpg",
+    "author": "Hardwareonkel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tastkopf_HAMEG.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 768
+  },
+  "photoresistor": {
+    "file": "photoresistor.jpg",
+    "title": "File:GL5528 photoresistors 01.jpg",
+    "author": "Retired electrician",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:GL5528_photoresistors_01.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 449
   },
   "pl259-plug": {
     "file": "pl259-plug.jpg",
@@ -21,6 +437,39 @@
     "width": 726,
     "height": 798
   },
+  "plcc-ic": {
+    "file": "plcc-ic.jpg",
+    "title": "File:MFrey PLCC44.jpg",
+    "author": "MichaelFrey",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:MFrey_PLCC44.jpg",
+    "changes": "None",
+    "width": 703,
+    "height": 664
+  },
+  "potentiometer": {
+    "file": "potentiometer.jpg",
+    "title": "File:Potentiometer.jpg",
+    "author": "Iainf",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Potentiometer.jpg",
+    "changes": "None",
+    "width": 888,
+    "height": 1040
+  },
+  "quartz-crystal": {
+    "file": "quartz-crystal.jpg",
+    "title": "File:16MHZ Crystal.jpg",
+    "author": "oomlout",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:16MHZ_Crystal.jpg",
+    "changes": "None",
+    "width": 714,
+    "height": 476
+  },
   "rca-plug": {
     "file": "rca-plug.jpg",
     "title": "File:Cinch-Stecker.jpg",
@@ -31,6 +480,61 @@
     "changes": "Scaled to 960 px wide",
     "width": 960,
     "height": 631
+  },
+  "rectifier-diode": {
+    "file": "rectifier-diode.jpg",
+    "title": "File:6a8 diode.jpg",
+    "author": "Mataresephotos",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:6a8_diode.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 577
+  },
+  "relay": {
+    "file": "relay.jpg",
+    "title": "File:Omron G2R-2-24V relay 02.jpg",
+    "author": "Retired electrician",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Omron_G2R-2-24V_relay_02.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 960
+  },
+  "resistor": {
+    "file": "resistor.jpg",
+    "title": "File:47 kiloohms 5% axial resistor.jpg",
+    "author": "oomlout",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:47_kiloohms_5%25_axial_resistor.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 640
+  },
+  "satellite-yagis": {
+    "file": "satellite-yagis.jpg",
+    "title": "File:ESTCube-1 Ground station antena.jpg",
+    "author": "ESTCube/Urmas Kvell",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ESTCube-1_Ground_station_antena.jpg",
+    "changes": "Scaled to 500 px wide",
+    "width": 500,
+    "height": 436
+  },
+  "shaft-encoder-disk": {
+    "file": "shaft-encoder-disk.jpg",
+    "title": "File:Inkrementalgeber mit gabellichtschranke.JPG",
+    "author": "Tycho",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Inkrementalgeber_mit_gabellichtschranke.JPG",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 1231
   },
   "sma-plug": {
     "file": "sma-plug.jpg",
@@ -43,6 +547,148 @@
     "width": 960,
     "height": 720
   },
+  "solar-cell": {
+    "file": "solar-cell.jpg",
+    "title": "File:Silicon solar cell (PERC) front and back.jpg",
+    "author": "WhistlingBird",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Silicon_solar_cell_(PERC)_front_and_back.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 465
+  },
+  "solid-state-relay": {
+    "file": "solid-state-relay.jpg",
+    "title": "File:Solid State Relay - 40A (3-32V DC Input) (14591902779).jpg",
+    "author": "SparkFun Electronics from Boulder, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Solid_State_Relay_-_40A_(3-32V_DC_Input)_(14591902779).jpg",
+    "changes": "None",
+    "width": 600,
+    "height": 600
+  },
+  "sot23-transistor": {
+    "file": "sot23-transistor.jpg",
+    "title": "File:SOT23.jpg",
+    "author": "Leapfrog at Dutch Wikipedia",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:SOT23.jpg",
+    "changes": "None",
+    "width": 640,
+    "height": 640
+  },
+  "spectrum-analyzer": {
+    "file": "spectrum-analyzer.jpg",
+    "title": "File:Rigol Spectrum Analyzer DSA 1030A.jpg",
+    "author": "Dave Clausen from Brooklyn, NY",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rigol_Spectrum_Analyzer_DSA_1030A.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 713
+  },
+  "straight-key": {
+    "file": "straight-key.jpg",
+    "title": "File:Morse Key.jpg",
+    "author": "Lauren.mcalary",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Morse_Key.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 640
+  },
+  "swr-meter": {
+    "file": "swr-meter.jpg",
+    "title": "File:SWR & power meter front view.jpg",
+    "author": "User:魔私利戸",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SWR_%26_power_meter_front_view.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 484
+  },
+  "to220-regulator": {
+    "file": "to220-regulator.jpg",
+    "title": "File:7809 (OnSemi) 01.jpg",
+    "author": "Retired electrician",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:7809_(OnSemi)_01.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 640
+  },
+  "to92-transistor": {
+    "file": "to92-transistor.jpg",
+    "title": "File:BC546B transistor (01).jpg",
+    "author": "Retired electrician",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:BC546B_transistor_(01).jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 960
+  },
+  "toroid-inductor": {
+    "file": "toroid-inductor.jpg",
+    "title": "File:Toroidal inductor.jpg",
+    "author": "Peripitus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toroidal_inductor.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
+  },
+  "toroidal-power-transformer": {
+    "file": "toroidal-power-transformer.jpg",
+    "title": "File:120VA toroid transformer (Торэл ТТП-120) 01(DXO).jpg",
+    "author": "Retired electrician",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:120VA_toroid_transformer_(%D0%A2%D0%BE%D1%80%D1%8D%D0%BB_%D0%A2%D0%A2%D0%9F-120)_01(DXO).jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
+  },
+  "transistor-packages": {
+    "file": "transistor-packages.jpg",
+    "title": "File:Transistorer (cropped).jpg",
+    "author": "Mister rf at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Transistorer_(cropped).jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 759
+  },
+  "transmitting-triode-tube": {
+    "file": "transmitting-triode-tube.jpg",
+    "title": "File:Vintage Eimac VT-218 Transmitting Triode Tube, Air Cooled, Made In USA (19868977309).jpg",
+    "author": "Joe Haupt from USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vintage_Eimac_VT-218_Transmitting_Triode_Tube,_Air_Cooled,_Made_In_USA_(19868977309).jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 1157
+  },
+  "tube-linear-amplifier": {
+    "file": "tube-linear-amplifier.jpg",
+    "title": "File:LK55-ZB Power amplifier.jpg",
+    "author": "Hp.Baumeler",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:LK55-ZB_Power_amplifier.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 785
+  },
   "type-n-plug": {
     "file": "type-n-plug.jpg",
     "title": "File:Male type N connector.jpg",
@@ -53,5 +699,16 @@
     "changes": "Scaled to 960 px wide",
     "width": 960,
     "height": 640
+  },
+  "yagi-antenna": {
+    "file": "yagi-antenna.jpg",
+    "title": "File:Antena UKF, kierunkowa.jpg",
+    "author": "Zalasem1",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Antena_UKF,_kierunkowa.jpg",
+    "changes": "Scaled to 960 px wide",
+    "width": 960,
+    "height": 720
   }
 }

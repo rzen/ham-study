@@ -1,6 +1,7 @@
 // The option controls of the rail.
 import { useEffect, useId, useState } from 'preact/hooks';
 import { label } from '../lib/pool';
+import type { ReferenceLayout } from '../lib/referenceLayout';
 import { sameSettings, toggleScope } from '../lib/run';
 import type { ElementTally, Tally } from '../lib/stats';
 import type { Filter, Mode, Order, Question, RunSettings, Subelement } from '../lib/types';
@@ -29,6 +30,19 @@ export function ModeSwitch({ mode, onChange }: { mode: Mode; onChange: (mode: Mo
       {(['study', 'practice'] as const).map((m) => (
         <button key={m} type="button" aria-pressed={mode === m} onClick={() => onChange(m)}>
           {m === 'study' ? 'Study' : 'Practice'}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+/** Reference cards in the explanation pane, or at full width under both panes. */
+export function ReferenceLayoutSwitch({ layout, onChange }: { layout: ReferenceLayout; onChange: (layout: ReferenceLayout) => void }) {
+  return (
+    <div class="segmented" role="group" aria-label="Reference cards">
+      {(['beside', 'below'] as const).map((l) => (
+        <button key={l} type="button" aria-pressed={layout === l} onClick={() => onChange(l)}>
+          {l === 'beside' ? 'Beside' : 'Below'}
         </button>
       ))}
     </div>

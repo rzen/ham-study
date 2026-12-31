@@ -1,13 +1,14 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { keyToAction, type FocusKind } from '../lib/keys';
 import { editionLine } from '../lib/pool';
+import { REFERENCE_LAYOUT_KEY, effectiveReferenceLayout, type ReferenceLayout } from '../lib/referenceLayout';
 import { buildQueue } from '../lib/run';
 import * as S from '../lib/session';
 import { elementStats, runStats } from '../lib/stats';
 import { loadStore, writeStore } from '../lib/storage';
 import type { AnswerRecord, Flag, PoolId, PoolSession, RunSettings, Store } from '../lib/types';
 import { ExplanationPane } from './ExplanationPane';
-import { cardsFor } from './ReferenceCards';
+import { ReferenceSection, cardsFor } from './ReferenceCards';
 import { Icon } from './Icons';
 import { JumpControl, type JumpProps } from './JumpControl';
 import { QuestionCard } from './QuestionCard';
@@ -26,6 +27,14 @@ function focusKind(target: EventTarget | null): FocusKind {
   return 'none';
 }
 
+function storedReferenceLayout(): ReferenceLayout {
+  try {
+    return effectiveReferenceLayout(localStorage.getItem(REFERENCE_LAYOUT_KEY));
+  } catch {
+    return effectiveReferenceLayout(null);
+  }
+}
+
 export default function StudyApp({ poolId }: { poolId: PoolId }) {
   const { loaded, error, session, setSession, save, unsaved, setUnsaved } = usePoolSession(poolId);
   /** a question shown outside the run, from ?q= */
@@ -33,6 +42,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
   /** practice answer committed while peeking */
   const [peekCommitted, setPeekCommitted] = useState<AnswerRecord | undefined>(undefined);
   const [selection, setSelection] = useState<{ id: string; choice: number } | null>(null);
+  const [referenceLayout, setReferenceLayout] = useState<ReferenceLayout>(storedReferenceLayout);
   const heading = useRef<HTMLHeadingElement>(null);
   /** marks where the button row sits before it sticks */
   const navAnchor = useRef<HTMLDivElement>(null);
@@ -191,49 +201,65 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
   };
   const changeMode = (mode: PoolSession['mode']) => update(S.setMode(session, mode));
 
+  const changeReferenceLayout = (layout: ReferenceLayout) => {
+    setReferenceLayout(layout);
+    try {
+      localStorage.setItem(REFERENCE_LAYOUT_KEY, layout);
+    } catch {
+      // Storage refused: the choice lasts as long as this page.
+    }
+  };
+
   const flagged = shown && (peeked || !atEnd) ? session.flags[shown.id]?.flag : undefined;
+  /** in practice mode nothing is explained until the answer is committed */
+  const revealed = session.mode === 'study' || (peeked ? peekCommitted : committed) !== undefined;
+  const shownCards = shown ? cardsFor(data, shown.id) : [];
+  const paneCards = referenceLayout === 'beside' ? shownCards : [];
+  const cardsBelow = shown && referenceLayout === 'below' && revealed && <ReferenceSection key={shown.id} cards={shownCards} below />;
   const noQuestion = !peeked && (atEnd || !question);
   const jumpProps: JumpProps = { session, questions: data.questions, subelements: data.subelements, onJump: jump };
   const actions = (
     <>
       <div ref={navAnchor} />
       <div class="nav-row">
-        <nav class="actions" aria-label="Question actions">
-          <button
-            type="button"
-            class="btn"
-            disabled={!peeked && session.index === 0}
-            onClick={() => (peeked ? returnToRun() : update(S.goBack(session), true))}
-          >
-            <Icon name="back" /> Back
-          </button>
-          <button
-            type="button"
-            class="btn"
-            disabled={noQuestion}
-            onClick={() => (peeked ? returnToRun() : update(S.advance(session), true))}
-          >
-            Next <Icon name="next" />
-          </button>
-          <button
-            type="button"
-            class="btn toggle followup"
-            aria-pressed={flagged === 'followup'}
-            disabled={noQuestion}
-            onClick={() => pressFlag('followup')}
-          >
-            <Icon name="flag" /> Need follow-up
-          </button>
-          <button
-            type="button"
-            class="btn toggle got"
-            aria-pressed={flagged === 'got'}
-            disabled={noQuestion}
-            onClick={() => pressFlag('got')}
-          >
-            <Icon name="check" /> Know it
-          </button>
-        </nav>
+        <div class="nav-fit">
+          <nav class="actions" aria-label="Question actions">
+            <button
+              type="button"
+              class="btn"
+              disabled={!peeked && session.index === 0}
+              onClick={() => (peeked ? returnToRun() : update(S.goBack(session), true))}
+            >
+              <Icon name="back" /> Back
+            </button>
+            <button
+              type="button"
+              class="btn"
+              disabled={noQuestion}
+              onClick={() => (peeked ? returnToRun() : update(S.advance(session), true))}
+            >
+              Next <Icon name="next" />
+            </button>
+            <button
+              type="button"
+              class="btn toggle followup"
+              aria-pressed={flagged === 'followup'}
+              disabled={noQuestion}
+              onClick={() => pressFlag('followup')}
+            >
+              <Icon name="flag" /> Need follow-up
+            </button>
+            <button
+              type="button"
+              class="btn toggle got"
+              aria-pressed={flagged === 'got'}
+              disabled={noQuestion}
+              onClick={() => pressFlag('got')}
+            >
+              <Icon name="check" /> Know it
+            </button>
+          </nav>
+        </div>
       </div>
     </>
   );
@@ -259,44 +285,50 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
             <button type="button" class="btn primary" onClick={returnToRun}>Return to run</button>
           </div>
           <div class="study-layout">
-            <QuestionCard
-              question={peeked}
-              mode={session.mode}
-              committed={session.mode === 'practice' ? peekCommitted : undefined}
-              selected={selected}
-              headingRef={heading}
-              onSelect={(choice) => setSelection({ id: peeked.id, choice })}
-              onCommit={commit}
-            />
-            <ExplanationPane
-              question={peeked}
-              group={groupOf(peeked.group)}
-              entry={data.explanations[peeked.id]}
-              revealed={session.mode === 'study' || peekCommitted !== undefined}
-              refLinks={(peeked.refs ?? []).flatMap((cite) => data.refLinks[cite] ?? [])}
-              cards={cardsFor(data, peeked.id)}
-            />
+            <div class="study-panes">
+              <QuestionCard
+                question={peeked}
+                mode={session.mode}
+                committed={session.mode === 'practice' ? peekCommitted : undefined}
+                selected={selected}
+                headingRef={heading}
+                onSelect={(choice) => setSelection({ id: peeked.id, choice })}
+                onCommit={commit}
+              />
+              <ExplanationPane
+                question={peeked}
+                group={groupOf(peeked.group)}
+                entry={data.explanations[peeked.id]}
+                revealed={revealed}
+                refLinks={(peeked.refs ?? []).flatMap((cite) => data.refLinks[cite] ?? [])}
+                cards={paneCards}
+              />
+            </div>
+            {cardsBelow}
           </div>
         </>
       ) : question && !atEnd ? (
         <div class="study-layout">
-          <QuestionCard
-            question={question}
-            mode={session.mode}
-            committed={session.mode === 'practice' ? committed : undefined}
-            selected={selected}
-            headingRef={heading}
-            onSelect={(choice) => setSelection({ id: question.id, choice })}
-            onCommit={commit}
-          />
-          <ExplanationPane
-            question={question}
-            group={group}
-            entry={data.explanations[question.id]}
-            revealed={session.mode === 'study' || committed !== undefined}
-            refLinks={(question.refs ?? []).flatMap((cite) => data.refLinks[cite] ?? [])}
-            cards={cardsFor(data, question.id)}
-          />
+          <div class="study-panes">
+            <QuestionCard
+              question={question}
+              mode={session.mode}
+              committed={session.mode === 'practice' ? committed : undefined}
+              selected={selected}
+              headingRef={heading}
+              onSelect={(choice) => setSelection({ id: question.id, choice })}
+              onCommit={commit}
+            />
+            <ExplanationPane
+              question={question}
+              group={group}
+              entry={data.explanations[question.id]}
+              revealed={revealed}
+              refLinks={(question.refs ?? []).flatMap((cite) => data.refLinks[cite] ?? [])}
+              cards={paneCards}
+            />
+          </div>
+          {cardsBelow}
         </div>
       ) : (
         <Summary
@@ -332,6 +364,8 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
           subelements={data.subelements}
           questions={data.questions}
           onMode={changeMode}
+          referenceLayout={referenceLayout}
+          onReferenceLayout={changeReferenceLayout}
           onStart={start}
           onJump={jump}
           {...sessionProps}

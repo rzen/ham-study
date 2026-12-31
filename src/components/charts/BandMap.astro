@@ -1,0 +1,136 @@
+---
+import part97 from '../../data/rules/part97.json';
+import { PARTS, bandChart, runs, type Band, type License, type Segment } from '../../lib/charts';
+import SheetFooter from './SheetFooter.astro';
+
+const LICENSES: { id: License; title: string }[] = [
+  { id: 'extra', title: 'Amateur Extra' },
+  { id: 'general', title: 'General' },
+  { id: 'technician', title: 'Technician' },
+];
+const { bands, higher, region } = bandChart;
+const groups = runs(bands, (b) => b.part).map((g) => ({ ...PARTS.find((p) => p.part === g.key)!, bands: g.items }));
+
+const range = (s: { low: string; high: string }) => `${s.low}–${s.high}`;
+const mode = { cw: 'CW only', all: 'all modes', dataonly: 'data only', noimage: 'CW, RTTY, data, phone (no image)', ssb: 'SSB phone', data: '', phone: '' };
+/** Split by license and by mode, with a bar; other bands are said in words. */
+const detailed = (b: Band) => b.part === 'HF' && !b.channels;
+const find = (b: Band, id: License, ...kinds: Segment['kind'][]) => b.use[id].find((s) => kinds.includes(s.kind));
+const rowsOf = (b: Band) => (detailed(b) ? 2 : 1);
+/** Neighbouring lines of one band share its name. */
+const continues = (list: Band[], i: number) => list[i - 1]?.band === list[i]!.band;
+
+/** Percent along the band. */
+const at = (b: Band, mhz: string) => ((Number(mhz) - Number(b.low)) / (Number(b.high) - Number(b.low))) * 100;
+const bar = (b: Band, s: Segment) => `left:${at(b, s.low).toFixed(3)}%;width:${(at(b, s.high) - at(b, s.low)).toFixed(3)}%`;
+const first = (list: Band[], i: number) => i === 0;
+---
+
+<section class="sheet landscape band-map">
+  <header class="sheet-header">
+    <h1>US amateur band map</h1>
+    <p>{region} · rules as of {part97.asOf}</p>
+  </header>
+  <table>
+    <colgroup>
+      <col class="c-spine" /><col class="c-band" /><col class="c-edge" /><col class="c-edge" />
+      {LICENSES.map(({ id }) => <><col class="c-seg" /><col class={id === 'technician' ? 'c-ssb' : 'c-seg'} /></>)}
+      <col class="c-power" />
+    </colgroup>
+    <thead>
+      <tr>
+        <th rowspan="2" class="spine">Spectrum</th>
+        <th rowspan="2" class="band">Band</th>
+        <th colspan="2" class="group">Band edges</th>
+        {LICENSES.map((l) => <th colspan="2" class="license">{l.title}{l.id === 'technician' && <em> HF: 200 W PEP</em>}</th>)}
+        <th rowspan="2" class="power">Maximum power</th>
+      </tr>
+      <tr>
+        <th class="lo">Low</th><th class="hi">High</th>
+        {LICENSES.map((l) => <><th class="seg start"><i class="key data"></i>CW, RTTY, data</th><th class="seg"><i class="key phone"></i>Phone, image</th></>)}
+      </tr>
+    </thead>
+    {groups.map((group) => (
+      <>
+        {group.part === 'HF' && (
+          <tbody class="divider"><tr><td colspan="11"><span>kHz above <strong>3000 kHz = 3 MHz</strong> MHz below</span></td></tr></tbody>
+        )}
+        <tbody class={group.part.toLowerCase()}>
+          {group.bands.map((b, i) => (
+            <>
+              <tr class:list={['line', { cont: continues(group.bands, i) }]}>
+                {first(group.bands, i) && (
+                  <th class="spine" rowspan={group.bands.reduce((n, x) => n + rowsOf(x), 0)}>
+                    <b>{group.part}</b><small>{group.range}</small>
+                  </th>
+                )}
+                <th class="band" rowspan={rowsOf(b)}>{continues(group.bands, i) ? '' : b.band}</th>
+                <td class="lo" rowspan={rowsOf(b)}>{b.low}</td>
+                <td class="hi" rowspan={rowsOf(b)}>{b.high}</td>
+                {detailed(b) ? (
+                  LICENSES.map(({ id }) => {
+                    const low = find(b, id, 'data', 'cw');
+                    const high = find(b, id, 'phone', 'ssb');
+                    return b.use[id].length === 0 ? (
+                      <td colspan="2" rowspan="2" class="seg start none">not available</td>
+                    ) : (
+                      <>
+                        <td class="seg start">{low ? range(low) : '—'}</td>
+                        <td class="seg">
+                          {low?.kind === 'cw' ? <em>CW only</em> : high ? <>{range(high)}{high.kind === 'ssb' && <em> SSB</em>}</> : '—'}
+                        </td>
+                      </>
+                    );
+                  })
+                ) : b.use.technician.length ? (
+                  <td colspan="6" class="words start">
+                    <b>All classes</b>
+                    {b.use.extra.map((s) => <span>{range(s)} <em>{mode[s.kind]}</em></span>)}
+                    {b.note && <small>{b.note}</small>}
+                  </td>
+                ) : (
+                  <>
+                    <td colspan="4" class="words start">
+                      {b.channels && <b>{range(b)} and channels {b.channels.join(', ')}</b>}
+                      {b.use.extra.map((s) => <span>{!b.channels && 'Entire band, '}<em>{mode[s.kind]}</em></span>)}
+                      {b.note && <small>{b.note}</small>}
+                    </td>
+                    <td colspan="2" class="seg start none">not available</td>
+                  </>
+                )}
+                <td class="power" rowspan={rowsOf(b)}>{b.power}</td>
+              </tr>
+              {detailed(b) && (
+                <tr class="bars">
+                  {LICENSES.filter(({ id }) => b.use[id].length).map(({ id }) => (
+                    <td colspan="2" class="start"><div class="bar">{b.use[id].map((s) => <i class={s.kind} style={bar(b, s)} />)}</div></td>
+                  ))}
+                </tr>
+              )}
+            </>
+          ))}
+        </tbody>
+      </>
+    ))}
+  </table>
+  <p class="higher">
+    <strong>Higher bands (GHz), all classes, all modes:</strong>
+    {higher.bands.map((b) => <span><b>{b.band}</b> {range(b)}{b.power && ` (${b.power})`}</span>)}
+    <span>and everything above {higher.above}</span>
+  </p>
+  <div class="legend">
+    <p>
+      <span><i class="key data"></i> CW, RTTY, data</span>
+      <span><i class="key cw"></i> CW only</span>
+      <span><i class="key phone"></i> phone, image</span>
+      <span><i class="key off"></i> not for this class</span>
+      Bars span the band, to scale. <strong>CW is allowed on every frequency you may use</strong>, except 219–220 MHz.
+      All modes: all of these.
+    </p>
+    <p>
+      § 97.3(c): <strong>CW</strong> Morse code · <strong>RTTY</strong> teleprinting · <strong>Data</strong> telemetry, telecommand, computer communications · <strong>Phone</strong> speech and other sound · <strong>Image</strong> facsimile and television.
+      UTC: Utilities Telecom Council. 40 m: phone in 7.075–7.100 only west of 130° W or south of 20° N. Many bands are shared. Novice and Advanced licenses are no longer issued and are not shown. Sources: §§ 97.301, 97.303, 97.305, 97.307, 97.313.
+    </p>
+  </div>
+  <SheetFooter />
+</section>

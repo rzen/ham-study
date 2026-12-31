@@ -1,0 +1,70 @@
+---
+import { availablePools } from '../../data';
+import { PARTS, frequencyLabel, partOf, runs, type ExamChart } from '../../lib/charts';
+import SheetFooter from './SheetFooter.astro';
+
+interface Props { chart: ExamChart }
+const { chart } = Astro.props;
+const pool = availablePools.find((p) => p.pool === chart.pool)!;
+const element = { technician: 2, general: 3, extra: 4 }[chart.pool];
+const date = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });
+
+const groups = runs(chart.rows, partOf).map((g) => ({
+  ...PARTS.find((p) => p.part === g.key)!,
+  count: g.items.length,
+  // rows about no single band form groups of their own
+  bands: runs(g.items, (r) => r.band).map((b) => ({ band: b.items[0]!.band, rows: b.items })),
+}));
+/** The 3000 kHz line goes before the first part above it. */
+const crossing = groups.find((g) => g.from >= 3)?.part;
+const pair = (r: { low?: string; high?: string }) => r.low !== undefined && r.high !== undefined;
+---
+
+<section class={`sheet portrait exam ${chart.pool}`}>
+  <header class="sheet-header">
+    <h1>Exam frequencies: {pool.title}</h1>
+    <p>Element {element} pool {pool.edition.replace('-', '–')} · valid {date(pool.validFrom)} to {date(pool.validThrough)}</p>
+  </header>
+  <table>
+    <colgroup><col class="c-spine" /><col class="c-band" /><col class="c-freq" /><col class="c-freq" /><col /><col class="c-ids" /></colgroup>
+    <thead>
+      <tr>
+        <th class="spine">Spectrum</th><th class="band">Band</th><th colspan="2" class="group">Frequency</th>
+        <th class="fact">What to know</th><th class="ids">Questions</th>
+      </tr>
+    </thead>
+    {groups.map((group) => (
+      <>
+        {group.part === crossing && (
+          <tbody class="divider"><tr><td colspan="6"><span>kHz above <strong>3000 kHz = 3 MHz</strong> MHz below</span></td></tr></tbody>
+        )}
+        <tbody>
+          {group.bands.map((band, b) => band.rows.map((row, i) => (
+            <tr class:list={[i ? 'cont' : 'line', { unbanded: !band.band }]}>
+              {b === 0 && i === 0 && <th class="spine" rowspan={group.count}><b>{group.part}</b><small>{group.range}</small></th>}
+              {band.band ? i === 0 && <th class="band" rowspan={band.rows.length}>{band.band}</th> : <td class="band">—</td>}
+              {pair(row) ? (
+                <><td class="lo">{row.low}</td><td class="hi">{row.high}</td></>
+              ) : (
+                <td colspan="2" class="one">{frequencyLabel(row) ?? <small>Whole band</small>}</td>
+              )}
+              <td class="fact">{row.fact}</td>
+              <td class="ids"><small>{row.questions.join(' ')}</small></td>
+            </tr>
+          )))}
+        </tbody>
+      </>
+    ))}
+  </table>
+  <table class="across">
+    <colgroup><col class="c-bands" /><col /><col class="c-ids" /></colgroup>
+    <thead><tr><th class="bands">Several bands at once</th><th class="fact">What to know</th><th class="ids">Questions</th></tr></thead>
+    <tbody>
+      {chart.across.map((row) => (
+        <tr class="line"><th class="bands">{row.bands}</th><td class="fact">{row.fact}</td><td class="ids"><small>{row.questions.join(' ')}</small></td></tr>
+      ))}
+    </tbody>
+  </table>
+  <p class="legend"><i class="key unbanded"></i>— Not about one band. <slot /></p>
+  <SheetFooter />
+</section>

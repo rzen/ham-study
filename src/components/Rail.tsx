@@ -1,7 +1,8 @@
+import type { ReferenceLayout } from '../lib/referenceLayout';
 import type { ElementTally, RunStats, Tally } from '../lib/stats';
 import type { Mode, PoolSession, Question, RunSettings, Subelement } from '../lib/types';
 import { JumpControl, type JumpProps } from './JumpControl';
-import { FilterField, ModeSwitch, OrderField, ProgressChart, ScopeField, ShortcutList, useRunDraft } from './options';
+import { FilterField, ModeSwitch, OrderField, ProgressChart, ReferenceLayoutSwitch, ScopeField, ShortcutList, useRunDraft } from './options';
 import { SessionButtons, type SessionProps } from './SessionTools';
 import { StudyHistory } from './StudyHistory';
 import { ThemeToggle } from './ThemeToggle';
@@ -15,6 +16,8 @@ interface Props extends SessionProps {
   subelements: Subelement[];
   questions: Question[];
   onMode: (mode: Mode) => void;
+  referenceLayout: ReferenceLayout;
+  onReferenceLayout: (layout: ReferenceLayout) => void;
   onStart: (settings: RunSettings) => void;
   onJump: JumpProps['onJump'];
 }
@@ -76,6 +79,10 @@ export function Rail(p: Props) {
         <section>
           <h3 class="callsign">Session</h3>
           <SessionButtons getStore={p.getStore} onLoad={p.onLoad} tidy={p.tidy} onReset={p.onReset} />
+        </section>
+        <section class="theme-row">
+          <h3 class="callsign">Reference</h3>
+          <ReferenceLayoutSwitch layout={p.referenceLayout} onChange={p.onReferenceLayout} />
         </section>
         <section class="theme-row">
           <h3 class="callsign">Theme</h3>

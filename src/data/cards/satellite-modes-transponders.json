@@ -125,6 +125,12 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "satellite-yagis", "label": "Satellite ground station: Yagis on a rotator that tracks the pass" }
+   ]
+  },
+  {
    "type": "list",
    "items": [
     {

@@ -52,9 +52,11 @@ export type ServedPhoto = PhotoItem &
 
 /** A reference card as served: source links already resolved. */
 export type ServedBlock =
-  | Exclude<CardBlock, { type: 'figure' | 'photos' }>
+  | Exclude<CardBlock, { type: 'figure' | 'photos' | 'html' }>
   /** each item with its file's URL (base path included) and credit */
   | (Omit<Extract<CardBlock, { type: 'photos' }>, 'items'> & { items: ServedPhoto[] })
+  /** html: the sanitized table, to be inlined */
+  | (Extract<CardBlock, { type: 'html' }> & { html: string })
   /** svg: the sanitized drawing, to be inlined */
   | (Extract<CardBlock, { type: 'figure' }> & { svg: string });
 

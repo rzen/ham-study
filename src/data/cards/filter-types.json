@@ -89,6 +89,13 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "cavity-filters", "label": "Six cavity filters, as used at repeaters", "row": "cavity" },
+    { "image": "crystal-filter", "label": "Crystal filter module (10.7 MHz)" }
+   ]
+  },
+  {
    "type": "list",
    "items": [
     {

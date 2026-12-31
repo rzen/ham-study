@@ -1,0 +1,192 @@
+{
+ "pool": "technician",
+ "rows": [
+  {
+   "freq": "1500",
+   "unit": "kHz",
+   "fact": "1500 kHz = 1,500,000 Hz",
+   "questions": ["T5B02"]
+  },
+  {
+   "band": "HF",
+   "low": "3",
+   "high": "30",
+   "unit": "MHz",
+   "fact": "The HF (high frequency) range",
+   "questions": ["T3B10"]
+  },
+  {
+   "band": "80 m",
+   "freq": "3.525",
+   "unit": "MHz",
+   "fact": "3.525 MHz = 3525 kHz",
+   "questions": ["T5B07"]
+  },
+  {
+   "band": "10 m",
+   "fact": "Best for long distance (F region) from dawn to shortly after sunset when sunspot activity is high",
+   "questions": ["T3C09"]
+  },
+  {
+   "band": "10 m",
+   "low": "28.200",
+   "high": "28.300",
+   "unit": "MHz",
+   "fact": "Automatically controlled beacons",
+   "questions": ["T1A06"]
+  },
+  {
+   "band": "10 m",
+   "low": "28.300",
+   "high": "28.500",
+   "unit": "MHz",
+   "fact": "Technician phone. The only HF band where Technicians may use phone",
+   "questions": ["T1B01", "T1B06"]
+  },
+  {
+   "band": "10 m",
+   "freq": "28.400",
+   "unit": "MHz",
+   "fact": "28.400 MHz = 28400 kHz",
+   "questions": ["T5B12"]
+  },
+  {
+   "band": "VHF",
+   "low": "30",
+   "high": "300",
+   "unit": "MHz",
+   "fact": "The VHF (very high frequency) range",
+   "questions": ["T3B08"]
+  },
+  {
+   "low": "30",
+   "edge": "above",
+   "unit": "MHz",
+   "fact": "1500 W PEP is the Technician power limit, apart from some specific restrictions",
+   "questions": ["T1B12"]
+  },
+  {
+   "low": "50",
+   "edge": "above",
+   "unit": "MHz",
+   "fact": "SSB phone is allowed in at least some segment of every amateur band",
+   "questions": ["T1B10"]
+  },
+  {
+   "band": "6 m",
+   "fact": "Best band for meteor scatter",
+   "questions": ["T3C07"]
+  },
+  {
+   "band": "6 m",
+   "freq": "50",
+   "unit": "MHz",
+   "fact": "Lowest maximum permissible RF exposure of the bands asked about",
+   "questions": ["T0C02"]
+  },
+  {
+   "band": "6 m",
+   "low": "50.0",
+   "high": "50.1",
+   "unit": "MHz",
+   "fact": "CW only",
+   "questions": ["T1B07"]
+  },
+  {
+   "band": "6 m",
+   "freq": "52.525",
+   "unit": "MHz",
+   "fact": "A frequency in the 6-meter band",
+   "questions": ["T1B03"]
+  },
+  {
+   "band": "2 m",
+   "fact": "Common repeater offset: plus or minus 600 kHz",
+   "questions": ["T2A01"]
+  },
+  {
+   "band": "2 m",
+   "fact": "A 19-inch vertical is a resonant quarter wave",
+   "questions": ["T9A08"]
+  },
+  {
+   "band": "2 m",
+   "low": "144.0",
+   "high": "144.1",
+   "unit": "MHz",
+   "fact": "CW only",
+   "questions": ["T1B07"]
+  },
+  {
+   "band": "2 m",
+   "freq": "146.520",
+   "unit": "MHz",
+   "fact": "National calling frequency for FM simplex, in the 2-meter band",
+   "questions": ["T2A02", "T1B04"]
+  },
+  {
+   "band": "UHF",
+   "low": "300",
+   "high": "3000",
+   "unit": "MHz",
+   "fact": "The UHF (ultra high frequency) range",
+   "questions": ["T3B09"]
+  },
+  {
+   "low": "400",
+   "edge": "above",
+   "unit": "MHz",
+   "fact": "Type N is the most suitable RF connector",
+   "questions": ["T9B06"]
+  },
+  {
+   "band": "70 cm",
+   "fact": "Common repeater offset: plus or minus 5 MHz",
+   "questions": ["T2A03"]
+  },
+  {
+   "band": "13 cm",
+   "freq": "2425",
+   "unit": "MHz",
+   "fact": "2425 MHz = 2.425 GHz",
+   "questions": ["T5B13"]
+  }
+ ],
+ "across": [
+  {
+   "bands": "80, 40, 15 and 10 m",
+   "fact": "200 W PEP is the limit in the Technician HF segments",
+   "questions": ["T1B11"]
+  },
+  {
+   "bands": "10, 6 and 2 m",
+   "fact": "Technicians may use digital modes such as FT8 on part of each",
+   "questions": ["T1B05"]
+  },
+  {
+   "bands": "10, 6 and 2 m",
+   "fact": "Occasional strong signals from beyond the radio horizon: sporadic E",
+   "questions": ["T3C04"]
+  },
+  {
+   "bands": "10 and 6 m",
+   "fact": "Long distance by the F region at the peak of the sunspot cycle",
+   "questions": ["T3C10"]
+  },
+  {
+   "bands": "10 and 6 m",
+   "fact": "Fog and rain have little effect",
+   "questions": ["T3A12"]
+  },
+  {
+   "bands": "10 m, VHF and UHF",
+   "fact": "Upper sideband is normal for SSB",
+   "questions": ["T8A06"]
+  },
+  {
+   "bands": "70 cm and 2 m",
+   "fact": "Satellite U/V mode: uplink on 70 cm, downlink on 2 m",
+   "questions": ["T8B08"]
+  }
+ ]
+}

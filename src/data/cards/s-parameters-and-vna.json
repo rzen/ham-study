@@ -47,6 +47,12 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "nanovna", "label": "Small two-port vector network analyzer (VNA)" }
+   ]
+  },
+  {
    "type": "table",
    "columns": [
     "Calibration load (SOL)",

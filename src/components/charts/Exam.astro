@@ -1,0 +1,21 @@
+---
+// One pool's chart with its legend.
+import technician from '../../data/charts/technician.json';
+import general from '../../data/charts/general.json';
+import extra from '../../data/charts/extra.json';
+import type { ExamChart } from '../../lib/charts';
+import type { PoolId } from '../../lib/types';
+import ExamFrequencies from './ExamFrequencies.astro';
+
+const { pool } = Astro.props as { pool: PoolId };
+const chart = { technician, general, extra }[pool] as ExamChart;
+const legend = {
+  technician: 'CW: Morse code. PEP: peak envelope power. Phone: voice. SSB: single sideband.',
+  general: 'CW: Morse code. PEP: peak envelope power. LSB, USB: lower and upper sideband. NVIS: near vertical incidence skywave. RTTY: teleprinting.',
+  extra: 'CW: Morse code. EIRP: equivalent isotropic radiated power. LSB, USB: lower and upper sideband. UTC: Utilities Technology Council. PLC: power line carrier.',
+}[pool];
+---
+
+<ExamFrequencies chart={chart}>
+  {legend} Left out: questions where a frequency only sets the scene, and bandwidths not tied to a band.
+</ExamFrequencies>

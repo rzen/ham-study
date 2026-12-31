@@ -54,6 +54,13 @@
       ]
     },
     {
+      "type": "photos",
+      "items": [
+        { "image": "laminated-core-transformer", "label": "Mains transformer with a laminated steel core" },
+        { "image": "toroidal-power-transformer", "label": "Toroidal (ring-core) power transformer" }
+      ]
+    },
+    {
       "type": "text",
       "text": "AC in the primary induces voltage in the secondary by **mutual inductance**; steady DC does not pass. Power out is about power in, so the higher-current winding gets thicker wire. Fed backwards, a 4:1 step-down becomes a 1:4 step-up."
     }

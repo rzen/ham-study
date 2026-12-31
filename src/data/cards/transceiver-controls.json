@@ -134,6 +134,13 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "hf-transceiver", "label": "HF transceiver front panel: large VFO knob, keys such as NOTCH, NB, NR, RIT" },
+    { "image": "morse-paddle", "label": "Paddle for an electronic keyer", "row": "keyer" }
+   ]
+  },
+  {
    "type": "text",
    "text": "Slightly **off frequency**: FM sounds distorted; SSB voices change pitch."
   }

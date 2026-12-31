@@ -1,0 +1,10 @@
+---
+const now = new Date();
+const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+---
+
+<footer class="sheet-footer">
+  <strong>rzen.github.io/ham-study</strong>
+  <span>Not an official FCC or NCVEC document; check the current rules.</span>
+  <span>Generated {today}</span>
+</footer>

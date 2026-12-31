@@ -1,0 +1,519 @@
+{
+ "id": "cw-codes-and-phonetics",
+ "title": "Prosigns, abbreviations, RST and phonetics",
+ "summary": "CW procedure signals, common abbreviations, the RST signal report and the phonetic alphabet.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "**CW prosigns and procedure signals.** T, G or E marks what the Technician, General or Extra pool asks about. For Q signals see “Q signals: the full amateur list”, under Reference."
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Sent",
+    "Meaning",
+    "Exam"
+   ],
+   "rows": [
+    {
+     "key": "ar",
+     "cells": [
+      "AR",
+      "End of message",
+      "G"
+     ]
+    },
+    {
+     "key": "k",
+     "cells": [
+      "K",
+      "Go ahead, any station",
+      ""
+     ]
+    },
+    {
+     "key": "kn",
+     "cells": [
+      "KN",
+      "Go ahead, only the station named",
+      "G"
+     ]
+    },
+    {
+     "key": "bk",
+     "cells": [
+      "BK",
+      "Break: quick back-and-forth, “back to you”",
+      ""
+     ]
+    },
+    {
+     "key": "as",
+     "cells": [
+      "AS",
+      "Wait, stand by",
+      ""
+     ]
+    },
+    {
+     "key": "bt",
+     "cells": [
+      "BT",
+      "Pause or separator between parts",
+      ""
+     ]
+    },
+    {
+     "key": "sk",
+     "cells": [
+      "SK",
+      "End of contact",
+      ""
+     ]
+    },
+    {
+     "key": "cl",
+     "cells": [
+      "CL",
+      "Closing station, going off the air",
+      ""
+     ]
+    },
+    {
+     "key": "sos",
+     "cells": [
+      "SOS",
+      "Distress; for real emergencies only",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "**Common CW abbreviations**"
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Sent",
+    "Meaning"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "CQ",
+      "Calling any station · T G"
+     ]
+    },
+    {
+     "cells": [
+      "DE",
+      "From, this is"
+     ]
+    },
+    {
+     "cells": [
+      "R",
+      "Received"
+     ]
+    },
+    {
+     "cells": [
+      "C",
+      "Yes"
+     ]
+    },
+    {
+     "cells": [
+      "TU",
+      "Thank you"
+     ]
+    },
+    {
+     "cells": [
+      "PSE",
+      "Please"
+     ]
+    },
+    {
+     "cells": [
+      "AGN",
+      "Again"
+     ]
+    },
+    {
+     "cells": [
+      "ES",
+      "And"
+     ]
+    },
+    {
+     "cells": [
+      "UR",
+      "Your, you’re"
+     ]
+    },
+    {
+     "cells": [
+      "HR",
+      "Here, hear"
+     ]
+    },
+    {
+     "cells": [
+      "HW",
+      "How (HW CPY?)"
+     ]
+    },
+    {
+     "cells": [
+      "NR",
+      "Number"
+     ]
+    },
+    {
+     "cells": [
+      "FB",
+      "Fine business, excellent"
+     ]
+    },
+    {
+     "cells": [
+      "OM",
+      "Old man: any male operator"
+     ]
+    },
+    {
+     "cells": [
+      "YL",
+      "Young lady"
+     ]
+    },
+    {
+     "cells": [
+      "XYL",
+      "Wife"
+     ]
+    },
+    {
+     "cells": [
+      "HI",
+      "The telegraph laugh"
+     ]
+    },
+    {
+     "cells": [
+      "WX",
+      "Weather"
+     ]
+    },
+    {
+     "cells": [
+      "ANT",
+      "Antenna"
+     ]
+    },
+    {
+     "cells": [
+      "RIG",
+      "Station equipment"
+     ]
+    },
+    {
+     "cells": [
+      "DX",
+      "Distant stations, foreign countries · G E"
+     ]
+    },
+    {
+     "cells": [
+      "CUL",
+      "See you later"
+     ]
+    },
+    {
+     "cells": [
+      "73",
+      "Best regards"
+     ]
+    },
+    {
+     "cells": [
+      "88",
+      "Love and kisses"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "**RST signal report** (G): Readability 1–5, Strength 1–9, Tone 1–9. CW gets all three (599); phone leaves out tone (“five nine”)."
+  },
+  {
+   "type": "table",
+   "columns": [
+    "No.",
+    "Readability (R)",
+    "Strength (S)"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "1",
+      "Unreadable",
+      "Faint, barely perceptible"
+     ]
+    },
+    {
+     "cells": [
+      "2",
+      "Barely readable, occasional words",
+      "Very weak"
+     ]
+    },
+    {
+     "cells": [
+      "3",
+      "Readable with considerable difficulty",
+      "Weak"
+     ]
+    },
+    {
+     "cells": [
+      "4",
+      "Readable with practically no difficulty",
+      "Fair"
+     ]
+    },
+    {
+     "cells": [
+      "5",
+      "Perfectly readable",
+      "Fairly good"
+     ]
+    },
+    {
+     "cells": [
+      "6",
+      "",
+      "Good"
+     ]
+    },
+    {
+     "cells": [
+      "7",
+      "",
+      "Moderately strong"
+     ]
+    },
+    {
+     "cells": [
+      "8",
+      "",
+      "Strong"
+     ]
+    },
+    {
+     "cells": [
+      "9",
+      "",
+      "Extremely strong"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "No.",
+    "Tone (T), CW only"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "1",
+      "60 Hz AC or less, very rough and broad"
+     ]
+    },
+    {
+     "cells": [
+      "2",
+      "Very rough AC, very harsh"
+     ]
+    },
+    {
+     "cells": [
+      "3",
+      "Rough AC note, rectified, not filtered"
+     ]
+    },
+    {
+     "cells": [
+      "4",
+      "Rough note, some filtering"
+     ]
+    },
+    {
+     "cells": [
+      "5",
+      "Filtered, but strongly ripple-modulated"
+     ]
+    },
+    {
+     "cells": [
+      "6",
+      "Filtered, definite ripple"
+     ]
+    },
+    {
+     "cells": [
+      "7",
+      "Near pure, trace of ripple"
+     ]
+    },
+    {
+     "cells": [
+      "8",
+      "Near perfect, slight modulation"
+     ]
+    },
+    {
+     "cells": [
+      "9",
+      "Perfect tone, no ripple or modulation"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Letters added after the report: **C** chirp, unstable pitch (G); **K** key clicks; **X** the steadiness of crystal control."
+  },
+  {
+   "type": "text",
+   "text": "**Phonetic alphabet** (ITU) (T G). ITU spells **Alfa** and **Juliett**; the exam pool writes “Alpha”."
+  },
+  {
+   "type": "table",
+   "columns": [
+    "A–I",
+    "Word",
+    "J–R",
+    "Word",
+    "S–Z",
+    "Word"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "A",
+      "Alfa",
+      "**J**",
+      "Juliett",
+      "**S**",
+      "Sierra"
+     ]
+    },
+    {
+     "cells": [
+      "B",
+      "Bravo",
+      "**K**",
+      "Kilo",
+      "**T**",
+      "Tango"
+     ]
+    },
+    {
+     "cells": [
+      "C",
+      "Charlie",
+      "**L**",
+      "Lima",
+      "**U**",
+      "Uniform"
+     ]
+    },
+    {
+     "cells": [
+      "D",
+      "Delta",
+      "**M**",
+      "Mike",
+      "**V**",
+      "Victor"
+     ]
+    },
+    {
+     "cells": [
+      "E",
+      "Echo",
+      "**N**",
+      "November",
+      "**W**",
+      "Whiskey"
+     ]
+    },
+    {
+     "cells": [
+      "F",
+      "Foxtrot",
+      "**O**",
+      "Oscar",
+      "**X**",
+      "X-ray"
+     ]
+    },
+    {
+     "cells": [
+      "G",
+      "Golf",
+      "**P**",
+      "Papa",
+      "**Y**",
+      "Yankee"
+     ]
+    },
+    {
+     "cells": [
+      "H",
+      "Hotel",
+      "**Q**",
+      "Quebec",
+      "**Z**",
+      "Zulu"
+     ]
+    },
+    {
+     "cells": [
+      "I",
+      "India",
+      "**R**",
+      "Romeo",
+      "",
+      ""
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "ARRL: Quick Reference Operating Aids (procedure signals, RST, phonetics)",
+   "url": "https://www.arrl.org/quick-reference-operating-aids"
+  },
+  {
+   "label": "ARRL: Ethics and Operating Procedures for the Radio Amateur",
+   "url": "https://www.arrl.org/files/file/DXCC/Eth-operating-EN-ARRL-CORR-JAN-2011.pdf"
+  },
+  {
+   "label": "ARRL Radio Lab Handbook, unit 5 (CW abbreviations)",
+   "url": "https://www.arrl.org/files/file/LabHandbook/RLH%20Unit%205.pdf"
+  },
+  {
+   "label": "ITU-R M.1172, abbreviations and signals",
+   "url": "https://www.itu.int/rec/R-REC-M.1172/en"
+  }
+ ]
+}

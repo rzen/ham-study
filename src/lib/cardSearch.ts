@@ -1,16 +1,24 @@
 // Searching the reference card list. The text of each card is built with the
 // page; the query is matched against it in the browser.
-import type { CardBlock, CardFile } from './cards';
+import type { CardFile } from './cards';
 import { parseRichText, type Inline } from './richtext';
+import { tableText } from './tableMarkup';
+import type { ServedBlock } from './types';
 
 const plain = (nodes: Inline[]): string =>
   nodes.map((n) => (n.type === 'bold' ? plain(n.children) : n.text)).join('');
 
-function blockText(block: CardBlock): string[] {
+/** The parts of a served block that carry words: photos need no file or credit here. */
+type SearchBlock =
+  | Exclude<ServedBlock, { type: 'figure' | 'photos' }>
+  | Extract<CardFile['blocks'][number], { type: 'figure' | 'photos' }>;
+
+function blockText(block: SearchBlock): string[] {
   switch (block.type) {
     case 'table': return [...block.columns, ...block.rows.flatMap((r) => r.cells)];
     case 'list': return block.items.flatMap((i) => [i.term, i.text]);
     case 'formulas': return block.items.flatMap((i) => [i.expr, i.label]);
+    case 'html': return [tableText(block.html)];
     case 'text': return [block.text];
     case 'figure': return [block.alt, block.caption ?? ''];
     case 'photos': return [...block.items.map((i) => i.label), block.caption ?? ''];
@@ -18,7 +26,7 @@ function blockText(block: CardBlock): string[] {
 }
 
 /** Everything a card says, lower-cased and without the bold and code markers. */
-export const cardSearchText = (card: Pick<CardFile, 'id' | 'title' | 'summary' | 'blocks'>): string =>
+export const cardSearchText = (card: Pick<CardFile, 'id' | 'title' | 'summary'> & { blocks: SearchBlock[] }): string =>
   [card.id, card.title, card.summary, ...card.blocks.flatMap(blockText)]
     .map((source) => parseRichText(source).map(plain).join('\n'))
     .join('\n')

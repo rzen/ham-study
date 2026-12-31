@@ -90,6 +90,14 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "dip-ic", "label": "DIP IC, with long through-hole leads", "row": "dip" },
+    { "image": "sot23-transistor", "label": "Surface-mount part (SOT-23 transistor)", "row": "smt" }
+   ],
+   "caption": "Shown at different scales: the surface-mount part is far smaller."
+  },
+  {
    "type": "text",
    "text": "A `10 nH` lead is about `9 Ω` at 144 MHz. Skin depth in copper is roughly `17 µm` at 14 MHz and `5 µm` at 144 MHz."
   }

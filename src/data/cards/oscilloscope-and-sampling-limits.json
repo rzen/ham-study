@@ -33,6 +33,13 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "oscilloscope", "label": "Oscilloscope (analog), showing two traces" },
+    { "image": "oscilloscope-probe", "label": "Scope probe with its ground clip lead" }
+   ]
+  },
+  {
    "type": "formulas",
    "items": [
     {

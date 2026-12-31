@@ -60,6 +60,14 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "toroid-inductor", "label": "Wire-wound toroid inductor" },
+    { "image": "ferrite-bead", "label": "Ferrite bead on a cable", "row": "ferrite" },
+    { "image": "air-core-inductor", "label": "Air-core coil", "row": "air" }
+   ]
+  },
+  {
    "type": "list",
    "items": [
     {

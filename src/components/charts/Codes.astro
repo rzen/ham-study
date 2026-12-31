@@ -1,0 +1,44 @@
+---
+import { cards } from '../../data';
+import { readCodes } from '../../lib/codeCharts';
+import Rich from './Rich.astro';
+import SheetFooter from './SheetFooter.astro';
+
+const card = cards.find((c) => c.id === 'cw-codes-and-phonetics')!;
+const { prosigns, abbreviations, rst, phonetics } = readCodes(card.blocks);
+---
+
+<section class="sheet portrait codes-chart cw-codes">
+  <header class="sheet-header"><h1>{card.title}</h1></header>
+  <div class="pair">
+    <section class="panel-box">
+      <p class="intro"><Rich text={prosigns.intro} /></p>
+      <div class="list">
+        {prosigns.rows.map((r) => <p><b class="code">{r.sent}</b><span>{r.meaning}</span><b class="mark">{r.exam}</b></p>)}
+      </div>
+    </section>
+    <section class="panel-box">
+      <p class="intro"><Rich text={phonetics.intro} /></p>
+      <div class="list letters">
+        {phonetics.rows.map((r) => <p><b class="code">{r.letter}</b><span>{r.word}</span></p>)}
+      </div>
+    </section>
+  </div>
+  <section class="panel-box">
+    <p class="intro"><Rich text={abbreviations.intro} /></p>
+    <div class="list abbreviations">
+      {abbreviations.rows.map((r) => <p><b class="code">{r.sent}</b><span>{r.meaning}</span><b class="mark">{r.exam}</b></p>)}
+    </div>
+  </section>
+  <section class="panel-box">
+    <p class="intro"><Rich text={rst.intro} /></p>
+    <table>
+      <colgroup><col class="c-no" /><col class="c-r" /><col class="c-s" /><col /></colgroup>
+      <thead><tr>{rst.columns.map((c) => <th>{c}</th>)}</tr></thead>
+      <tbody>{rst.rows.map(([no, ...cells]) => <tr class="line"><th><b class="code">{no}</b></th>{cells.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+    </table>
+    <p class="outro"><Rich text={rst.note} /></p>
+  </section>
+  <div class="legend"><p>Sources: {card.sources.map((s) => s.label).join(' · ')}</p></div>
+  <SheetFooter />
+</section>

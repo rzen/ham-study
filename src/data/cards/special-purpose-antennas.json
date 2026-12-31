@@ -76,6 +76,16 @@
      ]
     }
    ]
+  },
+  {
+   "type": "photos",
+   "items": [
+    {
+     "image": "log-periodic-antenna",
+     "label": "Log periodic antenna",
+     "row": "log-periodic"
+    }
+   ]
   }
  ],
  "sources": []

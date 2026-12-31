@@ -81,6 +81,15 @@
      "text": "50 Ω non-inductive resistor on a heat sink: test a transmitter without radiating."
     }
    ]
+  },
+  {
+   "type": "photos",
+   "items": [
+    { "image": "swr-meter", "label": "SWR and power meter" },
+    { "image": "antenna-tuner", "label": "Antenna tuner, beside its box" },
+    { "image": "dummy-load", "label": "Dummy load with finned heat sink" },
+    { "image": "ladder-line", "label": "Window line (ladder line)" }
+   ]
   }
  ],
  "sources": []

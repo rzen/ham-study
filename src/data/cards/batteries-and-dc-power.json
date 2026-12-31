@@ -70,6 +70,26 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    {
+     "image": "nimh-battery",
+     "label": "Nickel-metal hydride AA cells",
+     "row": "nimh"
+    },
+    {
+     "image": "lithium-ion-cells",
+     "label": "Lithium-ion cells (18650 and 21700 sizes)",
+     "row": "li-ion"
+    },
+    {
+     "image": "lead-acid-battery",
+     "label": "Sealed lead-acid batteries",
+     "row": "lead-acid"
+    }
+   ]
+  },
+  {
    "type": "formulas",
    "items": [
     {

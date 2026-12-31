@@ -1,0 +1,244 @@
+{
+ "pool": "extra",
+ "rows": [
+  {
+   "band": "2200 m",
+   "fact": "1 W EIRP is the limit",
+   "questions": ["E1A07"]
+  },
+  {
+   "band": "630 m",
+   "fact": "5 W EIRP is the limit, except in some parts of Alaska",
+   "questions": ["E1A09"]
+  },
+  {
+   "band": "630 m",
+   "fact": "Phone is allowed on the entire band",
+   "questions": ["E1C12"]
+  },
+  {
+   "band": "160 m",
+   "fact": "Long distance needs a path entirely in darkness",
+   "questions": ["E3B05"]
+  },
+  {
+   "band": "80 m",
+   "fact": "An RF exposure evaluation must always be performed",
+   "questions": ["E0A10"]
+  },
+  {
+   "band": "80 m",
+   "freq": "3.505",
+   "unit": "MHz",
+   "fact": "300 Ω in series with 18 µH: point 3 on Figure E5-1",
+   "questions": ["E5C11"]
+  },
+  {
+   "band": "80 m",
+   "freq": "3.56",
+   "unit": "MHz",
+   "fact": "Resonance of 50 µH and 40 pF",
+   "questions": ["E5A02"]
+  },
+  {
+   "band": "75 m",
+   "freq": "3.601",
+   "unit": "MHz",
+   "fact": "Too low for LSB phone: sidebands extend below the phone segment",
+   "questions": ["E1A04"]
+  },
+  {
+   "band": "75 m",
+   "freq": "3.7",
+   "unit": "MHz",
+   "fact": "Q of 118: half-power bandwidth 31.4 kHz",
+   "questions": ["E5A12"]
+  },
+  {
+   "band": "60 m",
+   "fact": "CW on a channel: transmit at its center frequency",
+   "questions": ["E1A06"]
+  },
+  {
+   "band": "60 m",
+   "fact": "Data signals no wider than 2.8 kHz",
+   "questions": ["E1C01"]
+  },
+  {
+   "band": "40 m",
+   "freq": "7.1",
+   "unit": "MHz",
+   "fact": "Q of 150: half-power bandwidth 47.3 kHz",
+   "questions": ["E5A11"]
+  },
+  {
+   "band": "40 m",
+   "freq": "7.12",
+   "unit": "MHz",
+   "fact": "Resonance of 50 µH and 10 pF",
+   "questions": ["E5A10"]
+  },
+  {
+   "band": "30 m",
+   "fact": "Contests generally stay off this band",
+   "questions": ["E2C03"]
+  },
+  {
+   "band": "20 m",
+   "freq": "14",
+   "unit": "MHz",
+   "fact": "400 Ω in series with 38 pF: point 4 on Figure E5-1",
+   "questions": ["E5C10"]
+  },
+  {
+   "band": "20 m",
+   "freq": "14.10",
+   "unit": "MHz",
+   "fact": "A half-wave air-insulated line is about 10.6 meters long",
+   "questions": ["E9F06"]
+  },
+  {
+   "band": "20 m",
+   "freq": "14.1472",
+   "unit": "MHz",
+   "fact": "Highest carrier for a 2.8 kHz wide USB data signal",
+   "questions": ["E1A03"]
+  },
+  {
+   "band": "20 m",
+   "freq": "14.348",
+   "unit": "MHz",
+   "fact": "Too high for a 3 kHz USB signal: its upper 1 kHz is outside the band",
+   "questions": ["E1A01"]
+  },
+  {
+   "band": "15 m",
+   "freq": "21.200",
+   "unit": "MHz",
+   "fact": "300 Ω in series with 19 pF: point 1 on Figure E5-1",
+   "questions": ["E5C12"]
+  },
+  {
+   "low": "28",
+   "high": "148",
+   "unit": "MHz",
+   "fact": "Best range for meteor scatter",
+   "questions": ["E3A09"]
+  },
+  {
+   "high": "29.0",
+   "edge": "below",
+   "unit": "MHz",
+   "fact": "Angle modulation: modulation index no higher than 1.0",
+   "questions": ["E1C09"]
+  },
+  {
+   "high": "30",
+   "edge": "below",
+   "unit": "MHz",
+   "fact": "Spurious emissions at least 43 dB below the fundamental",
+   "questions": ["E1C10"]
+  },
+  {
+   "high": "30",
+   "edge": "below",
+   "unit": "MHz",
+   "fact": "Data emissions use FSK",
+   "questions": ["E2E01"]
+  },
+  {
+   "low": "30",
+   "high": "300",
+   "unit": "MHz",
+   "fact": "Human RF exposure limits are most restrictive",
+   "questions": ["E0A03"]
+  },
+  {
+   "high": "144",
+   "edge": "below",
+   "unit": "MHz",
+   "fact": "A dealer may sell an amplifier without FCC certification if an amateur built or modified it for an amateur station",
+   "questions": ["E1F03"]
+  },
+  {
+   "band": "2 m",
+   "fact": "The only VHF band with space station frequencies",
+   "questions": ["E1D08"]
+  },
+  {
+   "low": "222",
+   "edge": "above",
+   "unit": "MHz",
+   "fact": "The only frequencies where spread spectrum is allowed",
+   "questions": ["E1F01"]
+  },
+  {
+   "high": "300",
+   "edge": "below",
+   "unit": "MHz",
+   "fact": "Separate E and H exposure limits: the body reacts to both, reflections vary the field, and peaks differ in place",
+   "questions": ["E0A06"]
+  },
+  {
+   "band": "70 cm",
+   "fact": "A repeater must stop or mitigate interference to radiolocation",
+   "questions": ["E1B04"]
+  },
+  {
+   "band": "70 cm",
+   "fact": "Analog TV sets can receive fast-scan TV on channels shared with cable TV",
+   "questions": ["E2B08"]
+  },
+  {
+   "band": "70 cm",
+   "low": "420",
+   "high": "430",
+   "unit": "MHz",
+   "fact": "No transmitting north of Line A (contiguous 48 states)",
+   "questions": ["E1F05"]
+  },
+  {
+   "freq": "5.8",
+   "unit": "GHz",
+   "fact": "Smallest first Fresnel zone of the bands asked about",
+   "questions": ["E9A08"]
+  }
+ ],
+ "across": [
+  {
+   "bands": "2200 and 630 m",
+   "fact": "First give the UTC your call sign and station coordinates. Operate after 30 days unless told you are within 1 km of PLC systems on those frequencies",
+   "questions": ["E1C03", "E1C07"]
+  },
+  {
+   "bands": "160 and 80 m",
+   "fact": "Receiving antennas: directivity matters much more than losses",
+   "questions": ["E9H02"]
+  },
+  {
+   "bands": "40 and 20 m",
+   "fact": "Long-path propagation is most frequent",
+   "questions": ["E3B06"]
+  },
+  {
+   "bands": "40, 20, 15 and 10 m",
+   "fact": "HF bands with space station frequencies (the rule also lists 17 and 12 m)",
+   "questions": ["E1D07"]
+  },
+  {
+   "bands": "70 and 13 cm",
+   "fact": "UHF bands with space station frequencies",
+   "questions": ["E1D09"]
+  },
+  {
+   "bands": "23 and 13 cm",
+   "fact": "Called L band (23 cm) and S band (13 cm)",
+   "questions": ["E2A09"]
+  },
+  {
+   "bands": "Lower band edge",
+   "fact": "LSB phone: displayed carrier at least 3 kHz above it",
+   "questions": ["E1A02"]
+  }
+ ]
+}

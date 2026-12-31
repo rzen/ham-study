@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { rowKeys, validateCard } from '../src/lib/cards';
+import { tableRows } from './cardTables';
 import { MAX_PHOTO_BYTES, allowedLicense, validateCredit } from '../src/lib/photos';
 
 const cardsDir = new URL('../src/data/cards/', import.meta.url);
@@ -28,7 +29,7 @@ describe('card photo files', () => {
   });
 
   it('mark only rows of their own card', () => {
-    for (const { card, item } of shown) if (item.row) expect(rowKeys(card), card.id).toContain(item.row);
+    for (const { card, item } of shown) if (item.row) expect(rowKeys(card, tableRows), card.id).toContain(item.row);
   });
 
   it.each(names)('%s is licensed, sourced, small and what it says it is', (name) => {

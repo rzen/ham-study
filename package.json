@@ -17,7 +17,9 @@
     "import:rules": "node scripts/import-rules.mjs",
     "cards:attach": "node scripts/attach-cards.mjs",
     "cards:figure": "node --disable-warning=ExperimentalWarning scripts/card-figure.mjs",
-    "cards:photo": "node --disable-warning=ExperimentalWarning scripts/card-photo.mjs"
+    "cards:photo": "node --disable-warning=ExperimentalWarning scripts/card-photo.mjs",
+    "charts:candidates": "node scripts/chart-candidates.mjs",
+    "charts:pdf": "node --disable-warning=ExperimentalWarning scripts/charts-pdf.mjs"
   },
   "dependencies": {
     "@astrojs/preact": "^6.1.7",

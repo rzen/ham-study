@@ -75,6 +75,13 @@
      "text": "Reads RMS correctly for sine and non-sine signals, within its limits"
     }
    ]
+  },
+  {
+   "type": "photos",
+   "items": [
+    { "image": "oscilloscope", "label": "Oscilloscope: time domain" },
+    { "image": "spectrum-analyzer", "label": "Spectrum analyzer: frequency domain" }
+   ]
   }
  ],
  "sources": []

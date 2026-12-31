@@ -1,0 +1,445 @@
+{
+ "region": "ITU Region 2",
+ "bands": [
+  {
+   "band": "2200 m",
+   "part": "LF",
+   "unit": "kHz",
+   "low": "135.7",
+   "high": "137.8",
+   "use": {
+    "extra": [
+     {"kind": "all", "low": "135.7", "high": "137.8"}
+    ],
+    "general": [
+     {"kind": "all", "low": "135.7", "high": "137.8"}
+    ],
+    "technician": []
+   },
+   "power": "1 W EIRP",
+   "note": "Fixed stations only; notify UTC 30 days before."
+  },
+  {
+   "band": "630 m",
+   "part": "MF",
+   "unit": "kHz",
+   "low": "472",
+   "high": "479",
+   "use": {
+    "extra": [
+     {"kind": "all", "low": "472", "high": "479"}
+    ],
+    "general": [
+     {"kind": "all", "low": "472", "high": "479"}
+    ],
+    "technician": []
+   },
+   "power": "5 W EIRP",
+   "note": "Fixed stations only; notify UTC 30 days before. Transmitter 500 W PEP at most; 1 W EIRP in Alaska within 800 km of Russia."
+  },
+  {
+   "band": "160 m",
+   "part": "MF",
+   "unit": "kHz",
+   "low": "1800",
+   "high": "2000",
+   "use": {
+    "extra": [
+     {"kind": "all", "low": "1800", "high": "2000"}
+    ],
+    "general": [
+     {"kind": "all", "low": "1800", "high": "2000"}
+    ],
+    "technician": []
+   },
+   "power": "1.5 kW PEP"
+  },
+  {
+   "band": "80 m",
+   "part": "HF",
+   "unit": "MHz",
+   "low": "3.500",
+   "high": "3.600",
+   "use": {
+    "extra": [
+     {"kind": "data", "low": "3.500", "high": "3.600"}
+    ],
+    "general": [
+     {"kind": "data", "low": "3.525", "high": "3.600"}
+    ],
+    "technician": [
+     {"kind": "cw", "low": "3.525", "high": "3.600"}
+    ]
+   },
+   "power": "1.5 kW PEP"
+  },
+  {
+   "band": "75 m",
+   "part": "HF",
+   "unit": "MHz",
+   "low": "3.600",
+   "high": "4.000",
+   "use": {
+    "extra": [
+     {"kind": "phone", "low": "3.600", "high": "4.000"}
+    ],
+    "general": [
+     {"kind": "phone", "low": "3.800", "high": "4.000"}
+    ],
+    "technician": []
+   },
+   "power": "1.5 kW PEP"
+  },
+  {
+   "band": "60 m",
+   "part": "HF",
+   "unit": "MHz",
+   "low": "5.3515",
+   "high": "5.3665",
+   "use": {
+    "extra": [
+     {"kind": "noimage", "low": "5.3515", "high": "5.3665"}
+    ],
+    "general": [
+     {"kind": "noimage", "low": "5.3515", "high": "5.3665"}
+    ],
+    "technician": []
+   },
+   "power": "9.15 W ERP; channels 100 W",
+   "channels": ["5.332", "5.348", "5.373", "5.405"],
+   "note": "Channel centers shown. Up to 2.8 kHz wide."
+  },
+  {
+   "band": "40 m",
+   "part": "HF",
+   "unit": "MHz",
+   "low": "7.000",
+   "high": "7.300",
+   "use": {
+    "extra": [
+     {"kind": "data", "low": "7.000", "high": "7.125"},
+     {"kind": "phone", "low": "7.125", "high": "7.300"}
+    ],
+    "general": [
+     {"kind": "data", "low": "7.025", "high": "7.125"},
+     {"kind": "phone", "low": "7.175", "high": "7.300"}
+    ],
+    "technician": [
+     {"kind": "cw", "low": "7.025", "high": "7.125"}
+    ]
+   },
+   "power": "1.5 kW PEP"
+  },
+  {
+   "band": "30 m",
+   "part": "HF",
+   "unit": "MHz",
+   "low": "10.100",
+   "high": "10.150",
+   "use": {
+    "extra": [
+     {"kind": "data", "low": "10.100", "high": "10.150"}
+    ],
+    "general": [
+     {"kind": "data", "low": "10.100", "high": "10.150"}
+    ],
+    "technician": []
+   },
+   "power": "200 W PEP"
+  },
+  {
+   "band": "20 m",
+   "part": "HF",
+   "unit": "MHz",
+   "low": "14.000",
+   "high": "14.350",
+   "use": {
+    "extra": [
+     {"kind": "data", "low": "14.000", "high": "14.150"},
+     {"kind": "phone", "low": "14.150", "high": "14.350"}
+    ],
+    "general": [
+     {"kind": "data", "low": "14.025", "high": "14.150"},
+     {"kind": "phone", "low": "14.225", "high": "14.350"}
+    ],
+    "technician": []
+   },
+   "power": "1.5 kW PEP"
+  },
+  {
+   "band": "17 m",
+   "part": "HF",
+   "unit": "MHz",
+   "low": "18.068",
+   "high": "18.168",
+   "use": {
+    "extra": [
+     {"kind": "data", "low": "18.068", "high": "18.110"},
+     {"kind": "phone", "low": "18.110", "high": "18.168"}
+    ],
+    "general": [
+     {"kind": "data", "low": "18.068", "high": "18.110"},
+     {"kind": "phone", "low": "18.110", "high": "18.168"}
+    ],
+    "technician": []
+   },
+   "power": "1.5 kW PEP"
+  },
+  {
+   "band": "15 m",
+   "part": "HF",
+   "unit": "MHz",
+   "low": "21.000",
+   "high": "21.450",
+   "use": {
+    "extra": [
+     {"kind": "data", "low": "21.000", "high": "21.200"},
+     {"kind": "phone", "low": "21.200", "high": "21.450"}
+    ],
+    "general": [
+     {"kind": "data", "low": "21.025", "high": "21.200"},
+     {"kind": "phone", "low": "21.275", "high": "21.450"}
+    ],
+    "technician": [
+     {"kind": "cw", "low": "21.025", "high": "21.200"}
+    ]
+   },
+   "power": "1.5 kW PEP"
+  },
+  {
+   "band": "12 m",
+   "part": "HF",
+   "unit": "MHz",
+   "low": "24.890",
+   "high": "24.990",
+   "use": {
+    "extra": [
+     {"kind": "data", "low": "24.890", "high": "24.930"},
+     {"kind": "phone", "low": "24.930", "high": "24.990"}
+    ],
+    "general": [
+     {"kind": "data", "low": "24.890", "high": "24.930"},
+     {"kind": "phone", "low": "24.930", "high": "24.990"}
+    ],
+    "technician": []
+   },
+   "power": "1.5 kW PEP"
+  },
+  {
+   "band": "10 m",
+   "part": "HF",
+   "unit": "MHz",
+   "low": "28.000",
+   "high": "29.700",
+   "use": {
+    "extra": [
+     {"kind": "data", "low": "28.000", "high": "28.300"},
+     {"kind": "phone", "low": "28.300", "high": "29.700"}
+    ],
+    "general": [
+     {"kind": "data", "low": "28.000", "high": "28.300"},
+     {"kind": "phone", "low": "28.300", "high": "29.700"}
+    ],
+    "technician": [
+     {"kind": "data", "low": "28.000", "high": "28.300"},
+     {"kind": "ssb", "low": "28.300", "high": "28.500"}
+    ]
+   },
+   "power": "1.5 kW PEP"
+  },
+  {
+   "band": "6 m",
+   "part": "VHF",
+   "unit": "MHz",
+   "low": "50",
+   "high": "54",
+   "use": {
+    "extra": [
+     {"kind": "cw", "low": "50.0", "high": "50.1"},
+     {"kind": "all", "low": "50.1", "high": "54"}
+    ],
+    "general": [
+     {"kind": "cw", "low": "50.0", "high": "50.1"},
+     {"kind": "all", "low": "50.1", "high": "54"}
+    ],
+    "technician": [
+     {"kind": "cw", "low": "50.0", "high": "50.1"},
+     {"kind": "all", "low": "50.1", "high": "54"}
+    ]
+   },
+   "power": "1.5 kW PEP"
+  },
+  {
+   "band": "2 m",
+   "part": "VHF",
+   "unit": "MHz",
+   "low": "144",
+   "high": "148",
+   "use": {
+    "extra": [
+     {"kind": "cw", "low": "144.0", "high": "144.1"},
+     {"kind": "all", "low": "144.1", "high": "148"}
+    ],
+    "general": [
+     {"kind": "cw", "low": "144.0", "high": "144.1"},
+     {"kind": "all", "low": "144.1", "high": "148"}
+    ],
+    "technician": [
+     {"kind": "cw", "low": "144.0", "high": "144.1"},
+     {"kind": "all", "low": "144.1", "high": "148"}
+    ]
+   },
+   "power": "1.5 kW PEP"
+  },
+  {
+   "band": "1.25 m",
+   "part": "VHF",
+   "unit": "MHz",
+   "low": "219",
+   "high": "220",
+   "use": {
+    "extra": [
+     {"kind": "dataonly", "low": "219", "high": "220"}
+    ],
+    "general": [
+     {"kind": "dataonly", "low": "219", "high": "220"}
+    ],
+    "technician": [
+     {"kind": "dataonly", "low": "219", "high": "220"}
+    ]
+   },
+   "power": "50 W PEP",
+   "note": "Fixed message-forwarding stations only; give notice 30 days before."
+  },
+  {
+   "band": "1.25 m",
+   "part": "VHF",
+   "unit": "MHz",
+   "low": "222",
+   "high": "225",
+   "use": {
+    "extra": [
+     {"kind": "all", "low": "222", "high": "225"}
+    ],
+    "general": [
+     {"kind": "all", "low": "222", "high": "225"}
+    ],
+    "technician": [
+     {"kind": "all", "low": "222", "high": "225"}
+    ]
+   },
+   "power": "1.5 kW PEP"
+  },
+  {
+   "band": "70 cm",
+   "part": "UHF",
+   "unit": "MHz",
+   "low": "420",
+   "high": "450",
+   "use": {
+    "extra": [
+     {"kind": "all", "low": "420", "high": "450"}
+    ],
+    "general": [
+     {"kind": "all", "low": "420", "high": "450"}
+    ],
+    "technician": [
+     {"kind": "all", "low": "420", "high": "450"}
+    ]
+   },
+   "power": "1.5 kW PEP",
+   "note": "No transmitting in 420–430 north of Line A. 50 W PEP near some military bases."
+  },
+  {
+   "band": "33 cm",
+   "part": "UHF",
+   "unit": "MHz",
+   "low": "902",
+   "high": "928",
+   "use": {
+    "extra": [
+     {"kind": "all", "low": "902", "high": "928"}
+    ],
+    "general": [
+     {"kind": "all", "low": "902", "high": "928"}
+    ],
+    "technician": [
+     {"kind": "all", "low": "902", "high": "928"}
+    ]
+   },
+   "power": "1.5 kW PEP",
+   "note": "Closed in parts of TX, NM, CO and WY. 50 W PEP near White Sands."
+  },
+  {
+   "band": "23 cm",
+   "part": "UHF",
+   "unit": "MHz",
+   "low": "1240",
+   "high": "1300",
+   "use": {
+    "extra": [
+     {"kind": "all", "low": "1240", "high": "1300"}
+    ],
+    "general": [
+     {"kind": "all", "low": "1240", "high": "1300"}
+    ],
+    "technician": [
+     {"kind": "all", "low": "1240", "high": "1300"}
+    ]
+   },
+   "power": "1.5 kW PEP"
+  },
+  {
+   "band": "13 cm",
+   "part": "UHF",
+   "unit": "MHz",
+   "low": "2300",
+   "high": "2310",
+   "use": {
+    "extra": [
+     {"kind": "all", "low": "2300", "high": "2310"}
+    ],
+    "general": [
+     {"kind": "all", "low": "2300", "high": "2310"}
+    ],
+    "technician": [
+     {"kind": "all", "low": "2300", "high": "2310"}
+    ]
+   },
+   "power": "1.5 kW PEP"
+  },
+  {
+   "band": "13 cm",
+   "part": "UHF",
+   "unit": "MHz",
+   "low": "2390",
+   "high": "2450",
+   "use": {
+    "extra": [
+     {"kind": "all", "low": "2390", "high": "2450"}
+    ],
+    "general": [
+     {"kind": "all", "low": "2390", "high": "2450"}
+    ],
+    "technician": [
+     {"kind": "all", "low": "2390", "high": "2450"}
+    ]
+   },
+   "power": "1.5 kW PEP"
+  }
+ ],
+ "higher": {
+  "unit": "GHz",
+  "above": "275",
+  "bands": [
+   {"band": "5 cm", "low": "5.650", "high": "5.925"},
+   {"band": "3 cm", "low": "10.0", "high": "10.5"},
+   {"band": "1.2 cm", "low": "24.00", "high": "24.25"},
+   {"band": "6 mm", "low": "47.0", "high": "47.2"},
+   {"band": "4 mm", "low": "76", "high": "81", "power": "316 W EIRP"},
+   {"band": "2.5 mm", "low": "122.25", "high": "123.00"},
+   {"band": "2 mm", "low": "134", "high": "141"},
+   {"band": "1 mm", "low": "241", "high": "250"}
+  ]
+ }
+}

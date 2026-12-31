@@ -88,6 +88,12 @@
      ]
     }
    ]
+  },
+  {
+   "type": "photos",
+   "items": [
+    { "image": "hf-transceiver", "label": "HF transceiver", "row": "transceiver" }
+   ]
   }
  ],
  "sources": []

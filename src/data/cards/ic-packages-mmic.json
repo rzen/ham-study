@@ -62,6 +62,17 @@
    ]
   },
   {
+   "type": "photos",
+   "items": [
+    { "image": "dip-ic", "label": "DIP integrated circuit", "row": "dip" },
+    { "image": "to220-regulator", "label": "TO-220 package", "row": "to-220" },
+    { "image": "resistor", "label": "Axial leads (on a resistor)", "row": "axial-radial" },
+    { "image": "sot23-transistor", "label": "SOT-23, much enlarged", "row": "sot" },
+    { "image": "plcc-ic", "label": "PLCC on a circuit board", "row": "plcc" },
+    { "image": "bga-chip", "label": "BGA, seen from underneath", "row": "bga" }
+   ]
+  },
+  {
    "type": "text",
    "text": "At RF, **surface mount** wins: smaller circuit area, shorter traces and less parasitic inductance and capacitance."
   },

@@ -1,0 +1,37 @@
+---
+import { cards } from '../../data';
+import { readCaption, readSignals } from '../../lib/codeCharts';
+import Rich from './Rich.astro';
+import SheetFooter from './SheetFooter.astro';
+
+const card = cards.find((c) => c.id === 'q-signals-full')!;
+const html = card.blocks.flatMap((b) => (b.type === 'html' ? [b.html] : [])).join('');
+const signals = readSignals(html);
+const notes = card.blocks.flatMap((b) => (b.type === 'text' ? [b.text] : []));
+---
+
+<section class="sheet portrait codes-chart q-signals">
+  <header class="sheet-header">
+    <h1>{card.title}</h1>
+    <p>As a question, as a statement, in everyday use</p>
+  </header>
+  <div class="signals">
+    {signals.map((s) => (
+      <div class:list={['signal', { common: s.common }]}>
+        <b class="code">{s.code}</b>
+        <span class="dot">{s.common ? '●' : ''}</span>
+        <div>
+          {s.ask && <p class="ask">{s.ask}</p>}
+          <p>{s.say}</p>
+          {s.everyday && <p><em>{s.everyday}</em></p>}
+        </div>
+        <b class="mark">{s.exam}</b>
+      </div>
+    ))}
+  </div>
+  <div class="legend">
+    <p>{readCaption(html)} {notes.map((text) => <><Rich text={text} />{' '}</>)}</p>
+    <p>Sources: {card.sources.map((s) => s.label).join(' · ')}</p>
+  </div>
+  <SheetFooter />
+</section>

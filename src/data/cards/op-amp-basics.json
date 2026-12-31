@@ -5,6 +5,12 @@
  "blocks": [
   {"type": "figure", "name": "op-amp-basics", "alt": "Inverting amplifier as in Figure E7-3: the input V in goes through R1 to the minus input of the op-amp, the feedback resistor RF runs from the output back to the minus input, and the plus input is grounded. The output is inverted and gain = −RF / R1.", "caption": "The Figure E7-3 inverting amplifier."},
   {
+   "type": "photos",
+   "items": [
+    { "image": "dip-op-amp", "label": "µA741 op-amp chip in a 14-pin DIP package" }
+   ]
+  },
+  {
    "type": "table",
    "columns": [
     "Property",
