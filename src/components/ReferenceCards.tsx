@@ -180,13 +180,13 @@ export function CardBody({ card, row }: ShownCard) {
 }
 
 /** `below`: on its own at full width, rather than inside the explanation pane. */
-export function ReferenceSection({ cards, below = false, fading = false }: { cards: ShownCard[]; below?: boolean; fading?: boolean }) {
+export function ReferenceSection({ cards, below = false }: { cards: ShownCard[]; below?: boolean }) {
   if (!cards.length) return null;
   const Heading = below ? 'h2' : 'h3';
   const Title = below ? 'h3' : 'h4';
   const full = fullRows(cards.map((c) => c.card));
   return (
-    <section class={`reference ${below ? 'below' : ''} ${fading ? 'reveal-in' : ''}`} aria-label="Reference">
+    <section class={below ? 'reference below' : 'reference'} aria-label="Reference">
       <Heading class="callsign">Reference</Heading>
       {cards.map(({ card, row }, i) => (
         <article key={card.id} class={below && full[i] ? 'ref-card full' : 'ref-card'}>

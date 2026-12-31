@@ -220,11 +220,11 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
   };
 
   const flagged = shown && (peeked || !atEnd) ? session.flags[shown.id]?.flag : undefined;
-  /** in practice mode nothing is explained until the answer is committed; in study mode, after a moment */
-  const revealed = studying ? reveal !== 'waiting' : (peeked ? peekCommitted : committed) !== undefined;
+  /** in practice mode nothing is explained until the answer is committed */
+  const revealed = studying || (peeked ? peekCommitted : committed) !== undefined;
   const shownCards = shown ? cardsFor(data, shown.id) : [];
   const paneCards = referenceLayout === 'beside' ? shownCards : [];
-  const cardsBelow = shown && referenceLayout === 'below' && revealed && <ReferenceSection key={shown.id} cards={shownCards} below fading={delayed === 'entering'} />;
+  const cardsBelow = shown && referenceLayout === 'below' && revealed && <ReferenceSection key={shown.id} cards={shownCards} below />;
   const noQuestion = !peeked && (atEnd || !question);
   const jumpProps: JumpProps = { session, questions: data.questions, subelements: data.subelements, onJump: jump };
   const actions = (
@@ -311,7 +311,6 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
                 question={peeked}
                 entry={data.explanations[peeked.id]}
                 revealed={revealed}
-                delayed={delayed}
                 refLinks={(peeked.refs ?? []).flatMap((cite) => data.refLinks[cite] ?? [])}
                 cards={paneCards}
               />
@@ -338,7 +337,6 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
               question={question}
               entry={data.explanations[question.id]}
               revealed={revealed}
-              delayed={delayed}
               refLinks={(question.refs ?? []).flatMap((cite) => data.refLinks[cite] ?? [])}
               cards={paneCards}
             />

@@ -542,10 +542,10 @@
     background: var(--good-soft);
   }
   /* 350ms: REVEAL_FADE_MS in lib/reveal.ts */
-  .reveal-in, .answer.revealing::before, .answer.revealing .verdict { animation: reveal-in 350ms ease-out both; }
+  .answer.revealing::before, .answer.revealing .verdict { animation: reveal-in 350ms ease-out both; }
   @keyframes reveal-in { from { opacity: 0; } }
   @media (prefers-reduced-motion: reduce) {
-    .reveal-in, .answer.revealing::before, .answer.revealing .verdict { animation: none; }
+    .answer.revealing::before, .answer.revealing .verdict { animation: none; }
   }
 
   .feedback { display: flex; align-items: center; gap: 0.4rem; margin-top: 0.75rem; font-weight: 700; }
