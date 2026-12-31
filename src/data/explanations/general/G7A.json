@@ -1,0 +1,44 @@
+{
+  "G7A01": {
+    "why": "The filter capacitors in a power supply can hold a dangerous voltage long after you switch off. A **bleeder resistor** connected across them gives that charge a path to drain away.\n\nIt is a safety aid, but still check that capacitors are discharged before touching anything inside."
+  },
+  "G7A02": {
+    "why": "A rectifier's output is bumpy DC, and the **filter** smooths it. **Capacitors** store charge to fill in the dips in voltage, and **inductors** (chokes) resist changes in current.\n\nDiodes do the rectifying, and transformers change the AC voltage; neither is part of the filter."
+  },
+  "G7A03": {
+    "why": "With a **center-tapped** transformer (a connection to the middle of the secondary winding), each half of the winding feeds one diode. The diodes take turns, so both halves of the AC cycle are used: that is **full-wave** rectification.\n\nA full-wave **bridge** gets the same result with four diodes and needs no center tap."
+  },
+  "G7A04": {
+    "why": "A diode passes current one way only, so a **single diode** passes one half of each AC cycle and blocks the other. That is a half-wave rectifier.\n\nIts gaps make it weaker than full-wave: ripple is at the line frequency (not twice it) and it is less suited to heavy current."
+  },
+  "G7A05": {
+    "why": "One full AC cycle is 360 degrees: a positive half and a negative half. A half-wave rectifier uses only one of those halves, which is **180 degrees**."
+  },
+  "G7A06": {
+    "why": "A full-wave rectifier flips the negative half of the cycle so it flows the same direction as the positive half. Both halves are used, so the whole **360 degrees** is converted."
+  },
+  "G7A07": {
+    "why": "A full-wave rectifier turns every half cycle into a positive bump. One input cycle makes two bumps, so the output is a series of **DC pulses at twice the input frequency**: 60 Hz in gives 120 pulses per second.\n\nIt only becomes steady DC after a filter smooths it."
+  },
+  "G7A08": {
+    "why": "A **switchmode** supply chops power on and off tens of thousands of times per second or more. At high frequency, transformers, inductors and capacitors can store less energy per cycle, so they can be much **smaller and lighter** than the 60 Hz parts in a linear supply.\n\nThe price is a more complex circuit that can generate radio noise."
+  },
+  "G7A09": {
+    "why": "Symbol 1 is the circle containing a straight vertical bar (the **channel**) with two leads coming off one side of it (drain and source) and a single lead with an arrowhead touching the other side (the **gate**). That is a junction field effect transistor.\n\nSymbol 2, also in a circle, is a bipolar transistor: its two side leads meet the bar at a slant.",
+    "tip": "FET: leads meet the bar squarely. Bipolar: leads meet it at an angle."
+  },
+  "G7A10": {
+    "why": "Symbol 5 is a diode (triangle and bar) whose bar has its ends **bent** in opposite directions, a little like a letter Z. That marks a **Zener diode**, used here to hold a steady voltage.\n\nSymbol 4 is a diode joined to a capacitor plate (a varactor), and symbol 3 is an ordinary diode.",
+    "tip": "Z-shaped bar: Zener."
+  },
+  "G7A11": {
+    "why": "Symbol 2 is a bipolar junction transistor: a bar with the base lead on one side and two slanted leads (collector and emitter) on the other. The arrow on the emitter points **outward**, away from the base, which means **NPN**.\n\nA PNP transistor's arrow points inward.",
+    "tip": "NPN: Not Pointing iN."
+  },
+  "G7A12": {
+    "why": "Symbol 6 shows two coils side by side (primary and secondary) with **two straight parallel lines** between them. The two coils make it a transformer, and the lines stand for a solid core.\n\nAn air-core transformer is drawn without those lines."
+  },
+  "G7A13": {
+    "why": "Symbol 7 is a single coil (a row of loops) with an extra connection brought out from partway along the winding. That extra connection is a **tap**, so this is a tapped inductor.\n\nSymbol 6 has two separate coils and is a transformer. Symbol 11 is a zigzag with an arrow: a variable resistor (potentiometer)."
+  }
+}

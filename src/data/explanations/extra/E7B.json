@@ -1,0 +1,40 @@
+{
+  "E7B01": {
+    "why": "The class of an amplifier describes how much of the 360 degree signal cycle the active device conducts: Class A the whole cycle, Class B exactly 180 degrees, Class C less than 180 degrees.\n\n**Class AB** sits between A and B, so each device conducts more than 180 but less than 360 degrees. In push-pull the two devices overlap slightly around the zero crossing, which reduces the crossover distortion of pure Class B while staying more efficient than Class A.",
+    "tip": "A = 360°, AB = between, B = 180°, C = under 180°."
+  },
+  "E7B02": {
+    "why": "In **Class D** the transistors are used as switches, turned fully on or fully off at a rate much higher than the signal frequency, typically by pulse-width modulation. A switch that is fully on has little voltage across it and one that is off carries no current, so little power is wasted as heat. A filter then recovers the wanted signal.\n\nThe D does not stand for digital, differential or drift."
+  },
+  "E7B03": {
+    "why": "A switching amplifier produces something close to a square wave, which contains strong energy at **harmonics** of the operating frequency as well as the fundamental. A low-pass or band-pass output filter removes the harmonics, leaving a clean sine wave and keeping the transmitter from radiating spurious signals."
+  },
+  "E7B04": {
+    "why": "A **Class A** stage must reproduce the whole cycle, so the transistor may never turn fully off (cutoff) or fully on (saturation). Setting the no-signal operating point, or Q point, about halfway between the two gives the output equal room to swing up and down before it clips.\n\nA point at zero bias current would be cutoff, which gives Class B behaviour."
+  },
+  "E7B05": {
+    "why": "Power amplifiers can oscillate when some output gets back to the input, or when stray inductance and capacitance form unintended resonant circuits.\n\n**Neutralization** feeds back a small out-of-phase signal to cancel the feedback through the device's internal capacitance. **Parasitic suppressors**, such as a small coil in parallel with a resistor or ferrite beads, damp oscillations at unwanted, usually VHF, frequencies.\n\nTuning for minimum loading or maximum power does not remove the feedback path."
+  },
+  "E7B06": {
+    "why": "In a grounded-grid amplifier the grid is held at RF ground and the drive is applied to the **cathode**. The input therefore has to supply essentially the whole cathode current, which means a **low input impedance**, often close enough to 50 Ω to be easy to drive.\n\nThe grounded grid also shields input from output, helping stability. The price is relatively low power gain, so high gain is the wrong choice."
+  },
+  "E7B07": {
+    "why": "**Class C** conducts for less than half of each cycle, so it is highly nonlinear. SSB carries its information in a continuously varying amplitude, and Class C cannot follow that faithfully. The result is distorted audio and intermodulation products that spread the signal well beyond its normal bandwidth (splatter).\n\nClass C is fine for CW or FM, where the amplitude is constant while transmitting."
+  },
+  "E7B08": {
+    "why": "Heat in a transistor is `P = V × I`, the voltage across it times the current through it. In **cutoff** the current is nearly zero, and in **saturation** the voltage is nearly zero, so either way the product is small. A switching amplifier spends almost all its time in one of those two states.\n\nA linear amplifier holds its device in between, with voltage and current both present, so it dissipates much more."
+  },
+  "E7B09": {
+    "why": "In an emitter follower the output is taken from the emitter, which **follows** the base voltage: when the input rises, the output rises. So the two are **in phase**. Voltage gain is just under 1, but current gain is large.\n\nIts input impedance is high and its output impedance low, which makes it a good buffer. Phase inversion belongs to the common emitter stage."
+  },
+  "E7B10": {
+    "why": "In the figure, R1 runs from the positive supply to the base and R2 from the base to ground. Two resistors in series across the supply, with the connection taken from their junction, form a **voltage divider**. It holds the base at a fixed fraction of the supply voltage, which sets the transistor's operating point.\n\nC1 keeps that DC bias from being disturbed by whatever is connected to the input. The load resistor is the unlabelled one above the collector."
+  },
+  "E7B11": {
+    "why": "R3 is between the emitter and ground. Emitter current flowing through it raises the emitter voltage, which reduces the base-to-emitter voltage. If the current tries to increase, for example as the transistor warms, the bias drops and pulls it back. The transistor's own current produces part of its bias, hence **self bias**.\n\nC3, across R3, is the emitter bypass: it shunts signal current to ground so R3 does not reduce AC gain. The question asks about the resistor, not that capacitor."
+  },
+  "E7B12": {
+    "why": "Trace the signal in the figure: it enters through C1 to the **base** and leaves through C2 from the **collector**. The terminal left over is the emitter, which C3 ties to ground for signal frequencies, so the emitter is common to input and output: a **common emitter** amplifier.\n\nA common collector (emitter follower) would take its output from the emitter, and a common base stage would feed the input into the emitter.",
+    "tip": "The common terminal is the one used for neither input nor output."
+  }
+}

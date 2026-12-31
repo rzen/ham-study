@@ -1,0 +1,36 @@
+{
+  "E4A01": {
+    "why": "A digital oscilloscope only knows the signal at the instants its analog-to-digital converter takes a sample. To capture a waveform it must sample more than twice as fast as the highest frequency in it (the Nyquist limit), and in practice several times faster to draw its shape well. So the **sampling rate** sets the ceiling.\n\nThe converter's reference voltage sets the amplitude range, not the frequency range, and the Q of a circuit is not a property of the scope. A real scope's analog input bandwidth also limits it, but that is not among the options."
+  },
+  "E4A02": {
+    "why": "A spectrum analyzer works in the **frequency domain**: frequency runs along the horizontal axis and signal amplitude (usually in dB) up the vertical axis. Each signal present appears as a peak at its own frequency.\n\nAmplitude against time is what an oscilloscope shows.",
+    "tip": "Oscilloscope: time. Spectrum analyzer: frequency."
+  },
+  "E4A03": {
+    "why": "Spurious emissions and intermodulation products are extra signals at frequencies other than the ones you intend to transmit. A **spectrum analyzer** plots amplitude against frequency, so each unwanted product shows up as a separate peak, and you can read how many dB it sits below the wanted signal.\n\nA network analyzer measures how a circuit responds to a test signal it supplies, and a logic analyzer looks at digital states."
+  },
+  "E4A04": {
+    "why": "A `10×` probe is a voltage divider with capacitance across both halves. The divider is accurate at all frequencies only when the two resistor-capacitor time constants match, which you set with a small trimmer capacitor.\n\nA **square wave** tests this well because it contains a fundamental and many harmonics. If the high frequencies are boosted, the leading edges overshoot; if they are weak, the corners are rounded. Adjust until the tops and bottoms are **flat**. A DC voltage or a single sine wave cannot reveal this mismatch."
+  },
+  "E4A05": {
+    "why": "A counter's logic can only toggle so fast. A **prescaler** sits ahead of it and divides the input frequency by a known factor such as 10 or 100, bringing it within the counter's range. The display is then scaled to show the original frequency.\n\nFor example, `440 MHz ÷ 10 = 44 MHz`. A prescaler divides; it does not multiply, and amplification is a preamplifier's job."
+  },
+  "E4A06": {
+    "why": "If the scope samples less than twice per cycle of the input, the dots it collects also fit a much slower waveform, and that is what gets drawn. This **alias** is a false low-frequency signal, often unstable or jittery on screen.\n\nFor example, a 10 MHz signal sampled at 9 million samples per second looks like `10 - 9 = 1 MHz`. The cure is a faster sample rate, or filtering out frequencies too high to sample."
+  },
+  "E4A07": {
+    "why": "A basic SWR bridge needs your transmitter as its signal source and indicates only the relative forward and reflected levels. An **antenna analyzer** has its own low-power signal source and a microprocessor, so it computes SWR and impedance (resistance and reactance) directly, and can be tuned across a range without transmitting.\n\nIt only measures. It does not tune the antenna, and it does not display modulation."
+  },
+  "E4A08": {
+    "why": "SWR can be found in several ways. A **directional wattmeter** reads forward and reflected power, from which SWR is calculated or read off a chart. An **antenna analyzer** and a **vector network analyzer** both send a test signal, measure what comes back, and compute SWR from the reflection.\n\nSince each of the three can do it, all of them are correct."
+  },
+  "E4A09": {
+    "why": "The probe tip and its ground lead form a loop. A long ground lead adds inductance, which resonates with the probe's input capacitance and causes ringing and overshoot that are not really in the circuit. The loop also picks up nearby noise. Keeping the ground connection **short** minimizes both.\n\nA high-impedance probe is actually desirable on a low-impedance circuit because it barely loads it, and DC coupling handles AC signals fine."
+  },
+  "E4A10": {
+    "why": "A linear supply's ripple comes from rectifying the AC mains, so it repeats at the line frequency or twice that (60 or 120 Hz in the US). **Line** triggering starts each sweep from the AC power line itself, which keeps the ripple locked in place.\n\nThis works even though ripple is small and noisy, where edge or level triggering on the signal itself may jitter."
+  },
+  "E4A11": {
+    "why": "An antenna analyzer supplies its own signal and reports the impedance it sees as frequency changes. Many useful things follow from that.\n\nAn open or shorted length of coax shows resonances at frequencies set by its **length** and **velocity factor**: know one and you can find the other. A **tuned circuit** can be checked for its resonant frequency, often by coupling to it loosely with a small loop and watching for a dip. So all of these can be measured."
+  }
+}

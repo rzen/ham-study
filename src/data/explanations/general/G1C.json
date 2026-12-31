@@ -1,0 +1,56 @@
+{
+  "G1C01": {
+    "why": "`10.140 MHz` is in the **30-meter band** (`10.100–10.150 MHz`). That narrow, shared band has a lower power limit than most HF bands: **200 watts PEP** output, for every license class.\n\nPEP means peak envelope power, the power at the strongest peaks of your signal. The usual amateur maximum of 1500 watts does not apply here.",
+    "tip": "30 meters: 200 W.",
+    "refs": [
+      "97.313(c)(1)"
+    ]
+  },
+  "G1C02": {
+    "why": "The general ceiling for amateur stations is **1500 watts PEP** output, and the 12-meter band has no special lower limit for a General.\n\nOf the HF bands, 30 meters is the familiar exception at 200 watts, and 60 meters has its own radiated power limits. You must still use no more power than needed for the contact.",
+    "refs": [
+      "97.313(b)",
+      "97.313(a)"
+    ]
+  },
+  "G1C03": {
+    "why": "A 60-meter signal may occupy no more than **2.8 kHz**, which is the width of a normal single-sideband voice signal. The band is shared with other users who have priority, so its limits are strict.\n\nUnder the current rules 60 meters consists of four channels plus a `5351.5–5366.5 kHz` segment, and the 2.8 kHz limit applies throughout.",
+    "tip": "60 meters: USB voice, 2.8 kHz.",
+    "refs": [
+      "97.303(h)(3)",
+      "97.307(f)(14)(i)"
+    ]
+  },
+  "G1C04": {
+    "why": "The 60-meter power limit is stated as **effective radiated power (ERP)**, which counts the gain of your antenna as well as your transmitter power. A half-wave dipole is assumed to have a gain of 1 (`0 dBd`), so it needs no paperwork.\n\nWith any other antenna, you must keep in your station records either the manufacturer's gain data or your own gain calculations, to show you are within the limit. No contact log is required.",
+    "refs": [
+      "97.313(i)"
+    ]
+  },
+  "G1C05": {
+    "why": "The `28 MHz` band is 10 meters, where a General has the normal amateur maximum of **1500 watts PEP** output.\n\nThe lower 200-watt limit on part of this band applies to **Technician** (and Novice) control operators, not to Generals. You are still expected to use only the power the contact needs.",
+    "refs": [
+      "97.313(b)",
+      "97.313(c)(2)"
+    ]
+  },
+  "G1C06": {
+    "why": "The `1.8 MHz` band is 160 meters. No special lower limit applies to it, so the standard amateur maximum of **1500 watts PEP** output holds.",
+    "refs": [
+      "97.313(b)"
+    ]
+  },
+  "G1C07": {
+    "why": "Ham radio is meant to be open: others must be able to work out what is being sent. You may use a new digital technique with one of the specified codes once its **technical characteristics are publicly documented**, as has been done for CLOVER, G-TOR and PacTOR.\n\nNo FCC type approval, experimental license or rule-making request is needed.",
+    "refs": [
+      "97.309(a)(4)"
+    ]
+  },
+  "G1C11": {
+    "why": "The general amateur power limits are written as **PEP output from the transmitter**. PEP, peak envelope power, is the average power during one radio-frequency cycle at the very crest of the signal, so it captures the loudest moments of a voice transmission rather than a long-term average.\n\nA few bands, such as 60 meters, also have separate radiated power limits that take antenna gain into account.",
+    "refs": [
+      "97.313(b)",
+      "97.313(c)"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "G8B01": {
+    "why": "A mixer combines the incoming RF with a signal from the **local oscillator** (LO) and produces their sum and difference frequencies. The receiver's intermediate frequency (IF) stage is fixed, so something has to change when you tune.\n\nThat is the LO: you move it so that the difference between it and the station you want always lands exactly on the IF. The RF input is simply whatever arrives from the antenna."
+  },
+  "G8B02": {
+    "why": "A mixer outputs the IF for a signal that is one IF above the local oscillator **and** for one that is one IF below it. One of these is the station you want. The other, called the **image**, sits `2 × IF` away from it.\n\nFor example, with a 455 kHz IF and the oscillator above the signal, a station on 7.000 MHz has its image at `7.000 + 2 × 0.455 = 7.910 MHz`. Filtering ahead of the mixer must reject it."
+  },
+  "G8B03": {
+    "why": "**Heterodyning** is the traditional name for mixing two frequencies to produce new ones at their sum and difference. It is where the term \"superheterodyne receiver\" comes from.\n\nSynthesizing means generating a chosen frequency from a reference, and the inversion choices describe other operations."
+  },
+  "G8B04": {
+    "why": "A **harmonic** is a whole-number multiple of a frequency. A frequency **multiplier** stage deliberately distorts the signal to create harmonics, then a tuned circuit picks out the one wanted.\n\nVHF FM transmitters often start with a lower frequency oscillator and multiply up, for example `12 MHz × 12 = 144 MHz`. A mixer also makes new frequencies, but from sums and differences of two signals."
+  },
+  "G8B05": {
+    "why": "When two signals at `F1` and `F2` mix in a non-linear circuit, they create products such as `2F1 − F2`. These **odd-order** products (third, fifth and so on) fall right beside the original signals.\n\nWith `F1 = 14.200` and `F2 = 14.210 MHz`: `2F1 − F2 = 14.190 MHz`, only 10 kHz away, too close to filter out. An even-order product such as `F1 + F2 = 28.410 MHz` is far away and easy to remove."
+  },
+  "G8B06": {
+    "why": "An FM signal's width depends on how far the carrier swings (**deviation**) and how fast it is being swung (the modulating frequency). **Carson's rule** estimates it:\n\n`BW = 2 × (deviation + highest modulating frequency)`\n\n`BW = 2 × (5 kHz + 3 kHz) = 2 × 8 kHz = 16 kHz`\n\nStopping at 8 kHz forgets that the signal spreads both above and below the carrier.",
+    "tip": "Add them, then double."
+  },
+  "G8B07": {
+    "why": "The oscillator's signal is multiplied up to the output frequency, and the deviation is multiplied by the same factor.\n\nFind the multiplication factor:\n\n`146.52 MHz ÷ 12.21 MHz = 12`\n\nThe oscillator needs only one twelfth of the final deviation:\n\n`5 kHz = 5000 Hz`\n\n`5000 Hz ÷ 12 = 416.7 Hz`"
+  },
+  "G8B08": {
+    "why": "**Duty cycle** is the fraction of the time your transmitter is putting out full power. SSB voice and CW have pauses and quiet moments, so the average is fairly low. FM, RTTY and many digital modes run at or near full power the whole time you transmit.\n\nA radio rated for high peak power may not be able to shed that much heat continuously, so you may need to **reduce power** to stay within its average rating."
+  },
+  "G8B09": {
+    "why": "A receiver filter lets through everything within its bandwidth: the signal you want plus whatever noise and interference is there too.\n\nA filter much wider than the signal admits extra noise for no benefit. One much narrower cuts off part of the signal. Matching the two gives the best **signal-to-noise ratio**."
+  },
+  "G8B10": {
+    "why": "A **symbol** is one distinct state sent on the air, such as a particular tone or phase. The **symbol rate** is how many are sent each second.\n\nThe faster a signal changes, the more spread out its frequencies become, so a **higher symbol rate needs more bandwidth**. That is why very slow modes can be very narrow. There is no fixed rule that bandwidth is half the symbol rate."
+  },
+  "G8B11": {
+    "why": "A mixer multiplies the two signals together, and the mathematics of multiplying two waves yields new waves at the **sum** and the **difference** of their frequencies.\n\nFor example, a 14 MHz signal mixed with a 23 MHz local oscillator gives `23 + 14 = 37 MHz` and `23 − 14 = 9 MHz`. A filter then keeps the one wanted. It is the waves that are multiplied, not the frequency numbers."
+  },
+  "G8B12": {
+    "why": "In a **non-linear** circuit the output is not a faithful scaled copy of the input, so signals passing through together affect each other and create new frequencies. When this is unwanted, it is called **intermodulation**.\n\nHeterodyning is the same physics used on purpose to produce a frequency you want."
+  },
+  "G8B13": {
+    "why": "The **order** of an intermodulation product is the sum of the multipliers in front of the frequencies, ignoring the minus sign.\n\nFor `2F1 − F2` it is `2 + 1 = 3`, which is odd. For `5F1 − 3F2` it is `5 + 3 = 8`, and for `3F1 − F2` it is `3 + 1 = 4`, both even. So only `2F1 − F2` qualifies.",
+    "tip": "Add the numbers in front; a bare F counts as 1."
+  }
+}

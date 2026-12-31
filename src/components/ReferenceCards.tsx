@@ -1,0 +1,113 @@
+import { withBase } from '../lib/url';
+import type { Inline } from '../lib/richtext';
+import { parseRichText } from '../lib/richtext';
+import type { CardData, PoolData } from '../lib/types';
+import { RichText, render } from './RichText';
+
+export interface ShownCard { card: CardData; row?: string | undefined }
+
+/** The cards a question shows, in attachment order. */
+export const cardsFor = (data: PoolData, questionId: string): ShownCard[] =>
+  (data.attachments[questionId] ?? []).map((ref) => ({ card: data.cards[ref.card]!, row: ref.row }));
+
+const inline = (source: string) =>
+  parseRichText(source).flatMap((p: Inline[], i) => (i ? [' ', ...render(p)] : render(p)));
+
+/** A card's content; `row` marks the table row the current question is about. */
+export function CardBody({ card, row }: ShownCard) {
+  return (
+    <>
+      {card.blocks.map((block, i) => {
+        switch (block.type) {
+          case 'table':
+            return (
+              <div key={i} class="card-scroll" tabIndex={0} role="group" aria-label={`${card.title} table`}>
+                <table class={`card-table cols-${block.columns.length}`}>
+                  <thead>
+                    <tr>{block.columns.map((c) => <th key={c} scope="col">{inline(c)}</th>)}</tr>
+                  </thead>
+                  <tbody>
+                    {block.rows.map((r, n) => {
+                      const hit = row !== undefined && r.key === row;
+                      return (
+                        <tr key={r.key ?? n} class={hit ? 'hit' : undefined}>
+                          {r.cells.map((cell, c) =>
+                            c === 0 ? (
+                              <th key={c} scope="row">
+                                {inline(cell)}
+                                {hit && <span class="sr-only"> (this question)</span>}
+                              </th>
+                            ) : (
+                              <td key={c}>{inline(cell)}</td>
+                            ),
+                          )}
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            );
+          case 'formulas':
+            return (
+              <dl key={i} class="card-formulas">
+                {block.items.map((f) => (
+                  <div key={f.expr}>
+                    <dt><code>{f.expr}</code></dt>
+                    <dd>{inline(f.label)}</dd>
+                  </div>
+                ))}
+              </dl>
+            );
+          case 'list':
+            return (
+              <dl key={i} class="card-list">
+                {block.items.map((item) => (
+                  <div key={item.term}>
+                    <dt>{inline(item.term)}</dt>
+                    <dd>{inline(item.text)}</dd>
+                  </div>
+                ))}
+              </dl>
+            );
+          case 'text':
+            return <div key={i} class="card-text"><RichText source={block.text} /></div>;
+          case 'figure':
+            return <img key={i} class="card-figure" src={block.src} alt={block.alt} />;
+        }
+      })}
+      {card.sources.length > 0 && (
+        <p class="card-sources">
+          Sources:
+          {card.sources.map((s) => (
+            <a
+              key={s.label}
+              class="link"
+              href={s.href}
+              {...(s.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+            >
+              {s.label}
+            </a>
+          ))}
+        </p>
+      )}
+    </>
+  );
+}
+
+export function ReferenceSection({ cards }: { cards: ShownCard[] }) {
+  if (!cards.length) return null;
+  return (
+    <section class="reference" aria-label="Reference">
+      <h3 class="callsign">Reference</h3>
+      {cards.map(({ card, row }) => (
+        <article key={card.id} class="ref-card">
+          <h4>
+            <a href={withBase(`/reference/${card.id}/`)}>{card.title}</a>
+          </h4>
+          <CardBody card={card} row={row} />
+        </article>
+      ))}
+    </section>
+  );
+}

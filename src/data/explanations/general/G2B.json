@@ -1,0 +1,53 @@
+{
+  "G2B01": {
+    "why": "Amateur frequencies are shared. The FCC assigns none of them for anyone’s exclusive use, so nets, contests and ongoing contacts have **no special claim** to a frequency; everyone is expected to cooperate.\n\nThe exception is an emergency: stations handling emergency communications must be given priority.",
+    "refs": [
+      "97.101(b)",
+      "97.101(c)"
+    ]
+  },
+  "G2B02": {
+    "why": "A station in distress takes priority over your contact. The first step is to **answer**, so the caller knows someone has heard them, and find out what help is needed. Then you can pass the information on to the right people.\n\nGoing silent could leave the caller with nobody listening.",
+    "refs": [
+      "97.101(c)",
+      "97.405(b)"
+    ]
+  },
+  "G2B03": {
+    "why": "Conditions on HF change during a contact, so stations that could not hear each other earlier may suddenly interfere. Nobody has done anything wrong and nobody owns the frequency, so the right move is to **work it out courteously**: perhaps one group moves a few kilohertz.",
+    "refs": [
+      "97.101(b)"
+    ]
+  },
+  "G2B04": {
+    "why": "A CW (Morse code) signal is very narrow, typically well under `500 Hz` wide. Leaving **150 to 500 Hz** between your signal and the next one lets receiving filters separate them without wasting band space.\n\nA few hertz would put you on top of the other station; kilohertz of separation is far more than CW needs."
+  },
+  "G2B05": {
+    "why": "An SSB voice signal is roughly `3 kHz` wide (often a bit less). To avoid overlapping the station next door, choose a frequency at least **2 to 3 kHz** away from other signals. Hertz-level spacing is only enough for narrow modes such as CW."
+  },
+  "G2B06": {
+    "why": "A frequency can sound empty when you are hearing only the silent half of a contact: the other station may be out of your range. So **ask before calling CQ**, and give your call sign.\n\nOn CW, `QRL?` means “is this frequency in use?” On phone, just ask that in plain words. Listening first is wise, but listening alone cannot reveal a station you are unable to hear."
+  },
+  "G2B07": {
+    "why": "A **band plan** is an agreed, voluntary map of which parts of each band are normally used for which modes and activities. Following it when choosing a frequency to call on means you land among people doing the same thing, not on top of another kind of operation.\n\nAccepted practice sets no two-minute listening rule and no requirement to repeat your call sign three times before calling."
+  },
+  "G2B08": {
+    "why": "The segment `50.1–50.125 MHz` on 6 meters is treated as a **DX window**. By voluntary band plan, US stations in the lower 48 use it only to contact stations **outside** the lower 48, so that weak distant signals are not buried under strong local ones.\n\nThis is courtesy, not an FCC rule."
+  },
+  "G2B09": {
+    "why": "**RACES** (Radio Amateur Civil Emergency Service) is amateur radio organized under civil defense agencies. It still runs on the amateur service’s licensing: the control operator must hold an **FCC-issued amateur license** (and be enrolled with the civil defense organization).\n\nA government official without an amateur license cannot be the control operator, even in a disaster.",
+    "refs": [
+      "97.407(a)"
+    ]
+  },
+  "G2B10": {
+    "why": "A net is a scheduled on-air gathering run by a net control station. Because frequencies are never reserved and propagation changes, the usual frequency may be busy or unusable on the day. Agreeing on a **backup frequency** in advance means everyone knows where to go.\n\nSending the whole roster or using several phonetic alphabets only wastes time and causes confusion."
+  },
+  "G2B11": {
+    "why": "RACES drills and tests are limited to a total of **1 hour per week**.\n\nLonger exercises need approval from the chief emergency planning officer of the state, district or territory; they may then last up to 72 hours, no more than twice a calendar year.",
+    "tip": "One hour a week for practice.",
+    "refs": [
+      "97.407(d)(4)"
+    ]
+  }
+}

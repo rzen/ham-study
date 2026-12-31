@@ -1,0 +1,37 @@
+{
+  "T6A01": {
+    "why": "A **resistor** is made to resist current. It limits how much flows, turning some electrical energy into heat.\n\nAn ideal inductor only opposes **changes** in current, so with steady DC it behaves much like a plain wire."
+  },
+  "T6A02": {
+    "why": "A **potentiometer** is a resistor with a sliding contact that you move by turning a knob or moving a slider. Changing where the contact sits changes how much of the audio signal is passed on, which makes it louder or softer."
+  },
+  "T6A03": {
+    "why": "A potentiometer is a variable **resistor**. Turning its shaft moves a contact (the wiper) along a strip of resistive material, so the resistance between the wiper and each end changes. It does not change capacitance or inductance."
+  },
+  "T6A04": {
+    "why": "A **capacitor** stores energy in the electric field between two conductors separated by an insulator. Apply a voltage and charge builds up on the conductors; disconnect it and that energy can remain until there is a path for it to flow out."
+  },
+  "T6A05": {
+    "why": "This is the basic construction of a **capacitor**: two conducting plates or foils with an insulator, called the **dielectric**, between them. Charge collects on the plates but cannot cross the gap."
+  },
+  "T6A06": {
+    "why": "An **inductor** stores energy in the magnetic field created by current flowing through it. When the current tries to change, the field gives back or takes up energy to resist the change.",
+    "tip": "Capacitor: electric. Inductor: magnetic."
+  },
+  "T6A07": {
+    "why": "Winding wire into a coil concentrates the magnetic field from the current, because each turn adds to the next. That gives **inductance**, so the part is called an inductor (also a coil or choke)."
+  },
+  "T6A08": {
+    "why": "**SPDT** means single-pole, double-throw. The **pole** count is how many separate circuits it switches: one. The **throw** count is how many places each pole can connect to: two. So one wire is steered to either of two others, like choosing between two antennas.",
+    "tip": "Poles = circuits switched. Throws = positions each can go to."
+  },
+  "T6A09": {
+    "why": "Component 3 is drawn as two small circles with one hinged bar that can swing to close the gap between them. One bar means one circuit (**single pole**), and it has only one contact to close onto (**single throw**). It is a simple on/off switch, here in series with the fuse."
+  },
+  "T6A10": {
+    "why": "All three can be recharged by pushing current through them backwards, which reverses the chemical reaction. **Nickel-metal hydride** is common in AA-size rechargeables, **lithium-ion** in phones and handheld radios, and **lead-acid** in car and emergency-power batteries."
+  },
+  "T6A11": {
+    "why": "**Carbon-zinc** is the old, inexpensive kind of throwaway dry cell. Its chemical reaction is not designed to be reversed, and trying to recharge it can cause leaking or bursting. Nickel-cadmium, lead-acid and lithium-ion are all rechargeable types."
+  }
+}

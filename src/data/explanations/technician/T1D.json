@@ -1,0 +1,80 @@
+{
+  "T1D01": {
+    "why": "International radio is coordinated through the **ITU** (International Telecommunication Union), a United Nations agency whose members are governments. You may talk with hams anywhere unless that country's government has **notified the ITU that it objects**.\n\nThe ARRL and IARU are hams' organizations and have no power to ban contacts.",
+    "refs": [
+      "97.111(a)(1)"
+    ]
+  },
+  "T1D02": {
+    "why": "**Broadcasting**, sending programs for the general public to receive, is what radio and TV stations do, and it is forbidden to hams.\n\nA few one-way transmissions are specifically allowed, including Morse code practice, information bulletins of interest to hams, and telecommand or telemetry.",
+    "refs": [
+      "97.113(b)",
+      "97.111(b)"
+    ]
+  },
+  "T1D03": {
+    "why": "Ham radio is open: you may not encode messages to hide what they mean. An exception exists for **control commands**, where secrecy keeps strangers from taking over equipment: commands to a **space station** (satellite) may be specially coded, and signals that steer a **model craft** are not considered hidden messages.\n\nContests and remote operation get no such exception.",
+    "refs": [
+      "97.211(b)",
+      "97.215(b)",
+      "97.113(a)(4)"
+    ]
+  },
+  "T1D04": {
+    "why": "Music is generally banned on voice transmissions. The exception: when you are relaying **communications between a manned spacecraft and its ground stations** (with NASA's prior approval), any music that happens to be part of them may go along.\n\nShort duration, a clean signal or a high frequency do not make music legal.",
+    "refs": [
+      "97.113(a)(4)",
+      "97.113(c)"
+    ]
+  },
+  "T1D05": {
+    "why": "Hams may not use the air to make money, but there is a narrow allowance for swapping gear: you may tell other amateurs that **equipment normally used in an amateur station** is for sale or trade, as long as you do **not do it regularly**.\n\nMaking a profit is not the test; running a business over the air is what is ruled out.",
+    "refs": [
+      "97.113(a)(3)(ii)"
+    ]
+  },
+  "T1D06": {
+    "why": "**Obscene or indecent language is prohibited**. Anyone can listen to amateur frequencies, including children.\n\nNeither the FCC nor the ITU publishes a list of banned words; you are expected to use good judgment.",
+    "refs": [
+      "97.113(a)(4)"
+    ]
+  },
+  "T1D07": {
+    "why": "An **auxiliary station** is a ham station that links points within a system of cooperating stations. A typical case: a receiver at a distant site picks up users and sends what it hears, one way, to the main repeater transmitter.\n\nIt is not a spare radio, and it is unrelated to the Military Auxiliary Radio System despite the similar name.",
+    "refs": [
+      "97.3(a)(7)",
+      "97.201(e)"
+    ]
+  },
+  "T1D08": {
+    "why": "Hams generally may not be paid to operate. One exception is a **teacher** who uses an amateur station as part of classroom instruction at a school. The pay is for the teaching job, and operating the radio is incidental to it.\n\nSelling for an employer or gathering information for a broadcaster does not qualify.",
+    "refs": [
+      "97.113(a)(3)(iii)"
+    ]
+  },
+  "T1D09": {
+    "why": "Ham radio may not be used to help make news or broadcast programs. The exception is for emergencies: information **directly related to the immediate safety of life or protection of property** may be passed to broadcasters for the public when no other means of communication is reasonably available.",
+    "refs": [
+      "97.113(b)"
+    ]
+  },
+  "T1D10": {
+    "why": "The key idea is the **intended audience**. Broadcasting means transmissions meant to be received by the **general public**.\n\nMessages aimed at other hams, such as an information bulletin, are not broadcasting.",
+    "refs": [
+      "97.3(a)(10)"
+    ]
+  },
+  "T1D11": {
+    "why": "A station steering a **model airplane, boat or car** by radio does not have to identify on the air. Instead, a label with the call sign and the licensee's name and address goes on the transmitter. Power is limited to `1 W`.\n\nBrief adjustments, unmodulated carriers and very low power still require identification.",
+    "refs": [
+      "97.215(a)",
+      "97.215(c)"
+    ]
+  },
+  "T1D12": {
+    "why": "A test transmission is still a transmission, so others must be able to tell who it is coming from: you have to **identify with your call sign**. No signals may be sent unidentified.\n\nThere is no special testing hour and no need to notify the FCC.",
+    "refs": [
+      "97.119(a)"
+    ]
+  }
+}

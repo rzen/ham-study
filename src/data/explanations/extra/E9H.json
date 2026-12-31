@@ -1,0 +1,36 @@
+{
+  "E9H01": {
+    "why": "A Beverage is a long, low wire that works as a traveling-wave antenna: a signal arriving along the wire builds up as it travels toward the receiver. It needs length for that buildup and for useful directivity, so it should be **at least one wavelength long**.\n\nIt is mounted only a few feet above ground, not high up, and it is a straight wire rather than a loop."
+  },
+  "E9H02": {
+    "why": "On 160 and 80 meters, **atmospheric noise** (largely distant lightning) is far stronger than the receiver's own noise. Losses in an antenna or feed line weaken signal and noise together, leaving the signal-to-noise ratio about the same. A directive antenna that rejects noise from other directions does improve it.\n\nSo inefficient antennas such as Beverages and small loops receive well, and very low-loss coax or great height is not required."
+  },
+  "E9H03": {
+    "why": "**Receiving directivity factor** compares the antenna's gain at its peak with its average gain over the whole hemisphere above and around it, usually in dB. Since noise arrives from many directions, a higher RDF means better expected signal-to-noise ratio.\n\nFront-to-back ratio looks at only one other direction, and RDF is not referenced to a dipole or isotropic antenna."
+  },
+  "E9H04": {
+    "why": "A small loop's deep nulls depend on it responding only to the magnetic field. Stray capacitance to nearby objects is unequal on the two sides, letting the loop also pick up a voltage from the electric field, which partly fills in the nulls. An **electrostatic shield**, with a gap so it is not a shorted turn, makes that coupling balanced and restores **deep nulls**."
+  },
+  "E9H05": {
+    "why": "A small loop has a figure-eight pattern, with two sharp nulls 180 degrees apart. Turning it until the signal disappears tells you the **line** to the transmitter, but not which of the two directions along that line it is in. You need a second bearing from elsewhere or a sense antenna to resolve it.\n\nThe nulls themselves are well defined, and small loops work well at HF."
+  },
+  "E9H06": {
+    "why": "The resistor is correct when it matches the characteristic impedance of the wire-over-ground, so little is reflected from the far end. With reflections, standing waves make the feed point impedance and SWR swing up and down as frequency changes. Adjust for **minimum SWR variation** across the range.\n\nA low front-to-back ratio would mean the termination is working badly."
+  },
+  "E9H07": {
+    "why": "A signal from the reverse direction builds up as it travels **toward the far end** of the wire. A matched resistor there **absorbs** it, so it is not reflected back to the receiver. That is what makes a terminated Beverage respond mainly from one direction.\n\nWithout the resistor it receives from both ends."
+  },
+  "E9H08": {
+    "why": "A loop's figure-eight pattern has two nulls. A **sense antenna** is omnidirectional; its signal is added to the loop's with the right amplitude and phase. It reinforces one lobe and cancels the other, giving a cardioid with a **single null** and removing the 180-degree ambiguity."
+  },
+  "E9H09": {
+    "why": "A **terminated** loop such as a pennant or flag receives much better from one side than the other. With the right resistor value, the pattern is heart-shaped: a **cardioid**, with one broad lobe and a single null in the opposite direction.\n\nAn unterminated small loop is the bidirectional figure eight."
+  },
+  "E9H10": {
+    "why": "By Faraday's law, the voltage induced in a small loop is proportional to the rate of change of magnetic flux through it, summed over all turns. So the output is proportional to **N × A**: more turns, more enclosed area, or both.\n\nHigh-resistance wire or changes to the shield do not add captured flux."
+  },
+  "E9H11": {
+    "why": "A cardioid has **one null**, so rotating the antenna until the signal drops into it points to a unique direction, with no front/back ambiguity. The null is also much sharper than the broad peak, so it gives a more precise bearing than looking for maximum signal.",
+    "tip": "Find direction with the null, not the peak."
+  }
+}

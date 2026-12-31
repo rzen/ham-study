@@ -1,0 +1,39 @@
+{
+  "E2D01": {
+    "why": "A meteor trail reflects signals for only a fraction of a second to a few seconds. **MSK144** sends a very short, fast frame (about 72 ms) over and over, so even a brief \"ping\" can contain a complete message.\n\nWSPR and other slow weak-signal modes need many seconds of continuous signal.",
+    "tip": "MSK144 for Meteors."
+  },
+  "E2D02": {
+    "why": "VHF contests score by **Maidenhead grid square**, so the FT8 and FT4 contest message exchange sends your grid locator where a casual contact would use the signal-to-noise report.\n\nRST is not used by these modes even in ordinary contacts; they report SNR in dB."
+  },
+  "E2D03": {
+    "why": "EME (Earth-Moon-Earth) signals are extremely weak and spread and fade after bouncing off the Moon. **Q65** was designed for such paths, using strong error correction and the ability to average several transmissions.\n\nMSK144 is for meteor scatter, and WSPR is a one-way propagation beacon mode.",
+    "tip": "Q65 bounces off the Moon; MSK144 bounces off meteors."
+  },
+  "E2D04": {
+    "why": "**APRS** (Automatic Packet Reporting System) sends short packets containing position, usually from a GPS receiver, plus altitude and telemetry. Digipeaters and internet gateways pick them up, so a balloon can be followed on a map in real time.\n\nA high balloon is heard over a very wide area even with a tiny transmitter."
+  },
+  "E2D05": {
+    "why": "**JT65** is a weak-signal mode: it can decode signals more than 20 dB below the noise measured in a voice bandwidth, too weak to hear. It gets this from very slow keying, narrow tone filtering and strong error correction, at the price of very short messages that take most of a minute.\n\nThe name does not refer to a 65 Hz bandwidth or a 65 baud rate."
+  },
+  "E2D06": {
+    "why": "EME signals are often too weak to hear, so the two stations agree in advance to **take turns in fixed time periods**. Each knows exactly when to transmit and when to listen, and software can integrate the signal over a whole receive period.\n\nStore-and-forward applies to satellites, and faster CW would make weak signals harder to copy."
+  },
+  "E2D07": {
+    "why": "APRS is built on **AX.25**, the amateur packet radio protocol, an adaptation of the X.25 data networking standard. AX.25 frames carry the source and destination call signs, the digipeater path and the data.\n\nPACTOR and AMTOR are HF error-correcting modes, and QAM is a modulation method rather than a protocol."
+  },
+  "E2D08": {
+    "why": "A beacon is a broadcast meant for anyone listening, with no connection set up and no single recipient to acknowledge it. AX.25's **Unnumbered Information (UI)** frame does exactly that: it carries data without sequence numbers, handshaking or retries.\n\nConnect and acknowledgement frames belong to connected-mode packet sessions.",
+    "tip": "UI: just send it, nobody has to answer."
+  },
+  "E2D09": {
+    "why": "JT65 sends one audio tone at a time, chosen from a set of 65, into an SSB transmitter. That is **multitone AFSK** (audio frequency-shift keying).\n\nRTTY uses only two states, while PSK and QAM carry information in phase or in phase and amplitude."
+  },
+  "E2D10": {
+    "why": "In the `WIDEn-N` scheme, the first number is how many digipeater hops the packet **originally asked for**, and the number after the dash is how many are **left**. Each wide-area digipeater that repeats it counts the remainder down by one.\n\nSo `WIDE3-1` asked for three hops and has one remaining. It does not refer to subcarriers or internet gateways.",
+    "tip": "WIDE asked-left."
+  },
+  "E2D11": {
+    "why": "APRS uses **packet digipeaters**: stations that receive a whole packet and retransmit it, usually on the same frequency (`144.390 MHz` in North America), following the path written into the packet.\n\nBeacons are unacknowledged, so there is no ACK/NAK relaying, and digital voice repeaters are not part of the system."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "T1E01": {
+    "why": "**Never.** Every transmitting amateur station has a **control operator**, a licensed person responsible for it.\n\nA repeater under automatic control still has a control operator; that person just does not have to be at the controls while it transmits.",
+    "refs": [
+      "97.7",
+      "97.109(d)"
+    ]
+  },
+  "T1E02": {
+    "why": "Satellites need no special class or certificate. The rule is the usual one: you may be control operator if your license lets you **transmit on the uplink frequency**, the frequency you send up to the satellite.",
+    "refs": [
+      "97.105(b)",
+      "97.301"
+    ]
+  },
+  "T1E03": {
+    "why": "The **station licensee**, the person whose station it is, chooses the control operator. If the records do not show otherwise, the FCC assumes the licensee is the control operator.",
+    "refs": [
+      "97.103(b)"
+    ]
+  },
+  "T1E04": {
+    "why": "Frequency privileges follow the **control operator's license class**. A Technician's station used with an Extra as control operator may use Extra frequencies; a licensed bystander who is not the control operator changes nothing.\n\nFrequencies are not printed on your license, and a coordinator only recommends them.",
+    "tip": "Privileges travel with the control operator.",
+    "refs": [
+      "97.105(b)"
+    ]
+  },
+  "T1E05": {
+    "why": "The **control point** is wherever the control operator is doing the job of controlling the station. It may be next to the radio, or far away if the station is run over a link. It need not be where the antenna or transmitter is.",
+    "refs": [
+      "97.3(a)(14)"
+    ]
+  },
+  "T1E06": {
+    "why": "A station may only be operated within the privileges of its **control operator's** class. A Technician serving as control operator brings Technician privileges, so **at no time** can they use an Extra-only segment in that role, outside of emergencies.\n\nA Technician may still operate there under an Extra who is present as the control operator.",
+    "refs": [
+      "97.105(b)"
+    ]
+  },
+  "T1E07": {
+    "why": "When the control operator and the licensee are different people, **both** are responsible, and equally so. Lending your station to another ham does not hand off your responsibility, and using someone else's station does not excuse you from yours.",
+    "refs": [
+      "97.103(a)"
+    ]
+  },
+  "T1E08": {
+    "why": "**Automatic control** means the station transmits properly without the control operator being at the control point. A **repeater** is the classic example: it relays users day and night on its own.\n\nRunning a station over the internet is remote control, since a person is still operating it. A computer that merely sends CW or your call sign for you does not make the station automatically controlled.",
+    "refs": [
+      "97.3(a)(6)",
+      "97.205(d)"
+    ]
+  },
+  "T1E09": {
+    "why": "**Any** amateur station may be remotely controlled, meaning operated through a link such as the internet or a radio channel. The control operator must still be at the control point, actively operating it.\n\nThe restriction people confuse this with applies to **automatic** control, which only certain station types may use.",
+    "refs": [
+      "97.109(c)"
+    ]
+  },
+  "T1E10": {
+    "why": "**Remote control** in Part 97 means a control operator adjusting the station indirectly through a **control link**. Operating your station over the internet is exactly that.\n\nA software defined radio is a type of equipment, and steering a model by radio is called telecommand.",
+    "refs": [
+      "97.3(a)(39)"
+    ]
+  },
+  "T1E11": {
+    "why": "A **control operator** is a licensed amateur **designated by the station licensee** to be responsible for the station's transmissions and for following FCC rules.\n\nThe person talking need not be the control operator, the licensee may choose someone else, and the FCC database does not list who is on duty.",
+    "refs": [
+      "97.3(a)(13)"
+    ]
+  }
+}

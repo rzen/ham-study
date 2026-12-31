@@ -1,0 +1,50 @@
+{
+  "E7D01": {
+    "why": "A linear regulator puts a **control element**, usually a transistor, in series or in parallel with the load and compares the output with a reference voltage. If the output drifts, it changes how strongly that element conducts to bring it back. The element works continuously in its partly-on region, dropping or absorbing the excess.\n\nChanging a duty cycle is how a switching regulator works, not a linear one."
+  },
+  "E7D02": {
+    "why": "A switchmode regulator turns its transistor fully on and fully off rapidly, and the pulses go into an L-C **filter** that averages them into smooth DC. The average depends on the **duty cycle**, the fraction of time the switch is on, so feedback widens or narrows the pulses to hold the output constant.\n\nVarying the conductivity of a pass element describes a linear regulator."
+  },
+  "E7D03": {
+    "why": "A **Zener diode** operated in reverse breakdown keeps a nearly constant voltage across itself over a wide range of current. That makes it a simple, stable reference against which a regulator can compare its output.\n\nConverters translate between analog and digital values and themselves need a reference, and an SCR is a switching device."
+  },
+  "E7D04": {
+    "why": "A three-terminal regulator has input, ground (or adjust) and output pins. Inside are a voltage reference, an error amplifier and a pass transistor connected **in series** between input and output. It is therefore a series regulator, packaged as one integrated circuit. The familiar 7805 five-volt regulator is an example."
+  },
+  "E7D05": {
+    "why": "A **shunt** regulator sits in parallel with the load and draws extra current from the unregulated source. That current drops voltage across a series resistance, and the regulator adjusts how much it takes to hold the output steady. It is deliberately loading the source.\n\nA series regulator instead sits in line with the load and drops the excess voltage itself.",
+    "tip": "Shunt = across the load = loads the source."
+  },
+  "E7D06": {
+    "why": "In the figure, Q1 is in the path between the +25 V input and the +12 V output: it is the series **pass transistor**, and all load current flows through it. D1 holds its base at a steady voltage, so the output follows about 0.6 V below that. If the output sags, the base-to-emitter voltage rises and Q1 conducts more; if the output rises, Q1 conducts less.\n\nNothing turns Q1 rapidly on and off, so it is not chopping."
+  },
+  "E7D07": {
+    "why": "C2 is connected from the base of Q1 to ground, directly in parallel with the Zener diode D1. It passes ripple coming through R1 from the unregulated supply, and noise from the Zener itself, to ground **around D1**, so the base voltage stays smooth and so does the output.\n\nThe main filter capacitor for the input is C1, and the small capacitor on the output is C3."
+  },
+  "E7D08": {
+    "why": "The figure shows a Zener diode D1 providing a reference voltage, fed through R1, and a transistor Q1 in series between the +25 V input and the +12 V output. Q1 conducts continuously and absorbs the difference, which is what a **linear voltage regulator** does.\n\nA switching regulator would need something generating pulses and an inductor in its output filter, and neither is present. There is no signal input or output as there would be in an amplifier."
+  },
+  "E7D09": {
+    "why": "Battery capacity in amp-hours is current multiplied by time, so dividing by the current leaves time:\n\n`hours = capacity (Ah) / average current (A)`\n\nFor example, a 20 Ah battery supplying an average 2 A lasts `20 / 2 = 10 hours`. Real batteries deliver somewhat less than the rated figure at high current, so treat the result as an estimate.",
+    "tip": "Check the units: Ah / A = h."
+  },
+  "E7D10": {
+    "why": "A linear supply's transformer works at the 60 Hz line frequency, which needs a large, heavy iron core, and its ripple needs large filter capacitors. A switching supply rectifies the line and then converts it to a **high frequency**, tens of kilohertz or more. At that frequency each cycle carries only a little energy, so the transformer and filter parts can be far smaller and cheaper for the same output power.\n\nIt still needs an output filter."
+  },
+  "E7D11": {
+    "why": "A solar panel produces **DC**. Household appliances and the utility grid use AC, and an **inverter** is the device that converts DC to AC.\n\nPreventing discharge through an unlit panel is the job of a blocking diode, and holding voltage steady as light changes is the job of a regulator or charge controller."
+  },
+  "E7D12": {
+    "why": "A linear regulator can only reduce voltage, and its pass element needs some voltage across it to keep controlling. The **dropout voltage** is the smallest input-to-output difference at which it still regulates. Below that, the output falls along with the input.\n\nFor example, a 12 V regulator with a 2 V dropout needs at least `12 + 2 = 14 V` in. It is a difference between input and output, not a minimum input voltage by itself."
+  },
+  "E7D13": {
+    "why": "Power dissipated in a part is the voltage across it times the current through it. A series pass element has the difference between input and output across it and carries the load current:\n\n`P = (V_in - V_out) × I_out`\n\nFor example, `(25 V - 12 V) × 2 A = 26 W` of heat. `V_out × I_out` is the power delivered to the load, not the power lost in the regulator."
+  },
+  "E7D14": {
+    "why": "Each of the three purposes is real, so the combined choice is correct.\n\nCapacitors in series have unequal leakage, so their voltages can split unevenly and overstress one of them; equal resistors force an **equal** split. The same resistors give the stored charge a path to **discharge** after power is removed, which is a safety measure. And because they always draw a little current, they act as a **minimum load** that helps keep the voltage from soaring when nothing else is drawing power.",
+    "tip": "These are called bleeder resistors. Still verify capacitors are discharged before touching."
+  },
+  "E7D15": {
+    "why": "Empty filter capacitors look almost like a short circuit, so switching on a high-voltage supply can cause a very large inrush current that stresses the rectifiers, transformer and fuses. A **step-start** circuit first feeds power through a series resistance so the capacitors charge gradually, then a relay shorts out the resistance after a short delay."
+  }
+}

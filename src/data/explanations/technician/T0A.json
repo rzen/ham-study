@@ -1,0 +1,40 @@
+{
+  "T0A01": {
+    "why": "A car-type battery can deliver hundreds of amps. A metal tool or ring across the terminals makes a **short circuit**, which can heat metal red-hot, start a fire, or make the battery explode.\n\n12 volts is normally too low to push a dangerous shock through dry hands.",
+    "tip": "With 12 V batteries, fear the current, not the shock."
+  },
+  "T0A02": {
+    "why": "Current through the body can do all of these. It **heats** tissue and causes burns, it interferes with the tiny electrical signals that cells use, and it can make muscles **contract** on their own, so you may be unable to let go. The heart is a muscle, which is why shock can kill."
+  },
+  "T0A03": {
+    "why": "In US 120 V AC house wiring, **black** is the **hot** wire, the one carrying the voltage. **White** is neutral, and **green** or bare copper is the equipment ground.",
+    "tip": "Black is hot, white is neutral, green is ground."
+  },
+  "T0A04": {
+    "why": "A **fuse** is a deliberately weak link. If too much current flows, it melts and **disconnects the power** before wires or equipment overheat. It does not smooth ripple, and it does not protect you from shock: a current far too small to blow a fuse can still injure a person."
+  },
+  "T0A05": {
+    "why": "The fuse rating matches what the wiring and equipment can safely carry. With a **20 amp** fuse in a **5 amp** circuit, a fault could draw four times the intended current (`20 A / 5 A = 4`) without blowing it. Wires overheat and can start a **fire**. A larger fuse is less likely to blow, not more."
+  },
+  "T0A06": {
+    "why": "Each measure covers a different danger. **Three-wire cords** connect metal cases to ground, so a fault trips the breaker instead of waiting for you to touch it. A **common safety ground** keeps your equipment at the same voltage. **Discharging capacitors** matters because high-voltage ones can hold a dangerous charge after power is off."
+  },
+  "T0A07": {
+    "why": "A **lightning arrester** diverts a surge on the coax to ground. It belongs where the feed line **enters the building**, on a panel with a good ground connection, so the energy is stopped before it gets inside. At the radio it would be too late, since the surge would already be in the house."
+  },
+  "T0A08": {
+    "why": "A fuse or breaker goes **in series**, meaning the current must pass through it, and it goes in the **hot** wire only. When it opens, the equipment is cut off from the dangerous voltage.\n\nA fuse in the neutral could blow and leave the equipment dead-looking but still connected to hot."
+  },
+  "T0A09": {
+    "why": "**Bonding** means connecting all the grounds together with heavy wire or strap. That keeps them at nearly the same voltage, especially during a lightning strike. Separate, unconnected grounds can end up at very different voltages and drive damaging current through your equipment between them."
+  },
+  "T0A10": {
+    "why": "Charging or discharging very fast generates heat inside a battery. Without a protection circuit, it can **overheat** and give off gas (**out-gassing**). Some battery types can then vent, catch fire or burst."
+  },
+  "T0A11": {
+    "why": "A power supply's large **filter capacitors** store energy, like small rechargeable tanks. They can stay charged to a dangerous voltage for a while after you switch off or unplug. Make sure they are discharged before touching anything inside."
+  },
+  "T0A12": {
+    "why": "A meter and its leads have a maximum **voltage rating**. Beyond it, the insulation can break down or the meter can fail violently while you are holding the probes.\n\nA voltmeter should have a **high** impedance, so that it barely draws any current from the circuit."
+  }
+}

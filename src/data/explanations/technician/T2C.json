@@ -1,0 +1,54 @@
+{
+  "T2C01": {
+    "why": "An amateur station must be operated according to the FCC rules, and the license holder is responsible for that. Joining an emergency group or drill, whether RACES, ARES or something connected with FEMA, does not switch the rules off.\n\nThe rules do contain special provisions for emergencies, but those are part of the rules themselves.",
+    "refs": [
+      "97.103(a)"
+    ]
+  },
+  "T2C02": {
+    "why": "A **net** is an organized on-air meeting. The **Net Control Station** (NCS) is its chairperson: it opens the net, takes check-ins, and decides who talks next so that stations do not transmit over each other.\n\nChoosing the meeting schedule is a job for the organizers, and the NCS is not expected to verify everyone’s license."
+  },
+  "T2C03": {
+    "why": "Over a noisy radio link, many letters sound alike (B, D, E, T). A **standard phonetic alphabet** gives each letter a distinct word, so “Kane” is spelled “Kilo Alpha November Echo.” This gets unusual names and words across accurately.",
+    "tip": "Alpha, Bravo, Charlie, Delta…"
+  },
+  "T2C04": {
+    "why": "**RACES** is the Radio Amateur Civil Emergency Service. It is written into Part 97 as a radio service that uses amateur stations for civil defense communications during local, regional or national civil emergencies. Stations and operators must be certified by a civil defense organization to take part.",
+    "refs": [
+      "97.3(a)(38)",
+      "97.407(a)"
+    ]
+  },
+  "T2C05": {
+    "why": "In net language, **traffic** means messages to be passed along, usually formal written ones in a standard format, relayed from station to station toward the person they are addressed to. When net control asks “any traffic?”, it is asking whether anyone has a message to send."
+  },
+  "T2C06": {
+    "why": "**ARES** is made up of licensed hams who volunteer for public service communication and register their skills and equipment, so that organizers know who can help when a disaster or public event calls for it. It is sponsored by the ARRL, the national amateur radio association.\n\nIt is not a military program or a licensing course, and it is separate from RACES."
+  },
+  "T2C07": {
+    "why": "A net may have many stations sharing one frequency. Order depends on everyone waiting until **net control** calls on them. The exception is an emergency: a report involving safety should not wait its turn.\n\nCheck-ins are brief, usually your call sign, not your full address."
+  },
+  "T2C08": {
+    "why": "**Winlink** is a system for sending email by radio. Your address is built from your call sign, and messages travel over radio to gateway stations, often reaching the internet from there. It is valued in emergencies, when local internet service may be down.\n\n**FT8** and **PSK31** are modes for live contacts, not email."
+  },
+  "T2C09": {
+    "why": "Normally you must stay within the frequencies your license allows. But when human life or property is in immediate danger and normal communication is not available, the rules let an amateur station use any means of radio communication at its disposal to get help.\n\nA FEMA or RACES plan by itself does not expand your privileges.",
+    "refs": [
+      "97.403",
+      "97.405(a)"
+    ]
+  },
+  "T2C10": {
+    "why": "A formal message begins with a **preamble**, the bookkeeping at the top: message number, priority, originating station, word count, place, time and date. It lets each relaying station and the sender **track** the message.\n\nThe recipient’s address and telephone number go in a separate address section after the preamble."
+  },
+  "T2C11": {
+    "why": "The **check** is the count of words, or word-like groups, in the message text. The receiving station counts what was copied and compares. If the numbers differ, something was missed or added and can be fixed before the message is passed on.",
+    "tip": "Check the count."
+  },
+  "T2C12": {
+    "why": "**RACES** is the civil defense radio service defined in the FCC rules. To transmit in it, a station and its control operator must be certified by a civil defense organization. **ARES** is a volunteer organization you join by registering, without civil defense certification.",
+    "refs": [
+      "97.407(a)"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "T7B01": {
+    "why": "**Deviation** is how far an FM signal's frequency swings as you speak. Louder audio causes a bigger swing. **Over-deviating** means the signal is too wide, which sounds distorted and can spill into nearby channels.\n\nMoving farther from the microphone, or speaking more softly, lowers the audio level and so the deviation. Transmit power has nothing to do with it."
+  },
+  "T7B02": {
+    "why": "A very strong nearby signal can force its way into a receiver even though it is on a completely different frequency. If the radio's filtering cannot **reject** it, the radio may play your voice. This is called **fundamental overload**, and the weakness is in the receiver, not in your transmitter's audio settings."
+  },
+  "T7B03": {
+    "why": "Each one is a different route to interference:\n\n**Fundamental overload**: your intended signal is so strong that a nearby receiver cannot reject it.\n\n**Harmonics**: unwanted signals at whole-number multiples of your frequency; a 7 MHz transmitter can produce some at 14 and 21 MHz.\n\n**Spurious emissions**: any other unintended signals the transmitter puts out, harmonics among them."
+  },
+  "T7B04": {
+    "why": "**SWR** (standing wave ratio) shows how well the antenna system matches the radio; 1:1 is ideal. A **high SWR** means much of the power is reflected back toward the transmitter. Solid-state (transistor) radios sense this and automatically turn their power down to protect the output transistors.\n\nA low SWR is the good condition and does not cause reduced output."
+  },
+  "T7B05": {
+    "why": "Often the other receiver is being overwhelmed by your perfectly legal signal. A filter at **its** antenna input weakens your signal before it gets inside, while letting through the stations it is meant to receive.\n\nA filter at your transmitter cannot remove your own intended signal without stopping you from transmitting it. Changing mode does not fix overload."
+  },
+  "T7B06": {
+    "why": "Start by checking your own end. Confirm your equipment is working correctly, and see whether your transmissions disturb your own radio or TV on the same channel. If yours is clean, the cause is probably in the neighbor's equipment or wiring, and you have something useful to tell them.\n\nYou are not required to shut down and call the FCC."
+  },
+  "T7B07": {
+    "why": "A commercial FM station (88 to 108 MHz) near you can be strong enough to overload a 2-meter receiver (144 to 148 MHz). A **band-reject filter** (also called a notch or band-stop filter) blocks a chosen range, here the broadcast band, and passes everything else.\n\nA preamplifier would boost the unwanted signal too and make things worse."
+  },
+  "T7B08": {
+    "why": "All three are sensible. Make sure your own station is working properly, then cooperate with your neighbor to find the source, for instance by switching devices off one at a time. It also helps to explain, politely, that FCC rules say consumer electronic devices must not cause harmful interference to licensed radio services, and yours is one.",
+    "refs": [
+      "15.5"
+    ]
+  },
+  "T7B09": {
+    "why": "Start with the simplest and most common cause. Cable TV is meant to be a sealed, shielded system. A loose, corroded or badly fitted **coax connector** breaks the shield and lets your signal leak in (and cable signals leak out). Tightening or replacing connectors costs little and often cures the problem, so do this before adding filters. A preamplifier would only boost the interference."
+  },
+  "T7B10": {
+    "why": "Each can spoil audio through a repeater:\n\n**Off frequency**: an FM receiver expects your signal in the middle of its channel, so part of it gets clipped off.\n\n**Too loud or too close**: the signal over-deviates and distorts.\n\n**Bad location**: a weak or bouncing signal reaches the repeater noisy or choppy."
+  },
+  "T7B11": {
+    "why": "Your own transmitted signal can be picked up by the microphone cable, which acts as a small antenna, and get into the audio circuits. The result is called **RF feedback** and sounds distorted or squealing. A **ferrite choke** clipped around the cable blocks radio-frequency current on it while leaving the audio alone.\n\nSquelch only mutes the receiver and has no effect on what you transmit."
+  }
+}

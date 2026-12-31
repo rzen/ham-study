@@ -1,0 +1,88 @@
+// Build-time access to the committed pools and explanation files.
+import { toRef, validateCard, type AttachFile } from '../lib/cards';
+import { mergeExplanations } from '../lib/pool';
+import { withBase } from '../lib/url';
+import { ruleLink, ruleQuote, type Rules } from '../lib/rules';
+import { POOL_IDS, type CardData, type Explanation, type Pool, type PoolData, type PoolId } from '../lib/types';
+import part97 from './rules/part97.json';
+
+export const rules = part97 as Rules;
+
+const pools = import.meta.glob<Pool>('./pools/*.json', { eager: true, import: 'default' });
+const explanations = import.meta.glob<unknown>('./explanations/*/*.json', { eager: true, import: 'default' });
+
+const cardFiles = import.meta.glob<unknown>('./cards/*.json', { eager: true, import: 'default' });
+const attachFiles = import.meta.glob<AttachFile>('./cards/attach/*.json', { eager: true, import: 'default' });
+
+export const availablePools: Pool[] = Object.values(pools).sort(
+  (a, b) => POOL_IDS.indexOf(a.pool) - POOL_IDS.indexOf(b.pool),
+);
+
+/** Every written reference card, by title. */
+export const cards: CardData[] = Object.entries(cardFiles)
+  .map(([path, file]) => {
+    const card = validateCard(file, path);
+    if (!path.endsWith(`/${card.id}.json`)) throw new Error(`${path}: file name must match id "${card.id}"`);
+    const sources = card.sources.map(({ label, cite, url }) => {
+      if (url !== undefined) return { label, href: url, external: true };
+      const { href } = ruleLink(cite!, rules);
+      if (!href) throw new Error(`${path}: cite "${cite}" is not in the local rules`);
+      return { label, href: withBase(href), external: false };
+    });
+    const blocks = card.blocks.map((b) => (b.type === 'figure' ? { ...b, src: withBase(b.src) } : b));
+    return { ...card, blocks, sources };
+  })
+  .sort((a, b) => a.title.localeCompare(b.title));
+
+const cardIds = new Set(cards.map((c) => c.id));
+
+/** A pool's attachments, leaving out cards that are not written yet. */
+const attachments = (id: PoolId) =>
+  Object.fromEntries(
+    Object.entries(attachFiles[`./cards/attach/${id}.json`] ?? {}).flatMap(([question, entries]) => {
+      const refs = entries.map(toRef).filter((r) => cardIds.has(r.card));
+      return refs.length ? [[question, refs] as const] : [];
+    }),
+  );
+
+/** Which questions, per pool, show a card. */
+export const cardUsers = (cardId: string) =>
+  availablePools.flatMap((pool) => {
+    const attached = attachments(pool.pool);
+    const ids = pool.questions.filter((q) => attached[q.id]?.some((r) => r.card === cardId)).map((q) => q.id);
+    return ids.length ? [{ pool: pool.pool, title: pool.title, ids }] : [];
+  });
+
+const based = <T extends { href: string | null }>(link: T): T =>
+  link.href === null ? link : { ...link, href: withBase(link.href) };
+
+export function poolData(id: PoolId): PoolData {
+  const pool = availablePools.find((p) => p.pool === id);
+  if (!pool) throw new Error(`No pool "${id}"`);
+  const files = Object.fromEntries(
+    Object.entries(explanations).filter(([path]) => path.startsWith(`./explanations/${id}/`)),
+  );
+
+  const resolved = Object.entries(mergeExplanations(pool, files)).map(([questionId, { refs, ...entry }]) => {
+    const explanation: Explanation = entry;
+    try {
+      if (refs?.length) explanation.rules = refs.map((r) => based(ruleQuote(r, rules)));
+    } catch (e) {
+      throw new Error(`Explanation ${questionId}: ${(e as Error).message}`);
+    }
+    return [questionId, explanation] as const;
+  });
+  const cites = new Set(pool.questions.flatMap((q) => q.refs ?? []));
+
+  const attached = attachments(id);
+  const used = new Set(Object.values(attached).flatMap((refs) => refs.map((r) => r.card)));
+
+  return {
+    ...pool,
+    questions: pool.questions.map((q) => (q.figure ? { ...q, figure: { ...q.figure, src: withBase(q.figure.src) } } : q)),
+    cards: Object.fromEntries(cards.filter((c) => used.has(c.id)).map((c) => [c.id, c])),
+    attachments: attached,
+    explanations: Object.fromEntries(resolved),
+    refLinks: Object.fromEntries([...cites].map((cite) => [cite, based(ruleLink(cite, rules))])),
+  };
+}

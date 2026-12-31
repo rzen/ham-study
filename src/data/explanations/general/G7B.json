@@ -1,0 +1,36 @@
+{
+  "G7B01": {
+    "why": "Inside a tube or transistor, a little capacitance links output back to input. At radio frequencies that leak can feed enough signal back to make the amplifier oscillate on its own. **Neutralization** feeds back an equal and opposite signal to cancel it, stopping the **self-oscillation**."
+  },
+  "G7B02": {
+    "why": "**Efficiency** is how much of the DC power drawn becomes useful signal; the rest is heat. A **Class C** device conducts for less than half of each cycle, so it spends the least time wasting power and is the most efficient.\n\nThe cost is heavy distortion. Class A is the least efficient, with AB and B in between.",
+    "tip": "From least to most efficient: A, AB, B, C."
+  },
+  "G7B03": {
+    "why": "A logic **gate** works with two levels, high and low. **AND** means what it says: the output is high only if input one **and** input two are both high. Otherwise it is low.\n\nAn output that goes low only when both inputs are high would be a NAND (NOT-AND) gate."
+  },
+  "G7B04": {
+    "why": "In **Class A** the device is biased so that current flows during the whole signal cycle: **100%** of the time. It never switches off, which gives low distortion but wastes power as heat.\n\nMore than half but not all is Class AB, half is Class B, and less than half is Class C."
+  },
+  "G7B05": {
+    "why": "Each bit can be 0 or 1, so every added bit doubles the number of combinations:\n\n`states = 2^n = 2^3 = 2 × 2 × 2 = 8`\n\nThe counter runs from `000` through `111` (0 to 7), then starts over."
+  },
+  "G7B06": {
+    "why": "A **shift register** is a chain of one-bit memory cells (flip-flops) sharing a **clock** signal. On each tick, every cell hands its bit to the next one, like a bucket brigade, so data moves along the row step by step."
+  },
+  "G7B07": {
+    "why": "An oscillator makes its own signal by sending part of its output back to its input, called **feedback**. An **amplifier** makes up the energy lost on each trip, and a **filter** lets only the wanted frequency come round in step, so a single sine wave builds up."
+  },
+  "G7B08": {
+    "why": "Efficiency compares what you get with what you pay:\n\n`efficiency = RF output power / DC input power × 100%`\n\nFor example, 100 W of RF from 200 W of DC input is 50 percent; the other 100 W becomes heat."
+  },
+  "G7B09": {
+    "why": "The inductor and capacitor form a **tank circuit**: energy sloshes back and forth between the capacitor's electric field and the inductor's magnetic field at a natural rate, the resonant frequency:\n\n`f = 1 / (2π√(LC))`\n\nChange `L` or `C` and the frequency changes."
+  },
+  "G7B10": {
+    "why": "**Linear** means the output is a faithful, larger copy of the input: the **waveform is preserved**. That matters for signals such as SSB, whose information is in their changing amplitude.\n\nClass C is efficient but clips the waveform, so it is not linear."
+  },
+  "G7B11": {
+    "why": "A Class C stage badly distorts changes in amplitude. **FM** carries its information in frequency changes while the amplitude stays constant, so nothing important is lost.\n\nSSB and AM carry information in the amplitude, which Class C would mangle."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "T1C01": {
+    "why": "The FCC now issues new licenses in just three classes: **Technician** (entry level), **General** and **Amateur Extra**.\n\nNovice and Advanced are older classes. People who already hold them can keep and renew them, but no new ones are issued. Technician Plus no longer exists as a separate class.",
+    "refs": [
+      "97.9(a)",
+      "97.17(a)"
+    ]
+  },
+  "T1C02": {
+    "why": "A **vanity call sign** is one you request instead of the one the FCC assigned you in sequence. **Any licensed amateur** may apply, whatever the class or length of time licensed.\n\nYour class does limit which call sign formats you can ask for.",
+    "refs": [
+      "97.19(a)",
+      "97.19(d)"
+    ]
+  },
+  "T1C03": {
+    "why": "International contacts are meant for ham radio itself and friendly personal talk: messages **incidental to the purposes of the amateur service** and remarks of a **personal character**.\n\nBusiness communications are not allowed, and you are not limited to exchanging contest information.",
+    "refs": [
+      "97.117"
+    ]
+  },
+  "T1C04": {
+    "why": "Your license record must carry a correct name, mailing address and email address. If FCC messages bounce because you did not provide a correct email, the FCC may **revoke your station license or suspend your operator license**.\n\nUpdate the record whenever your email changes.",
+    "refs": [
+      "97.23"
+    ]
+  },
+  "T1C05": {
+    "why": "Call signs are described by how many characters come before and after the number. **Group D**, the format given to new Technicians, is \"2-by-3\": two letters, a number, then three letters, as in KF1XXX.\n\nKA1X (2-by-1) and W1XX (1-by-2) are shorter formats reserved for higher license classes.",
+    "tip": "Group D is the longest: 2 letters, number, 3 letters."
+  },
+  "T1C06": {
+    "why": "Your FCC license goes with you aboard a vessel **documented or registered in the United States**, including in international waters. The ship's **master** (captain) must approve the station, because the captain is responsible for the vessel's safety.\n\nNo separate maritime authorization is needed.",
+    "refs": [
+      "97.5(a)(2)",
+      "97.11(a)"
+    ]
+  },
+  "T1C07": {
+    "why": "The FCC accepts a renewal application no earlier than **90 days** before the expiration date. File inside that window, before the license expires.",
+    "refs": [
+      "1.949",
+      "97.21(a)(3)"
+    ]
+  },
+  "T1C08": {
+    "why": "An amateur license is normally good for **10 years**. It can be renewed again and again without retaking the exam, but it is not a lifetime license.",
+    "refs": [
+      "97.25"
+    ]
+  },
+  "T1C09": {
+    "why": "If your license expires, you have a **two-year** grace period in which you can still apply to renew it without taking the exams again. You may not transmit during that time unless and until the renewal is granted.",
+    "refs": [
+      "97.21(b)"
+    ]
+  },
+  "T1C10": {
+    "why": "What authorizes you to transmit is your grant appearing in the **FCC license database** (ULS). Once your call sign is there, you can get on the air, with no need to wait for any paper.\n\nThe exam certificate (CSCE) does not let a first-time licensee transmit, and the ARRL website is not the official record.",
+    "refs": [
+      "97.5(a)",
+      "97.7(a)"
+    ]
+  },
+  "T1C11": {
+    "why": "The grace period only preserves your right to **renew**. It does not extend your right to operate. An expired license gives you **no privileges**, so you must wait until the renewal shows as granted. Just applying is not enough.",
+    "tip": "Grace to renew, not to transmit.",
+    "refs": [
+      "97.21(b)"
+    ]
+  }
+}

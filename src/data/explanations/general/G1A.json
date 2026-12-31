@@ -1,0 +1,73 @@
+{
+  "G1A01": {
+    "why": "Some HF bands have slices reserved for higher license classes, so a General cannot use every frequency in them. Those bands are **80/75, 40, 20 and 15 meters**.\n\nGeneral segments there are `3.525–3.600` and `3.800–4.000`, `7.025–7.125` and `7.175–7.300`, `14.025–14.150` and `14.225–14.350`, and `21.025–21.200` and `21.275–21.450 MHz`.\n\nOn the other HF and MF bands, such as 160, 60, 30, 17, 12 and 10 meters, a General may use the whole amateur allocation.",
+    "tip": "The restricted bands are 80, 40, 20, 15.",
+    "refs": [
+      "97.301(d)",
+      "97.301(b)"
+    ]
+  },
+  "G1A02": {
+    "why": "The **30-meter band** (`10.100–10.150 MHz`) is only 50 kHz wide, and the rules authorize just RTTY and data there, plus CW, which is allowed on any amateur frequency. A voice signal is much wider than those modes, so phone is not permitted.\n\n160, 17 and 12 meters all have phone privileges.",
+    "tip": "30 meters is for narrow modes only: no phone, no image.",
+    "refs": [
+      "97.305(c)",
+      "97.305(a)"
+    ]
+  },
+  "G1A03": {
+    "why": "Image modes such as slow-scan television take about as much room as voice. The narrow **30-meter band** authorizes only CW, RTTY and data, so image transmission is prohibited there.\n\nOn 160, 20 and 12 meters, image is allowed in the same segments as phone.",
+    "refs": [
+      "97.305(c)",
+      "97.305(a)"
+    ]
+  },
+  "G1A05": {
+    "why": "On 40 meters the General class segments are `7.025–7.125 MHz` and `7.175–7.300 MHz`. The gap from `7.125` to `7.175 MHz` is reserved for Advanced and Amateur Extra operators.\n\nThe other ranges listed are inside General privileges: `28.000–28.025 MHz` is part of the 10-meter band, which Generals get in full, and `21.275–21.300 MHz` is the bottom of the General phone segment on 15 meters.",
+    "refs": [
+      "97.301(d)"
+    ]
+  },
+  "G1A06": {
+    "why": "**Secondary** means someone else, the primary service, has first claim on the frequencies. You may use them, but you must not cause harmful interference to primary users, and if they interfere with you, you have to put up with it.\n\nThink of being a guest: you can use the room until the owner needs it. No time-of-day limits or record keeping about the primary station are involved. 30 and 60 meters are HF examples of shared bands like this.",
+    "refs": [
+      "97.303"
+    ]
+  },
+  "G1A07": {
+    "why": "CW may be sent on **any frequency the control operator is authorized to use**. A General is authorized on all of 10 meters, `28.000–29.700 MHz`, so CW is permitted across the entire band.\n\nThe limited ranges offered are traps: the `28.025 MHz` starting point belongs to other bands' General limits, and `28.300 MHz` is where phone begins, not where CW ends.",
+    "refs": [
+      "97.305(a)",
+      "97.301(d)"
+    ]
+  },
+  "G1A08": {
+    "why": "Amateur Extra operators get exclusive slices on **80, 40, 20 and 15 meters**, at the low end of each: for example `3.500–3.525`, `7.000–7.025`, `14.000–14.025` and `21.000–21.025 MHz`, plus some phone spectrum.\n\nOn 160, 60, 30, 17, 12 and 10 meters there is no Extra-only segment. These are the same four bands where General privileges are partial.",
+    "tip": "Same list as the bands where Generals are restricted: 80, 40, 20, 15.",
+    "refs": [
+      "97.301(b)",
+      "97.301(d)"
+    ]
+  },
+  "G1A09": {
+    "why": "The 15-meter band runs from `21.000` to `21.450 MHz`. General privileges are `21.025–21.200` and `21.275–21.450 MHz`, and `21300 kHz` (`21.300 MHz`) falls in the upper one.\n\nThe other frequencies are on different bands: `14250 kHz` is 20 meters, `18155 kHz` is 17 meters and `24900 kHz` is 12 meters.",
+    "tip": "Divide kHz by 1000 to get MHz: 21300 kHz = 21.3 MHz.",
+    "refs": [
+      "97.301(d)"
+    ]
+  },
+  "G1A10": {
+    "why": "Repeaters are barred from the `28.0–29.5 MHz` part of 10 meters, so only the portion **above 29.5 MHz**, up to the band edge at `29.7 MHz`, is left for them.\n\nRepeaters usually use wide FM and transmit whenever someone keys them up, so the rules keep them at the top of the band, away from CW, data and SSB activity.",
+    "refs": [
+      "97.205(b)"
+    ]
+  },
+  "G1A11": {
+    "why": "Where a General gets only part of a voice segment, it is the **upper** part. The lower part is reserved for higher license classes.\n\nFor example, 20-meter phone starts at `14.150 MHz` but General phone starts at `14.225`; on 15 meters it is `21.200` versus `21.275`; on 75 meters `3.600` versus `3.800`; and on 40 meters `7.125` versus `7.175 MHz`. The pattern is the same above and below 7.3 MHz.",
+    "tip": "General goes to the top of the voice segment.",
+    "refs": [
+      "97.301(d)",
+      "97.305(c)"
+    ]
+  }
+}

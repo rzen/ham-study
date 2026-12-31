@@ -1,0 +1,62 @@
+{
+  "T0C01": {
+    "why": "Radio waves are **non-ionizing**: they do not carry enough energy to knock electrons off atoms. Their main effect on the body is **heating**. Gamma and alpha radiation come from radioactivity and are ionizing."
+  },
+  "T0C02": {
+    "why": "The body absorbs some frequencies more than others, so the FCC limit changes with frequency. It is strictest from **30 to 300 MHz**. Of the bands listed, only **50 MHz** (6 meters) falls in that range, so it has the lowest permitted exposure. 3.5 MHz, 440 MHz and 1296 MHz are all allowed more.",
+    "tip": "VHF (30–300 MHz) has the tightest limit.",
+    "refs": [
+      "97.13(c)",
+      "1.1310"
+    ]
+  },
+  "T0C03": {
+    "why": "Exposure limits apply to the **average** over a period of time. **Duty cycle** is the share of that time you are transmitting. At 50 percent you are on only half as long, so the level while transmitting can be twice as high for the same average:\n\n`100% / 50% = 2`\n\nStrictly, the limit on the average stays the same; what doubles is the allowable level during transmissions.",
+    "tip": "Half the on time, twice the allowed level."
+  },
+  "T0C04": {
+    "why": "All three matter. **Frequency** affects how much the body absorbs, and **power** sets how strong the field is. **Distance** matters because the field weakens as you move away. The **radiation pattern** shows where the antenna sends its energy, so a beam pointed at someone exposes them more."
+  },
+  "T0C05": {
+    "why": "Your body does not absorb all frequencies equally. Where it absorbs energy more readily, the same field causes more heating, so the limit is set **lower**. Absorption is greatest around the VHF range, partly because body dimensions are comparable to those wavelengths."
+  },
+  "T0C06": {
+    "why": "All three are accepted ways to evaluate a station. You can calculate using the guidance in FCC **OET Bulletin 65**, use **computer modeling**, or **measure** the field strength with properly calibrated equipment. The aim is a sound estimate of what people nearby are actually exposed to.",
+    "refs": [
+      "97.13(c)(1)",
+      "97.13(c)(2)"
+    ]
+  },
+  "T0C07": {
+    "why": "Touching an antenna while it is transmitting can give you an **RF burn**: radio-frequency current heats the skin where it flows, sometimes deeper than it looks. Radio waves are not ionizing radiation. Keep antennas where people cannot touch them."
+  },
+  "T0C08": {
+    "why": "Exposure comes mostly from the **antenna**, so moving it farther from people, or higher up, reduces what they receive. Moving the transmitter does not change where the signal is radiated, and increasing the duty cycle raises average exposure.",
+    "refs": [
+      "97.13(c)(2)"
+    ]
+  },
+  "T0C09": {
+    "why": "Your safety evaluation describes one particular setup. Change the power, antenna, feed line or frequencies used and the exposure may change, so **re-evaluate**. You do not report each change to the FCC, and low SWR or approved equipment does not show that people are safe.",
+    "refs": [
+      "97.13(c)(1)",
+      "97.13(c)(2)"
+    ]
+  },
+  "T0C10": {
+    "why": "Harm from RF comes mainly from heating, which builds up over time, so limits are based on **average** exposure. A transmitter that is on only part of the time delivers less average energy than one on continuously at the same power. The peak level is not changed by duty cycle."
+  },
+  "T0C11": {
+    "why": "**Duty cycle** is the percentage of the averaging period during which you are actually transmitting. For example, transmitting for 3 minutes out of 6 is a 50 percent duty cycle:\n\n`3 min / 6 min = 0.5 = 50%`"
+  },
+  "T0C12": {
+    "why": "**Ionizing** radiation, such as X-rays or gamma rays, has enough energy to strip electrons from atoms, which can break chemical bonds and damage DNA. **RF** radiation does not have that much energy. It can still hurt you by **heating** tissue, so it is not perfectly safe at high levels."
+  },
+  "T0C13": {
+    "why": "The **station licensee** is responsible. You control the station's power, antennas and operation, so you must make sure nobody is exposed above the limits, whether they are family, neighbors or visitors. The FCC sets the rules but does not check your station for you.",
+    "refs": [
+      "97.13(c)(1)",
+      "97.13(c)(2)"
+    ]
+  }
+}

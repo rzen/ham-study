@@ -1,0 +1,47 @@
+{
+  "E7F01": {
+    "why": "In a **direct sampling** receiver the analog-to-digital converter is fed the RF signal itself, usually after only filtering and perhaps gain. There is no mixer or local oscillator converting it to another frequency first; all tuning and demodulation are done digitally.\n\nA switching mixer producing analog I and Q signals is a different design, often called quadrature sampling, where conversion happens before digitizing."
+  },
+  "E7F02": {
+    "why": "An **adaptive filter** continually adjusts its own coefficients according to the signal it receives. In an SSB receiver it can tell the correlated, predictable parts of speech or tones from random noise and reshape itself to favor the wanted signal, or remove steady tones as they appear.\n\nA fixed filter such as a crystal-lattice cannot track changing noise, and is not a digital processing function."
+  },
+  "E7F03": {
+    "why": "A **Hilbert-transform filter** shifts every frequency in the audio by 90 degrees while leaving the amplitude essentially unchanged. That produces the quadrature (Q) copy of the signal needed by the phasing method, so that one sideband cancels and only the other remains.",
+    "tip": "Hilbert = 90 degree shift = SSB by phasing."
+  },
+  "E7F04": {
+    "why": "DSP makes SSB by the phasing method. The audio is split into two copies 90 degrees apart (I and Q), each is mixed with one of two carriers that are also 90 degrees apart, and the two results are combined.\n\nIn the sum, one sideband adds in phase while the other is out of phase and cancels. This **quadrature** relationship removes the need for a sharp crystal filter."
+  },
+  "E7F05": {
+    "why": "The sampling theorem says the sample rate must be at least **twice** the highest frequency present in the signal (the Nyquist rate). That gives at least two samples per cycle of the fastest component, enough to reconstruct it.\n\nFor example, audio up to 3 kHz needs at least 6,000 samples per second. Sampling more slowly causes aliasing, where high frequencies masquerade as lower ones. In practice the rate is set somewhat above twice, to leave room for real filters."
+  },
+  "E7F06": {
+    "why": "First find how many distinct steps are needed:\n\n`1 V / 1 mV = 1000 mV / 1 mV = 1000 levels`\n\n`N` bits give `2^N` levels, so we need `2^N ≥ 1000`.\n\n`2^8 = 256` (too few; each step would be about 3.9 mV)\n`2^10 = 1024` (enough; each step is `1000 mV / 1024 ≈ 0.98 mV`)\n\nThe minimum is **10 bits**.",
+    "tip": "2^10 = 1024, about a thousand."
+  },
+  "E7F07": {
+    "why": "A Fourier transform breaks a signal into the frequencies that make it up. The FFT is an efficient algorithm that takes samples of amplitude over time (**time domain**) and returns the amplitude and phase at each frequency (**frequency domain**). This is how an SDR draws its spectrum scope and waterfall.\n\nGoing the other way is the inverse FFT. Converting between analog and digital is the job of ADCs and DACs."
+  },
+  "E7F08": {
+    "why": "**Decimation** lowers the effective sample rate by keeping only some of the samples, for instance one of every four. Once the signal of interest has been narrowed by filtering, far fewer samples are needed to describe it, which greatly reduces the processing load.\n\nThe signal must be low-pass filtered first to prevent aliasing."
+  },
+  "E7F09": {
+    "why": "Removing samples lowers the sample rate, which lowers the highest frequency that can be represented (half the new rate). Anything above that limit would fold back, or **alias**, and appear as a false lower-frequency signal mixed in with the wanted ones.\n\nThe anti-aliasing low-pass filter removes those high components before the samples are discarded. Once aliased, they cannot be separated out."
+  },
+  "E7F10": {
+    "why": "An ADC can correctly represent only frequencies below half its **sample rate**. A direct-sampling receiver therefore cannot cover more bandwidth than that: sampling at 122.88 MHz, for example, gives at most about 61 MHz.\n\nSample width affects dynamic range and the smallest detectable signal. The nonlinearity figures describe distortion, not bandwidth.",
+    "tip": "Rate sets width of spectrum; bits set depth."
+  },
+  "E7F11": {
+    "why": "The ADC cannot register changes much smaller than one step. The step size is set by the full-scale **reference voltage** divided by the number of levels:\n\n`step = V_ref / 2^N`\n\nwhere `N` is the **sample width** in bits. A lower reference voltage or more bits gives a smaller step, so weaker signals can be detected. In real receivers, processing techniques such as decimation and noise can push below a single step, but these two set the basic limit the exam asks about."
+  },
+  "E7F12": {
+    "why": "An FIR filter with symmetrical coefficients has **linear phase**: every frequency is delayed by the same time, so the shape of the waveform is preserved. That matters for data signals.\n\nThe other claims are not true. For a given sharpness, FIR filters generally need more taps and computation than IIR (infinite impulse response) filters, and they usually respond with more delay, not less."
+  },
+  "E7F13": {
+    "why": "A digital filter works on the current sample together with a series of earlier ones. The samples pass along a delay line, and each **tap** is a point in that line, one sample interval further back.\n\nThe output is formed by multiplying the value at each tap by its own coefficient and adding the results."
+  },
+  "E7F14": {
+    "why": "Each tap adds another delayed sample and coefficient to the calculation. With **more taps** the filter looks at a longer stretch of the signal and can shape its response more precisely, giving a steeper transition from passband to stopband.\n\nThe price is more computation and more delay. More arithmetic precision alone does not make the skirts much steeper."
+  }
+}

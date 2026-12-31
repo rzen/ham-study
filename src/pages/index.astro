@@ -1,0 +1,78 @@
+---
+import { withBase } from '../lib/url';
+import HomeProgress from '../components/HomeProgress';
+import Base from '../layouts/Base.astro';
+import { availablePools } from '../data';
+import { editionLine } from '../lib/pool';
+import type { PoolId } from '../lib/types';
+
+/** All the chart needs of the questions, so the pool itself is not downloaded here. */
+function questionIds(pool: (typeof availablePools)[number]) {
+  return pool.questions.map(({ id, group }) => {
+    if (!id.startsWith(group)) throw new Error(`${id} is not in group ${group} by its id`);
+    return id;
+  });
+}
+
+const licenses: { id: PoolId; name: string; blurb: string }[] = [
+  { id: 'technician', name: 'Technician', blurb: 'Element 2, the entry license' },
+  { id: 'general', name: 'General', blurb: 'Element 3, broad HF privileges' },
+  { id: 'extra', name: 'Extra', blurb: 'Element 4, full privileges' },
+];
+---
+
+<Base title="Ham Study">
+  <header class="mb-8">
+    <p class="callsign">CQ CQ CQ</p>
+    <h1 class="mt-2 text-3xl font-semibold tracking-tight">Ham license study</h1>
+    <p class="mt-2 text-muted">Pick a license. Progress stays in this browser; no account needed.</p>
+  </header>
+
+  <ul class="space-y-3">
+    {
+      licenses.map(({ id, name, blurb }) => {
+        const pool = availablePools.find((p) => p.pool === id);
+        const heading = <span class="text-xl font-semibold">{name}</span>;
+        const about = <span class="mt-1 block text-muted">{blurb}</span>;
+        return (
+          <li>
+            {pool ? (
+              <div class="panel license-link license-card">
+                <a class="stretch block" href={withBase(`/${id}/`)}>
+                  {heading}
+                  {about}
+                  <span class="mt-1 block text-sm text-muted">{editionLine(pool)}</span>
+                </a>
+                {/* A sibling of the card link, raised above it; after it in tab order. */}
+                <a
+                  class="count-link"
+                  href={withBase(`/${id}/questions/`)}
+                  aria-label={`Browse all ${pool.questions.length} ${name} questions`}
+                >
+                  <span>{pool.questions.length} questions</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+                <HomeProgress
+                  client:load
+                  poolId={id}
+                  href={withBase(`/${id}/`)}
+                  subelements={pool.subelements}
+                  ids={questionIds(pool)}
+                />
+              </div>
+            ) : (
+              <div class="panel border-dashed opacity-75">
+                <span class="flex items-baseline justify-between gap-3">
+                  {heading}
+                  <span class="callsign">coming later</span>
+                </span>
+                {about}
+              </div>
+            )}
+          </li>
+        );
+      })
+    }
+  </ul>
+
+</Base>

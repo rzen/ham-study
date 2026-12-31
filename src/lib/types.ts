@@ -1,0 +1,118 @@
+import type { CardFile, CardRef } from './cards';
+
+export type PoolId = 'technician' | 'general' | 'extra';
+export const POOL_IDS: readonly PoolId[] = ['technician', 'general', 'extra'];
+
+export interface Group { id: string; title: string }
+export interface Subelement { id: string; title: string; examQuestions: number; groups: Group[] }
+export interface Figure { id: string; src: string }
+
+export interface Question {
+  id: string;
+  group: string;
+  question: string;
+  answers: string[];
+  correct: number;
+  /** rule citations, e.g. "97.221(c)(1)" */
+  refs?: string[];
+  /** cited authorities outside the CFR, shown as text */
+  otherRefs?: string[];
+  figure?: Figure;
+}
+
+export interface Pool {
+  pool: PoolId;
+  title: string;
+  edition: string;
+  validFrom: string;
+  validThrough: string;
+  /** the latest errata included */
+  errata: { name: string; date: string };
+  source: { name: string; url: string; syllabusUrl?: string };
+  subelements: Subelement[];
+  questions: Question[];
+}
+
+/** As written in the explanation files */
+export interface ExplanationSource { why: string; tip?: string; refs?: string[] }
+
+export interface RuleLink { cite: string; href: string | null; officialUrl: string }
+export interface RuleQuote {
+  cite: string;
+  title: string;
+  href: string | null;
+  officialUrl: string;
+  /** the cited paragraph; empty for a whole-section or non-Part-97 cite */
+  text: string;
+}
+
+/** A reference card as served: source links already resolved. */
+export interface CardData extends Omit<CardFile, 'sources'> {
+  /** hrefs and figure srcs in served data already carry the base path */
+  sources: { label: string; href: string; external: boolean }[];
+}
+
+export interface Explanation { why: string; tip?: string; rules?: RuleQuote[] }
+
+/** Shape served at /data/<pool>.json */
+export interface PoolData extends Pool {
+  explanations: Record<string, Explanation>;
+  /** one link per citation used in any question's `refs` */
+  refLinks: Record<string, RuleLink>;
+  /** only the written cards that some question here shows */
+  cards: Record<string, CardData>;
+  /** question id -> cards to show, written ones only */
+  attachments: Record<string, CardRef[]>;
+}
+
+export type Mode = 'study' | 'practice';
+export type Order = 'sequential' | 'shuffled';
+export type Filter = 'all' | 'exclude-got' | 'followup';
+export type Flag = 'got' | 'followup';
+
+export interface RunSettings {
+  order: Order;
+  /** null = whole pool; otherwise the selected group ids */
+  scope: string[] | null;
+  filter: Filter;
+}
+
+export interface FlagRecord { flag: Flag; at: string }
+export interface AnswerRecord { choice: number; correct: boolean; at: string }
+
+/** The answers committed in practice mode within one run. */
+export interface PracticeRecord {
+  runId: number;
+  startedAt: string;
+  lastAt: string;
+  answered: number;
+  correct: number;
+  /** questions in the run */
+  total: number;
+  order: Order;
+  /** short label, e.g. "Whole pool", "E5", "Follow-ups" */
+  scope: string;
+}
+
+export interface PoolSession extends RunSettings {
+  mode: Mode;
+  queue: string[];
+  /** 0..queue.length; queue.length means the end-of-run summary */
+  index: number;
+  /** ids committed in practice mode during the current run (these are locked) */
+  runAnswered: string[];
+  flags: Record<string, FlagRecord>;
+  answers: Record<string, AnswerRecord>;
+  /** first flag or committed answer; unset until there is one */
+  startedAt?: string;
+  /** counts the runs, to tell their practice records apart */
+  runId: number;
+  /** oldest first, at most 100 */
+  practice: PracticeRecord[];
+  updatedAt: string;
+}
+
+export interface Store {
+  version: 1;
+  pools: Partial<Record<PoolId, PoolSession>>;
+}

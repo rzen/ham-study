@@ -1,0 +1,37 @@
+{
+  "E6C01": {
+    "why": "A comparator's output flips when the input crosses a threshold. A slowly changing, noisy input can cross that point many times, making the output chatter. **Hysteresis** uses two slightly different thresholds, one for rising and one for falling signals, so noise smaller than the gap between them cannot flip the output back."
+  },
+  "E6C02": {
+    "why": "A comparator compares its input with a reference (threshold) voltage and has only two output levels, showing which of the two is higher. When the input **crosses** the threshold, the output **switches to the other state**. That is normal operation and does no harm to the IC."
+  },
+  "E6C03": {
+    "why": "Besides logic 0 and logic 1, a tri-state output has a third condition, **high impedance**, in which it is effectively disconnected. This lets several devices share one bus: only the one that is enabled drives the line while the others stay out of the way.\n\nIt is still binary logic, not three-valued arithmetic."
+  },
+  "E6C04": {
+    "why": "BiCMOS puts bipolar and CMOS transistors on the same chip to get the strengths of each: a CMOS input that draws almost no current (**high input impedance**) and a bipolar output stage that can drive heavy loads (**low output impedance**).\n\nThe combination is more complex and costly than plain CMOS, and it is not immune to static."
+  },
+  "E6C05": {
+    "why": "**CMOS** uses complementary pairs of transistors. In either logic state one of each pair is off, so almost no current flows from supply to ground. Power is used mainly while switching, and so rises with clock speed.\n\nTTL and NMOS draw current continuously in at least one state, and ECL, built for speed, draws the most."
+  },
+  "E6C06": {
+    "why": "A CMOS input switches at about **half the supply voltage**. A logic low sits near 0 V and a logic high near the supply, so noise must be large, approaching half the supply voltage, before it pushes a signal across the threshold and causes a false change of state.\n\nA threshold at twice the supply could never be reached."
+  },
+  "E6C07": {
+    "why": "An input or output with nothing driving it **floats** at an undefined voltage and can pick up noise. A resistor to the positive supply (**pull-up**) or to ground or the negative supply (**pull-down**) gives it a known level. The resistance is high enough that an active signal can easily override it."
+  },
+  "E6C08": {
+    "why": "Symbol **2** has the D-shaped body of an AND gate (flat input side, rounded output side) with a **small circle** on the output. The circle means inversion, so this is NOT-AND, or NAND.\n\nSymbol 1 is the same shape without the circle: a plain AND gate.",
+    "tip": "A bubble on the output means **N**ot."
+  },
+  "E6C09": {
+    "why": "An FPGA is a chip full of logic blocks and interconnections that can be configured after manufacture. The designer describes the wanted circuit in a **hardware description language** such as VHDL or Verilog, and software tools turn that description into the configuration loaded into the chip.\n\nMachine and assembly language are instructions for a processor, not descriptions of a circuit."
+  },
+  "E6C10": {
+    "why": "Symbol **4** has the OR shape (curved input side, pointed output end) plus a **small circle** on the output, so it is an inverted OR: NOR.\n\nSymbol 3 is the same shape without the circle (OR), and symbol 2 is the D-shaped NAND.",
+    "tip": "Pointed shield is OR, flat-backed D is AND; a bubble adds **N**."
+  },
+  "E6C11": {
+    "why": "Symbol **5** is a triangle with one input and a **small circle** on its output. The triangle alone is a buffer that passes the signal unchanged; the circle adds inversion, so a 1 in gives a 0 out.\n\nThe NOT operation acts on a single input, which rules out the two-input gates in the figure."
+  }
+}

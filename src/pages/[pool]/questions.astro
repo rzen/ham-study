@@ -1,0 +1,21 @@
+---
+import { withBase } from '../../lib/url';
+import type { GetStaticPaths } from 'astro';
+import QuestionList from '../../components/QuestionList';
+import { availablePools } from '../../data';
+import Base from '../../layouts/Base.astro';
+
+export const getStaticPaths = (() =>
+  availablePools.map((p) => ({ params: { pool: p.pool }, props: { id: p.pool, title: p.title } }))) satisfies GetStaticPaths;
+
+const { id, title } = Astro.props;
+---
+
+<Base title={`${title} questions · Ham Study`} wide>
+  <header class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+    <a class="callsign hover:underline" href={withBase(`/${id}/`)}>&larr; Study</a>
+    <h1 class="text-xl font-semibold tracking-tight">{title} class: all questions</h1>
+  </header>
+  <noscript><p class="mt-4">The question list needs JavaScript.</p></noscript>
+  <QuestionList client:load poolId={id} />
+</Base>

@@ -1,0 +1,36 @@
+{
+  "T6D01": {
+    "why": "A **rectifier** lets current through in only one direction, usually using diodes. Feed it AC and what comes out never reverses, but still rises and falls: a varying DC. A filter capacitor then smooths it. A transformer changes AC voltage but leaves it AC."
+  },
+  "T6D02": {
+    "why": "A **relay** is a switch worked by electricity instead of a finger. Current through a small coil makes a magnetic field that pulls the contacts closed or open, so a small control signal can switch a large current or an antenna."
+  },
+  "T6D03": {
+    "why": "Shielded wire has a metal wrap or braid around the inner conductor. Connected to ground, this shield intercepts stray signals, so they are **not picked up by** the wire or **radiated from** it. It does not let the wire carry more current."
+  },
+  "T6D04": {
+    "why": "A **meter** measures a quantity such as voltage or current and shows you the result, as digits on a digital meter or with a needle on a scale on an analog one. The other parts control or switch current but display nothing."
+  },
+  "T6D05": {
+    "why": "A **voltage regulator** holds the output of a power supply at a set voltage, even when the input voltage or the load changes. This protects equipment that needs a steady supply. A filter smooths ripple but does not set the voltage level."
+  },
+  "T6D06": {
+    "why": "A **transformer** uses two coils linked by a magnetic field. When the output coil has fewer turns than the input coil, the output voltage is lower: a **step-down** transformer. It works on AC because the magnetic field has to keep changing."
+  },
+  "T6D07": {
+    "why": "An **LED** (light emitting diode) glows when current flows, uses little power and lasts a long time, so it is used for indicator lights such as power and transmit lamps. A FET is a transistor and a Zener diode is used to hold a voltage steady; neither is made to light up."
+  },
+  "T6D08": {
+    "why": "An inductor stores energy in a magnetic field and a **capacitor** stores it in an electric field. Put together, energy swings back and forth between them at one natural frequency, the **resonant** frequency. This is how radios pick out one frequency from many."
+  },
+  "T6D09": {
+    "why": "An **integrated circuit** (IC, or chip) has many transistors, diodes, resistors and more built together in one small package. A single chip can be a whole amplifier, voltage regulator or microprocessor."
+  },
+  "T6D10": {
+    "why": "Component 2 is a **transistor** (the circle with a bar and three leads, one with an arrow). Its job is to **control the flow of current**: a small signal at its base switches the larger current from the battery through the lamp.\n\nThe light comes from the lamp and the energy from the battery, not from the transistor."
+  },
+  "T6D11": {
+    "why": "A **resonant** or tuned circuit needs both an **inductor** and a **capacitor**, connected either in series or in parallel. They trade energy at one particular frequency, set by their values. Resistors alone have no preferred frequency.",
+    "tip": "Tuned = L plus C."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "E5D01": {
+    "why": "Alternating current creates a changing magnetic field inside a conductor that pushes the current toward the outer surface. The higher the frequency, the thinner the layer that carries it.\n\nLess usable cross-section means **higher resistance**. This is why RF conductors benefit from a large surface area, such as wide strap or tubing, and why silver plating can help."
+  },
+  "E5D02": {
+    "why": "Every piece of wire has some inductance, and longer leads have more. Its reactance is `X_L = 2πfL`, so it grows with frequency.\n\nA few nanohenries that are negligible at HF matter at VHF: `10 nH` at `144 MHz` is about `9 Ω`. Short leads **minimize that unwanted inductive reactance**."
+  },
+  "E5D03": {
+    "why": "Reactive power is associated with ideal inductance and capacitance, where voltage and current are **90 degrees out of phase**. Energy flows into the component's field during one quarter cycle and returns to the source during the next, so the average power over a cycle is zero.\n\nPower is actually consumed only by the part of the current that is in phase with the voltage."
+  },
+  "E5D04": {
+    "why": "A signal takes time to travel along a conductor, and at microwave frequencies the wavelength is so short that this delay is a significant part of a cycle. At `10 GHz` the wavelength is only `3 cm` in free space, so `3 mm` of connection is already about `36 degrees`.\n\nShort connections **reduce the phase shift**, so the circuit behaves as designed."
+  },
+  "E5D05": {
+    "why": "An electrolytic capacitor is typically made of long foil strips rolled up, with leads attached. That construction adds significant series **inductance**.\n\nAs frequency rises, the inductive reactance overtakes the capacitive reactance and the part stops acting like a capacitor. Electrolytics are fine for power-supply filtering and audio, but RF bypassing calls for types such as ceramic or mica."
+  },
+  "E5D06": {
+    "why": "Neighboring turns of a coil are conductors separated by insulation, so they form small capacitors. This **inter-turn capacitance** appears effectively in parallel with the inductance.\n\nAt one frequency the two resonate. Above that self-resonant frequency the part behaves like a capacitor rather than an inductor."
+  },
+  "E5D07": {
+    "why": "No real component is only what its label says. A capacitor also has lead inductance; an inductor also has winding capacitance.\n\nSelf-resonance occurs where the **nominal** reactance (the intended property) and the **parasitic** reactance (the unwanted one) are equal and opposite. \"Inductance and capacitance\" is true in spirit but misses that one is intended and the other parasitic."
+  },
+  "E5D08": {
+    "why": "The pool's answer is **skin effect**. At radio frequencies current crowds into a thin surface layer of the capacitor's thin metal foil or metallization and its leads. That raises their effective resistance, so more power turns into heat as frequency climbs.\n\nDielectric loss also exists and depends on the film material, but for this question the expected primary cause is skin effect."
+  },
+  "E5D09": {
+    "why": "An ideal inductor stores energy in its **magnetic field** and an ideal capacitor in its **electric field**. During one part of the cycle the source puts energy into the field; later in the cycle the field collapses and hands it back.\n\nWith no resistance there is nothing to turn the energy into heat, so **no power is dissipated**."
+  },
+  "E5D10": {
+    "why": "**Electrical length** is a conductor's length measured in wavelengths, as the signal sees it. A thicker conductor has more capacitance per unit length, especially toward its ends (the end effect), so it behaves as if it were longer. Its electrical length **increases**.\n\nIn practice, an antenna made of fat tubing must be cut a bit shorter than a thin wire one to resonate at the same frequency, and it also has a wider bandwidth.",
+    "tip": "Fatter looks longer."
+  },
+  "E5D11": {
+    "why": "Only resistance consumes real power. The inductive reactance stores energy and returns it each cycle.\n\nIn a series circuit the same 1 A flows through both, so:\n\n`P = I² × R = (1 A)² × 100 Ω = 100 W`\n\n`141.4` would be the apparent power in volt-amperes (`I² × |Z|`, with `|Z| = √(100² + 100²) = 141.4 Ω`), not real power."
+  },
+  "E5D12": {
+    "why": "**Reactive power** is the product of voltage and current that are 90 degrees apart, as in ideal inductors and capacitors. Energy moves into their fields and back out again, doing no net work, so it is called **wattless** or nonproductive. It is measured in VARs rather than watts.\n\nLoss in an inductor's wire resistance is real power, not reactive power."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "T5B01": {
+    "why": "The prefix **milli** means one thousandth, so there are 1000 milliamperes (`mA`) in one ampere.\n\n`1.5 A × 1000 mA/A = 1500 mA`\n\nGoing to a smaller unit gives a bigger number.",
+    "tip": "milli = 1/1000, micro = 1/1,000,000, kilo = 1000, mega = 1,000,000."
+  },
+  "T5B02": {
+    "why": "**Kilo** means thousand, so `1 kHz = 1000 Hz`.\n\n`1,500,000 Hz ÷ 1000 = 1500 kHz`\n\nThe same frequency is also `1.5 MHz`, not 1500 MHz."
+  },
+  "T5B03": {
+    "why": "The prefix **kilo** means one thousand, just as a kilometer is 1000 meters.\n\n`1 kV = 1 × 1000 V = 1000 V`"
+  },
+  "T5B04": {
+    "why": "The prefix **micro** (`µ`) means one millionth.\n\n`1 µV = 1 ÷ 1,000,000 V = 0.000001 V`\n\nOne thousandth of a volt is a millivolt. Receivers can pick up signals of only a few microvolts or less."
+  },
+  "T5B05": {
+    "why": "**Milli** means one thousandth, so divide milliwatts by 1000 to get watts.\n\n`500 mW ÷ 1000 = 0.5 W`"
+  },
+  "T5B06": {
+    "why": "There are 1000 milliamperes in one ampere, so divide by 1000.\n\n`3000 mA ÷ 1000 = 3 A`"
+  },
+  "T5B07": {
+    "why": "`1 MHz = 1000 kHz`, so multiply by 1000, which moves the decimal point three places to the right.\n\n`3.525 MHz × 1000 = 3525 kHz`"
+  },
+  "T5B08": {
+    "why": "A **picofarad** (`pF`) is one millionth of a millionth of a farad. A **microfarad** (`µF`) is one millionth of a farad. So `1,000,000 pF = 1 µF`.\n\n`1,000,000 pF ÷ 1,000,000 = 1 µF`",
+    "tip": "pF → nF → µF: each step is 1000."
+  },
+  "T5B09": {
+    "why": "**Decibels** (dB) compare two powers on a ratio scale:\n\n`dB = 10 × log10(P2 / P1)`\n\n`P2 / P1 = 10 W ÷ 5 W = 2`\n\n`10 × log10(2) = 10 × 0.301 = 3.01 dB`, about **3 dB**.\n\nDoubling power is always about 3 dB, whatever the starting level.",
+    "tip": "×2 power = +3 dB, ×4 = +6 dB, ×10 = +10 dB."
+  },
+  "T5B10": {
+    "why": "`dB = 10 × log10(P2 / P1)`\n\n`P2 / P1 = 3 W ÷ 12 W = 0.25`\n\n`10 × log10(0.25) = 10 × (-0.602) = -6.02 dB`, about **-6 dB**.\n\nWithout logs: 12 W to 6 W is half (-3 dB), and 6 W to 3 W is half again (another -3 dB). The minus sign means a decrease."
+  },
+  "T5B11": {
+    "why": "`dB = 10 × log10(P2 / P1)`\n\n`P2 / P1 = 200 W ÷ 20 W = 10`\n\n`10 × log10(10) = 10 × 1 = 10 dB`\n\nTen times the power is exactly 10 dB."
+  },
+  "T5B12": {
+    "why": "`1 MHz = 1000 kHz`, so divide kilohertz by 1000 to get megahertz.\n\n`28400 kHz ÷ 1000 = 28.400 MHz`\n\nThis frequency is in the 10-meter amateur band."
+  },
+  "T5B13": {
+    "why": "**Giga** means a billion and **mega** a million, so `1 GHz = 1000 MHz`.\n\n`2425 MHz ÷ 1000 = 2.425 GHz`"
+  }
+}

@@ -1,0 +1,32 @@
+---
+import { withBase } from '../../lib/url';
+import type { GetStaticPaths } from 'astro';
+import { CardBody } from '../../components/ReferenceCards';
+import { cardUsers, cards } from '../../data';
+import Base from '../../layouts/Base.astro';
+
+export const getStaticPaths = (() =>
+  cards.map((card) => ({ params: { card: card.id }, props: { card } }))) satisfies GetStaticPaths;
+
+const { card } = Astro.props;
+const users = cardUsers(card.id);
+---
+
+<Base title={`${card.title} · Ham Study`} wide>
+  <header>
+    <a class="callsign hover:underline" href={withBase('/reference/')}>&larr; Reference cards</a>
+    <h1 class="mt-2 text-2xl font-semibold tracking-tight">{card.title}</h1>
+    <p class="mt-1 text-muted">{card.summary}</p>
+  </header>
+  <div class="ref-card ref-full panel">
+    <CardBody card={card} />
+  </div>
+  {users.map(({ pool, title, ids }) => (
+    <section class="mt-6">
+      <h2 class="callsign">Used by {ids.length} {title} questions</h2>
+      <p class="mt-2 flex flex-wrap gap-x-4 gap-y-2">
+        {ids.map((id) => <a class="link font-mono text-sm" href={withBase(`/${pool}/?q=${id}`)}>{id}</a>)}
+      </p>
+    </section>
+  ))}
+</Base>

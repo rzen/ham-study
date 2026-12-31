@@ -1,0 +1,45 @@
+{
+  "G8A01": {
+    "why": "**FSK** (frequency shift keying) sends data by switching the transmitted signal between two frequencies. **Direct** FSK does this at the source: the digital signal itself shifts the frequency of the oscillator that generates the RF.\n\nThe other common method, audio FSK (AFSK), is indirect: it creates two audio tones and feeds them into a voice transmitter. A sub-audible tone or the CW key input is not how direct FSK is made."
+  },
+  "G8A02": {
+    "why": "A carrier wave has three things you can vary to carry information: its strength, its frequency and its **phase**. Phase is where the wave is within its cycle at a given instant, measured as an angle.\n\nShifting that angle according to the information is **phase modulation**. Phase inversion is just one fixed 180 degree flip, not a way of describing modulation in general."
+  },
+  "G8A03": {
+    "why": "Modulation means changing some property of a carrier to convey information. When the property being changed moment by moment is the **frequency**, it is **frequency modulation** (FM): your voice pushes the signal slightly higher and lower in frequency.\n\nFrequency conversion is something else. It moves a whole signal to a new frequency, as a mixer does, without adding any information."
+  },
+  "G8A04": {
+    "why": "A **reactance modulator** is a circuit that acts like a capacitance or inductance whose value follows the audio. Changing reactance changes the timing, or phase, of the RF signal passing through.\n\nWhere it is connected matters. On an **amplifier** stage, the frequency is already set by an earlier oscillator, so the modulator can only shift the phase: **phase modulation**. Connected to the oscillator itself, it would pull the frequency and produce FM."
+  },
+  "G8A05": {
+    "why": "**Amplitude** is the strength of the wave. In **amplitude modulation** (AM) the voice makes the RF signal stronger and weaker, so its instantaneous power rises and falls with the audio.\n\nFM and phase modulation keep the power essentially constant and change the timing of the wave instead. \"Power modulation\" is not the name of a mode."
+  },
+  "G8A06": {
+    "why": "**QPSK31** is a relative of PSK31 that uses four phase shifts instead of two.\n\nIt sends the same number of symbols per second as ordinary BPSK31, so it takes about the same bandwidth. The extra capacity is spent on **error correction** rather than speed. Because the four phase states are read the opposite way round if you receive on the wrong sideband, both stations must use matching sidebands: it is **sideband sensitive**. All three statements are true."
+  },
+  "G8A07": {
+    "why": "**Single sideband** (SSB) transmits only one of the two mirror-image sidebands of an AM signal and drops the carrier. What remains is about as wide as the voice audio itself, roughly 3 kHz.\n\nAM needs about twice that, and vestigial sideband keeps a leftover piece of the second sideband. FM and phase modulation phone signals are wider still, typically 10 kHz or more."
+  },
+  "G8A08": {
+    "why": "**Overmodulation** means driving the transmitter with more audio than it can faithfully reproduce. The waveform gets clipped or distorted, and distortion creates new frequencies that were not in your voice.\n\nThose extra frequencies spread the signal wider than necessary (**splatter**), interfering with stations on neighboring frequencies."
+  },
+  "G8A09": {
+    "why": "**FT8** sends its data as audio tones, one at a time, chosen from a set of **eight** closely spaced frequencies. That is 8-tone frequency shift keying (8-FSK).\n\nThe tones are only 6.25 Hz apart, so the whole signal is about 50 Hz wide, which helps it get through when signals are very weak.",
+    "tip": "FT**8**: **8** tones."
+  },
+  "G8A10": {
+    "why": "A transmitter can only produce so much power. If the microphone gain or drive is set too high, the peaks of the waveform hit that ceiling and are cut off. On an oscilloscope the tops look flat, hence **flat-topping**.\n\nThe result is distorted audio and splatter into nearby frequencies. Properly adjusted ALC (automatic level control) helps prevent it."
+  },
+  "G8A11": {
+    "why": "An AM signal is a fast RF wave whose height changes with the audio. If you draw a line joining the tips of all those RF cycles, you get the **envelope**: the outline of the signal as seen on an oscilloscope.\n\nIn a properly modulated AM signal that outline has the same shape as the audio being sent."
+  },
+  "G8A12": {
+    "why": "**QPSK** is quadrature phase shift keying. \"Quadrature\" refers to quarters of a circle: the signal can take one of four phase shifts, 0, 90, 180 or 270 degrees.\n\nFour choices are enough to stand for every possible pair of bits (`00`, `01`, `10`, `11`), so each symbol carries **two bits** instead of one."
+  },
+  "G8A13": {
+    "why": "A **link budget** is bookkeeping for a radio signal on its way from one station to another, done in decibels so that everything simply adds and subtracts.\n\nStart with transmit power, add the antenna gains, and subtract the losses (feed lines, the path through space, and so on). The total is the signal level arriving at the receiver. Leaving out transmit power would leave you with no signal level to work with."
+  },
+  "G8A14": {
+    "why": "**Link margin** is your cushion: how much stronger the received signal is than the weakest signal the receiver needs to work properly.\n\nFor example, if `−90 dBm` arrives and the receiver needs at least `−110 dBm`, the margin is `(−90) − (−110) = 20 dB`. The signal could fade by that much before the link fails. Transmit power minus sensitivity ignores all the losses along the way."
+  }
+}

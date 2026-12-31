@@ -1,0 +1,42 @@
+{
+  "E5B01": {
+    "why": "A capacitor charging through a resistor does so exponentially: quickly at first, then more slowly as its voltage approaches the supply. The **time constant**, `τ = R × C`, sets the pace.\n\nAfter one time constant the capacitor has covered `1 - 1/e = 63.2%` of the change. When discharging, `1/e = 36.8%` of the starting voltage remains."
+  },
+  "E5B02": {
+    "why": "**B** is the symbol for susceptance, the reactive part of admittance: `Y = G + jB`.\n\nThe other letters mean something else: G is conductance (the real part), Y is admittance as a whole, and X is reactance.",
+    "tip": "Impedance Z = R + jX; admittance Y = G + jB."
+  },
+  "E5B03": {
+    "why": "Admittance is the reciprocal of impedance: `Y = 1 / Z`. In polar form, dividing 1 (at an angle of 0 degrees) by a magnitude at angle θ means you divide the magnitudes and subtract the angles:\n\n`Y = (1 / |Z|) at angle -θ`\n\nFor example, `50 Ω` at `+30°` becomes `0.02 S` at `-30°`."
+  },
+  "E5B04": {
+    "why": "First combine the parts, then use `τ = R × C`.\n\nCapacitors in parallel **add**: `220 µF + 220 µF = 440 µF`.\n\nEqual resistors in parallel **halve**: `1 MΩ / 2 = 0.5 MΩ`.\n\n`τ = 500,000 Ω × 0.000440 F = 220 s`"
+  },
+  "E5B05": {
+    "why": "Susceptance is defined from reactance by taking the reciprocal. For a pure reactance the magnitude is `B = 1 / X`, measured in siemens.\n\nFor example, `50 Ω` of reactance corresponds to `0.02 S` of susceptance. The sign (or phase angle) also reverses when you take the reciprocal, but the question asks only about the magnitude."
+  },
+  "E5B06": {
+    "why": "Admittance measures how easily a circuit passes alternating current and is written `Y = G + jB`.\n\nThe real part, **G**, is conductance. The imaginary part, **B**, is **susceptance**. It is the admittance counterpart of reactance in `Z = R + jX`, and it is especially handy when adding parallel branches."
+  },
+  "E5B07": {
+    "why": "In a series circuit the net reactance is `X = X_L - X_C`, and the phase angle is `θ = arctan(X / R)`.\n\n`X = 250 Ω - 500 Ω = -250 Ω`\n\n`θ = arctan(-250 Ω / 1000 Ω) = arctan(-0.25) = -14.0°`\n\nThe net reactance is **capacitive**, and in a capacitive circuit current leads voltage. That is the same as saying the voltage **lags** the current by 14.0 degrees.",
+    "tip": "ELI the ICE man: voltage (E) leads current (I) in L; current leads voltage in C."
+  },
+  "E5B08": {
+    "why": "Find the net series reactance, then the angle.\n\n`X = X_L - X_C = 100 Ω - 300 Ω = -200 Ω`\n\n`θ = arctan(X / R) = arctan(-200 Ω / 100 Ω) = arctan(-2) = -63.4°`\n\nNegative reactance means the circuit is **capacitive**, so the voltage **lags** the current, by about 63 degrees. Getting 27 degrees means the fraction was upside down (R divided by X)."
+  },
+  "E5B09": {
+    "why": "A capacitor's voltage comes from the charge stored on its plates, and charge can only build up after current has been flowing. Current is greatest when the voltage is crossing zero and changing fastest, and falls to zero when the voltage peaks.\n\nThe result is that **current leads voltage by 90 degrees**.",
+    "tip": "ELI the ICE man: in a C, I comes before E."
+  },
+  "E5B10": {
+    "why": "An inductor opposes changes in current by producing a voltage proportional to how fast the current is changing: `V = L × (rate of change of current)`.\n\nThat voltage is greatest when the current is crossing zero and zero when the current peaks. So the **voltage leads the current by 90 degrees**, the reverse of a capacitor.",
+    "tip": "ELI the ICE man: in an L, E comes before I."
+  },
+  "E5B11": {
+    "why": "Find the net series reactance, then the angle.\n\n`X = X_L - X_C = 75 Ω - 25 Ω = +50 Ω`\n\n`θ = arctan(X / R) = arctan(50 Ω / 100 Ω) = arctan(0.5) = 26.6°`, about 27 degrees.\n\nThe net reactance is positive (**inductive**), so the voltage **leads** the current."
+  },
+  "E5B12": {
+    "why": "**Admittance** (Y, measured in siemens) is the reciprocal of impedance: `Y = 1 / Z`. It tells you how readily a circuit lets AC flow.\n\nThe reciprocal of pure reactance alone is susceptance, and the reciprocal of pure resistance is conductance. Admittance covers the combination."
+  }
+}

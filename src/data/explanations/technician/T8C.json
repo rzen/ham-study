@@ -1,0 +1,35 @@
+{
+  "T8C01": {
+    "why": "**Radio direction finding** uses a receiver with a directional antenna to learn which way a signal is coming from. Taking bearings from several places and seeing where they cross pinpoints the source, whether it is a noisy power line or someone deliberately jamming."
+  },
+  "T8C02": {
+    "why": "In a hidden transmitter hunt (\"fox hunt\") you search for a transmitter by following its signal. A **directional antenna** hears best one way, so turning it shows which way to go.\n\nSWR meters and wattmeters check your own station's antenna system and tell you nothing about where a signal comes from."
+  },
+  "T8C03": {
+    "why": "A **contest** is an on-air competition to make as many contacts as possible within a set time. It is good practice at operating quickly and hearing weak signals.\n\nNet operations are organized, controlled gatherings, and emergency exercises are training, neither scored by contact count."
+  },
+  "T8C04": {
+    "why": "Contests reward speed, and everyone is waiting. Send what is needed to **identify** yourself properly and give the required **exchange** (the information the contest rules ask you to swap, such as a signal report and location), and nothing extra.\n\nGiving only part of your call sign is poor practice and does not identify you."
+  },
+  "T8C05": {
+    "why": "A **grid locator** (the Maidenhead system) is a short code of letters and numbers naming a rectangle on the Earth's surface, such as `FN31`. Hams swap them to say roughly where they are and to work out distances, especially on VHF, in contests and in digital modes."
+  },
+  "T8C06": {
+    "why": "**IRLP** links radios through the internet. From your radio you control a node by sending **DTMF** tones, the beeps from a telephone-style keypad, usually the code of the node you want to reach.\n\n**CTCSS** is a low tone that opens a repeater's squelch; it does not carry dialing commands."
+  },
+  "T8C07": {
+    "why": "**VoIP** turns your voice into digital data, splits it into packets and sends them over the internet, where they are turned back into sound. Internet calling apps work this way, and so do ham linking systems such as IRLP and EchoLink."
+  },
+  "T8C08": {
+    "why": "**IRLP** uses voice-over-internet technology to join **amateur radio systems**, such as repeaters, in different places. You talk into your radio locally, and your voice comes out of a transmitter that may be on another continent. It is not a way to browse websites by radio."
+  },
+  "T8C09": {
+    "why": "**EchoLink** lets a licensed ham connect from a **computer or phone** over the internet to a linked repeater, so no radio is needed at your end. IRLP is normally accessed over the air with a radio. D-STAR and DMR are digital radio systems."
+  },
+  "T8C10": {
+    "why": "Because EchoLink can put your signal on real transmitters from a phone or computer, it must keep unlicensed people out. You **register your call sign** and send **proof of your license** before you can use it. The software is free, and any license class will do."
+  },
+  "T8C11": {
+    "why": "A **gateway** is a doorway between two networks, here between radio and the internet. An amateur gateway station passes other hams' transmissions on to the internet and back.\n\nA repeater retransmits radio to radio, a digipeater does the same for digital packets, and a beacon just transmits on its own."
+  }
+}

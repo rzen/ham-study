@@ -1,0 +1,40 @@
+{
+  "T2A01": {
+    "why": "A repeater listens on one frequency and transmits on another, so it can receive and retransmit at the same time. The gap between the two is the **offset**. On the 2-meter band the usual gap is `600 kHz`.\n\nThe plus or minus tells you whether your radio must transmit above or below the frequency you listen on. Which one depends on the part of the band the repeater uses.",
+    "tip": "2 meters: `600 kHz`. 70 centimeters: `5 MHz`."
+  },
+  "T2A02": {
+    "why": "**Simplex** means radios talking directly to each other, with no repeater. A **calling frequency** is an agreed meeting spot where you can find someone before moving elsewhere to chat. For FM simplex on 2 meters, that spot is `146.520 MHz`.\n\nThe `446.000 MHz` choice is the matching calling frequency on the 70-centimeter band.",
+    "tip": "Often spoken as “fifty-two” (`146.52`)."
+  },
+  "T2A03": {
+    "why": "A repeater receives on one frequency and transmits on another, and the gap between them is the **offset**. On the 70-centimeter band (around `440 MHz`) the usual offset is `5 MHz`, much wider than the `600 kHz` used on 2 meters.",
+    "tip": "Higher band, bigger gap: `5 MHz` on 70 cm."
+  },
+  "T2A04": {
+    "why": "Repeaters are used like a party line that many people monitor. If you want a particular person, just say their call sign, then give your own. For example: “`K1ABC`, this is `N2XYZ`.”\n\nSaying the other call sign first gets that person’s attention, and giving yours tells them who is calling and identifies your station. No **CQ** is needed, because you are not calling just anyone."
+  },
+  "T2A05": {
+    "why": "Start with the call sign of the station you are answering, then give your own: “`K1ABC`, this is `N2XYZ`.” The first part tells them you are replying to their call, and the second tells them who you are.\n\nSignal reports and names come after contact is made. Sending “CQ” back would mean you are calling anyone, not answering.",
+    "tip": "Their call first, yours second."
+  },
+  "T2A06": {
+    "why": "**CQ** means “calling any station.” When you are not on a repeater, nobody knows you are there unless you announce it for long enough to be noticed. Saying CQ a few times, then “this is” and your call sign, gives someone tuning past time to stop, hear who you are, and answer. Then you listen and try again if needed.\n\nA silent carrier carries no information and only takes up the frequency."
+  },
+  "T2A07": {
+    "why": "A repeater has to receive and transmit at the same time. To do that it uses two separate frequencies, and the **offset** is the difference between them.\n\nFor example, a 2-meter repeater might transmit on `146.940 MHz` and receive on `146.340 MHz`, an offset of `0.600 MHz`. Your radio does the reverse: it listens on the first and transmits on the second."
+  },
+  "T2A08": {
+    "why": "**CQ** is a general invitation: “calling any station.” It is used when you would like a contact and do not care who answers. It dates from the telegraph days and is used in both Morse code and voice.",
+    "tip": "CQ: “seek you.”"
+  },
+  "T2A09": {
+    "why": "On a repeater, a short announcement is enough, such as “`N2XYZ` listening.” Everyone monitoring hears the same output frequency, so anyone who wants to talk can simply reply.\n\nLong CQ calls are common on simplex and HF, but are generally not needed on a repeater. **QSY** means changing frequency, not looking for a contact."
+  },
+  "T2A10": {
+    "why": "The FCC rules say which frequencies and emission types each license class may use. Within those limits, hams have agreed among themselves where different activities should go, such as Morse code, digital modes, repeaters and simplex. That agreement is a **band plan**.\n\nIt is voluntary, not law, but following it keeps incompatible activities from colliding."
+  },
+  "T2A11": {
+    "why": "**Simplex** operation uses one frequency for both directions, so stations take turns transmitting and listening, like ordinary walkie-talkies.\n\nRepeater operation is different: your radio transmits on one frequency and receives on another. **Full duplex** means sending and receiving at the same time, as on a telephone."
+  }
+}

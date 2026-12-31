@@ -1,0 +1,41 @@
+{
+  "E2A01": {
+    "why": "A pass is named for the direction the satellite is moving in latitude. On an **ascending** pass it is climbing northward, so it travels **from south to north**; on a descending pass it goes from north to south.\n\nEast-west motion is not what defines the term.",
+    "tip": "Ascending: going up the map."
+  },
+  "E2A02": {
+    "why": "An inverting transponder subtracts your uplink frequency from a local oscillator, which flips the whole passband. So a signal near the bottom of the uplink comes out near the top of the downlink, and **USB sent up comes down as LSB**.\n\nThe flip also reverses the direction of the uplink Doppler shift, so it partly offsets the downlink Doppler shift instead of adding to it. All three statements are therefore true."
+  },
+  "E2A03": {
+    "why": "A linear transponder does not demodulate anything. It **mixes** the whole received passband with a local oscillator and retransmits one of the mixer products. In an inverting transponder that is the difference, `f_down = f_LO − f_up`.\n\nBecause the uplink frequency is subtracted, raising it lowers the downlink frequency, which is where the inversion comes from."
+  },
+  "E2A04": {
+    "why": "A satellite's **mode** describes which band it listens on and which band it transmits on. For example, U/V mode means an uplink on 70 cm (UHF) and a downlink on 2 meters (VHF).\n\nThe type of orbit and the spacecraft's orientation are separate properties."
+  },
+  "E2A05": {
+    "why": "The letters are shorthand for frequency ranges, written **uplink first, then downlink**. Common ones are V (2 m), U (70 cm), L (23 cm) and S (13 cm), so U/V means up on 70 cm and down on 2 m.\n\nThey say nothing about power, polarization or ground station location.",
+    "tip": "Up first, down second."
+  },
+  "E2A06": {
+    "why": "**Keplerian elements** are the small set of numbers that describe an orbit: its size and shape, its tilt and orientation, and where the satellite was in it at a stated time (the epoch).\n\nTracking software uses them to predict when a satellite will be above your horizon, where to point, and how much Doppler shift to expect."
+  },
+  "E2A07": {
+    "why": "A **linear** transponder amplifies and frequency-shifts whatever appears in its passband, preserving the shape of the signal. It does not care what the modulation is, so FM, CW, SSB, SSTV, PSK and packet can all pass through.\n\nIn practice operators stick mostly to CW and SSB, because a continuous full-power signal such as FM takes a large share of the satellite's limited power."
+  },
+  "E2A08": {
+    "why": "Every station in the passband shares the satellite transmitter's limited output power. A very strong uplink takes a bigger share, and can drive the transponder's automatic gain control to turn down the gain, so **everyone else's downlink gets weaker**.\n\nUse only enough ERP that your own downlink is no stronger than the satellite's beacon or typical signals."
+  },
+  "E2A09": {
+    "why": "These are microwave band letters used in satellite mode designators. **L band** means the 23 cm amateur band (around 1.2 GHz) and **S band** means the 13 cm band (around 2.4 GHz).\n\n2 meters and 70 cm are designated V and U.",
+    "tip": "L = 23 cm, S = 13 cm."
+  },
+  "E2A10": {
+    "why": "A **geostationary** satellite orbits above the equator, in the same direction the Earth turns, with a period of one day. It therefore stays over the same spot and appears fixed in the sky, so the antenna does not need to track it.\n\nLEO satellites cross the sky in minutes, and HEO (high elliptical orbit) satellites drift slowly but still move."
+  },
+  "E2A11": {
+    "why": "A spinning satellite turns its antennas relative to yours, causing periodic fading (spin modulation). The ionosphere also rotates the polarization of a passing wave (Faraday rotation).\n\nA **circularly polarized** antenna responds about equally to a linear wave at any angle, so changing polarization angle no longer causes deep fades. A linearly polarized antenna nearly loses the signal when it is crossed with the wave."
+  },
+  "E2A12": {
+    "why": "A low-orbit satellite is in view of any one place for only a few minutes and cannot see the whole Earth at once. With **store-and-forward**, you upload a message while it is overhead, the satellite keeps it in memory, and the recipient downloads it later when the satellite passes over them."
+  }
+}

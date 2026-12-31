@@ -1,0 +1,43 @@
+{
+  "G4A01": {
+    "why": "A **notch filter** removes one very narrow slice of the audio or IF passband. A carrier, such as someone tuning up, is a single steady frequency that you hear as a whistle. Place the notch on it and the whistle all but disappears while the voice around it is barely affected.\n\nImpulse noise is the noise blanker's job. Splatter is spread over a band of frequencies, far too wide for a notch."
+  },
+  "G4A02": {
+    "why": "In CW your receiver mixes the incoming signal with a local oscillator to make an audible tone. Switching to the **reverse sideband** moves that oscillator to the other side of the signal. The station you want can still have the same pitch, but interfering signals now land at different audio pitches, and some may fall outside the filter passband altogether.\n\nIt does nothing for impulse noise and does not protect you from operating out of band."
+  },
+  "G4A03": {
+    "why": "Ignition and similar noise arrives as very short, strong spikes. A **noise blanker** detects each spike and turns down (mutes) the receiver's gain for that instant. The gap is so brief that your ear hardly notices it.\n\nClipping only limits how tall a peak gets. Blanking takes the pulse out."
+  },
+  "G4A04": {
+    "why": "In a tube amplifier the **TUNE** control adjusts the plate tank circuit to resonance. A resonant parallel circuit presents its highest impedance, so the tube draws the least DC current. You therefore see a pronounced **dip** on the plate current meter.\n\nOperating far from that dip wastes power as heat in the tube and can damage it.",
+    "tip": "Tune for the dip."
+  },
+  "G4A05": {
+    "why": "**ALC** (automatic level control) is a feedback signal that turns down the transmitter's drive when it rises too high. When used with an external amplifier, the amplifier sends this signal back to the transceiver.\n\nOverdriving an amplifier causes distortion, splatter onto neighbouring frequencies, and possibly damage. ALC is a safety limit on drive. It is not a filter for harmonics and not a way to improve efficiency."
+  },
+  "G4A06": {
+    "why": "Transmitters are designed to deliver full power into about 50 Ω. An **antenna tuner** is an adjustable matching network that makes whatever impedance appears at the end of the feed line look like 50 Ω to the transmitter, so it can hand its power to the line.\n\nA tuner at the radio does not change the SWR or the losses **in the feed line** between the tuner and the antenna. The mismatch there is still present, which is why the other choices are wrong."
+  },
+  "G4A07": {
+    "why": "**Noise reduction** uses signal processing to estimate which parts of the audio are noise and suppress them. The harder it works, the more of the wanted signal it also removes or alters, so voices can sound hollow, watery or otherwise distorted. It processes audio only, so it cannot shift or destabilize the frequency you are tuned to."
+  },
+  "G4A08": {
+    "why": "The **LOAD** (coupling) control sets how strongly the amplifier's output circuit is connected to the antenna system. More loading lets you take more power out, but also raises the tube's plate current.\n\nSo you adjust it for the output you want while keeping plate current within the tube's maximum rating. In practice you alternate it with the TUNE control, re-dipping the plate current after each change.",
+    "tip": "TUNE for the dip, LOAD for the power."
+  },
+  "G4A09": {
+    "why": "An external amplifier uses a relay or switching circuit to insert itself between the transceiver and the antenna. That takes a few milliseconds. If RF appeared while the contacts were still moving, they could arc, or the amplifier could see no proper load.\n\nDelaying the RF output lets the switching finish first (\"sequencing\")."
+  },
+  "G4A10": {
+    "why": "An **electronic keyer** times Morse code for you. With a paddle, pressing one side produces a string of evenly timed dots and the other a string of dashes, with correct spacing inside the character. You still decide which characters to send.\n\nSwitching between transmit and receive is a different function, called break-in or VOX."
+  },
+  "G4A11": {
+    "why": "**AFSK** sends data as audio tones fed into an SSB transmitter, and the tones must arrive on the air clean. ALC works by changing the gain when the level is high, which compresses and distorts the signal. That produces unwanted products beside your signal and makes it harder to decode.\n\nThe usual practice is to lower the audio level until the ALC meter shows little or no action."
+  },
+  "G4A12": {
+    "why": "A **VFO** (variable frequency oscillator) sets your operating frequency, and having two lets you store two. In **split** operation you listen on one and transmit on the other, for example when a rare DX station asks callers to transmit a few kHz up.\n\nIt does not let you transmit and receive at the same moment, or on two frequencies at once."
+  },
+  "G4A13": {
+    "why": "A receiver can only handle signals up to a certain strength. A very strong one can **overload** the front end, causing distortion and phantom signals. An **attenuator** weakens everything arriving from the antenna before it reaches those stages. On noisy HF bands you often lose little, because noise and signal drop together.\n\nTurning down the volume would not help: the overload happens before the audio stages."
+  }
+}

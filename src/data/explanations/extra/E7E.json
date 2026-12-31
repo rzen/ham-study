@@ -1,0 +1,37 @@
+{
+  "E7E01": {
+    "why": "FM means the carrier frequency moves in step with the audio. A **reactance modulator** does this by acting as a capacitance (or inductance) that the audio varies. Placed across the tuned circuit of an oscillator, it shifts the resonant frequency and so the oscillator frequency.\n\nApplied to a later amplifier stage it can only shift phase (that is PM), not the oscillator's frequency. A balanced modulator makes double-sideband suppressed-carrier signals, not FM."
+  },
+  "E7E02": {
+    "why": "A reactance modulator is a circuit that behaves like a reactance controlled by the audio voltage, commonly a **variable capacitance** such as a varactor diode across a tuned circuit.\n\nChanging the capacitance shifts the resonant frequency or the phase of the RF signal, giving FM or PM. Varying a resistance would mainly change signal strength rather than frequency or phase."
+  },
+  "E7E03": {
+    "why": "A **frequency discriminator** turns changes in frequency into changes in voltage. An FM signal carries its audio as frequency variations, so the discriminator's output voltage follows the original audio. That makes it an FM detector (demodulator).\n\nIt does not generate FM or separate neighboring signals; filtering for selectivity happens ahead of it."
+  },
+  "E7E04": {
+    "why": "A **balanced modulator** combines audio with a carrier and cancels the carrier, leaving two sidebands (double-sideband suppressed carrier). A sharp **filter** then passes one sideband and rejects the other, which leaves SSB. This is the filter method.\n\nA reactance modulator makes FM or PM. A product detector is used on the receiving side, to demodulate."
+  },
+  "E7E05": {
+    "why": "A **pre-emphasis** network in the transmitter boosts the higher audio frequencies before modulation. Noise in an FM receiver is strongest at high audio frequencies, so boosting them first and cutting them again at the receiver improves the signal-to-noise ratio.\n\nDe-emphasis is the matching cut at the receiving end.",
+    "tip": "Pre-emphasis before sending, de-emphasis after receiving."
+  },
+  "E7E06": {
+    "why": "In phase modulation the frequency deviation grows with the audio frequency, so a PM transmitter naturally boosts the highs (pre-emphasis). FM transmitters add the same boost deliberately.\n\nA receiver applies **de-emphasis**, a matching high-frequency cut, to restore a flat audio response, which makes it compatible with those phase-modulated transmitters. The cut also lowers high-frequency hiss, but that is not the reason the exam asks for."
+  },
+  "E7E07": {
+    "why": "**Baseband** is the information signal as it exists before it is put onto a carrier, for example voice audio from about 300 to 3,000 Hz, or a stream of data pulses. Modulation moves this range of frequencies up to radio frequencies, and demodulation brings it back down to baseband.\n\nIt has nothing to do with which amateur bands the radio covers."
+  },
+  "E7E08": {
+    "why": "A mixer is a deliberately nonlinear circuit that effectively multiplies two signals. Multiplying sine waves produces their **sum** and **difference** frequencies, and in a practical unbalanced mixer the two original inputs also appear at the output.\n\nFor example, 14 MHz mixed with 5 MHz gives 5, 14, 9 and 19 MHz. A filter then picks the wanted one. Balanced mixers are designed to suppress one or both inputs."
+  },
+  "E7E09": {
+    "why": "A mixer is meant to produce a controlled set of products. Overdriving it pushes the devices further into nonlinear operation, creating many extra combinations of the inputs and their harmonics, such as `2f1 - f2`.\n\nThese **spurious products** can land on the wanted frequency, where later filtering cannot remove them."
+  },
+  "E7E10": {
+    "why": "The diode conducts on only one half of each RF cycle (**rectification**). A capacitor and resistor then smooth out the rapid RF pulses (**filtering**), leaving a voltage that follows the outline, or envelope, of the signal.\n\nFor an AM signal that envelope is the audio."
+  },
+  "E7E11": {
+    "why": "SSB is sent without its carrier. A **product detector** mixes (multiplies) the received signal with a locally generated carrier from a beat frequency oscillator, and the difference frequency is the original audio.\n\nDiscriminators and phase detectors respond to frequency or phase changes, which is what FM and PM need.",
+    "tip": "SSB needs a product detector; FM needs a discriminator."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "T5A01": {
+    "why": "Current is the flow of electric charge, and its unit is the **ampere** (amp, `A`). Think of water in a pipe: amps tell you how much is flowing past each second. Volts measure the push behind the flow, ohms the resistance to it, and watts the power being used."
+  },
+  "T5A02": {
+    "why": "Power is how fast electrical energy is being used or delivered, measured in **watts** (`W`). A 100 W lamp uses energy faster than a 10 W lamp.\n\nWatt-hours are a trap: that is power multiplied by time, which gives an amount of **energy**, like the total on an electric bill."
+  },
+  "T5A03": {
+    "why": "**Current** is the name for electrons moving through a circuit, like water moving through a hose. Voltage is the pressure that pushes them; it is not the flow itself. Current is already a rate (charge per second), so \"amperes per second\" is not what it is called."
+  },
+  "T5A04": {
+    "why": "Alternating current (AC) keeps reversing direction. One full back-and-forth is a **cycle**, and the number of cycles each second is the **frequency**. US household power runs at 60 cycles per second.\n\nWavelength is different: it is the distance a radio wave travels during one cycle."
+  },
+  "T5A05": {
+    "why": "**Voltage** is a difference in electrical pressure between two points. When the two points are connected by a conductor, that difference pushes electrons from one to the other. It works like water flowing from a high tank to a low one. No difference, no push, no flow."
+  },
+  "T5A06": {
+    "why": "Frequency is measured in **hertz** (`Hz`): one hertz is one cycle per second. Radio frequencies are large, so you will usually see kHz (thousands) and MHz (millions). Henry is the unit of inductance and farad the unit of capacitance."
+  },
+  "T5A07": {
+    "why": "In a metal, some electrons are not tied to any one atom and can drift from atom to atom. These **free electrons** carry the current when a voltage is applied. Protons stay locked in the atoms' centers and do not move. Density and stiffness (Young's modulus) are mechanical properties."
+  },
+  "T5A08": {
+    "why": "An **insulator** holds its electrons tightly, so very little current can flow through it. Glass does this well, which is why it has long been used to hold up power lines and antenna wires. Sea water (because of its dissolved salt), stainless steel and graphite all conduct."
+  },
+  "T5A09": {
+    "why": "**Alternating** current reverses direction: it flows one way, then the other, over and over. In a graph it swings above zero (positive) and below zero (negative).\n\nCurrent that only rises and falls between zero and one side never reverses, so it is a form of direct current that is pulsing."
+  },
+  "T5A10": {
+    "why": "**Power** is the rate of using energy: how much each second. It is measured in watts. Current and voltage each contribute to it, but neither one alone tells you the rate of energy use."
+  },
+  "T5A11": {
+    "why": "Resistance is like friction for moving charge. It gets in the way whichever direction the electrons travel and however often they reverse, so it opposes **direct current, alternating current and RF** (radio-frequency) current alike. RF is just AC that changes direction very fast."
+  }
+}

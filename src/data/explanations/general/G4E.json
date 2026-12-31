@@ -1,0 +1,35 @@
+{
+  "G4E01": {
+    "why": "An antenna much shorter than a quarter wavelength has capacitive reactance and needs help to resonate. A **capacitance hat** (spokes or a disk near the top) adds capacitance to the upper part, which makes the antenna behave as if it were **electrically longer**. It needs less loading coil, and current is spread more usefully along the whip."
+  },
+  "G4E02": {
+    "why": "The tip of a whip carries very high RF **voltage**. Sharp points concentrate the electric field, so the air there can break down and glow or arc (corona). A rounded **ball** spreads out the field and reduces that discharge."
+  },
+  "G4E03": {
+    "why": "A 100 W transceiver can draw about 20 A on transmit. Run **heavy-gauge** wire **directly to the battery**, with fuses, to keep voltage drop small. The battery also acts as a large filter that smooths electrical noise, which a connection at the alternator would not. Balanced transmission line is meant for RF, not DC power."
+  },
+  "G4E04": {
+    "why": "A lighter or accessory socket is wired for modest loads. A 100 W transceiver can draw around 20 A when transmitting, which may be more than the socket's thin wiring and fuse can carry. The result is **voltage drop**, blown fuses or overheated wiring."
+  },
+  "G4E05": {
+    "why": "On the lower HF bands a full-size antenna would be many meters tall, so a vehicle antenna is **electrically short**. A short antenna has very low radiation resistance, so much of the transmitter's power is lost as heat in the loading coil and ground losses instead of being radiated. That **efficiency** is the main handicap. The FCC sets no special mobile power limit on 75 meters."
+  },
+  "G4E06": {
+    "why": "A shortened antenna needs a loading coil and behaves like a high-Q tuned circuit: it is resonant over only a **narrow range of frequencies**. Move a short distance up or down the band and the SWR climbs, so you must retune. Its Q is high, not low."
+  },
+  "G4E07": {
+    "why": "A vehicle is full of electrical noise sources. The **charging system** (alternator) can produce a whine, the **fuel delivery system** (electric fuel pump) a buzz, and the **control computers** a range of digital hash. Each can be heard on an HF receiver, so all are correct."
+  },
+  "G4E08": {
+    "why": "One silicon cell gives only about half a volt and a limited current. Connecting cells **in series** adds their voltages, and connecting those strings **in parallel** adds their currents. A panel uses both: a **series-parallel** arrangement."
+  },
+  "G4E09": {
+    "why": "With nothing connected (**open circuit**), a fully lit silicon photovoltaic cell produces about **0.5 V DC**, set by the properties of its semiconductor junction. A larger cell gives more current, not much more voltage. That is why many cells are connected in series to charge a 12 V battery."
+  },
+  "G4E10": {
+    "why": "In darkness a solar panel is no longer a source, and the battery can push current **backward** through it, slowly draining itself. A **series diode** allows current in the charging direction only. It does not regulate voltage or current; that is a charge controller's job."
+  },
+  "G4E11": {
+    "why": "**Lithium iron phosphate** batteries need charging within controlled voltage and current limits. A solar panel's output swings with the sunlight and can exceed those limits, so a **charge controller** (one suited to this battery chemistry) must sit between them. A plain resistor or grounding the panel frame does not control charging."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "T7A01": {
+    "why": "**Sensitivity** is how weak a signal a receiver can pick up and still make usable. A more sensitive receiver hears fainter stations.\n\nIt is easy to mix up with **selectivity**, which is about separating one signal from others nearby. RF gain is just a control that turns the receiver's amplification up or down.",
+    "tip": "Sensitivity: can I hear it? Selectivity: can I pick it out?"
+  },
+  "T7A02": {
+    "why": "The name is a blend of **trans**mitter and re**ceiver**: one box that does both. Nearly every modern ham radio, including a handheld, is a transceiver.\n\nThe device that matches a feed line to 50 ohms is called an antenna tuner."
+  },
+  "T7A03": {
+    "why": "A **mixer** combines two signals and produces new ones at the **sum** and **difference** of their frequencies. For example, mixing 146 MHz with 118 MHz gives 28 MHz and 264 MHz, and a filter keeps the one that is wanted.\n\nAn amplifier makes a signal stronger but leaves its frequency the same."
+  },
+  "T7A04": {
+    "why": "**Selectivity** is a receiver's ability to select the signal you want and reject others on nearby frequencies. It mostly comes from filters. Think of following one conversation in a crowded room.\n\n**Sensitivity** is different: it is the ability to hear weak signals at all."
+  },
+  "T7A05": {
+    "why": "An **oscillator** is a circuit that produces a repeating signal on its own, at a frequency set by its parts, such as a quartz crystal or a coil and capacitor. Radios use oscillators to set the frequencies they transmit and receive on.\n\nA filter or a modulator works on a signal that already exists."
+  },
+  "T7A06": {
+    "why": "A **transverter** (transmitter plus converter) sits outside a transceiver and moves both directions to a different band. It shifts your transmit signal to the new band and shifts received signals back. For example, it can let a radio built for the 10-meter band operate on another band it does not cover.\n\nA filter only passes or blocks frequencies; it cannot move them."
+  },
+  "T7A07": {
+    "why": "**PTT** means **push-to-talk**. On a microphone, pressing the button connects the radio's PTT line to ground, and the radio switches from receive to transmit. Releasing it returns to receive.\n\nAccessories such as computer interfaces and foot switches key the radio the same way. The Morse key has its own separate input."
+  },
+  "T7A08": {
+    "why": "A voice signal cannot usefully be radiated as it is, because its frequencies are too low. **Modulation** puts that information onto a radio-frequency **carrier** by changing some property of it, such as its strength (AM) or its frequency (FM). The receiver reverses the process to recover the voice."
+  },
+  "T7A09": {
+    "why": "The switch tells the amplifier what kind of signal to expect so it can behave properly. SSB needs **linear** amplification, meaning the output must be a faithful, larger copy of the input, and the amplifier usually stays in transmit briefly between words. FM and CW are less demanding about linearity.\n\nThe switch does not change your mode or frequency. The radio does that."
+  },
+  "T7A10": {
+    "why": "An **RF power amplifier** takes the low-power signal from the transceiver and produces a stronger copy to send to the antenna. A common example is a small amplifier that boosts a handheld's few watts to several tens of watts in a car.\n\nA potentiometer is only an adjustable resistor and cannot add power."
+  },
+  "T7A11": {
+    "why": "The **VFO** is the adjustable oscillator behind the tuning knob. Changing its frequency changes the frequency the radio listens and transmits on.\n\nMany radios also have memory channels, and the VFO mode is the one where you tune freely."
+  }
+}

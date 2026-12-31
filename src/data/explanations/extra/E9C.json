@@ -1,0 +1,50 @@
+{
+  "E9C01": {
+    "why": "Work out where the two signals add. The antennas are fed 180 degrees out of phase and spaced half a wavelength, which is another 180 degrees of travel.\n\nAlong the line through both antennas, the travel delay plus the feed difference totals 0 or 360 degrees, so the signals **add** in both directions. Broadside, both travel equal distances, the 180 degree feed difference remains and they **cancel**. The result is a figure-eight along the axis (end-fire).",
+    "tip": "Half-wave spacing: in phase gives broadside, out of phase gives along the line."
+  },
+  "E9C02": {
+    "why": "With quarter-wave spacing and a 90 degree phase difference, the travel time and the feed delay work together.\n\nIn the direction of the antenna with the lagging feed, the leading antenna's wave takes a quarter cycle to get there and arrives in step with the lagging one, so they **add**. In the opposite direction the two differences total 180 degrees and they **cancel**. One strong side and one null make a heart-shaped **cardioid**.",
+    "tip": "90 and 90 makes a cardioid."
+  },
+  "E9C03": {
+    "why": "Fed in phase, the two signals add wherever the distances to both antennas are equal: **broadside**, at right angles to the line through them.\n\nAlong that line, one wave has to travel an extra half wavelength, arriving 180 degrees out of step, so the two cancel. That gives a figure-eight broadside to the axis of the array.",
+    "tip": "In phase: broadside."
+  },
+  "E9C04": {
+    "why": "A long wire carries several half-waves of standing current, alternating in direction. Their fields combine to form a number of lobes, roughly more of them the longer the wire is in wavelengths.\n\nAs length increases, the strongest (major) lobes swing toward the **ends** of the wire, that is, closer to its axis. This is unlike a half-wave dipole, which radiates best broadside."
+  },
+  "E9C05": {
+    "why": "The impedance along a half-wave wire is lowest at the center and rises toward the ends, and the pattern of current differs on each band. A point off center (often about one third of the way along) happens to present a **similar, moderately high impedance on several harmonically related bands**, so one feed arrangement, usually with a balun near 4:1, works on all of them.\n\nFeeding off center tends to increase common-mode current rather than reduce it, so a choke is often needed."
+  },
+  "E9C06": {
+    "why": "Without a termination, the wave travelling out along the wire reflects from the far end and comes back. The outgoing wave favors one direction and the reflected wave the other, so the pattern is **bidirectional**.\n\nA terminating resistor matched to the wire absorbs the wave at the far end. With no reflected wave, radiation is mainly in one direction, toward the terminated end: **unidirectional**. The price is that some power is dissipated in the resistor."
+  },
+  "E9C07": {
+    "why": "A folded dipole has two closely spaced parallel conductors that share the antenna current, about equally if they are the same diameter. The feed point carries only one of them, half the total, while the radiated power is the same.\n\nSince `P = I²R`, halving the current means four times the resistance:\n\n`Z ≈ 4 × 73 Ω ≈ 292 Ω`, approximately **300 Ω**\n\nThis is why it pairs well with 300 Ω twin-lead. 72 Ω is the figure for an ordinary dipole.",
+    "tip": "Folded dipole: 4 × a dipole."
+  },
+  "E9C08": {
+    "why": "A **folded dipole** is a half-wave dipole with a second wire running parallel to it, a short distance away, joined to it at both ends. Only one of the two conductors is broken for the feed line, so the whole thing forms a long, very narrow loop.\n\nIt radiates much like an ordinary dipole but has about four times the feed point impedance and somewhat wider bandwidth. The extra wire does not give it directional gain."
+  },
+  "E9C09": {
+    "why": "The **G5RV**, named for the call sign of its designer, is a multiband wire antenna: a flat top about 102 feet long, fed at the center through a particular length of open-wire or ladder line, which then joins coaxial cable, here through a balun.\n\nThe open-wire section acts as an impedance transformer, bringing several bands within reach, often with the help of an antenna tuner. It uses no traps and no phasing."
+  },
+  "E9C10": {
+    "why": "A **Zepp** is a half-wave wire fed at one **end**, traditionally through an open-wire line that transforms the very high end impedance. The name comes from the trailing antennas used on Zeppelin airships, where end feeding was the practical choice.\n\nIt is a single wire, not a switched array.",
+    "tip": "Zepp: end-fed, like a wire trailing from a Zeppelin."
+  },
+  "E9C11": {
+    "why": "A vertically polarized antenna depends on reflection from the ground well out in front of it to build its low-angle radiation. Over poor soil, much of that low-angle signal is lost or cancelled.\n\n**Seawater** is far more conductive than soil and makes a much better reflector, so radiation at **low angles increases**. That is why verticals near salt water have a reputation for excellent long-distance performance."
+  },
+  "E9C12": {
+    "why": "A \"double Zepp\" is two half waves end to end, fed in the middle. The **extended** version lengthens each side to `5/8 λ`, so the total is\n\n`2 × 5/8 λ = 1.25 λ`\n\nfed at the **center**. This length gives about the most broadside gain available from a single center-fed wire, roughly 3 dB over a dipole. Much longer, and the pattern breaks up into other lobes."
+  },
+  "E9C13": {
+    "why": "The lowest elevation lobe forms at the angle where the direct wave and the ground-reflected wave first arrive in phase. Raising the antenna increases the difference in path length, so that match occurs at a **lower** angle.\n\nFor flat, good ground the first peak is at about `sin θ = λ / (4h)`, where h is the height: a larger h gives a smaller θ. Low angles generally favor long-distance contacts.",
+    "tip": "Higher antenna, lower takeoff angle."
+  },
+  "E9C14": {
+    "why": "The ground that forms the pattern is the reflecting surface, so tilting that surface tilts the pattern with it. In the **downhill** direction the ground falls away, and the main lobe's takeoff angle, measured from the true horizon, is **lowered**. Roughly, the slope angle subtracts from the takeoff angle.\n\nIn the uphill direction the opposite happens and the angle is raised. The effect is mainly vertical, not a change in horizontal beamwidth."
+  }
+}

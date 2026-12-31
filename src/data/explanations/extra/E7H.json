@@ -1,0 +1,45 @@
+{
+  "E7H01": {
+    "why": "The three classic oscillator circuits are told apart by how they feed output back to the input:\n\n**Colpitts** uses a capacitive voltage divider.\n\n**Hartley** uses a tapped inductor.\n\n**Pierce** uses a quartz crystal as the feedback element.",
+    "tip": "Colpitts: C. Hartley: H for henrys (tapped coil). Pierce: crystal."
+  },
+  "E7H02": {
+    "why": "A **microphonic** is an unwanted response to mechanical vibration: the circuit behaves a bit like a microphone. In an oscillator, shaking moves coil turns, capacitor plates or wiring, which changes L or C slightly and so changes the frequency.\n\nIt is heard as warbling or buzzing on the signal when the equipment is bumped or the speaker is loud."
+  },
+  "E7H03": {
+    "why": "A **phase-locked loop** is a feedback (servo) system. A phase detector compares a voltage-controlled oscillator (VCO), often through a frequency divider, with a stable reference. The error voltage passes through a low-pass filter and steers the VCO until the two stay locked.\n\nThe VCO then inherits the reference's stability. A monostable multivibrator is simply a one-shot pulse generator.",
+    "tip": "Detector, filter, VCO, reference."
+  },
+  "E7H04": {
+    "why": "An oscillator needs some output fed back to the input in phase. A **Colpitts** oscillator takes it from the junction of two series capacitors across the tuned circuit, a **capacitive divider**. The capacitor ratio sets how much is fed back.\n\nA tapped coil is the Hartley arrangement.",
+    "tip": "Colpitts = capacitors."
+  },
+  "E7H05": {
+    "why": "A **Pierce** oscillator places a **quartz crystal** in the feedback path between the amplifier's output and input. The crystal, with its load capacitors, provides the needed phase shift only very close to its resonant frequency, so the circuit oscillates there with good stability."
+  },
+  "E7H06": {
+    "why": "A PLL can lock a VCO to multiples of a reference frequency; changing the divider ratio gives many stable frequencies from one crystal. That is **frequency synthesis**.\n\nIf instead the input is an FM signal, the loop's control voltage must rise and fall to keep the VCO tracking it, and that voltage is the recovered audio: **FM demodulation**. A PLL is not a power amplifier or a counter."
+  },
+  "E7H07": {
+    "why": "Microphonics come from physical vibration reaching the frequency-determining parts, so the cure is mechanical: **isolate the oscillator from the enclosure**, for example with resilient mounts, and keep parts and wiring rigid.\n\nNP0 capacitors address temperature drift, and a quieter power supply reduces electrical noise; neither stops vibration."
+  },
+  "E7H08": {
+    "why": "**NP0** (also called C0G) capacitors have a temperature coefficient close to zero: their value barely changes as they warm up. Used as the load capacitors around a crystal, they keep the oscillator frequency from drifting with temperature.\n\nThe inductor and resistor choices do not control the crystal's load capacitance.",
+    "tip": "NP0: negative-positive zero."
+  },
+  "E7H09": {
+    "why": "A **direct digital synthesizer** builds its output number by number. The phase accumulator adds a fixed step on each clock tick, the lookup table converts that phase to an amplitude, the DAC turns it into a voltage, and the low-pass filter smooths the steps and removes images.\n\nA PLL synthesizer instead steers an oscillator with a phase detector and loop filter."
+  },
+  "E7H10": {
+    "why": "The table stores the **amplitude values** of one cycle of the wanted waveform, usually a sine, at many evenly spaced phase points. The phase accumulator supplies the address, the table returns the amplitude for that instant, and the DAC converts it to a voltage.\n\nStepping through the table faster gives a higher output frequency."
+  },
+  "E7H11": {
+    "why": "A DDS works with a finite number of phase and amplitude bits, and its DAC is not perfectly linear. The resulting errors repeat in a regular pattern, and repeating errors appear in the spectrum as **spurs**: unwanted signals at specific, discrete frequencies.\n\nThat is why they stand out more than evenly spread broadband noise."
+  },
+  "E7H12": {
+    "why": "A crystal's frequency shifts slightly with the capacitance it sees. A manufacturer calibrates a parallel-mode crystal for a stated **load capacitance**, so the oscillator circuit must present that same **parallel capacitance** to run on the marked frequency.\n\nStray circuit capacitance counts toward the total. Bias voltage and current are not how the frequency is specified."
+  },
+  "E7H13": {
+    "why": "At microwave frequencies a small fractional error becomes a large offset in hertz: 1 part per million at 10 GHz is 10 kHz. Several methods give the needed accuracy and stability.\n\nA **GPS** disciplined reference borrows the accuracy of satellite atomic clocks, a **rubidium** oscillator is a compact atomic standard, and a temperature-controlled **dielectric resonator** of high Q holds frequency very steadily."
+  }
+}

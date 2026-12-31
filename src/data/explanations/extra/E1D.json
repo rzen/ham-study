@@ -1,0 +1,82 @@
+{
+  "E1D01": {
+    "why": "Telemetry is the **one-way** transmission of **measurements** made at a distance from the measuring instrument, for example a balloon reporting its altitude and temperature.\n\nThe one-way transmission that controls a device is telecommand, the usual trap.",
+    "tip": "Telemetry measures; telecommand commands.",
+    "refs": [
+      "97.3(a)(46)"
+    ]
+  },
+  "E1D02": {
+    "why": "Encoding to obscure meaning is generally prohibited, with narrow exceptions. One is that a **space telecommand station** may send special codes to hide the meaning of commands to a station in space, so that nobody else can take control of the satellite.\n\nRepeater control, audio links and mesh networks have no such exception.",
+    "refs": [
+      "97.211(b)",
+      "97.113(a)(4)"
+    ]
+  },
+  "E1D03": {
+    "why": "A telecommand station is one that transmits communications to **initiate, modify or terminate functions of a space station**. It is defined by what it does, controlling a satellite, not by where it is.\n\nA station more than 50 km up is a space station; one that uses satellites to reach other stations is an Earth station.",
+    "refs": [
+      "97.3(a)(45)",
+      "97.3(a)(41)"
+    ]
+  },
+  "E1D04": {
+    "why": "A balloon-borne transmitter below 50 km is an ordinary amateur station, so it must identify with its **call sign**, at the end of each communication and at least every 10 minutes. The identification exemption covers space stations and telecommand stations, not balloons.\n\nPower and grid locator are not required by the rule.",
+    "refs": [
+      "97.119(a)"
+    ]
+  },
+  "E1D05": {
+    "why": "Nobody is present at a telecommanded station, so the station itself must show who is responsible. Posted conspicuously there must be a **photocopy of the station license** and a label with the name, address and telephone number of the **licensee** and of at least one designated **control operator**. All three listed items are therefore required.",
+    "refs": [
+      "97.213(d)"
+    ]
+  },
+  "E1D06": {
+    "why": "Transmitter power for controlling a model craft by telecommand is limited to **1 watt**. A model is operated within sight, so little power is needed.",
+    "refs": [
+      "97.215(c)"
+    ]
+  },
+  "E1D07": {
+    "why": "Space stations on HF are authorized in the 17, 15, 12 and 10 meter bands, plus `7.0–7.1 MHz` (40 m) and `14.00–14.25 MHz` (20 m). So **40, 20, 15 and 10 meters** all have allocations; the answer just does not list 17 and 12.\n\n80 and 30 meters have none, which rules out the other choices.",
+    "tip": "No satellites on 160, 80, 60 or 30 m.",
+    "refs": [
+      "97.207(c)"
+    ]
+  },
+  "E1D08": {
+    "why": "The only VHF segment authorized to space stations is `144–146 MHz`, in the **2-meter** band. Neither 6 meters nor 1.25 meters appears in the list of space station frequencies.",
+    "refs": [
+      "97.207(c)(2)"
+    ]
+  },
+  "E1D09": {
+    "why": "The UHF segments authorized to space stations are `435–438 MHz` in the **70 cm** band and `2400–2450 MHz` in the **13 cm** band. There is no space station segment on 33 cm.\n\nThe 23 cm segment at `1260–1270 MHz` is for Earth and telecommand stations only, not space stations.",
+    "tip": "Satellite UHF: 70 and 13, not 33.",
+    "refs": [
+      "97.207(c)(2)"
+    ]
+  },
+  "E1D10": {
+    "why": "The **licensee of the space station** decides who may command it: any amateur station that licensee designates is eligible, within the control operator's class privileges. Neither AMSAT nor the ITU does the designating.",
+    "refs": [
+      "97.211(a)"
+    ]
+  },
+  "E1D11": {
+    "why": "An Earth station is just an amateur station communicating through or with objects in space. **Any** amateur station may be one, and the holder of any license class may control it, limited to the frequencies and modes of that class. No course or special class is required.",
+    "refs": [
+      "97.209(a)"
+    ]
+  },
+  "E1D12": {
+    "why": "One-way transmissions are prohibited unless a rule specifically allows them. **Space stations**, **beacons** and **telecommand stations** each have that permission.\n\nRepeaters, linked repeaters, message forwarding stations and automatically controlled digital stations are not granted it by these provisions.",
+    "refs": [
+      "97.207(e)",
+      "97.203(g)",
+      "97.211(d)",
+      "97.113(b)"
+    ]
+  }
+}

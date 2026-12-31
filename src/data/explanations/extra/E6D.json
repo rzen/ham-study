@@ -1,0 +1,36 @@
+{
+  "E6D01": {
+    "why": "Certain crystals and ceramics, such as quartz, link mechanical stress and electric charge. **Squeeze or bend them and a voltage appears; apply a voltage and they change shape.** The effect works in both directions and is used in crystals, microphones and buzzers.\n\nElectromagnetic waves are not what causes it."
+  },
+  "E6D02": {
+    "why": "A crystal's mechanical vibration behaves electrically like a **series RLC** circuit: inductance stands for the vibrating mass, capacitance for the elasticity and resistance for the losses. The metal electrodes and holder form a real capacitor **in parallel** with that whole branch.\n\nThis gives a crystal two closely spaced resonances, series and parallel."
+  },
+  "E6D03": {
+    "why": "The piezoelectric effect converts between mechanical and electrical energy. In one direction, stress produces a voltage; in the other, **an applied voltage deforms the material**.\n\nDeformation by a magnetic field is called magnetostriction, and electrical effects caused by light are photoelectric effects."
+  },
+  "E6D04": {
+    "why": "A changing magnetic field induces circulating **eddy currents** in a conductive core, which waste power as heat. Building the core from thin layers (**laminations**) insulated from each other breaks up the current paths, so the eddy currents and the loss are much smaller."
+  },
+  "E6D05": {
+    "why": "Ferrite generally has a much **higher permeability** than powdered iron. Inductance is proportional to permeability times turns squared (`L ∝ µN²`), so for the same core size and inductance, higher `µ` needs **fewer turns**.\n\nPowdered iron's strengths are better temperature stability and resistance to saturation."
+  },
+  "E6D06": {
+    "why": "**Permeability** (`µ`) measures how readily a material supports magnetic flux. More flux for the same current and turns means more inductance, so inductance rises in proportion to the core's permeability. Size, shape and turns matter too.\n\nPermittivity is the corresponding property for electric fields, which affects capacitance.",
+    "tip": "**Perme**ability for inductors, **permit**tivity for capacitors."
+  },
+  "E6D08": {
+    "why": "Temperature stability means the core's permeability, and so the inductance, changes little as it warms up. **Powdered iron** is much better at this than ferrite, which is why it is favored for tuned circuits and filters.\n\nBrass and aluminum are not magnetic materials, so they are not used to provide magnetic characteristics."
+  },
+  "E6D09": {
+    "why": "A **ferrite bead** slipped over a transistor lead adds little at HF but presents a lossy impedance at VHF and UHF. That absorbs the energy of unwanted (parasitic) oscillations without disturbing the intended HF signal."
+  },
+  "E6D10": {
+    "why": "A toroid is a closed ring, so the magnetic flux has a complete path **inside the core** and very little leaks out. That means little unwanted coupling to nearby parts, and toroids can be mounted close together.\n\nIn a solenoid (straight rod or cylinder) the field loops through the surrounding space."
+  },
+  "E6D11": {
+    "why": "**Brass** is a conductor but is not ferromagnetic. The coil's changing field induces eddy currents in it, and those currents oppose the field, so inductance **goes down**. Brass slugs are used to tune some VHF coils. Ferrite has high permeability and raises inductance.\n\nAluminum, also a non-magnetic conductor, would in practice lower inductance too, but the exam's answer is brass."
+  },
+  "E6D12": {
+    "why": "A magnetic core can carry only so much flux. Once its magnetic domains are nearly all aligned, more current produces little additional flux: the core is **saturated**. Inductance then drops and the signal is distorted, causing harmonics and heating.\n\nA higher-permeability core actually tends to saturate at a lower current."
+  }
+}

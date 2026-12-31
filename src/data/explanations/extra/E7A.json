@@ -1,0 +1,38 @@
+{
+  "E7A01": {
+    "why": "**Bistable** means having two stable states: the circuit stays in either one indefinitely until a signal flips it to the other. A flip-flop does exactly that, so it can remember one bit.\n\nAND and OR gates have no memory; their output simply follows whatever the inputs are at that moment. An amplifier's output likewise follows its input.",
+    "tip": "Bi-stable = two stable states = flip-flop."
+  },
+  "E7A02": {
+    "why": "A counter counts input pulses, and **decade** means ten. A decade counter steps through ten states and then starts over, giving one output pulse for every 10 input pulses. That makes it a divide-by-10 circuit, useful for scaling a high frequency down to a lower one.\n\nDriving a seven-segment display is the job of a decoder/driver, a separate function even though the two often work together."
+  },
+  "E7A03": {
+    "why": "A flip-flop wired to toggle changes state once for each input pulse, on the same edge every time. It takes two input pulses to go high and back low again, so the output completes one cycle for every two input cycles: **half the frequency**.\n\nGates and multiplexers have no memory of the previous pulse, so by themselves they cannot do this."
+  },
+  "E7A04": {
+    "why": "Each toggling flip-flop divides the frequency by 2, and flip-flops in a chain multiply their division ratios:\n\n`division = 2^n`\n\nFor 16: `2^n = 16`, and `2 × 2 × 2 × 2 = 16`, so `n = 4`.\n\nEight flip-flops would divide by `2^8 = 256`, not 16."
+  },
+  "E7A05": {
+    "why": "**Astable** means having no stable state. The circuit can rest in neither condition, so it keeps switching back and forth on its own, with the timing set by resistors and capacitors. It is a free-running square-wave oscillator.\n\nA monostable waits for a trigger, and J-K and T flip-flops change state only when clocked or driven.",
+    "tip": "A-stable: not stable. Mono-stable: one. Bi-stable: two."
+  },
+  "E7A06": {
+    "why": "**Monostable** means one stable state. A trigger pushes the circuit into the other state, it stays there for a time set by an RC network, and then returns by itself. This is often called a one-shot, used to make a pulse of known length.\n\nA continuous square wave is what an astable produces, and storing a bit needs a bistable."
+  },
+  "E7A07": {
+    "why": "NAND means **NOT AND**: take the AND result and invert it. AND gives 1 only when every input is 1, so NAND gives 0 only when every input is 1. If even one input is 0, the NAND output is 1.\n\nFor two inputs: `00 → 1`, `01 → 1`, `10 → 1`, `11 → 0`."
+  },
+  "E7A08": {
+    "why": "An OR gate outputs 1 if this input **or** that input (or both) is 1. The only way to get 0 is for every input to be 0.\n\nFor two inputs: `00 → 0`, `01 → 1`, `10 → 1`, `11 → 1`."
+  },
+  "E7A09": {
+    "why": "Exclusive OR outputs 1 when exactly one of its two inputs is 1. **Exclusive NOR** is that result inverted, so it outputs 0 when one and only one input is 1, and 1 when the inputs match.\n\nTruth table: `00 → 1`, `01 → 0`, `10 → 0`, `11 → 1`.\n\nThe choice giving a 1 for exactly one high input describes XOR, the usual trap.",
+    "tip": "XNOR = equality detector: same inputs give 1."
+  },
+  "E7A10": {
+    "why": "A digital device has only two logic levels, so every possible combination of inputs can be listed along with the output each one produces. That complete list is the truth table, and it fully defines what a gate or combinational circuit does. With n inputs there are `2^n` rows.\n\nOp-amps are analog devices with continuously variable voltages, so a truth table does not describe them."
+  },
+  "E7A11": {
+    "why": "Logic devices deal in two voltage levels, and someone has to decide which one stands for 1. In **positive logic** the higher voltage is 1 and the lower is 0. Negative logic is the opposite assignment.\n\nThe word positive refers to this convention, not to both levels being positive voltages or to any particular state being true."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "T8B01": {
+    "why": "**Telemetry** is measurements sent from a distance. A satellite's **beacon** reports on the spacecraft itself: things like battery voltage, temperatures and which systems are running. This **health and status** data lets the people operating it, and anyone listening, know how it is doing."
+  },
+  "T8B02": {
+    "why": "A satellite has a limited amount of transmitter power, shared by everyone being relayed through it at once. An **uplink** (your signal going up) that is far too strong grabs more than its share and can reduce the satellite's gain for others, **blocking** them. Use just enough power.",
+    "refs": [
+      "97.313(a)"
+    ]
+  },
+  "T8B03": {
+    "why": "A tracking program predicts where a satellite will be. It can draw its path on a map, list when each pass starts, peaks and ends, and tell you where to point: **azimuth** is the compass direction and **elevation** is the angle above the horizon. It can also work out the **Doppler** frequency shift, so you know where to tune."
+  },
+  "T8B04": {
+    "why": "Different satellites carry different equipment. Some work like **FM** repeaters in the sky, some relay **SSB** and **CW** across a slice of spectrum, and some handle **data**. All of these are in common use."
+  },
+  "T8B05": {
+    "why": "A **beacon** is a signal the satellite transmits on its own, without anyone calling it. It usually carries **status information** (telemetry) about the spacecraft. It also lets you check that you can hear the satellite and compare signal strengths."
+  },
+  "T8B06": {
+    "why": "**Keplerian elements** are a short set of numbers that describe an orbit: its shape, tilt, orientation and the satellite's position at a given moment. The program combines them with your location and the time to predict passes. They are updated periodically because orbits slowly change.\n\nThe satellite's transmit power does not affect where it is."
+  },
+  "T8B07": {
+    "why": "**Doppler shift** is a change in the frequency you receive because the source is moving toward or away from you, like a siren whose pitch drops as it passes. A satellite's signal arrives **higher** as it approaches and **lower** as it recedes, so you retune during a pass.\n\nReceiving on one band and sending on another is something else, called cross-band operation."
+  },
+  "T8B08": {
+    "why": "Satellite modes are written as **uplink/downlink**. **U** means UHF, the 70-centimeter band, and **V** means VHF, the 2-meter band. So in **U/V** mode you transmit up on 70 cm and listen on 2 m.\n\nThe U does not stand for ultraviolet.",
+    "tip": "Uplink first: U/V = up on UHF, down on VHF."
+  },
+  "T8B09": {
+    "why": "Many satellites **rotate** as they orbit, so their antennas keep changing angle relative to yours. The signal strength rises and falls in a regular rhythm, called **spin fading**.\n\nDoppler shift changes the frequency you hear, not the signal's strength."
+  },
+  "T8B10": {
+    "why": "**LEO** stands for **Low Earth Orbit**, a few hundred to a couple thousand kilometers up. Such satellites circle the planet in roughly 90 minutes to 2 hours, which the exam rounds to **around 100 minutes**. Because they move fast, one pass over you lasts only several minutes."
+  },
+  "T8B11": {
+    "why": "**Anyone** may listen, licensed or not. A license is needed to transmit, not to receive. Telemetry may use a special data format, but it is not meant to be a secret, so nobody needs a key from the satellite's operator or from AMSAT to receive it."
+  },
+  "T8B12": {
+    "why": "A **linear transponder** relays a slice of spectrum, making stronger inputs into stronger outputs, with its power shared among all users. The satellite's **beacon** is a steady reference sent at a known level. If your own relayed signal comes back **about as strong as the beacon**, your uplink power is reasonable. Much stronger means turn it down."
+  }
+}

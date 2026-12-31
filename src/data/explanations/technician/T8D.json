@@ -1,0 +1,38 @@
+{
+  "T8D01": {
+    "why": "A **digital mode** sends information as discrete data (bits or coded symbols) rather than as a continuously varying voice. All three qualify: **packet radio** sends data in bundles, **IEEE 802.11** is the Wi-Fi standard, and **FT8** is a popular weak-signal mode run from a computer."
+  },
+  "T8D02": {
+    "why": "**FT8** is a digital mode made for **weak signals**. It sends very short, structured messages slowly in a narrow signal, with error correction, so a computer can decode signals too faint for a person to make out by ear. Contacts use timed 15-second transmissions."
+  },
+  "T8D03": {
+    "why": "**APRS** (Automatic Packet Reporting System) is a way of sharing short packets of information by radio. It can carry **GPS positions**, short **text messages** and **weather** readings, among other things, so all of these are correct."
+  },
+  "T8D04": {
+    "why": "**NTSC** (National Television System Committee) is the **analog color TV** format long used for broadcasting in the United States. Hams doing **fast-scan** television, meaning full-motion video, can use the same kind of signal.\n\nIt is neither digital nor a compression scheme."
+  },
+  "T8D05": {
+    "why": "**APRS** stations broadcast their positions and short messages, and software plots them on a **map**. This gives a live picture of where people are, which is useful at public events and in emergencies (\"tactical\" means supporting an activity as it happens). It does not link repeaters or count users."
+  },
+  "T8D06": {
+    "why": "**Phase shift keying** sends digital data by shifting the **phase** of a signal, meaning where it is in its wave cycle. \"Keying\" is an old word for switching a signal to carry information, as with a Morse key. PSK31 is a well-known narrow ham mode that uses it."
+  },
+  "T8D07": {
+    "why": "**DMR** (Digital Mobile Radio) turns voice into data and uses **time multiplexing**: two conversations take turns in very short time slots, too fast to notice. So one **12.5 kHz** repeater channel carries two voice signals at once."
+  },
+  "T8D08": {
+    "why": "Packet radio sends data in bundles. Each has a **header** saying who it is from and who it is for, and a **checksum**, a number calculated from the contents that reveals damage in transit. A bad or missing packet can be sent again, which is **automatic repeat request**. So all of these are included."
+  },
+  "T8D09": {
+    "why": "**CW** stands for **continuous wave**: a plain, unchanging carrier. It is switched on and off to send **Morse code**, so hams use \"CW\" to mean Morse. It is not tied to any band or to FM."
+  },
+  "T8D10": {
+    "why": "**WSJT-X** is free software with several modes built for very weak or fleeting signals. It supports **Earth-Moon-Earth** (bouncing signals off the Moon), **propagation beacons** (the WSPR mode, which shows where your signal is being heard) and **meteor scatter** (bouncing off the short-lived trails of meteors). So all of these are correct."
+  },
+  "T8D11": {
+    "why": "**ARQ** means **Automatic Repeat reQuest**. The receiving station checks each block of data for errors, and if something is wrong or missing it **asks for it to be sent again**. It is about accuracy, not secrecy or compression."
+  },
+  "T8D12": {
+    "why": "A **mesh network** is many stations that each pass data along for the others, so messages can find their own route. Hams build them from ordinary **Wi-Fi routers** loaded with **modified firmware** (the router's built-in software), operating on frequencies shared with the amateur bands. AREDN is one well-known project."
+  }
+}

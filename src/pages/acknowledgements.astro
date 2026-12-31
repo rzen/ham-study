@@ -1,0 +1,51 @@
+---
+import { withBase } from '../lib/url';
+import { availablePools, rules } from '../data';
+import Base from '../layouts/Base.astro';
+import { longDate } from '../lib/pool';
+
+const poolRepo = availablePools[0]!.source.url;
+---
+
+<Base title="Acknowledgements · Ham Study">
+  <a class="callsign hover:underline" href={withBase('/')}>&larr; Ham Study</a>
+  <h1 class="mt-3 text-2xl font-semibold tracking-tight">Acknowledgements</h1>
+  <p class="mt-2 text-muted">What this site is built from. Its own code and original content are under the <a class="link" href={withBase('/license/')}>MIT License</a>; third-party data keeps its own terms.</p>
+
+  <div class="prose-page">
+    <h2>Question pools</h2>
+    <p>The questions are the official pools of the <a class="link" href="https://www.ncvec.org/" target="_blank" rel="noopener noreferrer">NCVEC</a> Question Pool Committee, which releases them for public use.</p>
+    <ul>
+      {availablePools.map((p) => (
+        <li>
+          <strong>{p.title}, {p.edition.replace('-', '–')}</strong>: valid {longDate(p.validFrom)} to {longDate(p.validThrough)};
+          includes the {p.errata.name} of {longDate(p.errata.date)}.
+        </li>
+      ))}
+    </ul>
+
+    <h2>Pool data and figures</h2>
+    <p>The machine-readable pools and the figure images come from Russ Olsen's <a class="link" href={poolRepo} target="_blank" rel="noopener noreferrer">ham_radio_question_pool</a> on GitHub, under the <a class="link" href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener noreferrer">Apache License 2.0</a>. The figures are originally NCVEC's. The data has been converted to this site's format.</p>
+
+    <h2>Syllabus headings</h2>
+    <p>Section and group titles are transcribed from the official NCVEC pool documents:</p>
+    <ul>
+      {availablePools.map((p) => p.source.syllabusUrl && (
+        <li>
+          <a class="link" href={p.source.syllabusUrl} target="_blank" rel="noopener noreferrer">
+            {p.title} pool and syllabus, {p.edition.replace('-', '–')}
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <h2>Regulations</h2>
+    <p>47 CFR Part {rules.part} is from the Electronic Code of Federal Regulations (ecfr.gov). It is a work of the US government and in the public domain. The <a class="link" href={withBase('/rules/')}>local copy</a> is a snapshot as of {longDate(rules.asOf)}; the official current text is on <a class="link" href={`https://www.ecfr.gov/current/title-47/part-${rules.part}`} target="_blank" rel="noopener noreferrer">eCFR</a>.</p>
+
+    <h2>Explanations and reference cards</h2>
+    <p>The explanations and reference cards were written for this site with AI assistance (Claude). Rule citations were checked against the regulation text and numeric answers were recomputed, but the explanations have not been independently reviewed by a licensed examiner or subject expert and may contain errors.</p>
+
+    <h2>Software</h2>
+    <p>Built with <a class="link" href="https://astro.build/" target="_blank" rel="noopener noreferrer">Astro</a>, <a class="link" href="https://preactjs.com/" target="_blank" rel="noopener noreferrer">Preact</a> and <a class="link" href="https://tailwindcss.com/" target="_blank" rel="noopener noreferrer">Tailwind CSS</a>, each under the MIT License.</p>
+  </div>
+</Base>

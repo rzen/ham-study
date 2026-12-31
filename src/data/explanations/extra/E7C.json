@@ -1,0 +1,37 @@
+{
+  "E7C01": {
+    "why": "A **low-pass** filter must give low frequencies an easy path through and send high frequencies to ground. An inductor in series does the first, since its reactance rises with frequency. Capacitors to ground do the second, since their reactance falls with frequency.\n\nA Pi network has one series part and two shunt parts: capacitor to ground at the input, capacitor to ground at the output, inductor between input and output. Drawn out, it looks like the Greek letter π.",
+    "tip": "π: the bar is the series coil, the two legs are capacitors to ground."
+  },
+  "E7C02": {
+    "why": "Series capacitors have high reactance at low frequencies, so they block them. The shunt inductor has low reactance at low frequencies, so it also drains them to ground. As frequency rises the capacitors pass more and the inductor diverts less, giving a **high-pass** response."
+  },
+  "E7C03": {
+    "why": "A Pi-L network is a Pi network followed by one more series inductor. That extra inductor, working with the capacitance before it, adds another stage of low-pass filtering, so the harmonics of the transmitter are attenuated more: **greater harmonic suppression**.\n\nIt adds a part rather than removing a capacitor, and a little more loss rather than more efficiency."
+  },
+  "E7C04": {
+    "why": "A complex impedance is `R ± jX`: a resistive part plus a reactive part. The matching network first adds an equal and **opposite reactance**, so the two cancel. It also uses its L and C values to transform the remaining resistance to the value wanted, such as 50 Ω.\n\nIdeally it does this with reactive parts only, so no power is deliberately dissipated, and no negative resistance is involved."
+  },
+  "E7C05": {
+    "why": "A **Chebyshev** filter accepts some ripple in the passband in exchange for a steeper transition into the stopband than a Butterworth of the same order.\n\nA Butterworth is the opposite compromise: as flat as possible in the passband, with a gentler cutoff. The other choices describe how a filter is built, not the shape of its response.",
+    "tip": "Butterworth is smooth like butter; Chebyshev is choppy."
+  },
+  "E7C06": {
+    "why": "An **elliptical** (Cauer) filter allows ripple in both passband and stopband and places notches, frequencies of very high attenuation, just beyond the cutoff. Those notches pull the response down abruptly, giving an extremely sharp transition for a given number of parts.\n\nA very flat passband with gently rounded corners describes a Butterworth instead."
+  },
+  "E7C07": {
+    "why": "The name spells out the circuit: a **Pi** network (shunt capacitor, series inductor, shunt capacitor) with an **L** section added, the extra inductor being in series at the output. It is used in transmitter output circuits for better harmonic suppression than a plain Pi network.\n\nIt has more than three parts, and its shunt capacitors connect to ground."
+  },
+  "E7C08": {
+    "why": "A **helical filter** is a set of coils, each wound as a helix inside its own shielded compartment, behaving as a compact resonant line. It gives high Q and good selectivity at VHF and UHF in a size that fits inside a transceiver.\n\nSallen-Key is an op-amp audio filter design, and a swinging choke belongs in a power supply."
+  },
+  "E7C09": {
+    "why": "A quartz crystal behaves like a resonant circuit with extremely high Q. A **crystal lattice filter** combines several crystals, cut to slightly different frequencies and arranged in a bridge (lattice) pattern, to make a narrow band-pass filter with steep sides, such as the IF filter that selects an SSB signal.\n\nIt handles small signals in the receive or low-level transmit stages. The name refers to the circuit layout, not the shape of the crystals."
+  },
+  "E7C10": {
+    "why": "A duplexer lets a repeater transmit and receive at once on one antenna. On 2 meters the two frequencies are usually only 600 kHz apart, so the filters must be very sharp and must also handle transmitter power with little loss. **Cavity filters**, large resonant metal cans with very high Q, can do both.\n\nCrystal filters handle only low-level signals, and ordinary L-C filters do not have enough Q."
+  },
+  "E7C11": {
+    "why": "**Shape factor** is the ratio of a filter's bandwidth far down on its skirts to its bandwidth near the top, for example:\n\n`shape factor = BW at -60 dB / BW at -6 dB`\n\nThe closer it is to 1, the steeper the sides, and the better a signal just outside the passband, in the adjacent channel, is rejected. Passband ripple and phase response describe behaviour inside the passband, and noise factor describes added noise."
+  }
+}

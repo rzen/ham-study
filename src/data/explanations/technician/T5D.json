@@ -1,0 +1,47 @@
+{
+  "T5D01": {
+    "why": "**Ohm's Law** links voltage `E`, current `I` and resistance `R`. For current:\n\n`I = E / R`\n\nMore voltage pushes more current; more resistance lets less through.",
+    "tip": "Ohm's Law triangle: E on top, I and R below. Cover what you want."
+  },
+  "T5D02": {
+    "why": "Ohm's Law solved for voltage:\n\n`E = I × R`\n\nTo push a given current `I` (amperes) through a resistance `R` (ohms), you need this many volts. A bigger current or a bigger resistance needs more voltage."
+  },
+  "T5D03": {
+    "why": "Ohm's Law solved for resistance:\n\n`R = E / I`\n\nDivide the voltage (volts) by the current (amperes) to get ohms. If a high voltage produces only a little current, the resistance must be large."
+  },
+  "T5D04": {
+    "why": "`R = E / I`\n\n`R = 90 V ÷ 3 A = 30 Ω`\n\nCheck: `3 A × 30 Ω = 90 V`."
+  },
+  "T5D05": {
+    "why": "`R = E / I`\n\n`R = 12 V ÷ 1.5 A = 8 Ω`\n\nCheck: `1.5 A × 8 Ω = 12 V`."
+  },
+  "T5D06": {
+    "why": "`R = E / I`\n\n`R = 12 V ÷ 4 A = 3 Ω`\n\nMultiplying the two numbers gives 48, which is power in watts, not resistance."
+  },
+  "T5D07": {
+    "why": "`I = E / R`\n\n`I = 120 V ÷ 80 Ω = 1.5 A`\n\nDividing the other way round (`80 ÷ 120 = 0.667`) is the trap. Voltage goes on top."
+  },
+  "T5D08": {
+    "why": "`I = E / R`\n\n`I = 200 V ÷ 100 Ω = 2 A`"
+  },
+  "T5D09": {
+    "why": "`I = E / R`\n\n`I = 240 V ÷ 24 Ω = 10 A`"
+  },
+  "T5D10": {
+    "why": "`E = I × R`\n\n`E = 0.5 A × 2 Ω = 1 V`"
+  },
+  "T5D11": {
+    "why": "`E = I × R`\n\n`E = 1 A × 10 Ω = 10 V`"
+  },
+  "T5D12": {
+    "why": "`E = I × R`\n\n`E = 2 A × 10 Ω = 20 V`"
+  },
+  "T5D13": {
+    "why": "In a **series** circuit the parts are connected end to end, so there is only one path. Every electron that goes through one part must go through the next, so the current is the same everywhere. The voltage is what gets divided up among the parts.",
+    "tip": "Series: same current. Parallel: same voltage."
+  },
+  "T5D14": {
+    "why": "In a **parallel** circuit every part is connected across the same two points, so each one gets the same voltage. The current splits among the branches. Household outlets are wired this way, which is why each one supplies the same voltage.",
+    "tip": "Parallel: same voltage. Series: same current."
+  }
+}

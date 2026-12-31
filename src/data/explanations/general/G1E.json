@@ -1,0 +1,73 @@
+{
+  "G1E01": {
+    "why": "A third party is a non-licensed person (or one not acting as control operator) whose message you send, or who speaks into your microphone under your supervision. Someone whose amateur license was **revoked and not reinstated** is not allowed to participate, so they cannot regain access to the air through another ham.\n\nCitizenship and the language spoken do not matter, though your call sign identification on phone must be in English.",
+    "refs": [
+      "97.115(b)(2)",
+      "97.119(b)(2)"
+    ]
+  },
+  "G1E02": {
+    "why": "A repeater retransmitting onto 10 meters is making a 10-meter transmission, and the repeater's **control operator** is responsible for it under their own privileges. Repeaters on 10 meters work above `29.5 MHz`, where Technicians have no transmit privileges, so the 10-meter repeater control operator must hold **at least a General** license.\n\nWith that, the Technician's 2-meter signal may be passed along. No special authorization or emergency is needed.",
+    "refs": [
+      "97.205(a)",
+      "97.205(b)"
+    ]
+  },
+  "G1E03": {
+    "why": "An automatically controlled digital station has no operator watching it at that moment. Inside the automatic control segments it may act on its own. **Outside** them it may only **respond** to a station that is under local or remote control, so a person is in charge of starting every exchange. Its signal must also be no wider than 500 Hz.\n\nTwo unattended stations may not work each other there, and no Extra license is required.",
+    "refs": [
+      "97.221(c)(1)",
+      "97.221(c)(2)"
+    ]
+  },
+  "G1E04": {
+    "why": "All three are cases where the rules give you a duty to protect others. Within one mile of an **FCC monitoring facility** you must protect it from interference. On a band where amateurs are **secondary**, you must not interfere with primary users. A **spread spectrum** station, which spreads its signal over a wide range of frequencies, must not interfere with stations using other emissions.",
+    "refs": [
+      "97.13(b)",
+      "97.303",
+      "97.311(b)"
+    ]
+  },
+  "G1E05": {
+    "why": "A third-party agreement lets US hams pass messages for non-licensed people to that country. International messages are still limited to matters about **amateur radio** and **remarks of a personal character**, and **emergency and disaster relief** messages are also permitted. In other words, no business traffic.\n\nThe messages need not be for licensed hams, and there is no one-minute limit or logging requirement.",
+    "refs": [
+      "97.117",
+      "97.115(a)(2)"
+    ]
+  },
+  "G1E06": {
+    "why": "The ITU divides the world into three regions for frequency allocations. Roughly, **Region 1** is Europe, Africa, the Middle East and northern Asia, **Region 2** is North and South America, and **Region 3** is most of southern Asia and Oceania.\n\nSo amateurs in the Americas follow the Region 2 allocations. There is no Region 4.",
+    "tip": "Americas = Region 2.",
+    "refs": [
+      "97.301(a)"
+    ]
+  },
+  "G1E07": {
+    "why": "Part of the amateur 13-centimeter band overlaps the 2.4 GHz frequencies that Wi-Fi uses, but sharing frequencies does not permit communication. Amateur stations may exchange messages only with other amateurs and a few specifically authorized kinds of station. Unlicensed Wi-Fi devices are not among them, so the answer is **no part** of the band.",
+    "refs": [
+      "97.111(a)"
+    ]
+  },
+  "G1E08": {
+    "why": "Spread spectrum spreads a signal across a wide range of frequencies, so it can raise the background noise for many other users at once. The rules hold it to **10 watts PEP** output, far below the usual 1500-watt maximum.",
+    "refs": [
+      "97.313(j)"
+    ]
+  },
+  "G1E10": {
+    "why": "Those five frequencies, on 20, 17, 15, 12 and 10 meters, are used by the **NCDXF/IARU International Beacon Project**. Beacons around the world take turns transmitting there, so by listening you can tell which parts of the world your radio can currently reach.\n\nTransmitting on top of them would cover weak signals that many people are trying to hear, so good practice is to stay clear."
+  },
+  "G1E11": {
+    "why": "Unattended stations talking to each other are allowed on RTTY or data **anywhere on 6 meters and shorter wavelengths** (higher frequencies). On HF, where signals travel far and space is tight, they are limited to **small designated segments** of some bands, such as `14.0950–14.0995` and `14.1005–14.112 MHz` on 20 meters.\n\nThe whole digital portion of HF or 10 meters is not open to them.",
+    "refs": [
+      "97.221(b)"
+    ]
+  },
+  "G1E12": {
+    "why": "With **remote control**, a human control operator is still operating the station, just through a link such as the internet. So third-party messages follow the same rules as if you were sitting next to the radio: wherever Part 97 permits them, remote control permits them too.\n\nThe special restriction is on **automatic** control, where no operator is at the controls; do not confuse the two.",
+    "refs": [
+      "97.115(a)",
+      "97.115(c)"
+    ]
+  }
+}

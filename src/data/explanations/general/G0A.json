@@ -1,0 +1,64 @@
+{
+  "G0A01": {
+    "why": "Radio frequency energy is **non-ionizing**: it does not have enough energy per photon to break chemical bonds the way X-rays do. Its established effect is **heating** body tissue, much as a microwave oven heats food. Exposure limits are set to keep that heating harmless."
+  },
+  "G0A02": {
+    "why": "All three matter. **Frequency**: the body absorbs some frequencies, roughly the VHF range, more readily than others. **Power density**: how much RF power passes through each unit of area where the person is. **Duty cycle**: what fraction of the time the transmitter is actually putting out power."
+  },
+  "G0A03": {
+    "why": "The rules require you to make sure you comply, and there is more than one accepted way to show it: **calculate** using the methods in FCC OET Bulletin 65, **model** the antenna by computer, or **measure** field strength with calibrated equipment. Since any of these can be used, all are correct.",
+    "refs": [
+      "97.13(c)(1)"
+    ]
+  },
+  "G0A04": {
+    "why": "Heating builds up and fades over time, so exposure limits apply to the **average over a set period**, not to each instant. A transmitter that is on only part of that period gives a lower average. The averaging period is 6 minutes for occupational (controlled) exposure and 30 minutes for the general public (uncontrolled).",
+    "refs": [
+      "1.1310"
+    ]
+  },
+  "G0A05": {
+    "why": "The goal of the rules is to protect people, so if an evaluation shows the limits could be exceeded where someone can be, you must **prevent that exposure**. You might lower power, raise or move the antenna, change how much you transmit, or keep people out of the area. A neighbor's permission does not make excess exposure legal.",
+    "refs": [
+      "97.13(c)(2)"
+    ]
+  },
+  "G0A06": {
+    "why": "The **exemption** criteria are a quick screening test based on power, distance and frequency. A station that passes needs no further evaluation. One that does not is not forbidden to transmit; it must carry out an actual **RF exposure evaluation**, using the methods in FCC OET Bulletin 65. You do not need to ask the FCC for permission.",
+    "refs": [
+      "97.13(c)(1)",
+      "1.1307(b)"
+    ]
+  },
+  "G0A07": {
+    "why": "Exposure limits are based on **average** power over time. **Duty cycle** is the fraction of time at full power. If it is lower, as with SSB or CW compared with FM or RTTY, the same peak power produces less average exposure, so you can run **more power** and stay within the limit. A low duty cycle does not by itself exempt you."
+  },
+  "G0A08": {
+    "why": "You are responsible for your own station's exposure. That means doing a **routine evaluation** (a station that meets the exemption criteria is covered by that check) and, where levels could exceed the limits, **keeping people out** of those areas. Posting the rule or notifying neighbors does neither.",
+    "refs": [
+      "97.13(c)(2)"
+    ]
+  },
+  "G0A09": {
+    "why": "Measuring field strength accurately needs both parts to be **calibrated**: the meter and the antenna (probe) feeding it, so the reading converts to a real field value. An SWR meter only sees what happens on the feed line, not the field in the space around you."
+  },
+  "G0A10": {
+    "why": "A directional antenna concentrates power in its **main lobe**, so exposure is highest where it points. If a neighbor could be over the limit there, you must prevent it, for example by not allowing the antenna to **point their way while they are present**, using rotator stops or operating rules. More gain or a better front-to-back ratio does not reduce the field in front.",
+    "refs": [
+      "97.13(c)(2)"
+    ]
+  },
+  "G0A11": {
+    "why": "An indoor antenna sits close to people, and field strength is much higher at short range. So check that the **maximum permissible exposure (MPE)** limits are not exceeded anywhere people can be, including rooms above, below or next door. Often that means low power.",
+    "refs": [
+      "97.13(c)(1)"
+    ]
+  },
+  "G0A12": {
+    "why": "The exam answer is that the RF exposure rules reach any station with a time-averaged output **above one milliwatt**, which covers essentially every amateur transmitter. At or below that, a source is exempt regardless of distance.\n\nAbove it, many stations are still exempt from doing a full evaluation through other criteria, but the exposure limits continue to apply. Amateurs are not excluded.",
+    "refs": [
+      "97.13(c)(1)",
+      "1.1307(b)(3)(i)(A)"
+    ]
+  }
+}

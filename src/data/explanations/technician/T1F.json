@@ -1,0 +1,73 @@
+{
+  "T1F01": {
+    "why": "The licensee must make the station and its records available for inspection **whenever an FCC representative asks**. No advance written notice, waiting period or warrant is part of the rule.",
+    "refs": [
+      "97.103(c)"
+    ]
+  },
+  "T1F02": {
+    "why": "**Tactical call signs** such as \"Race Headquarters\" say what role a station is filling, which is handy during events. They do not replace your FCC call sign. The normal rule still applies: identify **at least every 10 minutes** during a communication and at its end.",
+    "tip": "Every 10 minutes and at the end.",
+    "refs": [
+      "97.119(a)"
+    ]
+  },
+  "T1F03": {
+    "why": "Identify with your call sign **at least every 10 minutes** during a communication, and again **at the end**. That lets listeners know who is transmitting.\n\nThe rules do not require it at the start of a contact or on every transmission, though saying it when you begin is normal practice.",
+    "tip": "Every 10 minutes and at the end.",
+    "refs": [
+      "97.119(a)"
+    ]
+  },
+  "T1F04": {
+    "why": "When you identify by voice, the rules require **English**. You may chat in another language, but the call sign identification must be given in English.",
+    "refs": [
+      "97.119(b)(2)"
+    ]
+  },
+  "T1F05": {
+    "why": "A station using voice may identify either **by voice or in CW** (Morse code). Repeaters often send their call sign in Morse for this reason.\n\nSaying that voice is the only option is wrong, and no RPT or R suffix is required.",
+    "refs": [
+      "97.119(b)(1)",
+      "97.119(b)(2)"
+    ]
+  },
+  "T1F06": {
+    "why": "An **indicator** is an optional addition to your call sign, for example to show you are operating from another call area. The rules let you separate it with the slant mark `/` or any suitable word meaning it. By voice, \"stroke\", \"slant\" and \"slash\" all work.",
+    "refs": [
+      "97.119(c)"
+    ]
+  },
+  "T1F07": {
+    "why": "Here an unlicensed person is a **third party**. Letting them speak to a foreign station is allowed only if that country has made a **third-party agreement** with the US. (The exception is a third party who is eligible to be a control operator.)\n\nThe person need not be a US citizen. The control operator must be present and supervising.",
+    "refs": [
+      "97.115(a)(2)",
+      "97.115(b)(1)"
+    ]
+  },
+  "T1F08": {
+    "why": "**Third-party communication** is a message passed from one control operator (first party) to another amateur control operator (second party) **on behalf of someone else** (the third party), such as sending a greeting for a friend who is not a ham.\n\nThree hams chatting together is just a group contact.",
+    "refs": [
+      "97.3(a)(47)"
+    ]
+  },
+  "T1F09": {
+    "why": "A **repeater** receives a signal and retransmits it **at the same time** on a different frequency, usually from a high site, so that small radios can reach much farther.\n\nA beacon sends its own signal, and a message forwarding system stores and passes on messages.",
+    "refs": [
+      "97.3(a)(40)"
+    ]
+  },
+  "T1F10": {
+    "why": "A repeater relays automatically, with nobody screening what comes in. So responsibility rests with the **control operator of the station that originated** the transmission. The repeater's control operator is not accountable for violations it retransmitted inadvertently.",
+    "refs": [
+      "97.205(g)",
+      "97.105(a)"
+    ]
+  },
+  "T1F11": {
+    "why": "A club station license requires a real club of **at least four persons**, with a name, organizing documents, management and a mainly ham radio purpose.\n\nThe trustee, who holds the license for the club, needs an operator license but not necessarily an Extra. ARRL registration is not required.",
+    "refs": [
+      "97.5(b)(2)"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "T1B01": {
+    "why": "Technicians have only one voice segment on the HF bands: `28.300` to `28.500 MHz`, on 10 meters.\n\nBelow `28.300 MHz`, 10 meters is for CW (Morse) and digital modes, so ranges starting at 28.050 or 28.100 MHz include places where voice is not allowed. Above `28.500 MHz`, Technicians have no privileges on 10 meters.",
+    "tip": "Technician 10 m voice: 28.3 to 28.5.",
+    "refs": [
+      "97.301(e)",
+      "97.305(c)",
+      "97.307(f)(10)"
+    ]
+  },
+  "T1B02": {
+    "why": "There is no special license or NASA permission for talking to the ISS. You may use it if your license lets you **transmit on the frequency you send on**. The station listens on the 2-meter band, where Technicians have full privileges, so Technician and higher all qualify.",
+    "refs": [
+      "97.301(a)"
+    ]
+  },
+  "T1B03": {
+    "why": "The 6-meter band runs from `50` to `54 MHz` in the Americas, so `52.525 MHz` is inside it.\n\nA band's name is roughly its wavelength: `300 ÷ 52.525 MHz ≈ 5.7 m`. `49.00 MHz` is just below the band, `28.50 MHz` is on 10 meters and `222.15 MHz` is on 1.25 meters.",
+    "tip": "6 m = 50 to 54 MHz.",
+    "refs": [
+      "97.301(a)"
+    ]
+  },
+  "T1B04": {
+    "why": "The 2-meter band runs from `144` to `148 MHz` in the US, so `146.52 MHz` is in it. That frequency is well worth remembering: it is the national calling frequency for FM simplex (radio to radio, no repeater) on 2 meters.\n\nWavelength check: `300 ÷ 146.52 MHz ≈ 2.05 m`.",
+    "tip": "2 m = 144 to 148 MHz.",
+    "refs": [
+      "97.301(a)"
+    ]
+  },
+  "T1B05": {
+    "why": "FT8 is a popular **digital mode** for weak signals. Technicians may use digital modes on part of **10 meters** (`28.0` to `28.3 MHz`) and have full privileges on **6 meters** and **2 meters**, where data is also allowed. So each band listed qualifies.",
+    "refs": [
+      "97.301(e)",
+      "97.305(c)"
+    ]
+  },
+  "T1B06": {
+    "why": "\"Phone\" means voice. On HF, Technicians get voice only on **10 meters** (`28.300` to `28.500 MHz`).\n\nThey do have segments on 80, 40 and 15 meters, but those are limited to CW (Morse code). They have no 30-meter privileges at all.",
+    "refs": [
+      "97.301(e)",
+      "97.307(f)(9)",
+      "97.307(f)(10)"
+    ]
+  },
+  "T1B07": {
+    "why": "The bottom `100 kHz` of 6 meters (`50.0` to `50.1 MHz`) and of 2 meters (`144.0` to `144.1 MHz`) are reserved for **CW**, Morse code sent by keying the carrier on and off. It gets through when signals are very weak, and this keeps stronger, wider modes out of the way.\n\nThe other ranges listed allow other modes.",
+    "refs": [
+      "97.305(a)",
+      "97.305(c)"
+    ]
+  },
+  "T1B08": {
+    "why": "Some amateur bands are shared. Where hams are **secondary**, another service is **primary** and has first rights. You may still operate, but you must not cause harmful interference to the primary users, and you must put up with any interference they cause you.",
+    "tip": "Secondary means you yield.",
+    "refs": [
+      "97.303"
+    ]
+  },
+  "T1B09": {
+    "why": "Your signal has width, and your radio is not perfect, so sitting exactly on an edge risks transmitting outside the band. Each reason applies: the frequency display may be slightly off, the **sidebands** (the spread of frequencies that carry your voice or data) extend beyond the frequency shown, and the transmitter may **drift**, for example as it warms up.\n\nLeave a margin.",
+    "refs": [
+      "97.307(b)"
+    ]
+  },
+  "T1B10": {
+    "why": "**SSB** (single sideband) is an efficient voice mode. Above 50 MHz, every amateur band has at least some portion where voice, including SSB, is allowed. It is not limited to higher license classes or repeaters, and there is no special 25 watt rule.\n\nSome segments, such as the CW-only bottoms of 6 and 2 meters, exclude it.",
+    "refs": [
+      "97.305(c)"
+    ]
+  },
+  "T1B11": {
+    "why": "In their HF segments (80, 40, 15 and 10 meters), Technicians are limited to `200 W` **PEP**. PEP, peak envelope power, is the transmitter's output at the strongest instant of the signal.",
+    "tip": "Technician on HF: 200 W.",
+    "refs": [
+      "97.313(c)(2)"
+    ]
+  },
+  "T1B12": {
+    "why": "Above 30 MHz (VHF and up), Technicians may use the same maximum as everyone else: `1500 W` PEP, apart from certain bands and places with lower limits.\n\nThat is a ceiling, not a target. The rules also require using no more power than you need for the contact.",
+    "tip": "HF 200 W, above 30 MHz 1500 W.",
+    "refs": [
+      "97.313(b)",
+      "97.313(a)"
+    ]
+  }
+}

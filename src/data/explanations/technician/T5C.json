@@ -1,0 +1,42 @@
+{
+  "T5C01": {
+    "why": "**Capacitance** is the ability to store energy in an **electric** field, the field that exists between two conductors at different voltages. A capacitor is two metal surfaces with an insulator between them, holding charge a bit like a small, very fast rechargeable reservoir.",
+    "tip": "Capacitor: electric field. Inductor: magnetic field."
+  },
+  "T5C02": {
+    "why": "Capacitance is measured in **farads** (`F`). One farad is very large, so radio parts are usually marked in microfarads (`µF`), nanofarads (`nF`) or picofarads (`pF`). The henry belongs to inductance."
+  },
+  "T5C03": {
+    "why": "Current flowing in a wire creates a magnetic field around it. **Inductance** is the ability to store energy in that field, and winding the wire into a coil makes it much stronger. Capacitance is the partner that stores energy in an electric field."
+  },
+  "T5C04": {
+    "why": "Inductance is measured in **henrys** (`H`). Coils in radio circuits are often in microhenrys (`µH`) or millihenrys (`mH`). The farad is for capacitance and the coulomb for an amount of electric charge."
+  },
+  "T5C05": {
+    "why": "**Impedance** is the total opposition to alternating current. Because it opposes current, as resistance does, it uses the same unit: the **ohm** (`Ω`). The familiar \"50 ohm\" coax cable is an impedance rating."
+  },
+  "T5C06": {
+    "why": "The unit hertz is named after Heinrich Hertz, so its symbol starts with a capital: `Hz`. The prefix kilo is always a **lowercase** `k`. Put together: `kHz`.",
+    "tip": "Small k, big H, small z."
+  },
+  "T5C07": {
+    "why": "Mega is written with a **capital** `M`, and hertz is `Hz` with a capital H because it is named after a person: `MHz`.\n\nCase matters: a lowercase `m` means milli (one thousandth), a billion times smaller than mega.",
+    "tip": "Big M, big H, small z."
+  },
+  "T5C08": {
+    "why": "Power is current times voltage:\n\n`P = I × E`\n\n`P` is power in watts, `I` is current in amperes and `E` is voltage in volts (E stands for electromotive force). More push or more flow means more power.",
+    "tip": "Say it as \"PIE\": P = I × E."
+  },
+  "T5C09": {
+    "why": "`P = E × I`\n\n`P = 13.8 V × 10 A = 138 W`\n\n13.8 volts is the usual supply voltage for mobile and base transceivers."
+  },
+  "T5C10": {
+    "why": "`P = E × I`\n\n`P = 12 V × 2.5 A = 30 W`\n\nThe wrong values come from dividing instead: `12 ÷ 2.5 = 4.8`."
+  },
+  "T5C11": {
+    "why": "Start from `P = E × I` and solve for current by dividing both sides by voltage:\n\n`I = P / E`\n\n`I = 120 W ÷ 12 V = 10 A`"
+  },
+  "T5C12": {
+    "why": "**Impedance** (symbol `Z`) is everything in a circuit that holds back **alternating current**. It combines ordinary resistance with **reactance**, the extra opposition from capacitors and inductors, which changes with frequency. It is measured in ohms."
+  }
+}

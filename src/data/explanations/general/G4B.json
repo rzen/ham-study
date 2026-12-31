@@ -1,0 +1,42 @@
+{
+  "G4B01": {
+    "why": "An **oscilloscope** draws a graph of voltage on its screen. It needs one amplifier to drive the trace up and down (the **vertical** channel) and another to drive it left to right (the **horizontal** channel, usually time). The other instruments give a single reading or generate a signal, so they have neither."
+  },
+  "G4B02": {
+    "why": "A voltmeter boils a signal down to one number. An **oscilloscope** shows how the voltage changes from instant to instant, so you can see the shape of complex waveforms: distortion, spikes, clipping or keying shape. A digital voltmeter is normally the more precise of the two for a plain voltage reading."
+  },
+  "G4B03": {
+    "why": "The **keying waveform** is the shape of the RF envelope as your CW transmitter turns on and off. Edges that are too sharp cause key clicks. To judge them you must see amplitude against time, which is exactly what an **oscilloscope** shows.\n\nA sidetone monitor only lets you hear your own audio tone, not the shape of the transmitted signal."
+  },
+  "G4B04": {
+    "why": "To see the **envelope** of what you are actually transmitting, you have to look at the transmitter's own RF output. It is far too strong to connect directly, so it goes through an **attenuator** or sampling device that reduces it to a safe level for the oscilloscope. Signals from inside the transmitter would not show distortion added by later stages."
+  },
+  "G4B05": {
+    "why": "A voltmeter connects **across** the part being measured. Any current it draws is taken from the circuit and can change the very voltage you want to read; this is called **loading**. A high input impedance, typically millions of ohms, draws very little current, so the reading reflects what the circuit does without the meter."
+  },
+  "G4B06": {
+    "why": "A **digital multimeter** shows several digits and is usually more accurate than reading the position of a needle on a printed scale, so it offers **higher precision**. An analog meter is often the better choice for watching a value rise and fall."
+  },
+  "G4B07": {
+    "why": "A **two-tone test** feeds two audio tones into an SSB transmitter at once and examines the output. The tones are **not harmonically related** (for example 700 Hz and 1900 Hz), so that neither is a multiple of the other. Then distortion products show up as separate signals instead of hiding on top of one of the tones."
+  },
+  "G4B08": {
+    "why": "An SSB transmitter and its amplifier should be **linear**: the output should be an exact, larger copy of the input. With two tones applied, any nonlinearity mixes them and creates new frequencies (intermodulation products) that you can see as a misshapen envelope on an oscilloscope or as extra lines on a spectrum analyzer.",
+    "tip": "Two tones test linearity."
+  },
+  "G4B09": {
+    "why": "When you adjust a circuit for a **peak or dip**, you care about which way the value is moving, not its exact digits. A needle shows that trend at a glance, while a digital display jumps between numbers and can lag behind your adjustment."
+  },
+  "G4B10": {
+    "why": "A **directional wattmeter** measures power travelling toward the antenna (forward) and power coming back (reflected) separately. The ratio of the two tells you the **standing wave ratio**: no reflected power means `1:1`, and more reflected power means a higher SWR. Front-to-back ratio and propagation require measurements far from your station."
+  },
+  "G4B11": {
+    "why": "An **antenna analyzer** has its own small built-in signal source and measuring circuit. To measure SWR you only connect what you want to test: the **antenna and its feed line**. No transmitter or receiver is needed, and applying transmitter power to an analyzer can destroy it."
+  },
+  "G4B12": {
+    "why": "The analyzer sends out a tiny signal and measures what comes back. Its detector is usually broad, so a strong nearby transmitter whose energy your antenna picks up is read as if it were reflected from the antenna. The result is a false, usually erratic, **SWR reading**."
+  },
+  "G4B13": {
+    "why": "An antenna analyzer measures **impedance** at the end you connect it to, across a range of frequencies. That lets you find the characteristic impedance of a length of coax, for example with a known load on the far end.\n\nGain and front-to-back ratio describe the radiation pattern, which needs field measurements. It does not measure transmitter power either."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "E3A01": {
+    "why": "Earth-Moon-Earth (EME) uses the Moon as a passive reflector, so two stations can work each other whenever **both can see the Moon at the same time**. The Moon is so far away that each station only needs it above its own horizon.\n\nThe limit is therefore about half of the Earth's circumference: the circumference is roughly `25,000 miles`, and `25,000 / 2 ≈ 12,000 miles`. Perigee and apogee change the path loss, not the area of Earth that can see the Moon in any significant way.",
+    "tip": "EME reach = half the globe."
+  },
+  "E3A02": {
+    "why": "The Moon always shows us nearly the same face, but it appears to rock slightly, an effect called **libration**. Its rough surface returns many small reflections, and as that motion shifts their distances relative to each other, they alternately add and cancel.\n\nThe result at the receiver is a rapid, irregular, **fluttery** fading. A steady frequency offset of the echo is Doppler shift, which is a different effect."
+  },
+  "E3A03": {
+    "why": "The signal spreads out on the way to the Moon and again on the way back, so path loss is very sensitive to distance. **Perigee** is the point in its orbit where the Moon is closest to Earth.\n\nMoving from apogee (about `405,000 km`) to perigee (about `363,000 km`) changes the two-way loss by `40 × log10(405 / 363) ≈ 1.9 dB`, which matters for signals this weak. The Moon's phase concerns how sunlight lights it and does not change the distance.",
+    "tip": "Perigee = near; apogee = away."
+  },
+  "E3A04": {
+    "why": "An electromagnetic wave is a **transverse** wave. Its electric and magnetic fields oscillate across the direction of travel, so the wave moves at a **right angle to both** of them.\n\nThe direction is set by the orientation of the two fields (the direction of `E × H`), not by the phase angle of either one."
+  },
+  "E3A05": {
+    "why": "In a wave travelling through free space the electric and magnetic fields are **perpendicular** to each other, and both are perpendicular to the direction of travel.\n\nThe trap is \"90 degrees out of phase\". That describes timing, not orientation: far from the antenna, E and H rise and fall **in phase** while pointing at right angles in space."
+  },
+  "E3A06": {
+    "why": "The MUF is the highest frequency the ionosphere will still bend back to Earth over a given path. Without sunlight, ionization falls, so the ionosphere can only refract **lower** frequencies.\n\nWhen the MUF drops below your operating frequency, the signal passes into space, so move down to a lower HF band. A higher takeoff angle would make things worse, because steeper signals are harder to bend back.",
+    "tip": "The sun goes down, so do you."
+  },
+  "E3A07": {
+    "why": "A duct forms when the air's refractive index changes sharply with height, typically in a **temperature inversion**, where warm, dry air sits above cooler, moist air. The boundary bends VHF, UHF and microwave signals back down so they follow the Earth.\n\n**Large bodies of water** often create this arrangement: the water cools and moistens the air just above it over a wide, smooth, uniform area."
+  },
+  "E3A08": {
+    "why": "Meteors burn up from friction with the thin upper atmosphere at the height of the **E region**, roughly 50 to 75 miles up. Each leaves a short, narrow trail of ionized gas that can reflect radio signals for a fraction of a second up to a few seconds.\n\nThe F regions are higher than where most meteors burn up, and the D region lies below the main trail heights."
+  },
+  "E3A09": {
+    "why": "Meteor trails are brief and only moderately dense. They reflect signals less strongly, and for a shorter time, as the frequency goes up, so very high frequencies work poorly. At low HF, normal ionospheric propagation, noise and D-region absorption dominate.\n\nThe useful range is about **28 to 148 MHz**, the 10-meter through 2-meter bands, with 6 meters especially popular."
+  },
+  "E3A10": {
+    "why": "In a vacuum, electromagnetic waves travel at `c`, about `300,000 km/s`. In any material they are slowed by a factor called the **index of refraction** `n`:\n\n`v = c / n`\n\nA change in this index is also what bends a wave as it passes from one medium into another, which is the basis of refraction in the atmosphere and ionosphere."
+  },
+  "E3A11": {
+    "why": "A tropospheric duct traps a microwave signal between layers of air, so it spreads less and follows the curve of the Earth well past the normal radio horizon.\n\nDucts usually extend over a limited weather region, which gives typical contacts of about **100 to 300 miles**. Much longer paths do occur, notably over ocean, but they are exceptional. Ten to 50 miles is ordinary line-of-sight territory."
+  },
+  "E3A12": {
+    "why": "Aurora happens when charged particles from the Sun are guided by the Earth's magnetic field into the upper atmosphere near the poles, ionizing it. A **severe geomagnetic storm** greatly increases that flow and pushes the auroral zone toward lower latitudes.\n\nThe ionized curtains, at E-region height, can reflect VHF signals. Meteors ionize the air too, but that is meteor scatter, not auroral propagation."
+  },
+  "E3A13": {
+    "why": "The auroral ionization is turbulent and constantly moving. Reflections from it pick up rapidly varying Doppler shifts that smear the signal, giving it a rough, hissing or buzzing sound.\n\n**CW** survives this best: you only need to detect whether the tone-like noise is present, and it occupies little bandwidth. Voice becomes hard to understand, FM suffers badly, and RTTY's two tones get smeared into errors."
+  },
+  "E3A14": {
+    "why": "Polarization describes the direction of the electric field. In **linear** polarization it stays along one line; in **circular** polarization the electric field, with the magnetic field at right angles to it, **rotates** as the wave travels, turning once per cycle.\n\nThe rotation can be right-hand or left-hand. It is the field direction that turns: the wave itself still travels in a straight line."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "T1A01": {
+    "why": "The FCC begins its amateur rules by saying what ham radio is for. One stated purpose is to advance skills in both the **technical** side (building, understanding and improving equipment) and the **communication** side (operating well).\n\nIt is not a personal phone service for as many people as possible, and it was not created for contests, though contests are allowed.",
+    "refs": [
+      "97.1(c)"
+    ]
+  },
+  "T1A02": {
+    "why": "The **FCC** (Federal Communications Commission) is the federal agency that writes and enforces the amateur radio rules, which are Part 97 of its regulations.\n\nThe ARRL is a private national association of hams. It helps and represents them, but it cannot make or enforce law."
+  },
+  "T1A03": {
+    "why": "A **phonetic alphabet** substitutes a word for each letter (Alfa, Bravo, Charlie), so that letters which sound alike, such as B, D and P, are not confused over a noisy signal.\n\nWhen you identify by voice (\"phone\" means voice), the rules **encourage** phonetics. They never require them.",
+    "refs": [
+      "97.119(b)(2)"
+    ]
+  },
+  "T1A04": {
+    "why": "The FCC handles amateur licensing electronically. After the volunteer examiners send in your passing results and the license is granted, the **FCC emails you** a link to download your official license.\n\nThe examiners give you the exam, but the license comes from the FCC, and it is not mailed on paper. This is why your application must include a working email address."
+  },
+  "T1A05": {
+    "why": "Your license legally exists when your grant shows up in the FCC's online database, the **ULS** (Universal Licensing System). Anyone can look up a call sign there.\n\nThe certificate you get at the exam (the CSCE) only shows that you passed. It is not a license.",
+    "refs": [
+      "97.7(a)"
+    ]
+  },
+  "T1A06": {
+    "why": "A **beacon** transmits so that others can tell whether radio signals are currently getting from there to here. Because it may run unattended, the rules confine automatic beacons to set segments.\n\nOn HF (3 to 30 MHz) the only such segment is on 10 meters: `28.200` to `28.300 MHz`. Registering a beacon does not open other frequencies.",
+    "refs": [
+      "97.203(d)"
+    ]
+  },
+  "T1A07": {
+    "why": "Part 97 defines a space station by **altitude**: any amateur station more than `50 km` above the Earth's surface.\n\nIt does not have to be a satellite or carry people. A ham on the ground who talks through a satellite is not a space station; that ground station is called an Earth station.",
+    "refs": [
+      "97.3(a)(41)"
+    ]
+  },
+  "T1A08": {
+    "why": "Many repeaters share limited spectrum, so someone needs to suggest who uses which frequencies. That is a **frequency coordinator**: a volunteer body recognized by local hams that **recommends** transmit and receive channels to avoid interference.\n\nThe FCC does not appoint one or assign repeater frequencies.",
+    "refs": [
+      "97.3(a)(22)"
+    ]
+  },
+  "T1A09": {
+    "why": "Coordination is self-organized. A frequency coordinator gets its standing from being recognized by the **hams in the area who could run repeaters or auxiliary stations**, the people whose stations it coordinates. No government office picks it.",
+    "tip": "Hams recognize their own coordinator.",
+    "refs": [
+      "97.3(a)(22)"
+    ]
+  },
+  "T1A10": {
+    "why": "**RACES** is amateur radio organized to support civil defense during emergencies. To be a control operator there, your ham license is not enough: you must also be **certified as enrolled by a civil defense organization**.\n\nARES is a separate volunteer program run by the ARRL, and membership in it does not substitute.",
+    "refs": [
+      "97.407(a)"
+    ]
+  },
+  "T1A11": {
+    "why": "**Willful or malicious interference**, meaning deliberately disrupting someone else's signal, is flatly forbidden on every frequency.\n\nThe other activities listed are normal ham radio: international contacts are allowed on VHF and above, and digital messages for third parties can be legal too.",
+    "refs": [
+      "97.101(d)"
+    ]
+  }
+}

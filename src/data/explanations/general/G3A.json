@@ -1,0 +1,47 @@
+{
+  "G3A01": {
+    "why": "The **sunspot number** tracks how active the Sun is. More spots go with more ultraviolet radiation, which ionizes the upper atmosphere more strongly. A denser ionosphere can bend higher frequencies back to Earth, so bands such as 15, 12 and 10 meters are **more likely to be open**.\n\nWith no sunspots, lower bands still work well."
+  },
+  "G3A02": {
+    "why": "A **sudden ionospheric disturbance** is caused by a burst of X-rays from a solar flare. It abruptly increases ionization in the low D region on the sunlit side of Earth, and the D region **absorbs** radio energy.\n\nAbsorption is strongest at low frequencies, so **lower-frequency signals suffer more** than higher ones. Moving to a higher band can help."
+  },
+  "G3A03": {
+    "why": "Ultraviolet and X-rays are electromagnetic radiation, so they travel at the speed of light. Sunlight needs about **8 minutes** to reach Earth, and so does a flare’s radiation:\n\n`t = d / c = 150,000,000 km / 300,000 km/s = 500 s ≈ 8.3 minutes`\n\nThe longer delays of hours to days belong to matter thrown off by the Sun, which travels far more slowly."
+  },
+  "G3A04": {
+    "why": "Long-distance contacts need the ionosphere to bend your frequency back to Earth. When solar activity is low the ionosphere is weakly ionized, and the **highest frequencies pass through** instead of returning. So **15, 12 and 10 meters** are the least reliable.\n\nThe lower bands keep working."
+  },
+  "G3A05": {
+    "why": "The **solar flux index** measures the radio noise the Sun gives off at a wavelength of **10.7 centimeters** (2800 MHz). This emission rises and falls with solar activity and can be measured daily from the ground, so it is a good stand-in for how much the Sun is ionizing our upper atmosphere.\n\nIt is not a sunspot count.",
+    "tip": "Flux: 10.7 cm."
+  },
+  "G3A06": {
+    "why": "Earth has a magnetic field that reaches far into space. When a surge of charged particles from the Sun strikes it, the field is shaken for a while. That **temporary disturbance** is a geomagnetic storm, and it can upset HF radio.\n\nIt is unrelated to weather thunderstorms."
+  },
+  "G3A07": {
+    "why": "20 meters (14 MHz) sits low enough that the daytime ionosphere can usually return it to Earth even when solar activity is weak, and high enough to escape most D-region absorption. So it offers worldwide daytime contacts **at any point** of the roughly 11-year solar cycle."
+  },
+  "G3A08": {
+    "why": "Earth’s magnetic field funnels charged particles toward the polar regions. During a geomagnetic storm, the ionosphere there becomes disturbed and absorbing, so **HF paths through high latitudes are degraded**. Paths that stay nearer the equator are affected less.\n\nGround waves do not depend on the ionosphere."
+  },
+  "G3A09": {
+    "why": "The same particles that disturb HF light up the **aurora**. The ionized curtains of the aurora can **reflect VHF signals**, letting stations reach each other over hundreds of miles by pointing antennas toward it. Such signals sound raspy or distorted."
+  },
+  "G3A10": {
+    "why": "The Sun spins on its axis, taking roughly four weeks to turn once as seen from Earth. Active regions with sunspots rotate out of view and back again, so conditions that depend on them tend to **repeat every 26 to 28 days**.\n\nThe Moon’s orbit takes a similar time but does not drive the ionosphere."
+  },
+  "G3A11": {
+    "why": "A **coronal mass ejection** is a huge cloud of charged gas thrown off the Sun. It is matter, not light, so it travels much more slowly and takes from about **15 hours to several days** to arrive, depending on its speed.\n\nCompare a flare’s X-rays, which get here in about 8 minutes."
+  },
+  "G3A12": {
+    "why": "The **K-index** reports how unsettled Earth’s **geomagnetic field** has been over a **3-hour period**, on a scale from 0 (quiet) to 9 (severe storm). Low values are good for HF, especially on paths near the poles.",
+    "tip": "K is the short, 3-hour snapshot; A is the whole day."
+  },
+  "G3A13": {
+    "why": "The **A-index** summarizes geomagnetic activity over a **whole day**, worked out from the eight 3-hour K readings. It therefore shows the **longer-term stability** of Earth’s magnetic field. Low numbers mean quiet conditions.\n\nSolar radio flux is a separate measurement.",
+    "tip": "A for All day."
+  },
+  "G3A14": {
+    "why": "A **coronal hole** is a region of the Sun’s outer atmosphere that lets the solar wind escape faster than usual. When that fast stream of charged particles reaches Earth it unsettles the geomagnetic field and the ionosphere, so **HF communication is disturbed**."
+  }
+}

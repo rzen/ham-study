@@ -1,0 +1,47 @@
+{
+  "E4C01": {
+    "why": "Phase noise is rapid, random jitter in an oscillator, which spreads its spectrum into noise sidebands. In an SDR the clock jitter is transferred onto whatever is sampled, so a strong signal nearby acquires noise skirts that can spread over the weak signal you want. This is reciprocal mixing.\n\nPhase noise does not set calibration accuracy (average frequency does) or the third-order intercept point."
+  },
+  "E4C02": {
+    "why": "Out-of-band signals are far from the wanted frequency, so they can be filtered off right at the antenna input. A **front-end filter or preselector** does that before they reach the amplifiers and mixer, where they could cause overload or intermodulation.\n\nA narrow IF filter, a notch filter or the product detector act later in the receiver, after that damage has already happened."
+  },
+  "E4C03": {
+    "why": "An FM receiver limits the amplitude and follows the frequency variations of whatever dominates its input. When two signals share a channel, the stronger one takes over and the weaker is largely suppressed. This is the **capture effect**.\n\nDesensitization is different: a strong signal on a **nearby** frequency reduces the receiver's sensitivity."
+  },
+  "E4C04": {
+    "why": "Any resistance at a given temperature produces a certain unavoidable thermal noise. A real receiver adds noise of its own on top. **Noise figure** says how much worse the receiver is than a perfect one, expressed in dB above that theoretical minimum.\n\nA noise figure of 0 dB would be ideal. Atmospheric noise arrives from outside and is not part of the measure."
+  },
+  "E4C05": {
+    "why": "Thermal noise power is `P = kTB`, where k is Boltzmann's constant, T the temperature in kelvins and B the bandwidth.\n\n`P = 1.38×10^-23 J/K × 290 K × 1 Hz = 4.00×10^-21 W`\n\nConvert to dBm: `10 × log10(4.00×10^-18 mW) = -174 dBm`\n\nSo -174 dBm is the noise in a **1 Hz** bandwidth at room temperature, the floor of a perfect receiver. A real one is higher by its noise figure.",
+    "tip": "-174 dBm/Hz is the physics limit."
+  },
+  "E4C06": {
+    "why": "Thermal noise power is proportional to bandwidth, so the change in noise floor is a power ratio expressed in dB.\n\n`Δ = 10 × log10(BW_2 / BW_1)`\n\n`Δ = 10 × log10(1000 Hz / 50 Hz) = 10 × log10(20) = 13.0 dB`\n\nUse 10 log, not 20 log, because these are powers.",
+    "tip": "×10 bandwidth = +10 dB, ×2 = +3 dB; ×20 = 13 dB."
+  },
+  "E4C07": {
+    "why": "**MDS** stands for minimum discernible signal: the weakest signal that can be picked out of the receiver's own noise. It is usually measured as the input level that raises the audio output by 3 dB, meaning a signal equal in power to the noise floor.\n\nBecause noise depends on bandwidth, an MDS figure should state the bandwidth used."
+  },
+  "E4C08": {
+    "why": "An analog-to-digital converter can only represent voltages within a range set by its **reference voltage**. An input that goes beyond it is clipped to the largest code, which distorts the signal badly and creates spurious products across the spectrum.\n\nThe exam's point is that the limit is an input **voltage** level. A maximum count is a digital result rather than an input level, and sample rate concerns frequency, not strength."
+  },
+  "E4C09": {
+    "why": "An image is a second input frequency that mixes to the same IF, located twice the IF away from the wanted one. A **high IF** puts the image far from the desired frequency, where the front-end filters can easily remove it.\n\nWith a 455 kHz IF the image is only `2 × 0.455 = 0.91 MHz` away. With a 9 MHz IF it is `2 × 9 = 18 MHz` away.",
+    "tip": "Image = 2 × IF away."
+  },
+  "E4C10": {
+    "why": "Different modes occupy different widths: a few hundred hertz for CW, roughly 2.4 kHz for SSB, more for AM or FM. Matching the receive bandwidth to the signal passes all of the wanted signal and as little else as possible.\n\nThat means less noise (noise power grows with bandwidth) and fewer adjacent signals, so **signal-to-noise ratio** improves. It does not change the RF amplifier's noise figure."
+  },
+  "E4C11": {
+    "why": "On the lower HF bands, noise arriving from the atmosphere is usually far stronger than the noise the receiver makes itself. An attenuator reduces the incoming signal and atmospheric noise **equally**, so their ratio is unchanged.\n\nAs long as the attenuated atmospheric noise is still above the receiver's internal noise, you lose almost no signal-to-noise ratio, while strong signals are pushed down out of the overload region."
+  },
+  "E4C12": {
+    "why": "A **roofing filter** is placed early, at the first IF, ahead of the later amplifiers and mixers. A narrow one removes strong signals close to your frequency before they can drive those stages into compression, so **blocking dynamic range** for close-in signals improves.\n\nIt does not reduce front-end noise, since the front end comes before it, and narrow filtering needs high Q, not low."
+  },
+  "E4C13": {
+    "why": "In a mixer the local oscillator's **phase noise** sidebands mix with incoming signals just as the oscillator itself does. A strong signal near your frequency can mix with that noise and produce output that falls in the IF passband, raising the noise over the weak signal you want.\n\nIt is called reciprocal because the strong signal in effect acts as the oscillator and transfers the LO's noise into your channel."
+  },
+  "E4C14": {
+    "why": "**IF Shift** moves the receiver's IF passband up or down relative to the signal without changing the frequency you are tuned to. If a neighboring station is bleeding in on one side, you slide the passband away from it and cut off the **interference** while keeping most of the wanted signal.\n\nListening away from your transmit frequency is the job of RIT or split operation."
+  }
+}

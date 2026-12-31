@@ -1,0 +1,39 @@
+{
+  "G9D01": {
+    "why": "**NVIS** means sending the signal almost straight up so it comes back down over a region a few hundred miles around, filling the gap nearby.\n\nA **horizontal dipole mounted low**, between 1/10 and 1/4 wavelength, puts most of its energy at these steep angles with help from the ground reflection. Verticals radiate very little straight up, and a higher dipole favors lower angles."
+  },
+  "G9D02": {
+    "why": "At the end of a half-wave wire there is very little current but very high voltage. Impedance is voltage divided by current, so it is **very high**, typically a few thousand ohms.\n\nThat is why end-fed half-wave antennas are fed through a matching transformer."
+  },
+  "G9D03": {
+    "why": "A **halo** is a half-wave dipole bent into a nearly complete horizontal circle. Bending it removes the deep nulls a straight dipole has off its ends, so it radiates roughly **equally in all directions in the plane of the loop**, with horizontal polarization."
+  },
+  "G9D04": {
+    "why": "A **trap** is a parallel coil-and-capacitor circuit placed in an antenna element. At its resonant frequency it has very high impedance and cuts off the wire beyond it; at lower frequencies it lets current through to use more of the length.\n\nThe antenna thereby works like different lengths on different bands: **multiband operation**."
+  },
+  "G9D05": {
+    "why": "Stacking antennas one above the other combines their signals in the vertical dimension, squeezing the pattern there. The result is a **narrower main lobe in elevation** (the up-and-down angle), with more gain.\n\nThe azimuth (compass) pattern stays about the same; side-by-side stacking would narrow that.",
+    "tip": "Stack vertically, narrow vertically."
+  },
+  "G9D06": {
+    "why": "A **log-periodic** antenna has many elements of graduated length, and whichever ones are near resonance at your frequency do the work. That gives it a very **wide bandwidth**, often covering several bands with a low SWR.\n\nThe price is that it has less gain than a well designed Yagi of similar size."
+  },
+  "G9D07": {
+    "why": "The name describes the geometry: along the boom, **element lengths and spacings change by a constant ratio** from one to the next, so they grow or shrink logarithmically.\n\nBecause the structure repeats in this scaled way, it behaves similarly over a wide frequency range."
+  },
+  "G9D08": {
+    "why": "A **screwdriver** antenna is a short mobile whip with a large coil at its base. A small motor, originally taken from a cordless electric screwdriver, moves a contact to use more or less of the coil.\n\nChanging that **base loading inductance** lets the antenna be tuned to different bands. In practice this mainly sets the resonant frequency, and the feed point impedance changes along with it."
+  },
+  "G9D09": {
+    "why": "A **Beverage** is a very long, low wire, often a wavelength or more, pointed toward the signals wanted. It is inefficient, so it makes a poor transmitting antenna, but it picks up much less noise from other directions.\n\nThat makes it valuable for **directional receiving on MF and the low HF bands**, where noise is the main limit. Its size rules out portable use."
+  },
+  "G9D10": {
+    "why": "In a small loop the current is nearly the same all the way around. A signal arriving **broadside** (face on to the loop) reaches all parts at the same moment and the effects cancel, giving a **null** there.\n\nThis sharp null is useful for direction finding. Large loops of about one wavelength behave the opposite way, radiating most broadside."
+  },
+  "G9D11": {
+    "why": "An antenna that works on several bands will also radiate on those frequencies when you did not intend it. Harmonics of your transmitter often fall on other design bands, so the antenna radiates them readily: **poor harmonic rejection**.\n\nMany multiband antennas need neither a tuner nor open wire line."
+  },
+  "G9D12": {
+    "why": "With only one support at the middle, the two halves of a dipole slope down toward the ground, forming an upside-down V shape: the **Inverted V**.\n\nA sloper has one end high and the other low, and an Inverted L is a wire that goes up and then runs sideways."
+  }
+}

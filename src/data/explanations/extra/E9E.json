@@ -1,0 +1,34 @@
+{
+  "E9E01": {
+    "why": "A **beta (hairpin)** match connects a small inductance **across the feed point**, between the two halves of a split driven element, and the feed line attaches to those two halves. The halves therefore carry separate RF voltages and must not be tied to each other through a metal boom.\n\nGamma and shunt-style feeds, including the T-match (essentially a double gamma), can work on a continuous element whose center is bonded to the boom. (The exact middle of the hairpin loop is at zero RF voltage and may be grounded, but the element itself is still insulated.)"
+  },
+  "E9E02": {
+    "why": "In a **gamma match** the coax shield bonds to the exact center of the unbroken driven element, a point of zero RF voltage. The center conductor runs through a series capacitor to a rod that taps the element a short distance out on **one side**, where the impedance is higher.\n\nA delta match or T-match taps the element on both sides of center, which gives a balanced arrangement.",
+    "tip": "Gamma: one arm. T-match: both arms."
+  },
+  "E9E03": {
+    "why": "A **stub match** hangs a short piece of transmission line, open or shorted at its end, **in parallel** with the feed line. A short stub behaves as an adjustable reactance, so by picking its length and position you cancel the reactive part of the impedance and leave a match to the line.\n\nGamma, delta and T matches are connections made to the antenna element itself."
+  },
+  "E9E04": {
+    "why": "The gamma rod and the element section beside it behave like a short piece of shorted transmission line, which adds **series inductive reactance** at the feed point. A series capacitor has the opposite sign of reactance, so adjusting it cancels the inductance and leaves a nearly pure resistance for the coax.\n\nThe step up in impedance comes from where the rod taps the element, not from the capacitor."
+  },
+  "E9E05": {
+    "why": "The hairpin is an **inductance in parallel** with the feed point. To make a matching network with it, the antenna must supply the other half: a **capacitive** reactance in series with its radiation resistance. You get that by making the driven element a little shorter than 1/2 wavelength.\n\nThe series capacitance and shunt inductance form an L network that steps the low Yagi feed point resistance up to about 50 Ω.",
+    "tip": "Hairpin is a coil, so the element must look like a capacitor: cut it short."
+  },
+  "E9E06": {
+    "why": "A quarter-wave section transforms impedance according to `Z_in = Z0² / Z_load`. To match two resistances, its impedance must be their geometric mean:\n\n`Z0 = √(Z_in × Z_load) = √(50 Ω × 100 Ω) = √5000 = 70.7 Ω`\n\nThe closest standard choice is **75 Ω** coax. It presents `75² / 100 = 56 Ω` to the 50 Ω line, an SWR of only about 1.1:1."
+  },
+  "E9E07": {
+    "why": "The **reflection coefficient** says how much of the wave arriving at the load bounces back. It depends on both the load and the line: `Γ = (Z_L - Z0) / (Z_L + Z0)`. A matched load gives zero; an open or short gives a magnitude of 1.\n\nCharacteristic impedance, velocity factor and dielectric constant describe the line alone, whatever is connected to it."
+  },
+  "E9E08": {
+    "why": "A **Wilkinson divider** splits one input into two equal, in-phase outputs while every port stays matched to 50 Ω. It uses two quarter-wave sections of about 70.7 Ω and a 100 Ω resistor between the outputs, which also isolates the two loads from each other. Typical use: feeding two antennas in phase.\n\nIt divides **power**, not frequency."
+  },
+  "E9E09": {
+    "why": "A grounded tower has no insulator at the base to feed across, so you connect to it in shunt. With a **gamma match**, the coax shield goes to the ground system at the base and the center conductor feeds, through a series capacitor, a wire or rod that attaches part way up the tower. The height of that tap sets the impedance, and the capacitor cancels the inductive reactance.\n\nA hairpin needs a split, insulated driven element."
+  },
+  "E9E11": {
+    "why": "When several elements are all driven, the field in any direction is the sum of their signals. Phasing lines set the **relative phase** of the current in each element (with element spacing doing the rest), so the signals add in some directions and cancel in others. That is how you shape and steer the **radiation pattern**.\n\nThe result need not be low-angle, and it does nothing to suppress harmonics or add bands."
+  }
+}

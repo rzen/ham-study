@@ -1,0 +1,117 @@
+// Reference cards: reusable background shown with explanations. Cards are shared
+// between pools; each pool says which questions show which card.
+
+export type CardBlock =
+  | { type: 'table'; columns: string[]; rows: { key?: string; cells: string[] }[] }
+  | { type: 'formulas'; items: { expr: string; label: string }[] }
+  | { type: 'list'; items: { term: string; text: string }[] }
+  | { type: 'text'; text: string }
+  | { type: 'figure'; src: string; alt: string };
+
+export interface CardSource { label: string; cite?: string; url?: string }
+
+export interface CardFile {
+  id: string;
+  title: string;
+  summary: string;
+  blocks: CardBlock[];
+  sources: CardSource[];
+}
+
+export interface CardRef { card: string; row?: string }
+/** question id -> cards, as written in attach/<pool>.json */
+export type AttachFile = Record<string, (string | CardRef)[]>;
+
+export const toRef = (entry: string | CardRef): CardRef => (typeof entry === 'string' ? { card: entry } : entry);
+
+export const rowKeys = (card: CardFile): string[] =>
+  card.blocks.flatMap((b) => (b.type === 'table' ? b.rows.flatMap((r) => (r.key ? [r.key] : [])) : []));
+
+/** Throws, naming the file, unless the value is a well-formed card. */
+export function validateCard(value: unknown, path: string): CardFile {
+  const fail = (what: string): never => {
+    throw new Error(`${path}: ${what}`);
+  };
+  const object = (v: unknown, what: string) =>
+    typeof v === 'object' && v !== null && !Array.isArray(v) ? (v as Record<string, unknown>) : fail(`${what} must be an object`);
+  const string = (v: unknown, what: string, empty = false): string =>
+    typeof v === 'string' && (empty || v.trim()) ? v : fail(`${what} must be a string`);
+  const list = (v: unknown, what: string): unknown[] => (Array.isArray(v) && v.length ? v : fail(`${what} must be a non-empty list`));
+
+  const card = object(value, 'card');
+  const id = string(card.id, 'id');
+  if (!/^[a-z0-9-]+$/.test(id)) fail('id must be lower-case words joined by hyphens');
+  string(card.title, 'title');
+  string(card.summary, 'summary');
+
+  const keys = new Set<string>();
+  list(card.blocks, 'blocks').forEach((raw, i) => {
+    const at = `blocks[${i}]`;
+    const b = object(raw, at);
+    switch (b.type) {
+      case 'table': {
+        const columns = list(b.columns, `${at}.columns`);
+        columns.forEach((c) => string(c, `${at} column`));
+        list(b.rows, `${at}.rows`).forEach((r, n) => {
+          const row = object(r, `${at}.rows[${n}]`);
+          const cells = list(row.cells, `${at}.rows[${n}].cells`);
+          if (cells.length !== columns.length) fail(`${at}.rows[${n}] needs ${columns.length} cells`);
+          cells.forEach((c) => string(c, `${at}.rows[${n}] cell`, true));
+          if (row.key === undefined) return;
+          const key = string(row.key, `${at}.rows[${n}].key`);
+          if (keys.has(key)) fail(`row key "${key}" is used twice`);
+          keys.add(key);
+        });
+        break;
+      }
+      case 'formulas':
+      case 'list': {
+        const fields = b.type === 'list' ? ['term', 'text'] : ['expr', 'label'];
+        list(b.items, `${at}.items`).forEach((item) => {
+          const o = object(item, `${at} item`);
+          for (const field of fields) string(o[field], `${at}.${field}`);
+        });
+        break;
+      }
+      case 'text':
+        string(b.text, `${at}.text`);
+        break;
+      case 'figure':
+        if (!/^\/cards\/[a-z0-9-]+\.(svg|png)$/.test(string(b.src, `${at}.src`))) fail(`${at}.src must be /cards/<name>.svg or .png`);
+        string(b.alt, `${at}.alt`);
+        break;
+      default:
+        fail(`${at} has unknown type "${String(b.type)}"`);
+    }
+  });
+
+  if (!Array.isArray(card.sources)) fail('sources must be a list');
+  (card.sources as unknown[]).forEach((raw, i) => {
+    const s = object(raw, `sources[${i}]`);
+    string(s.label, `sources[${i}].label`);
+    if ((s.cite === undefined) === (s.url === undefined)) fail(`sources[${i}] needs exactly one of "cite" or "url"`);
+    if (s.cite !== undefined) string(s.cite, `sources[${i}].cite`);
+    else if (!string(s.url, `sources[${i}].url`).startsWith('https://')) fail(`sources[${i}].url must be https`);
+  });
+  return value as CardFile;
+}
+
+/**
+ * Attachments for one pool from the catalog, in catalog order. Row highlights
+ * are hand-written in the existing file and carried over.
+ */
+export function buildAttach(
+  catalog: { cards: { id: string; questions: string[] }[] },
+  questionIds: readonly string[],
+  existing: AttachFile = {},
+): AttachFile {
+  const out: AttachFile = {};
+  for (const id of questionIds) {
+    const rows = new Map((existing[id] ?? []).map(toRef).map((r) => [r.card, r.row]));
+    const entries = catalog.cards
+      .filter((c) => c.questions.includes(id))
+      .map((c) => (rows.get(c.id) ? { card: c.id, row: rows.get(c.id)! } : c.id));
+    if (entries.length) out[id] = entries;
+  }
+  return out;
+}

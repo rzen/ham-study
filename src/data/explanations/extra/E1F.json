@@ -1,0 +1,78 @@
+{
+  "E1F01": {
+    "why": "Spread spectrum spreads a signal over a wide bandwidth, so it is allowed only where there is room: on amateur frequencies **above 222 MHz**. The band table first lists SS for the `222–225 MHz` segment and then for 70 cm and higher bands.\n\n\"Above 420 MHz\" is the trap: it leaves out the 1.25-meter segment.",
+    "tip": "SS starts at 222 MHz.",
+    "refs": [
+      "97.305(c)",
+      "97.305(b)"
+    ]
+  },
+  "E1F02": {
+    "why": "A Canadian amateur operating in the US keeps the **operating terms and conditions of the Canadian license**, but can never exceed the privileges of a US **Amateur Extra** class licensee. No US license is needed, and the privileges are not fixed at General or limited to certain HF bands.",
+    "refs": [
+      "97.107(a)"
+    ]
+  },
+  "E1F03": {
+    "why": "External RF power amplifiers normally need FCC certification, but the requirement does not apply to one **constructed or modified by an amateur radio operator for use at an amateur station**. That covers a homebrew amplifier that later passes through a dealer.\n\nGain figures, kit assembly by the dealer and foreign certification create no exemption.",
+    "refs": [
+      "97.315(b)",
+      "97.315(a)"
+    ]
+  },
+  "E1F04": {
+    "why": "**Line A** runs from Washington State to Maine, roughly **parallel to and south of the US–Canada border**. It marks off a zone near Canada where some frequencies, notably `420–430 MHz`, may not be transmitted on.",
+    "refs": [
+      "97.3(a)(30)"
+    ]
+  },
+  "E1F05": {
+    "why": "Amateur stations north of **Line A** may not transmit in `420–430 MHz`, the bottom of the 70-centimeter band. This protects other services near the Canadian border.\n\nThe rest of the choices are not restricted by Line A.",
+    "tip": "North of Line A: no 420–430.",
+    "refs": [
+      "97.303(m)(1)"
+    ]
+  },
+  "E1F06": {
+    "why": "A Special Temporary Authority is a short-term permission from the FCC to operate in a way that existing authorizations do not cover. For amateurs, the expected answer is **to provide for experimental amateur communications**.\n\nThe other situations are handled without an STA: special event call signs come from a call sign database, a VE team always needs three VEs, and a person who has passed an upgrade exam may already use the new privileges with a CSCE while the license is processed.",
+    "tip": "STA = experiment.",
+    "refs": [
+      "1.931",
+      "97.119(d)",
+      "97.509(a)",
+      "97.9(b)"
+    ]
+  },
+  "E1F07": {
+    "why": "The test is **financial interest**, not who receives the message. Amateur stations may not transmit communications in which the licensee or control operator has a pecuniary interest, including on behalf of an employer. A message to a business is fine when neither you nor your employer stands to gain.\n\nNo dollar threshold exists. The rules list a few narrow exceptions.",
+    "refs": [
+      "97.113(a)(3)"
+    ]
+  },
+  "E1F08": {
+    "why": "Amateur radio is noncommercial: stations may not transmit **for hire or material compensation**, direct or indirect, except where the rules make an exception (such as certain classroom teachers and club station operators).\n\nPolitical or religious content and other languages are not prohibited as such.",
+    "refs": [
+      "97.113(a)(2)",
+      "97.113(a)(3)"
+    ]
+  },
+  "E1F09": {
+    "why": "A mesh network on amateur frequencies is still amateur radio, so **messages encoded to obscure their meaning** are prohibited. That rules out, for instance, encrypted web traffic.\n\nEmail and third party traffic are not banned by the mesh format, though the usual third party and business rules apply to them.",
+    "refs": [
+      "97.113(a)(4)"
+    ]
+  },
+  "E1F10": {
+    "why": "Holders of **Technician, General, Advanced or Amateur Extra** licenses may be the control operator of an auxiliary station, within their class privileges. In effect, every class except Novice qualifies.",
+    "refs": [
+      "97.201(a)"
+    ]
+  },
+  "E1F11": {
+    "why": "To be certificated, an amplifier must meet the FCC **spurious emission standards** when run at the lesser of `1.5 kW PEP` or its full output power, so it stays clean at the most it could legally or physically produce.\n\nThe gain limit in the rule is `15 dB`, not 23 dB, and there is no drive-level output requirement or UL/IEEE listing.",
+    "refs": [
+      "97.317(a)(1)",
+      "97.317(a)(2)"
+    ]
+  }
+}

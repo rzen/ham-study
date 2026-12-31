@@ -1,0 +1,40 @@
+{
+  "T9B01": {
+    "why": "Water that gets into a coax connector causes corrosion and signal loss. None of the three connectors listed should be trusted bare in the rain. Type N resists water much better than the others, but it is still good practice to wrap every outdoor connector with weatherproofing tape."
+  },
+  "T9B02": {
+    "why": "**Impedance** is, roughly, the ratio of voltage to current for a signal travelling along the cable, measured in ohms. Most amateur radios are designed for **50 ohm** loads, so 50 ohm coax is the usual choice. (75 ohm coax is common for TV.)"
+  },
+  "T9B03": {
+    "why": "**Coax** has one conductor inside a tube-shaped shield, which keeps the signal inside the cable. You can run it next to metal, along walls, or bury suitable types, and it plugs straight into radios.\n\nIt does **not** have the lowest loss or the highest power rating; some other feed lines do better. Convenience is why it wins."
+  },
+  "T9B04": {
+    "why": "A transmitter is designed to feed a load of a certain impedance, usually 50 ohms. If the antenna system presents something different, an **antenna tuner** transforms it so the radio sees a match and can deliver its power.\n\nIt does not tune in stations or change antennas for you, and it does not fix mismatch losses in the line between the tuner and the antenna."
+  },
+  "T9B05": {
+    "why": "All coax loses some signal as heat, and the loss **increases** as frequency goes up. A run that is fine on HF may lose much of your signal on 440 MHz. The cable's characteristic impedance stays essentially the same.",
+    "tip": "Higher frequency, higher loss."
+  },
+  "T9B06": {
+    "why": "**Type N** connectors keep the impedance consistent through the joint, so they work well above 400 MHz. PL-259s become less suitable up there. RS-213 is not an RF connector type, and DB-25 is a multi-pin data connector."
+  },
+  "T9B07": {
+    "why": "The **PL-259** is the common screw-on coax plug found on HF and many VHF radios. It works well at those frequencies but not at microwave. It is not watertight, so tape it outdoors, and it threads on; the twist-and-lock bayonet style is the BNC."
+  },
+  "T9B08": {
+    "why": "Each of these costs you signal. **Water** in a connector corrodes it and soaks into the cable. **High SWR** means power reflects back and forth along the line, losing a little more on each trip. Every extra **connector** adds a small loss of its own."
+  },
+  "T9B09": {
+    "why": "**SWR** shows how well the antenna system matches the feed line, and it should stay steady. If it jumps around, something is changing electrically, most often a **loose connection** that makes and breaks as wind or vibration moves it. Modulation and strong nearby stations do not change your antenna's match."
+  },
+  "T9B10": {
+    "why": "**RG-213** is a thicker cable than **RG-58**. Its larger conductors lose less signal at any given frequency, and it can also handle more power. RG-58 is thinner, lighter and more flexible, which makes it handy for short runs.",
+    "tip": "Thicker coax, less loss."
+  },
+  "T9B11": {
+    "why": "**Hardline** is coax with a solid metal tube as its outer conductor. When the space inside is mostly **air**, very little energy is lost in the insulation, and its large size keeps conductor loss low. Ordinary flexible coax, whether 50 or 75 ohm, loses noticeably more."
+  },
+  "T9B12": {
+    "why": "**SWR** tells you how well a **load** (usually your antenna) matches the **transmission line** (feed line) connected to it. A perfect match is 1:1, where no power is reflected back. Higher numbers such as 3:1 mean a poorer match.\n\nIt is not a measure of amplifier or transmitter efficiency, or of your ground."
+  }
+}

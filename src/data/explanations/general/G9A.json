@@ -1,0 +1,37 @@
+{
+  "G9A01": {
+    "why": "**Characteristic impedance** comes from the capacitance and inductance in each bit of the line, and those are set by its cross-section. For two parallel wires in air:\n\n`Z0 ≈ 276 × log10(D / r)`\n\nwhere `D` is the distance between wire centers and `r` is the wire radius. Wider spacing raises the impedance, thicker wire lowers it (the insulating material matters too). Line length and frequency do not appear."
+  },
+  "G9A02": {
+    "why": "**SWR** (standing wave ratio) measures how much of the signal is reflected by a mismatched load. Reflected power travels back and forth along the line.\n\nEvery trip through a real, lossy line turns some of the power into heat, so the more that bounces, the **more total loss** you get. In a perfect lossless line there would be no extra loss."
+  },
+  "G9A03": {
+    "why": "**Window line** is flat two-conductor ribbon with rectangular openings cut in the insulation between the wires. Its conductors are much farther apart, compared with their size, than in coax, giving a high impedance of nominally **450 ohms**.\n\nFor comparison, coax is usually 50 or 75 ohms and TV twin-lead is 300 ohms."
+  },
+  "G9A04": {
+    "why": "A feed line has its own **characteristic impedance**. If the antenna's feed point presents the same value, the power flows straight into the antenna. If it presents a **different** impedance, part of the wave is **reflected** back down the line.\n\nResonance alone does not guarantee a match: a resonant antenna can still be, say, 200 ohms on a 50-ohm line."
+  },
+  "G9A05": {
+    "why": "At higher frequencies current crowds into a thin layer at the surface of the conductors (the **skin effect**), so the effective resistance rises. The insulation between the conductors also absorbs more energy.\n\nBoth mean coax **attenuation increases** with frequency. A cable that is fine at 3.5 MHz may waste a large share of your power at 440 MHz."
+  },
+  "G9A06": {
+    "why": "Loss is a ratio of power out to power in, so it is expressed in **decibels**. Since a longer line loses more, a standard length is needed for comparing cables: manufacturers quote **dB per 100 feet**, at a stated frequency.\n\nOhms measure resistance or impedance, not loss."
+  },
+  "G9A07": {
+    "why": "Standing waves come from the interference between the forward wave and a reflected one. Remove the reflection and they disappear: the antenna **feed point impedance must match** the line's characteristic impedance.\n\nChoosing a special line length may change what the transmitter sees, but it does not remove the mismatch at the antenna."
+  },
+  "G9A08": {
+    "why": "SWR on the line is set by the mismatch **at the antenna end**. A matching network at the transmitter end changes what the transmitter sees, but nothing about the load on the far end of the line.\n\nSo the transmitter is happy at 1:1 while the feed line still operates at **5:1**, with the extra line loss that goes with it.",
+    "tip": "A tuner in the shack fixes the radio's view, not the line."
+  },
+  "G9A09": {
+    "why": "For a purely resistive load, SWR is the ratio of the two resistances, written with the larger one on top:\n\n`SWR = 200 Ω / 50 Ω = 4`\n\nThat is **4:1**. SWR is never quoted as less than 1, so 1:4 is not used."
+  },
+  "G9A10": {
+    "why": "For a purely resistive load, SWR is the larger resistance divided by the smaller:\n\n`SWR = 50 Ω / 10 Ω = 5`\n\nThat is **5:1**. Here the load is below the line impedance, but the larger number still goes on top, so 1:5 is not used.",
+    "tip": "Bigger ÷ smaller."
+  },
+  "G9A11": {
+    "why": "An SWR meter at the transmitter end compares the reflected wave with the forward wave. In a lossy line the reflected wave is weakened on its way to the antenna and again on the way back, so less of it reaches the meter.\n\nThe meter therefore reads a **lower SWR** than actually exists at the antenna. A long, lossy cable can make a poor antenna look good."
+  }
+}

@@ -1,0 +1,13 @@
+/** The footer's utility links. Add an entry here and it shows on every page. */
+export interface UtilityLink {
+  label: string;
+  /** site path starting with "/" (without the base), or a full URL when external */
+  href: string;
+  external?: boolean;
+}
+
+export const UTILITY_LINKS: readonly UtilityLink[] = [
+  { label: 'Reference cards', href: '/reference/' },
+  { label: 'FCC Part 97', href: '/rules/' },
+  { label: 'Acknowledgements', href: '/acknowledgements/' },
+];

@@ -1,0 +1,42 @@
+{
+  "T3B01": {
+    "why": "A radio wave is a traveling pair of fields, one **electric** and one **magnetic**, that move together and keep each other going. They are at **right angles** to each other, and both are at right angles to the direction of travel."
+  },
+  "T3B02": {
+    "why": "**Polarization** is named after the direction of the **electric field**. A vertical antenna produces a vertically oriented electric field, so its signal is vertically polarized. A horizontal antenna gives horizontal polarization.",
+    "tip": "The electric field lines up with the antenna."
+  },
+  "T3B03": {
+    "why": "A radio wave is an **electromagnetic** wave: an electric field and a magnetic field vibrating together as they travel. Voltage and current are what you find in the wires and antenna that create or receive the wave."
+  },
+  "T3B04": {
+    "why": "Radio waves and light are the same kind of thing, electromagnetic waves, differing only in frequency. So in empty space radio travels at the **speed of light**, about `300,000,000` meters per second. Sound is a vibration of air and is vastly slower."
+  },
+  "T3B05": {
+    "why": "**Frequency** is how many waves pass each second, and **wavelength** is the length of one wave. All radio waves travel at the same speed, so if more waves must pass each second, each one has to be shorter.\n\nFor example, `30 MHz` is a wave about `10 m` long, and `300 MHz` about `1 m`.",
+    "tip": "Frequency up, wavelength down."
+  },
+  "T3B06": {
+    "why": "Wavelength is speed divided by frequency: `λ = c / f`. With `c` about `300,000,000 m/s` and `f` in megahertz, the millions cancel, leaving\n\n`λ (meters) = 300 / f (MHz)`\n\nFor example, at `146 MHz`: `300 / 146 ≈ 2.05 m`, which is why that is called the 2-meter band.",
+    "tip": "`300` over MHz gives meters."
+  },
+  "T3B07": {
+    "why": "Bands are often named by their approximate **wavelength**: the 2-meter band, the 70-centimeter band, the 10-meter band. You can estimate it from the frequency with `300 / f (MHz)`. For example, `300 / 446 ≈ 0.67 m`, part of the “70 cm” band. The names are rounded labels, not exact lengths."
+  },
+  "T3B08": {
+    "why": "**VHF** means Very High Frequency and covers `30 MHz` to `300 MHz`. The 6-meter, 2-meter and 1.25-meter ham bands fall in this range.\n\nThe ranges step up by factors of ten: HF `3–30 MHz`, VHF `30–300 MHz`, UHF `300–3000 MHz`.",
+    "tip": "HF 3, VHF 30, UHF 300 (MHz)."
+  },
+  "T3B09": {
+    "why": "**UHF** means Ultra High Frequency and covers `300 MHz` to `3000 MHz` (3 GHz). The popular 70-centimeter band, around `440 MHz`, is in this range. It sits just above VHF, which ends at `300 MHz`."
+  },
+  "T3B10": {
+    "why": "**HF** means High Frequency and covers `3 MHz` to `30 MHz`. These are the “shortwave” bands, known for long-distance contacts by way of the ionosphere."
+  },
+  "T3B11": {
+    "why": "In free space a radio wave travels at the speed of light, about `300,000,000` **meters per second**, or roughly 186,000 miles per second.\n\nWatch the units: the choice giving that number in miles per hour is less than half the true speed. The same figure is behind the `300` in the wavelength formula."
+  },
+  "T3B12": {
+    "why": "In empty space every radio wave travels at the speed of light, whatever its frequency. Changing the frequency changes the **wavelength**, not the speed."
+  }
+}

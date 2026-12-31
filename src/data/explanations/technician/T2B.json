@@ -1,0 +1,50 @@
+{
+  "T2B01": {
+    "why": "The **reverse** button swaps your transmit and receive frequencies. You then listen on the repeater’s **input**, the frequency other users transmit on to reach it.\n\nThis is handy for checking whether you can hear another station directly. If you can, the two of you could move to a simplex frequency and leave the repeater free."
+  },
+  "T2B02": {
+    "why": "**CTCSS** (Continuous Tone-Coded Squelch System) adds a low tone, below the normal voice range, to your transmission. The receiver, often a repeater, opens its squelch only when it hears the right tone, which keeps out noise and unwanted signals. It is often called a “PL tone.”\n\n**Carrier squelch** needs only a signal, with no tone. **DTMF** uses audible keypad tones."
+  },
+  "T2B03": {
+    "why": "**Linked** repeaters are connected to one another, by radio or the internet, so that what one of them hears is sent out by all of them. A small handheld talking to a nearby repeater can then be heard across the much larger area the whole network covers."
+  },
+  "T2B04": {
+    "why": "Hearing a repeater only shows that you are tuned to its output. To get in, your **transmit** side must also be right. A wrong offset puts your signal on the wrong frequency. Many repeaters also require a particular CTCSS tone or DCS code (a digital version of the same idea) before they will respond.\n\nAny one of the three can lock you out, so all are possible reasons."
+  },
+  "T2B05": {
+    "why": "In FM, the loudness of your voice controls how far the transmitted frequency swings, called **deviation**. Shouting or holding the microphone too close makes the swing too wide. The signal can then spill outside the receiver’s filter, and the audio cuts out on the loudest sounds.\n\nThe fix is to speak more softly or move the microphone farther from your mouth."
+  },
+  "T2B06": {
+    "why": "**DTMF** (Dual-Tone Multi-Frequency) is the touch-tone system used by telephones. Each key sends two audio tones at once, one for its row and one for its column. Hams use it to send commands to repeaters.\n\n**CTCSS** uses just one low tone, sent along with your voice.",
+    "tip": "Dual-Tone: the “D” and “T” say two tones."
+  },
+  "T2B07": {
+    "why": "A **talkgroup** is a numbered channel of conversation inside a digital system. To join, you program your radio with the group’s ID number. The radio then sends that ID with your transmissions and lets you hear traffic marked with it.\n\nNo sign-up with a coordinator is involved, and DTMF tones are not what identifies the group."
+  },
+  "T2B08": {
+    "why": "Amateurs share their frequencies, and nobody owns one. The FCC rules require operators to cooperate in choosing channels, and say no frequency is assigned for the exclusive use of any station. So when two contacts collide, the courteous solution is to talk it over and work out who continues or moves.\n\nBeing there first is a good courtesy argument but gives no legal right.",
+    "refs": [
+      "97.101(b)"
+    ]
+  },
+  "T2B09": {
+    "why": "A repeater is a shared resource: while two people use it, everyone else must wait. If you can hear each other directly, you can move to a **simplex** channel and leave the repeater free for those who need its extra range. Band plans set aside channels for this."
+  },
+  "T2B10": {
+    "why": "**Q signals** are three-letter shorthand that started in Morse code. **QRM** means interference from other stations. **QRN** means noise from natural sources such as lightning static. **QSB** means your signal is fading, and **QTH** is your location.",
+    "tip": "QRM: **M**an-made. QRN: **N**atural."
+  },
+  "T2B11": {
+    "why": "**QSY** means “change frequency,” as in “let’s QSY to `146.55`.” The others mean different things: **QSL** is “received and understood,” **QRZ** is “who is calling me?”, and **QRU** means “I have nothing for you.”",
+    "tip": "QSY: “see **Y**a on another frequency.”"
+  },
+  "T2B12": {
+    "why": "**DMR** (Digital Mobile Radio) is a type of digital voice system. Its **color code** is a number from 0 to 15 that works much like a CTCSS tone does on FM: your radio must send the number the repeater expects, or the repeater ignores you. It has nothing to do with actual colors."
+  },
+  "T2B13": {
+    "why": "With no signal present, an FM receiver produces a loud hiss. **Squelch** mutes the audio until a signal stronger than a set threshold appears, so you can leave the radio on in peace."
+  },
+  "T2B14": {
+    "why": "On a DMR system, many groups share the same repeaters and networks. A **talkgroup** is an ID number attached to each transmission. Your radio plays the groups you have selected and stays quiet for the others, so you are not bothered by unrelated conversations."
+  }
+}

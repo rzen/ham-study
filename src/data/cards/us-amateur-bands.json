@@ -1,0 +1,228 @@
+{
+ "id": "us-amateur-bands",
+ "title": "US amateur bands",
+ "summary": "Band edges and phone segments for an Amateur Extra in ITU Region 2, from 2200 m to 13 cm.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Band",
+    "Range",
+    "Phone and image",
+    "Notes"
+   ],
+   "rows": [
+    {
+     "key": "2200m",
+     "cells": [
+      "2200 m",
+      "135.7–137.8 kHz",
+      "Entire band",
+      "1 W EIRP and 1.5 kW PEP maximum. Fixed stations only; notify UTC first."
+     ]
+    },
+    {
+     "key": "630m",
+     "cells": [
+      "630 m",
+      "472–479 kHz",
+      "Entire band",
+      "5 W EIRP and 500 W PEP maximum (1 W EIRP in Alaska within 800 km of Russia). Fixed stations only; notify UTC first."
+     ]
+    },
+    {
+     "key": "160m",
+     "cells": [
+      "160 m",
+      "1800–2000 kHz",
+      "Entire band",
+      ""
+     ]
+    },
+    {
+     "key": "80m",
+     "cells": [
+      "80 m",
+      "3.500–3.600 MHz",
+      "—",
+      "CW, RTTY and data only."
+     ]
+    },
+    {
+     "key": "75m",
+     "cells": [
+      "75 m",
+      "3.600–4.000 MHz",
+      "Entire band",
+      ""
+     ]
+    },
+    {
+     "key": "60m",
+     "cells": [
+      "60 m",
+      "5.3515–5.3665 MHz",
+      "Segment and channels",
+      "Also four channels centered on 5332, 5348, 5373 and 5405 kHz (100 W ERP). Segment limit 9.15 W ERP. Emissions up to 2.8 kHz wide."
+     ]
+    },
+    {
+     "key": "40m",
+     "cells": [
+      "40 m",
+      "7.000–7.300 MHz",
+      "7.125–7.300 MHz",
+      "Phone in 7.075–7.100 MHz only west of 130° W or south of 20° N (or in Regions 1 and 3)."
+     ]
+    },
+    {
+     "key": "30m",
+     "cells": [
+      "30 m",
+      "10.100–10.150 MHz",
+      "—",
+      "No phone or image. 200 W PEP maximum."
+     ]
+    },
+    {
+     "key": "20m",
+     "cells": [
+      "20 m",
+      "14.000–14.350 MHz",
+      "14.150–14.350 MHz",
+      ""
+     ]
+    },
+    {
+     "key": "17m",
+     "cells": [
+      "17 m",
+      "18.068–18.168 MHz",
+      "18.110–18.168 MHz",
+      ""
+     ]
+    },
+    {
+     "key": "15m",
+     "cells": [
+      "15 m",
+      "21.000–21.450 MHz",
+      "21.200–21.450 MHz",
+      ""
+     ]
+    },
+    {
+     "key": "12m",
+     "cells": [
+      "12 m",
+      "24.890–24.990 MHz",
+      "24.930–24.990 MHz",
+      ""
+     ]
+    },
+    {
+     "key": "10m",
+     "cells": [
+      "10 m",
+      "28.000–29.700 MHz",
+      "28.300–29.700 MHz",
+      ""
+     ]
+    },
+    {
+     "key": "6m",
+     "cells": [
+      "6 m",
+      "50–54 MHz",
+      "50.1–54 MHz",
+      "50.0–50.1 MHz is CW only."
+     ]
+    },
+    {
+     "key": "2m",
+     "cells": [
+      "2 m",
+      "144–148 MHz",
+      "144.1–148 MHz",
+      ""
+     ]
+    },
+    {
+     "key": "1.25m",
+     "cells": [
+      "1.25 m",
+      "219–220, 222–225 MHz",
+      "222–225 MHz",
+      "219–220 MHz is data only, for fixed message-forwarding stations (50 W PEP)."
+     ]
+    },
+    {
+     "key": "70cm",
+     "cells": [
+      "70 cm",
+      "420–450 MHz",
+      "Entire band",
+      "No transmitting in 420–430 MHz north of Line A."
+     ]
+    },
+    {
+     "key": "33cm",
+     "cells": [
+      "33 cm",
+      "902–928 MHz",
+      "Entire band",
+      "Geographic exclusions in parts of TX, NM, CO and WY; 50 W PEP near White Sands."
+     ]
+    },
+    {
+     "key": "23cm",
+     "cells": [
+      "23 cm",
+      "1240–1300 MHz",
+      "Entire band",
+      ""
+     ]
+    },
+    {
+     "key": "13cm",
+     "cells": [
+      "13 cm",
+      "2300–2310, 2390–2450 MHz",
+      "Entire band",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Higher bands: 5 cm 5.650–5.925 GHz; 3 cm 10.0–10.5 GHz; 1.2 cm 24.00–24.25 GHz; 6 mm 47.0–47.2 GHz; 4 mm 76–81 GHz; 2.5 mm 122.25–123.00 GHz; 2 mm 134–141 GHz; 1 mm 241–250 GHz; and everything above 275 GHz."
+  },
+  {
+   "type": "text",
+   "text": "For an **Amateur Extra** in ITU Region 2 (which includes the US). CW may be used anywhere you are authorized. The general ceiling is **1.5 kW PEP**, and always the minimum power needed. Some bands are shared and secondary. Rules as of 2026-12-28."
+  }
+ ],
+ "sources": [
+  {
+   "label": "§ 97.301",
+   "cite": "97.301"
+  },
+  {
+   "label": "§ 97.303",
+   "cite": "97.303"
+  },
+  {
+   "label": "§ 97.305",
+   "cite": "97.305"
+  },
+  {
+   "label": "§ 97.307",
+   "cite": "97.307"
+  },
+  {
+   "label": "§ 97.313",
+   "cite": "97.313"
+  }
+ ]
+}

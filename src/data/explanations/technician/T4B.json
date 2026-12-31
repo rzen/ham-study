@@ -1,0 +1,36 @@
+{
+  "T4B01": {
+    "why": "**Microphone gain** sets how strongly your voice drives the transmitter. In **SSB** (single sideband), too much gain overdrives it, clipping the peaks of your voice. The audio sounds distorted and the signal spreads wider, which can disturb nearby contacts."
+  },
+  "T4B02": {
+    "why": "Most transceivers let you set the frequency in two ways: type the numbers on a **keypad**, or turn the **VFO** knob (variable frequency oscillator), the main tuning dial.\n\nCTCSS and DTMF encoders produce tones, and automatic frequency control only makes small corrections."
+  },
+  "T4B03": {
+    "why": "**Squelch** mutes the receiver when a signal is below a set level. A very weak signal may never reach that level, so lower the threshold until audio comes through all the time, hiss included. This is “opening the squelch.”\n\nThe volume control cannot help, since muted audio stays muted."
+  },
+  "T4B04": {
+    "why": "An FM receiver expects the signal to swing back and forth centered in its filter. If you are tuned off to one side, part of the swing gets cut off, so the audio sounds **distorted**.\n\nA change in voice pitch is what happens with single sideband (SSB), not FM."
+  },
+  "T4B05": {
+    "why": "**Scanning** steps the receiver automatically through frequencies or memory channels and pauses when it finds a signal. It saves you from tuning by hand to see where people are talking. It does not transmit or adjust the antenna."
+  },
+  "T4B06": {
+    "why": "On **SSB**, being slightly off frequency shifts the pitch of the other person’s voice. **RIT** (Receiver Incremental Tuning), also called the **Clarifier**, fine-tunes only your receiver. You can make the voice sound natural without moving your transmit frequency, so the other station does not have to chase you."
+  },
+  "T4B07": {
+    "why": "A **code plug** is the file of settings you load into a DMR radio: repeater frequencies, color codes, talkgroups and your ID. Despite its name, it is not a physical plug. The term is left over from older commercial radios that stored settings in a plug-in part."
+  },
+  "T4B08": {
+    "why": "A **filter** passes only a slice of frequencies. Different modes need different slices: a Morse code (CW) signal is very narrow, while voice is wider. Choosing a width that matches the mode keeps all of the wanted signal while shutting out extra **noise and interference**."
+  },
+  "T4B09": {
+    "why": "On DMR, a group of stations is a **talkgroup**, identified by a number. Select or enter that **ID code** and your radio calls and listens to that group. CTCSS tones belong to analog FM."
+  },
+  "T4B10": {
+    "why": "A receiver filter should be about as wide as the signal. Wider lets in extra noise; narrower cuts off part of the voice. An SSB voice signal is roughly `2,400 Hz` wide, so that filter is the best fit.\n\nNarrower filters such as `500 Hz` let in even less noise, but they suit CW and would make speech hard to understand.",
+    "tip": "SSB `2400 Hz`, CW `500 Hz`."
+  },
+  "T4B11": {
+    "why": "**D-STAR** is a digital voice system that sends identifying information with every transmission. Your **call sign** must be programmed into the radio first, or repeaters and gateways will not handle your signal properly. Power is an ordinary setting, and the codec (voice converter) is built in."
+  }
+}

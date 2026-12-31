@@ -1,0 +1,88 @@
+{
+  "G1D01": {
+    "why": "If your license expired long ago, an examiner team can still credit some of what you once passed. For a former **General, Advanced or Amateur Extra** licensee whose license was not revoked, the written elements above Technician are credited. You must show proof of the old license.\n\nThe rule table also gives credit to a Technician license granted before March 21, 1987, a detail the exam answer leaves out. Later Technician licenses earn no credit.",
+    "refs": [
+      "97.505(a)"
+    ]
+  },
+  "G1D02": {
+    "why": "A Volunteer Examiner may only give exams for classes **below** what the rules allow for their own license. A General class VE may administer the **Technician** exam only.\n\nGiving the General exam takes an Amateur Extra or Advanced license, and the Extra exam takes an Amateur Extra.",
+    "tip": "General gives Technician: one step down.",
+    "refs": [
+      "97.509(b)(3)(i)",
+      "97.509(b)(3)(ii)"
+    ]
+  },
+  "G1D03": {
+    "why": "A **CSCE** is the certificate you receive when you pass an exam element. A Technician who holds one for General, and has filed the application form (FCC Form 605) with the examiners, may use General privileges right away, without waiting for the FCC database to change.\n\nThat means **any General or Technician segment**, 30 and 60 meters included. You do have to add `AG` after your call sign until the upgrade appears.",
+    "refs": [
+      "97.9(b)",
+      "97.119(f)(2)"
+    ]
+  },
+  "G1D04": {
+    "why": "Every license exam session needs a team of **at least three** accredited Volunteer Examiners, and they must observe the whole exam. For a Technician exam each must hold a **General, Advanced or Amateur Extra** license.\n\nTechnician licensees cannot serve as examiners for it, and two examiners are not enough.",
+    "tip": "Three VEs, General or higher.",
+    "refs": [
+      "97.509(a)",
+      "97.509(b)(3)(i)",
+      "97.509(c)"
+    ]
+  },
+  "G1D05": {
+    "why": "A US station remains under US rules however you operate it. Every transmitting amateur station needs a control operator, and for remote operation of a US station from abroad you need your **US operator/primary station license**.\n\nThere is no special FCC remote-station permit, and a foreign license by itself does not give you the right to control the US station this way.",
+    "refs": [
+      "97.7"
+    ]
+  },
+  "G1D06": {
+    "why": "`AG` tells listeners that you are using privileges your license record does not show yet. So it is needed **whenever you operate on General class frequency privileges** before the upgrade appears in the FCC database.\n\nWhen you operate within your ordinary Technician privileges, no indicator is needed. Having filed the application does not remove the requirement.",
+    "tip": "AG: Awaiting General.",
+    "refs": [
+      "97.119(f)(2)",
+      "97.9(b)"
+    ]
+  },
+  "G1D07": {
+    "why": "Volunteer Examiners are accredited by a **Volunteer Examiner Coordinator (VEC)**, an organization that has an agreement with the FCC to coordinate amateur exams. ARRL VEC and W5YI-VEC are examples.\n\nThe FCC does not accredit individual examiners, and the Universal Licensing System is just the FCC's license database.",
+    "refs": [
+      "97.509(b)(1)"
+    ]
+  },
+  "G1D08": {
+    "why": "The rules judge a would-be examiner by license and conduct, not citizenship. A non-US citizen can be an accredited VE if they hold an **FCC-granted amateur license of General class or above**, are at least 18, and have never had an amateur license suspended or revoked.\n\nThere is no residency period or ITU region requirement.",
+    "refs": [
+      "97.509(b)(3)",
+      "97.509(b)(2)",
+      "97.509(b)(4)"
+    ]
+  },
+  "G1D09": {
+    "why": "A CSCE gives credit for the elements you passed for **365 days**. Within that year you can use it toward your license without retaking those elements; after that the credit lapses.\n\nIt is not tied to how long your current license remains valid.",
+    "tip": "A CSCE lasts one year.",
+    "refs": [
+      "97.505(b)",
+      "97.9(b)"
+    ]
+  },
+  "G1D10": {
+    "why": "An accredited Volunteer Examiner must be at least **18 years old**. Licenses themselves have no minimum age, so a younger ham can hold an Extra class license but cannot yet serve as an examiner.",
+    "refs": [
+      "97.509(b)(2)"
+    ]
+  },
+  "G1D11": {
+    "why": "Once the two-year grace period is over, the old license cannot simply be renewed. You show **proof of the expired license**, which earns credit for the General theory (Element 3), and you pass the current **Element 2** exam, the Technician written test, to show your knowledge of the basics is up to date.\n\nA copy of the old license alone is not enough, and the FCC does not reinstate it.",
+    "refs": [
+      "97.505(a)",
+      "97.501(b)"
+    ]
+  },
+  "G1D12": {
+    "why": "The transmitter is what puts a signal on the air, and it is in South America. It is therefore governed by **that country's** rules, including who may operate it and on what frequencies.\n\nPart 97 covers transmissions from places the FCC regulates (and US-registered craft), so sitting in the US at the control end does not bring the remote station under FCC rules.",
+    "tip": "Rules follow the transmitter, not the operator's chair.",
+    "refs": [
+      "97.5(a)"
+    ]
+  }
+}

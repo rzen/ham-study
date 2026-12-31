@@ -1,0 +1,62 @@
+{
+  "E0A01": {
+    "why": "An earth connection gives lightning a short, low-impedance path into the soil, so that its enormous charge can **dissipate** there instead of passing through your equipment and house.\n\nReducing RF voltage differences between pieces of equipment is the job of bonding them together, and a ground rod does not by itself protect the breaker panel from surges, which takes surge protective devices."
+  },
+  "E0A02": {
+    "why": "The FCC sets two tiers of **maximum permissible exposure (MPE)** limits. The higher controlled limits are for people who know about the exposure and can manage it. Neighbors are members of the general public, so the stricter **uncontrolled** limits apply.\n\nNote the wording: the limits are on **exposure**, not \"emission\".",
+    "tip": "Neighbors are uncontrolled.",
+    "refs": [
+      "97.13(c)(1)"
+    ]
+  },
+  "E0A03": {
+    "why": "The body absorbs RF most efficiently when the wavelength is comparable to body size, a kind of **resonance**. That happens in the VHF range, so the FCC sets its lowest limits from **30 to 300 MHz**: for the general public, `0.2 mW/cm²`.\n\nLimits are higher both below and above that range. This is why 6 meters, 2 meters and 1.25 meters deserve particular care.",
+    "refs": [
+      "1.1310"
+    ]
+  },
+  "E0A04": {
+    "why": "Where several transmitters together exceed the limit, responsibility for fixing it is shared. A transmitter that contributes only a tiny amount is let off: the threshold is **5 percent** of its own applicable limit, measured in the area where the total is exceeded.\n\nDuty cycle affects average exposure but is not what decides who is responsible.",
+    "tip": "Five percent makes you part of the problem.",
+    "refs": [
+      "1.1307(b)(5)"
+    ]
+  },
+  "E0A05": {
+    "why": "Microwave antennas are physically small relative to their gain, so very high-gain dishes and arrays are common. They concentrate power into a narrow beam, and even modest transmitter power can produce **high exposure levels** in front of them.\n\nMicrowaves are **not ionizing radiation**; the known hazard is heating of tissue. They also travel at the same speed as other radio waves."
+  },
+  "E0A06": {
+    "why": "Far from an antenna, E and H keep a fixed ratio, so measuring one tells you the other. Below 300 MHz wavelengths are long, and people are often in the **near field**, where that ratio does not hold.\n\nReflections from the ground and nearby objects also make the field strength vary, the E and H peaks can fall in **different places**, and the body responds to both fields. Each must therefore be checked, so all the statements are correct.",
+    "refs": [
+      "1.1310"
+    ]
+  },
+  "E0A07": {
+    "why": "**100% tie-off** means the climber is never unattached, not even for a moment. Climbers use two lanyards: one stays clipped to the tower while the other is moved past an obstruction or to a new position. So **at least one lanyard is attached at all times**.",
+    "tip": "Clip the new one before you unclip the old one."
+  },
+  "E0A08": {
+    "why": "**SAR** stands for **Specific Absorption Rate**: the rate at which the body's tissue absorbs RF energy, expressed in watts per kilogram (`W/kg`).\n\nIt is used to judge exposure from transmitters close to the body, such as hand-held radios, and the MPE field limits are derived from SAR limits.",
+    "refs": [
+      "1.1310"
+    ]
+  },
+  "E0A09": {
+    "why": "When the FCC's revised exposure rules took effect on **May 3, 2021**, the old blanket treatment of amateur portable equipment ended. The exam's answer is that **hand-held transceivers sold before that date** remain exempt.\n\nThe other choices are not exemption categories: there is no 7-watt, near-field-only or small-dish rule. For newer equipment, any exemption depends on criteria such as power, distance and frequency. This date-based exemption is not stated in Part 97."
+  },
+  "E0A10": {
+    "why": "No amateur band or mode is excused from evaluation. On 80 meters, as on every band, you are responsible for making sure your station does not expose people beyond the limits, so the exam's answer is that an evaluation must **always** be performed.\n\nIn practice, a very low power station may show compliance by meeting one of the FCC's exemption criteria instead of doing a detailed evaluation, but checking that is still your job.",
+    "refs": [
+      "97.13(c)(1)",
+      "97.13(c)(2)"
+    ]
+  },
+  "E0A11": {
+    "why": "The attachment point must be able to hold the large shock load of a fall. The **tower legs** are the main structural members and are the strongest places to clip.\n\nRungs and braces are lighter and can bend or break, and antenna masts and guy brackets are not designed to arrest a falling person.",
+    "tip": "Legs are the strong part."
+  },
+  "E0A12": {
+    "why": "A fall arrest anchor **above your head** keeps the free fall as short as possible: the lanyard has little or no slack to take up before it starts to stop you.\n\nAttaching at the waist or lower lets you drop farther, building up more speed and putting far more force on your body and the anchor, with more chance of hitting something on the way.",
+    "tip": "Anchor high, fall short."
+  }
+}

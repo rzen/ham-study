@@ -1,0 +1,44 @@
+{
+  "G0B01": {
+    "why": "A four-conductor 240 VAC circuit has two **hot** wires, a **neutral** and a **ground**. Fuses or breakers go **only in the hot wires**, so that opening them removes the voltage.\n\nA fuse in the neutral or ground could open while a hot wire stayed connected, leaving equipment live or without its safety path.",
+    "tip": "Never fuse the neutral or ground."
+  },
+  "G0B02": {
+    "why": "A breaker protects the **wire**, so the wire must be able to carry at least as much current as the breaker allows. In American Wire Gauge (AWG), a **smaller number means a thicker wire**. Under the National Electrical Code, a 20 A circuit needs at least **AWG 12**. AWG 16 or 20 would overheat before the breaker tripped.",
+    "tip": "14 AWG: 15 A. 12 AWG: 20 A."
+  },
+  "G0B03": {
+    "why": "**AWG 14** copper house wiring is protected at no more than **15 A**. A larger fuse or breaker would let the wire carry more current than it should and overheat inside a wall without tripping. 20 A needs the thicker AWG 12.",
+    "tip": "14 AWG: 15 A. 12 AWG: 20 A."
+  },
+  "G0B04": {
+    "why": "A lightning protection ground should take the strike to earth **outside the building**, so the huge current never travels through your house or shack. It is still bonded to the other grounds of the building, but the path for the strike stays outdoors, short and direct."
+  },
+  "G0B05": {
+    "why": "A **GFCI** compares the current going out on the hot wire with the current coming back. They should be equal. If some current flows **from hot directly to ground**, perhaps through a person, the two no longer match and the GFCI cuts power within a fraction of a second.\n\nNormal current from hot to neutral does not trip it, and it does not sense overvoltage."
+  },
+  "G0B06": {
+    "why": "The **National Electrical Code** is a safety standard for electrical wiring and installations, so it covers the **electrical safety** of your station, including wiring and antenna grounding. Bandwidth, modulation and RF exposure limits come from FCC rules."
+  },
+  "G0B07": {
+    "why": "A harness only protects you if it can hold you. Before climbing, check that it is **rated for your weight** (counting what you carry) and is still within its **service life**, since webbing wears and ages with sunlight and use. Tools belong in a tool bag, not fastened to the harness as the safety measure, and the harness should be what keeps you attached."
+  },
+  "G0B08": {
+    "why": "Power on a tower can be switched on by someone who does not know you are up there. **Lockout and tagout** means switching the circuit off, locking the switch so it cannot be turned back on, and labelling it with why. Removing the tower's ground would make things more dangerous."
+  },
+  "G0B09": {
+    "why": "A generator's exhaust contains **carbon monoxide**, a gas you cannot see or smell that can kill. Run it only where there is plenty of fresh air, never indoors or in a garage. Storing fuel right beside it is a fire hazard."
+  },
+  "G0B10": {
+    "why": "**Lead** is toxic when it gets into the body. Handling lead-tin solder leaves traces on your fingers that can be transferred to food and swallowed, so **wash your hands** after soldering and do not eat at the bench."
+  },
+  "G0B11": {
+    "why": "All ground rods and ground systems (lightning, electrical service and station) must be **bonded together**. During a strike this keeps them at nearly the same voltage, so current does not jump through your equipment from one ground to another.\n\nGround wires should run with gentle curves; sharp right-angle bends raise their impedance to a lightning surge."
+  },
+  "G0B12": {
+    "why": "A power supply can hold lethal voltages inside. An **interlock** is a switch that opens when the cover is removed, cutting power (and in some designs discharging capacitors) so that **dangerous voltages are removed** when you can reach them. Still verify with a meter before touching anything."
+  },
+  "G0B13": {
+    "why": "A **lightning arrestor** diverts a surge on a feed line to ground. Put it **where the feed lines enter the building**, bonded to a common ground plate there, so the surge is sent to earth before it gets inside to your equipment."
+  }
+}

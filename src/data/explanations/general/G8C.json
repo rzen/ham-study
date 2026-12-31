@@ -1,0 +1,47 @@
+{
+  "G8C02": {
+    "why": "**WSPR** (Weak Signal Propagation Reporter, said \"whisper\") is built for this job. Stations send short, very low power transmissions carrying their call sign, location and power. Receivers around the world decode them and report them online, showing where the bands are open.\n\nPSK31 and MFSK16 are meant for conversations, and SSB is a voice method."
+  },
+  "G8C03": {
+    "why": "Packet radio sends data in chunks called frames. Like the label on an envelope, the **header** at the front says where the frame is from, where it is going and how to handle it.\n\nA preamble helps the receiver synchronize, and a trailer at the end typically carries the error check."
+  },
+  "G8C04": {
+    "why": "**Baudot** is the old teleprinter code still used by RTTY. Each character is **5 data bits**, framed by a **start** bit and a **stop** bit so the receiver knows where it begins and ends.\n\nFive bits give only 32 combinations, so special shift characters switch between letters and figures. It has no parity bit and no error correction."
+  },
+  "G8C05": {
+    "why": "**ARQ** means Automatic Repeat reQuest. The receiving station checks each packet and replies. **ACK** (acknowledge) means it arrived intact. **NAK** (negative acknowledge) means it did not, so **send it again**."
+  },
+  "G8C06": {
+    "why": "In ARQ, a packet that is not acknowledged gets sent again, but not forever. After a set number of failed attempts the system gives up and **drops the connection**, so it does not keep occupying the frequency when the other station evidently cannot be reached."
+  },
+  "G8C07": {
+    "why": "**FT8** is designed for very weak signals. It is very narrow (about 50 Hz), sends short structured messages slowly in timed 15-second periods, and adds strong error correction. It can decode signals too weak to hear by ear.\n\nMSK144 is the trap: it is meant for brief, fast bursts such as meteor scatter and is not a narrow-band mode."
+  },
+  "G8C08": {
+    "why": "PSK31 uses **Varicode**, in which characters have different lengths. Common lowercase letters get short bit patterns, while capital letters get longer ones. More bits at the same speed means more time, so typing in capitals **slows you down**.\n\nBasic PSK31 has no error correction, and power is not changed from letter to letter."
+  },
+  "G8C09": {
+    "why": "In a **mesh** network each node can pass data along to several others, so there is often more than one route to a destination. If a node goes off the air, traffic can **take another path**.\n\nThat redundancy is the point of a mesh. Adding nodes does not make any one signal stronger, and linked nodes must share frequency and bandwidth settings to talk to each other."
+  },
+  "G8C10": {
+    "why": "With **forward error correction** the sender adds extra, **redundant** bits calculated from the data. If some bits are damaged on the way, the receiver uses that redundancy to work out what they should have been, without asking for a repeat.\n\nA single parity bit can reveal that something is wrong but cannot say which bit to fix."
+  },
+  "G8C11": {
+    "why": "The two FSK frequencies are called **mark** and **space**. The names come from early telegraph recorders, where an active signal made a mark on paper tape and the idle condition left a space."
+  },
+  "G8C12": {
+    "why": "PSK31 uses **Varicode**: a variable-length code where the most frequent characters get the shortest bit patterns, much as Morse gives E a single dot. This saves time on ordinary text.\n\nViterbi is a method of decoding error correction, not the character code."
+  },
+  "G8C13": {
+    "why": "A clean data signal appears on a waterfall as a tidy trace of the expected width. If the transmitter is **overdriven** (overmodulated), distortion creates extra copies of the signal above and below it, which show up as additional vertical lines alongside.\n\nThe usual cure is to turn down the transmit audio level."
+  },
+  "G8C14": {
+    "why": "A **waterfall** shows many frequencies at once and how they change. **Frequency** runs across the screen, **time** runs up and down as new lines scroll past, and **signal strength** is shown by brightness or color.\n\nA signal that stays on one frequency therefore draws a vertical streak."
+  },
+  "G8C15": {
+    "why": "FT8 reports are **signal-to-noise ratios** in decibels, measured against the noise in a standard **2.5 kHz** bandwidth, about the width of an SSB filter. A report of `+3` means the signal is 3 dB above that noise, roughly twice its power.\n\nIt is not an S-meter reading. Negative reports are common, since FT8 decodes signals well below the noise."
+  },
+  "G8C16": {
+    "why": "**DMR**, **D-STAR** and **System Fusion** all convert your voice into digital data for transmission and turn it back into audio at the receiver.\n\nThe other groups carry data, not live speech: weak-signal modes, keyboard modes, image transfer and email systems."
+  }
+}

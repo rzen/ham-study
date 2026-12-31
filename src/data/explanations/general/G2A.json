@@ -1,0 +1,39 @@
+{
+  "G2A01": {
+    "why": "A single-sideband signal carries your voice on just one side of the carrier frequency: **upper sideband** (USB) above it, **lower sideband** (LSB) below it. Both ends of a contact must use the same one, so hams follow a convention.\n\nOn 20 meters (14 MHz) and everything higher in frequency, the convention is USB. Below that, on 40, 75 and 160 meters, it is LSB.",
+    "tip": "10 MHz and up, look Up: USB. (60 meters is the low-band exception: by practice it also uses USB.)"
+  },
+  "G2A02": {
+    "why": "On 160, 75 and 40 meters, hams by long-standing convention use **lower sideband** for voice. Nothing about the physics requires it on these bands; everyone simply uses the same sideband so that they can understand each other.\n\nThe switch to upper sideband happens higher up, from 20 meters on. 60 meters is a special case where hams use upper sideband."
+  },
+  "G2A03": {
+    "why": "VHF and UHF single-sideband voice uses **upper sideband**, the same convention as the higher HF bands (14 MHz and up). Lower sideband is the habit only on the low HF bands: 160, 75 and 40 meters.\n\nSSB is popular on VHF and UHF for long-distance “weak signal” work, where it reaches much farther than FM."
+  },
+  "G2A04": {
+    "why": "17 meters (about 18 MHz) and 12 meters (about 24.9 MHz) are both above 14 MHz, so they follow the usual high-band convention: **upper sideband** for voice.\n\nLower sideband is customary only on 160, 75 and 40 meters."
+  },
+  "G2A05": {
+    "why": "HF bands are narrow and crowded, and long-distance signals are often weak. **Single sideband** (SSB) sends voice using about half the space of AM and puts all the transmitter power into the part that carries information.\n\nFM needs a much wider slice of spectrum and is used on HF only in a small way, high in the 10-meter band."
+  },
+  "G2A06": {
+    "why": "An ordinary AM signal sends a carrier plus two sidebands that are mirror images of each other. The carrier holds no voice information, and the second sideband only repeats the first.\n\nSSB sends just one sideband. That takes less than half the **bandwidth** (spectrum space) and lets all the transmitter **power** go into the useful part of the signal.\n\nThe cost is that SSB is not high fidelity and needs careful tuning: a small error makes voices sound too high or too low."
+  },
+  "G2A07": {
+    "why": "The name says it: **single** sideband. One sideband is transmitted, while the other sideband and the carrier are removed (suppressed) in the transmitter. The receiver recreates the missing carrier so the voice can be recovered.\n\nSSB is not the only voice mode allowed on HF bands; AM, for example, is also legal. SSB is just the most common."
+  },
+  "G2A08": {
+    "why": "Wait for a pause between transmissions and say your **call sign once**. That is enough to tell the others someone wants to join, identifies you, and takes very little of their time. They will invite you in when ready.\n\n“CQ” is a call for any station to answer, “QRZ” asks who is calling you, and “Breaker” is CB slang."
+  },
+  "G2A09": {
+    "why": "Both sidebands work equally well on these bands, and neither is required by the rules there. Hams use lower sideband on 160, 75 and 40 meters simply because it is **accepted practice**: the habit goes back to early SSB equipment design, and keeping to it means stations can find and understand each other.\n\nSSB of either kind needs an SSB (product) detector, not a plain AM detector."
+  },
+  "G2A10": {
+    "why": "**PTT** (push to talk) means you hold a button or foot switch to transmit. **VOX** (voice-operated transmit) switches to transmit automatically when the microphone hears you speak, and back to receive when you stop.\n\nSo VOX leaves your hands free for logging or tuning. It only changes how transmitting is triggered, not the power, bandwidth or sound of the signal."
+  },
+  "G2A11": {
+    "why": "**DX** means distant stations, usually ones in other countries. A station calling “CQ DX” is asking for contacts far away, so a station in the lower 48 states calling this way wants answers from **outside the lower 48**. That can include Alaska and Hawaii, not only foreign countries.\n\nIf you are nearby, hold back and let the distant stations through."
+  },
+  "G2A12": {
+    "why": "**ALC** (automatic level control) holds the transmitter back when it is being driven too hard. Overdriving distorts your signal and makes it splatter onto neighboring frequencies.\n\nWhat drives an SSB transmitter is the audio going into it, so you set the ALC reading with the **microphone gain** (or transmit audio level): raise it until the meter stays within the range the manual shows while you talk."
+  }
+}

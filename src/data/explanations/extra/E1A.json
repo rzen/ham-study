@@ -1,0 +1,81 @@
+{
+  "E1A01": {
+    "why": "A USB signal occupies spectrum **above** its carrier frequency. A 3 kHz wide signal with its carrier at 14.348 MHz therefore runs from `14.348` to `14.351 MHz`.\n\nThe 20-meter band ends at `14.350 MHz`, so the **upper 1 kHz** of the signal falls outside the band.",
+    "tip": "USB extends Up from the carrier: check carrier + bandwidth against the top edge.",
+    "refs": [
+      "97.307(b)",
+      "97.301(b)"
+    ]
+  },
+  "E1A02": {
+    "why": "An LSB signal extends about 3 kHz **below** the carrier frequency shown on the display.\n\nTo keep the whole signal inside the band, the displayed carrier must be at least `3 kHz` above the lower band edge.",
+    "tip": "LSB hangs Low: stay 3 kHz up from the bottom edge.",
+    "refs": [
+      "97.307(b)"
+    ]
+  },
+  "E1A03": {
+    "why": "A USB signal extends **upward** from its carrier, so the carrier plus the signal width must not pass the top of the data segment. On 20 meters, RTTY and data are authorized from `14.000` to `14.150 MHz`.\n\n`14.150 MHz − 0.0028 MHz = 14.1472 MHz`\n\nThe `14.3490 MHz` choice is in the phone and image segment, where data is not allowed. The two lower frequencies would be legal but are not the highest.",
+    "refs": [
+      "97.305(c)",
+      "97.307(b)"
+    ]
+  },
+  "E1A04": {
+    "why": "An LSB signal extends about 3 kHz **below** the carrier. A carrier at `3.601 MHz` puts sidebands down to about `3.598 MHz`.\n\nThe 75-meter phone segment starts at `3.600 MHz`, so part of the signal would fall outside it. The displayed frequency being inside the segment is not enough; the whole emission must be. An Extra class license does not change this.",
+    "tip": "For LSB, the lowest usable carrier is band edge + 3 kHz.",
+    "refs": [
+      "97.307(b)",
+      "97.305(c)",
+      "97.301(b)"
+    ]
+  },
+  "E1A05": {
+    "why": "The rule requires the station apparatus to be under the physical control of a person named in an amateur station license grant, or one authorized for alien reciprocal operation, and this applies aboard any vessel or craft documented or registered in the United States.\n\nEvery FCC amateur licensee has a station license, granted together with the operator license, so any class qualifies. No marine license or Radiotelephone Operator Permit is involved.",
+    "refs": [
+      "97.5(a)",
+      "97.5(b)(1)"
+    ]
+  },
+  "E1A06": {
+    "why": "On the discrete 60-meter channels, a CW carrier is set to the channel's **center frequency**, so the narrow signal sits in the middle of the channel.\n\nThis differs from phone, data and RTTY, where the carrier may be set `1.5 kHz` below the center so the upper sideband fills the channel. The current rule also has a continuous segment, `5.3515` to `5.3665 MHz`, alongside the four channels; the center-frequency requirement applies to the channels.",
+    "tip": "CW on a 60 m channel: dead center.",
+    "refs": [
+      "97.303(h)(3)"
+    ]
+  },
+  "E1A07": {
+    "why": "The 2200-meter band is limited by **radiated** power: no more than `1 W EIRP` (equivalent isotropically radiated power). Antennas at this wavelength are extremely inefficient, so the rule limits what leaves the antenna.\n\nThere is also a `1.5 kW PEP` ceiling on transmitter power, but the 50 and 100 watt choices are not limits for this band.",
+    "tip": "2200 m: 1 W EIRP. 630 m: 5 W EIRP.",
+    "refs": [
+      "97.313(k)"
+    ]
+  },
+  "E1A08": {
+    "why": "In a message forwarding system, the control operator of the station that **originates** a message is primarily accountable for any violation it contains. That is where the content was chosen.\n\nStations that merely pass it along inadvertently are not accountable, though they must stop once aware of it. The one extra duty falls on the first forwarding station, which must authenticate the sender or accept accountability.",
+    "refs": [
+      "97.219(b)",
+      "97.219(c)",
+      "97.219(d)"
+    ]
+  },
+  "E1A09": {
+    "why": "On 630 meters (`472–479 kHz`) the radiated power limit is `5 W EIRP`, with a separate transmitter limit of `500 W PEP`.\n\nThe Alaska exception in the question is for stations within 800 km of the Russian Federation, which are held to `1 W EIRP`. The 1 watt choice is also the 2200-meter limit.",
+    "refs": [
+      "97.313(l)"
+    ]
+  },
+  "E1A10": {
+    "why": "The person responsible for the safety of the vessel decides what may be installed and operated on it. Both installation and operation need the approval of the **master of the ship** or the **pilot in command** of the aircraft.\n\nThe rules also require the station to be separate from other radio equipment, but a ship may share an antenna with a voluntary radio installation, and no independent power supply is required.",
+    "refs": [
+      "97.11(a)",
+      "97.11(b)"
+    ]
+  },
+  "E1A11": {
+    "why": "A US-registered vessel remains under FCC jurisdiction for amateur operation, even in international waters. The station must be controlled by someone with an amateur station license grant, which every FCC amateur licensee has (or by a person authorized for reciprocal operation).\n\nNo special class, marine endorsement or commercial operator permit is needed. Class privileges still apply.",
+    "refs": [
+      "97.5(a)(2)"
+    ]
+  }
+}

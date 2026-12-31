@@ -1,0 +1,35 @@
+{
+  "T0B01": {
+    "why": "Lightning is a very sudden surge, and every extra length or sharp bend in a wire resists such a surge more. Keep ground connections **short and direct** so the current has an easy path to earth. Drip loops and right-angle bends add exactly the length and bends you want to avoid."
+  },
+  "T0B02": {
+    "why": "Tower climbing is dangerous, and all three protections are required. **Training** teaches you how to climb safely, a **harness** holds you, and staying **tied off** (clipped to the tower) at all times means a slip does not become a fall."
+  },
+  "T0B03": {
+    "why": "**Never** climb alone. Someone on the ground can call for help, send up tools and spot hazards. A fall or a medical problem can happen whatever kind of work you are doing and at any height."
+  },
+  "T0B04": {
+    "why": "A tower, mast or antenna that touches an **overhead power line** can kill you instantly. Look up before you start and keep well away. A wrist strap is for protecting electronics from static, not for tower work, and a tower should be grounded, not insulated, for lightning protection."
+  },
+  "T0B05": {
+    "why": "A **turnbuckle** is the threaded fitting used to tighten a guy line (a support cable). Wind vibration can slowly unscrew it. A **safety wire** threaded through it stops it from turning, so the line stays tight. It would not hold the line if the turnbuckle broke."
+  },
+  "T0B06": {
+    "why": "Imagine the antenna and its support falling toward the power line. The rule is that **no part** of it should be able to come within **10 feet** of the wires. That distance depends on the size of your installation and how close it is, not on the operating wavelength."
+  },
+  "T0B07": {
+    "why": "A **crank-up tower** has sections that slide inside one another, held up by cables. If a cable or winch fails, a section can drop and crush whatever is between the braces, including hands and feet. Climb only when it is fully **retracted** or positive **mechanical locks** are in place."
+  },
+  "T0B08": {
+    "why": "Good tower grounding gives lightning several easy paths into the earth: an **8-foot ground rod for each leg**, all connected to the tower and to **each other** so they stay at the same voltage. One short rod or a water pipe is not enough, and an RF choke would block the surge."
+  },
+  "T0B09": {
+    "why": "**Utility poles** carry power lines. An antenna or its wire that sags, breaks or swings in the wind could touch them and put lethal voltage on your feed line and radio. Keep antennas completely away from utility poles."
+  },
+  "T0B10": {
+    "why": "Lightning current changes extremely fast and does not like to turn corners. At a **sharp bend** it can meet enough opposition to arc off to something nearby. Run grounding conductors as straight as possible, with gentle curves where you must turn."
+  },
+  "T0B11": {
+    "why": "Grounding a tower or antenna is an electrical installation, so it is governed by your **local electrical codes**, which vary by place. FCC Part 97 deals with operating amateur stations, FAA rules cover matters such as tower lighting, and UL recommendations are not law."
+  }
+}

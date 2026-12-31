@@ -1,0 +1,44 @@
+{
+  "E2C01": {
+    "why": "US rules require no special indicator for remote control. You identify with your assigned call sign as usual, whether the transmitter is beside you or across the country. You may add an indicator if you wish, but none is **required**.\n\nRemember that the rules for the transmitter's location and your license privileges still apply.",
+    "refs": [
+      "97.119(a)",
+      "97.119(c)"
+    ]
+  },
+  "E2C02": {
+    "why": "**ADIF** (Amateur Data Interchange Format) is the common text format for moving contact records between logging programs and online services.\n\nIts near neighbor, Cabrillo, is for submitting contest entries. NEC is associated with antenna modeling.",
+    "tip": "ADIF moves your log; Cabrillo submits your contest."
+  },
+  "E2C03": {
+    "why": "By long-standing agreement, contests stay off the **30 meter** band. It is narrow (`10.100-10.150 MHz`), limited to CW and data, shared on a secondary basis and power-limited, so contest traffic would swamp it.\n\nThe 17 and 12 meter bands, and 60 meters, are generally left out of contests too. VHF and UHF bands have their own contests.",
+    "tip": "No contests on the WARC bands: 30, 17, 12."
+  },
+  "E2C04": {
+    "why": "Amateur mesh networks are built from adapted Wi-Fi equipment, so they run in the microwave bands where amateur allocations **overlap unlicensed wireless data services**, such as around 2.4 GHz and 5.8 GHz.\n\nHF and the 60 meter channels are far too narrow for this kind of high-speed data."
+  },
+  "E2C05": {
+    "why": "A **QSL manager** handles confirmations on behalf of a DX station: receiving QSL cards or requests, checking them against the log and sending replies.\n\nIt saves an operator in a rare or remote place from handling thousands of cards personally. The job does not involve frequencies, nets or propagation reports."
+  },
+  "E2C06": {
+    "why": "SSB and CW are weak-signal modes, so VHF/UHF operators gather them in the **weak signal segment** of each band, clustered around the calling frequency, for example `50.125`, `144.200` and `432.100 MHz`.\n\nThe rest of each band is largely used by FM, repeaters and other modes."
+  },
+  "E2C07": {
+    "why": "**Cabrillo** is a standard plain-text layout for sending a contest log to the sponsor. It has a header describing the entry followed by one line per contact, which lets the sponsor check logs by computer.\n\nIt is not an on-air protocol or a set of contest rules."
+  },
+  "E2C08": {
+    "why": "**Logbook of The World** is the ARRL's online confirmation system. It matches the digitally signed log records uploaded by both stations, wherever they are and whatever the occasion.\n\nSo special event, domestic and international contacts can all be confirmed, and matches can count toward awards such as Worked All States. Both stations must use the system."
+  },
+  "E2C09": {
+    "why": "Amateur mesh networks, such as AREDN, reuse **consumer or commercial wireless routers** and access points loaded with **custom firmware**. The hardware already handles high-speed microwave data; the firmware adapts it to amateur use and lets the nodes find routes among themselves.\n\n1,200 or 9,600 baud packet radios are far slower."
+  },
+  "E2C10": {
+    "why": "This is called **split** operation, and all the reasons apply. A DX station may be on a frequency that some callers are not licensed to transmit on, especially across countries with different band plans.\n\nSplit also keeps the pileup of callers off the DX station's own frequency, so everyone can hear it, which reduces interference and speeds up contacts."
+  },
+  "E2C11": {
+    "why": "In a pileup, time is precious and the DX station needs your **whole call sign** to log you. Send it once, or twice if conditions are poor, then listen.\n\nSending only a partial call sign wastes an exchange and does not identify you properly, and long calls cover up the DX station's reply to someone else."
+  },
+  "E2C12": {
+    "why": "**Latency** is the time delay between an action and its result. In remote operation, network transport and audio processing delay the moment your keying or speech appears on the air.\n\nJitter is the *variation* in delay, and hang time is how long a circuit stays switched after a signal stops."
+  }
+}

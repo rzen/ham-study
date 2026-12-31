@@ -1,0 +1,24 @@
+---
+import { withBase } from '../../lib/url';
+import { cards } from '../../data';
+import Base from '../../layouts/Base.astro';
+
+---
+
+<Base title="Reference cards · Ham Study">
+  <header>
+    <a class="callsign hover:underline" href={withBase('/')}>&larr; All licenses</a>
+    <h1 class="mt-2 text-2xl font-semibold tracking-tight">Reference cards</h1>
+    <p class="mt-1 text-muted">Background that comes up again and again. Each card also appears with the questions it helps with.</p>
+  </header>
+  <ul class="mt-6 grid gap-3">
+    {cards.map((card) => (
+      <li>
+        <a class="panel license-link block" href={withBase(`/reference/${card.id}/`)}>
+          <span class="text-lg font-semibold">{card.title}</span>
+          <span class="mt-1 block text-muted">{card.summary}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Base>

@@ -1,0 +1,45 @@
+{
+  "E2E01": {
+    "why": "On the HF bands, data is normally sent by **frequency-shift keying** or related methods, either by shifting the carrier directly or by feeding audio tones into an SSB transmitter. FSK is bandwidth-efficient and its constant amplitude tolerates fading well.\n\nFM with DTMF tones and spread spectrum are not HF data practice; spread spectrum is only authorized on much higher frequencies."
+  },
+  "E2E02": {
+    "why": "WSJT-X modes such as FT8 use fixed time slots, so both stations must agree on when each slot starts. They do this by having their **computer clocks synchronized** to accurate time, typically through internet time servers or GPS, ideally within about a second.\n\nThe synchronizing tones inside the signal help the decoder line up, but they do not set when you transmit."
+  },
+  "E2E03": {
+    "why": "FT4 encodes its data as **four tones** using continuous-phase frequency-shift keying (with Gaussian smoothing of the transitions). Each symbol therefore carries 2 bits.\n\nThe number does not describe the message size or the timing: FT4 uses 7.5-second transmit/receive periods.",
+    "tip": "FT4: four tones. FT8: eight tones."
+  },
+  "E2E04": {
+    "why": "**FST4** was designed for weak-signal work on the LF and MF bands. It uses four-tone Gaussian frequency-shift keying and offers seven transmit/receive period lengths, from 15 seconds up to 1800 seconds. Each period length has its own symbol rate and tone spacing, giving seven spacings.\n\nLonger periods mean narrower signals and better sensitivity, so all the statements are correct."
+  },
+  "E2E05": {
+    "why": "**WSPR** (Weak Signal Propagation Reporter) is a beacon mode. It sends a short fixed-format message (typically call sign, grid and power) in timed slots of about two minutes, and receivers report what they heard. There is no way to type a conversation.\n\nRTTY, PSK31 and MFSK16 all let you send free text as you type.",
+    "tip": "WSPR only whispers its own ID."
+  },
+  "E2E06": {
+    "why": "FT8 runs on a **15-second** cycle: one station transmits for about 12.6 seconds, then the other transmits in the next slot, with the gap used for decoding and replying.\n\nThe length is fixed regardless of the message.",
+    "tip": "FT8 = 15 s; FT4 = 7.5 s."
+  },
+  "E2E07": {
+    "why": "Q65 can **average several receive periods**, adding up repeated transmissions until a signal too weak for one period can be decoded. That is especially useful for EME and scatter paths. It also uses a different error-correcting code from JT65.\n\nThe exam treats averaging as the difference, although in practice WSJT-X can also average JT65 transmissions. Neither mode is a keyboard chat mode."
+  },
+  "E2E08": {
+    "why": "Binary files must arrive bit for bit, using every possible byte value. **PACTOR** is a packetized mode with error detection and automatic repeat requests, and it can carry arbitrary binary data.\n\nRTTY and PSK31 are designed for text with no retransmission, and AMTOR's error control works on a limited text character set."
+  },
+  "E2E09": {
+    "why": "**PSK31** uses **Varicode**: common characters such as a space or `e` get short bit patterns and rare ones get longer patterns, much as Morse code does. This speeds up typical text.\n\nRTTY uses a fixed-length 5-bit Baudot code.",
+    "tip": "Varicode goes with PSK31."
+  },
+  "E2E10": {
+    "why": "**FT8** occupies only about `50 Hz`: eight tones spaced 6.25 Hz apart, `8 × 6.25 Hz = 50 Hz`.\n\nRTTY with 170 Hz shift takes a few hundred hertz, MFSK16 about 300 Hz, and PACTOR IV about 2.4 kHz."
+  },
+  "E2E11": {
+    "why": "With **direct FSK**, the data signal shifts the transmitter's own oscillator (VFO) between the mark and space frequencies. With **audio FSK**, a computer or modem produces two audio tones that are fed into an SSB transmitter.\n\nThe transmitted signals can be equivalent, so neither is inherently narrower or faster. Audio FSK does need care with audio levels to avoid a distorted, wide signal."
+  },
+  "E2E12": {
+    "why": "**ALE** (Automatic Link Establishment) radios continually **scan a list of frequencies**. When a radio hears its own call sign (its ALE address), it stops, responds and alerts the operator, and the two stations link on a channel that is working at that moment.\n\nNo internet paging or constant tone is involved."
+  },
+  "E2E13": {
+    "why": "**PACTOR IV** is a modern adaptive mode that uses a bandwidth of about 2.4 kHz and, on a good path, moves to dense modulation reaching several thousand bits per second.\n\nMFSK16, 45-baud RTTY and FT8 are narrow, slow modes that trade speed for robustness or weak-signal performance."
+  }
+}

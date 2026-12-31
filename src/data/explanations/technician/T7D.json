@@ -1,0 +1,36 @@
+{
+  "T7D01": {
+    "why": "**Electric potential** is another name for **voltage**, the electrical pressure between two points, measured in volts. A **voltmeter** measures it.\n\nAn ammeter measures current and an ohmmeter measures resistance. A potentiometer, despite its name, is an adjustable resistor such as a volume knob."
+  },
+  "T7D02": {
+    "why": "Voltage is a difference **between two points**, so you touch the meter to both ends of the component, alongside it. That is a **parallel** connection, and the circuit keeps working as before. A voltmeter has very high resistance so it draws almost no current."
+  },
+  "T7D03": {
+    "why": "**Current** is the flow of charge through a path, so the meter must be part of that path. You open the circuit and connect the meter **in series**, so the same current goes through it, like a water meter in a pipe.\n\nPutting a meter set to current across a component acts almost like a short circuit and can blow its fuse.",
+    "tip": "Voltmeter across (parallel); ammeter in line (series)."
+  },
+  "T7D04": {
+    "why": "An **ammeter** measures current, in amperes (\"amps\"). The name comes from **am**pere meter. A multimeter includes this function on its current settings."
+  },
+  "T7D05": {
+    "why": "An ohmmeter uses its own battery to push a **small current** through the part, measures the **voltage** that appears across it, and applies Ohm's law: `R = V / I`. For example, `0.5 V / 0.001 A = 500 Ω`.\n\nBecause the meter supplies the current itself, the circuit under test must be switched off."
+  },
+  "T7D06": {
+    "why": "On a **resistance** setting the meter expects to supply its own tiny current to an unpowered part. Connecting it to a live voltage forces outside current into that sensitive circuit and can damage the meter. Always check the dial before touching the probes to anything powered.\n\nThe reverse mistake, reading resistance on a voltage setting, just gives no useful reading."
+  },
+  "T7D07": {
+    "why": "A **multimeter** combines several meters in one, most basically a **voltmeter**, an **ohmmeter** and an ammeter. So voltage and resistance are standard measurements.\n\nSignal strength, noise, impedance and reactance need other instruments, such as a receiver's signal meter or an antenna analyzer."
+  },
+  "T7D08": {
+    "why": "**Flux** is a cleaner inside solder that helps it stick. **Acid** flux, meant for plumbing and sheet metal, keeps corroding after the joint cools and will eat fine wires and circuit boards. Electronics work uses **rosin-core** solder, whose flux is mild."
+  },
+  "T7D09": {
+    "why": "A **cold joint** happens when the parts were not heated enough, or moved while the solder was setting. The solder does not flow and bond properly, leaving a **rough, lumpy**, often dull surface that may connect poorly. A good tin-lead joint is smooth and shiny.\n\nLead-free solder can look duller even when the joint is good."
+  },
+  "T7D10": {
+    "why": "A **capacitor** stores charge. The ohmmeter's own battery starts charging it. At first an empty capacitor takes a lot of current, which the meter reads as low resistance. As it fills, the current tapers off, so the **reading climbs** over time."
+  },
+  "T7D11": {
+    "why": "An ohmmeter supplies its own small current and expects to see no other. If the circuit is **powered**, the outside voltage makes the reading meaningless and can damage the meter. Switch off and disconnect power, and make sure large capacitors are discharged."
+  }
+}

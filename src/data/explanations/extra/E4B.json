@@ -1,0 +1,39 @@
+{
+  "E4B01": {
+    "why": "A frequency counter counts input cycles during a gate interval timed by its internal **time base**, a reference oscillator. If the time base is off, the gate is too long or too short and every reading is off by the same proportion.\n\nFor example, a time base error of 1 part per million is `146 MHz × 1×10^-6 = 146 Hz` at 2 meters. Decade dividers count exactly, so they are not the weak point."
+  },
+  "E4B02": {
+    "why": "A voltmeter draws a little current from the circuit it measures, and its ohms-per-volt rating tells how much it loads that circuit. Multiply the rating by the **full-scale** voltage of the selected range to get the meter's input resistance. The exam calls this input impedance.\n\nA 20,000 Ω/V meter on its 10 V range: `20,000 Ω/V × 10 V = 200,000 Ω`. It is the range that counts, not the voltage being read. Higher resistance means less loading.",
+    "tip": "Ohms per volt × full-scale volts = meter resistance."
+  },
+  "E4B03": {
+    "why": "In the name `S21`, the first number is the port where the output is measured and the second is the port where the signal is applied. So `S21` is what comes out of port 2 when you drive port 1: the **forward** transmission, meaning gain or loss.\n\n`S12` is the reverse direction, and `S11` and `S22` are reflections.",
+    "tip": "S(out)(in): S21 = out of 2, into 1."
+  },
+  "E4B04": {
+    "why": "`S11` means apply a signal to port 1 and measure what comes back out of port 1. That is the reflection at the **input**, expressed as reflection coefficient or return loss, and it can be converted to VSWR.\n\n`S22` is the same kind of measurement at the output port, while `S21` and `S12` measure transmission through the device."
+  },
+  "E4B05": {
+    "why": "A vector network analyzer must remove the effects of its own imperfections and test leads before its readings mean anything. It does this by measuring three loads whose behavior is known: a **short circuit** (total reflection, inverted phase), an **open circuit** (total reflection, same phase) and a matched **50 ohm** load (no reflection).\n\nFrom how the readings differ from the ideal, it calculates the corrections.",
+    "tip": "SOL: short, open, load."
+  },
+  "E4B06": {
+    "why": "A directional power meter reads the power traveling toward the load and the power coming back. What the load keeps is the difference.\n\n`P_load = P_forward - P_reflected`\n\n`P_load = 100 W - 25 W = 75 W`\n\nThe reflected power is not extra output, so adding the two readings is wrong."
+  },
+  "E4B07": {
+    "why": "The S stands for scattering parameters, which describe how signals are reflected by and passed through a device. The two subscript digits identify the **ports**: first the port where the response is measured, then the port where the signal is applied.\n\nSo `S21` is measured at port 2 with port 1 driven. The numbers say nothing about time, data quality or frequency order."
+  },
+  "E4B08": {
+    "why": "Q describes how sharply a tuned circuit responds. It can be found from the frequency response:\n\n`Q = f_0 / BW`\n\nHere `f_0` is the resonant frequency and BW is the width between the half-power (-3 dB) points. A narrower **bandwidth** means higher Q.\n\nThe ratio of the two reactances is no help, since at resonance it is always 1, and the resonant frequency alone says nothing about sharpness."
+  },
+  "E4B09": {
+    "why": "A two-port vector network analyzer drives one port with a swept test signal and measures, in both magnitude and phase, what comes through to the other. Connect a filter between the ports and `S21` traces its **frequency response**: passband, insertion loss and rejection.\n\nPhase noise, pulse rise time and transmitter forward power involve signals the analyzer does not generate, and they need other instruments."
+  },
+  "E4B10": {
+    "why": "Intermodulation distortion appears when a nonlinear amplifier handles more than one frequency at once. An SSB transmitter takes audio in, so the standard **two-tone test** feeds it two audio tones and looks at the RF output on a spectrum analyzer.\n\nThe tones must **not** be harmonically related, so that distortion products land at their own frequencies instead of hiding on top of a tone or its harmonics. A wattmeter gives only total power and cannot separate the products.",
+    "tip": "700 and 1900 Hz are the usual pair."
+  },
+  "E4B11": {
+    "why": "A vector network analyzer measures both the size and the phase of signals reflected from and passed through a device. From the reflection it gets the **reflection coefficient**, and from that the complex impedance. Measuring at one port gives **input impedance**, and measuring at the other gives **output impedance**.\n\nAll of the listed quantities are therefore available."
+  }
+}

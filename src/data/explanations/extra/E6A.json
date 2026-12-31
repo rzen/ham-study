@@ -1,0 +1,43 @@
+{
+  "E6A01": {
+    "why": "Gallium arsenide (GaAs) lets electrons move through it much faster than silicon does. Higher **electron mobility** means shorter transit times, so transistors and diodes made from it keep working at **microwave** frequencies.\n\nHigh-current rectifiers and audio power circuits work at low frequencies, where ordinary silicon does the job more cheaply."
+  },
+  "E6A02": {
+    "why": "Pure silicon or germanium is made conductive by **doping** it with a small amount of another element. An impurity with one more outer electron than the crystal needs leaves that electron free to carry current. Electrons are negative, so the material is **N-type**.\n\nP-type has the opposite: a shortage of electrons, called holes.",
+    "tip": "**N** for negative carriers (electrons), **P** for positive carriers (holes)."
+  },
+  "E6A03": {
+    "why": "Reverse bias puts the negative side of the supply on the P material and the positive side on the N material. Holes are pulled one way and free electrons the other, **away from the junction**. That leaves a wider **depletion region** with almost no mobile carriers, which acts as an insulating barrier.\n\nOnly a tiny leakage current flows. The diode as a whole does not turn into an insulator: the effect is at the junction and reverses when the bias does."
+  },
+  "E6A04": {
+    "why": "A hole is a missing electron in the crystal's bonding pattern. An impurity atom with one fewer outer electron than silicon creates such a gap, which can **accept** an electron from a neighbor. It is therefore called an **acceptor**, and it produces P-type material.\n\nA donor does the reverse: it gives up a spare electron and produces N-type material."
+  },
+  "E6A05": {
+    "why": "An FET gate is either a reverse-biased junction (JFET) or a metal electrode insulated by a thin oxide layer (MOSFET). In both cases almost no DC gate current flows, so the input impedance is **very high**.\n\nA bipolar transistor is controlled by current into a forward-biased base-emitter junction, so it draws input current and has a much lower input impedance."
+  },
+  "E6A06": {
+    "why": "Beta is the **current gain** of a bipolar transistor in the common-emitter arrangement: how much the collector current changes for a given change in base current.\n\n`β = ΔI_C / ΔI_B`\n\nFor example, if a 10 µA change in base current causes a 1 mA change in collector current, `β = 1000 µA / 10 µA = 100`."
+  },
+  "E6A07": {
+    "why": "The base-emitter junction of a transistor is a PN diode. A silicon junction begins to conduct substantially with about **0.6 to 0.7 V** of forward voltage, so measuring that between base and emitter shows the transistor is turned on.\n\nThe test is a voltage, not a resistance: a junction is nonlinear and has no single fixed resistance."
+  },
+  "E6A08": {
+    "why": "**Alpha** is the current gain in the grounded-base (common-base) connection, collector current divided by emitter current. It falls as frequency rises. The frequency where it has dropped to `0.707` (`1/√2`) of its 1 kHz value is the **alpha cutoff frequency**.\n\nThe beta cutoff is the matching idea for the common-emitter connection.",
+    "tip": "Grounded **base** goes with **alpha**."
+  },
+  "E6A09": {
+    "why": "A depletion-mode FET has a conducting channel already built in, so current flows from source to drain with **zero gate voltage**. Applying gate voltage of the right polarity depletes the channel of carriers and reduces the current.\n\nAn enhancement-mode FET is the opposite: it is off until gate voltage creates a channel.",
+    "tip": "**Depletion**: normally on. **Enhancement**: normally off."
+  },
+  "E6A10": {
+    "why": "Symbol **4** has two separate gate leads, G1 and G2, drawn apart from the channel line (the insulated gates of a MOSFET). Its arrow points **in, toward the channel**, which marks N-channel.\n\nSymbol 5 is also dual-gate, but its arrow points outward, so it is P-channel. Symbols 2 and 3 have only one gate.",
+    "tip": "Arrow pointing **in** means N-channel."
+  },
+  "E6A11": {
+    "why": "A junction FET symbol has the gate lead touching the channel line directly, with no gap: these are symbols 1 and 6. The arrow shows the direction of the gate junction from P to N. In symbol **1** it points **out, away from the channel**, so the channel is P-type.\n\nSymbol 6, with the arrow pointing in, is the N-channel JFET. Symbols with a gap between gate and channel are MOSFETs.",
+    "tip": "Arrow pointing **in** means N-channel; pointing out means P-channel."
+  },
+  "E6A12": {
+    "why": "A MOSFET gate is insulated from the channel by an extremely thin oxide layer, which a static discharge can puncture permanently. Zener diodes from the gate conduct when the voltage exceeds their rating, **shunting the charge away** before the oxide breaks down. In normal operation they do not conduct.\n\nThey are there for protection, not to set bias or control heating."
+  }
+}

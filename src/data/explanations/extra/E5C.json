@@ -1,0 +1,39 @@
+{
+  "E5C01": {
+    "why": "Rectangular notation is `R ± jX`: resistance first, then reactance. **Pure** reactance means the resistance is zero.\n\nCapacitive reactance is negative (the `-j` direction) and inductive reactance is positive. So 100 Ω of pure capacitive reactance is `0 - j100`."
+  },
+  "E5C02": {
+    "why": "Polar coordinates locate a point by a distance from the origin and an angle. For impedance, the distance is the **magnitude** in ohms and the angle is the **phase angle** between voltage and current, for example `50 Ω at 30°`.\n\nDescribing it with resistance and reactance (real and imaginary parts) is the rectangular form."
+  },
+  "E5C03": {
+    "why": "A pure inductive reactance has no resistance, so it points straight along the reactive axis. Inductive reactance is positive (voltage leads current by a quarter cycle), giving a phase angle of **+90 degrees**.\n\nPure capacitance is at -90 degrees. A 45 degree angle means equal amounts of resistance and reactance, so it isn't pure."
+  },
+  "E5C04": {
+    "why": "A frequency response can span a huge range of signal levels: a filter's passband may be thousands or millions of times stronger than its stopband. A **logarithmic** scale, usually in decibels, fits all of that on one graph and keeps the small levels visible.\n\nOn a linear scale everything far below the peak would be squashed flat against the bottom."
+  },
+  "E5C05": {
+    "why": "A **phasor diagram** draws each quantity as an arrow whose length is its magnitude and whose angle is its phase. At a single frequency you can see resistance along one axis, inductive and capacitive reactance pointing in opposite directions, and add them like vectors to find the total."
+  },
+  "E5C06": {
+    "why": "In `R ± jX` form, the first number is resistance and the `j` term is reactance. So `50 - j25` is **50 Ω of resistance** plus **25 Ω of reactance**.\n\nThe minus sign marks the reactance as **capacitive**; a plus sign would mean inductive."
+  },
+  "E5C07": {
+    "why": "On an impedance graph the horizontal axis is resistance and the vertical axis is reactance. A pure resistance has zero reactance, so its point has no vertical offset and lies **on the horizontal axis**.\n\nPoints on the vertical axis are pure reactances."
+  },
+  "E5C08": {
+    "why": "A phase angle is exactly what **polar coordinates** show: each impedance is plotted as a magnitude (distance from the origin) at an angle. The angle is read directly, positive for a net inductive circuit and negative for a net capacitive one.\n\nMaidenhead is a grid system for geographic location, not circuit values."
+  },
+  "E5C09": {
+    "why": "The rectangular impedance plane matches the notation `R + jX`. The **X (horizontal) axis is resistance** and the **Y (vertical) axis is reactance**, with inductive reactance upward and capacitive downward.\n\nDon't let the letters mislead you: reactance is symbolized X, but it is plotted on the Y axis. Magnitude and phase angle belong to polar coordinates."
+  },
+  "E5C10": {
+    "why": "On the figure, the horizontal axis is resistance and the vertical axis is reactance. The resistance is `+400 Ω`. Now find the capacitive reactance:\n\n`X_C = 1 / (2πfC)`\n\n`f = 14 MHz = 14 × 10^6 Hz`, `C = 38 pF = 38 × 10^-12 F`\n\n`2πfC = 2π × 14 × 10^6 × 38 × 10^-12 = 0.003343`\n\n`X_C = 1 / 0.003343 = 299 Ω`\n\nThe impedance is about `400 - j300`: 400 to the right and 300 **down**, in the lower right quadrant, which is Point 4. The point at 400 right and 300 up would be an inductor."
+  },
+  "E5C11": {
+    "why": "On the figure, the horizontal axis is resistance and the vertical axis is reactance. The resistance is `+300 Ω`. Now find the inductive reactance:\n\n`X_L = 2πfL`\n\n`f = 3.505 MHz = 3.505 × 10^6 Hz`, `L = 18 µH = 18 × 10^-6 H`\n\n`X_L = 2π × 3.505 × 10^6 × 18 × 10^-6 = 396 Ω`\n\nThe impedance is about `300 + j396`: 300 to the right and about 400 **up**, in the upper right quadrant, which is Point 3."
+  },
+  "E5C12": {
+    "why": "On the figure, the horizontal axis is resistance and the vertical axis is reactance. The resistance is `+300 Ω`. Now find the capacitive reactance:\n\n`X_C = 1 / (2πfC)`\n\n`f = 21.200 MHz = 21.2 × 10^6 Hz`, `C = 19 pF = 19 × 10^-12 F`\n\n`2πfC = 2π × 21.2 × 10^6 × 19 × 10^-12 = 0.002531`\n\n`X_C = 1 / 0.002531 = 395 Ω`\n\nThe impedance is about `300 - j395`: 300 to the right and about 400 **down**, in the lower right quadrant, which is Point 1.",
+    "tip": "A series R with L or C always plots on the right half: up for L, down for C."
+  }
+}

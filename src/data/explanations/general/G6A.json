@@ -1,0 +1,42 @@
+{
+  "G6A01": {
+    "why": "A standard 12-volt lead-acid battery, like a car battery, is six cells in series. Draining it too far causes chemical changes on the plates (sulfation) that shorten its life. The usual floor is `1.75 V` per cell:\n\n`6 × 1.75 V = 10.5 V`\n\nStopping at `12 V` would leave much of the capacity unused, while `8.5 V` or `6 V` is damaging over-discharge."
+  },
+  "G6A02": {
+    "why": "**Internal resistance** is resistance inside the battery itself, in series with its output. When current flows, some voltage is lost across it (`V = I × R`).\n\nWith a low internal resistance that loss stays small even at large currents, so the battery can deliver a **high discharge current**, useful for the current peaks of a transmitter. It does not set the battery's voltage or lifetime."
+  },
+  "G6A03": {
+    "why": "A diode barely conducts in the forward direction until the voltage across it reaches a **threshold**, a bit like pushing a door hard enough to overcome its spring. For a **germanium** diode this is about **0.3 volts**.\n\nSilicon diodes need about 0.7 volts. The low germanium threshold is useful for detecting weak signals.",
+    "tip": "Germanium 0.3 V, silicon 0.7 V."
+  },
+  "G6A04": {
+    "why": "An electrolytic capacitor uses a very thin oxide layer as its insulator and a rough or etched surface for a large plate area. Both raise capacitance, giving **a lot of capacitance in a small package**, ideal for power supply filtering.\n\nThe price is loose tolerance, more leakage current and poor behavior at radio frequencies. Most are polarized, so they must be connected the right way round."
+  },
+  "G6A05": {
+    "why": "A **silicon** junction diode needs about **0.7 volts** of forward voltage before it conducts noticeably. That is why roughly 0.7 V is lost across each silicon rectifier diode in a power supply.\n\n`0.3 V` is the figure for germanium.",
+    "tip": "Silicon 0.7 V, germanium 0.3 V."
+  },
+  "G6A06": {
+    "why": "A wire-wound resistor is literally a length of resistance wire wound into a coil, and a coil is an **inductor**. Its inductive reactance grows with frequency (`X_L = 2πfL`), so at radio frequencies its total opposition to current can differ greatly from the marked resistance, making the circuit behave unpredictably.\n\nThe problem is inductance, not heating or tolerance."
+  },
+  "G6A07": {
+    "why": "A switch should be fully on or fully off. For a bipolar transistor, fully on is **saturation**: it conducts as much as the circuit allows, with very little voltage across it. Fully off is **cutoff**: almost no current flows.\n\nEither way it wastes little power. The active region in between is where amplifiers work.",
+    "tip": "Saturation = on, cutoff = off."
+  },
+  "G6A08": {
+    "why": "Low voltage ceramic capacitors are the everyday small disc and chip capacitors. Their main attraction is that they are **comparatively cheap** to make.\n\nThey are not known for tight tolerance or high stability: many types change value noticeably with temperature and applied voltage. For large capacitance in a small space, the electrolytic is the usual example."
+  },
+  "G6A09": {
+    "why": "**MOSFET** stands for metal-oxide-semiconductor field-effect transistor. Its gate sits on top of the channel but is separated from it by a **thin insulating layer**, usually oxide. Voltage on the gate controls the channel through the electric field, with almost no gate current.\n\nA gate made from a reverse-biased junction describes a JFET instead. The thin layer is also why MOSFETs are easily damaged by static."
+  },
+  "G6A10": {
+    "why": "In a vacuum tube, electrons boil off the heated cathode and travel to the positive plate. The **control grid** is a fine mesh near the cathode: making it more negative pushes electrons back and reduces the flow, so a small signal on it controls a much larger current. It works like a valve.\n\nThe screen and suppressor grids are helpers that improve performance."
+  },
+  "G6A11": {
+    "why": "A real inductor has a little stray capacitance between its turns, effectively in parallel with it. At the **self-resonant frequency** the two resonate. Above that frequency the capacitance takes over, because current finds it the easier path, and the part **behaves like a capacitor**.\n\nIts reactance then falls as frequency rises. Nothing breaks; it simply stops acting as an inductor."
+  },
+  "G6A12": {
+    "why": "In a three-element tube, the control grid and plate form a small capacitor that feeds some output back to the input, which can cause oscillation, especially at radio frequencies.\n\nThe **screen grid** is placed between them and held at a steady voltage, acting as a shield that **reduces grid-to-plate capacitance**.",
+    "tip": "A screen screens the grid from the plate."
+  }
+}

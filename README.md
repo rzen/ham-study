@@ -1,0 +1,144 @@
+# ham-study
+
+A self-study web app for the US amateur radio license exams. It is a fully
+static Astro site: no server, no accounts, all progress stays in the browser.
+
+| License | Pool | Valid | Questions | Figures | Exam |
+|---|---|---|---|---|---|
+| Technician (Element 2) | 2026–2030 | July 1, 2026 – June 30, 2030 | 409 | 3 | 35 questions, 26 to pass |
+| General (Element 3) | 2023–2027 | July 1, 2023 – June 30, 2027 | 423 | 1 | 35 questions, 26 to pass |
+| Extra (Element 4) | 2024–2028 | July 1, 2024 – June 30, 2028 | 599 | 10 | 50 questions, 37 to pass |
+
+Reference cards are attached to Extra questions only so far.
+
+## Key features
+
+- **Study mode**: question and answers with the correct one highlighted, beside an explanation pane.
+- **Practice mode**: choose, then commit; answers lock, are marked right or wrong, and the score is tracked on screen. The explanation appears after committing.
+- **Explanations** with memory aids, and the exact FCC rule paragraph quoted where a rule is the answer.
+- **Local copy of FCC Part 97**, linked from questions and explanations, with a link to the official eCFR text.
+- **Options always in view**: a right-hand rail (below the content on smaller screens) holds mode, progress, order, filter, scope, session tools and shortcuts. The earlier collapsible layout is at `/<pool>/?ui=bar`.
+- **Progress chart**: a slim column per subelement showing how much you know and how much needs follow-up, in the study screen and on each license card on the home page, with when you started and how your last practice run went.
+- **Reference cards** (`/reference/`): band plan, formulas, decibels and other background shown under an explanation, with the row the question is about highlighted. Hidden in practice mode until you commit an answer.
+- **Question list** (`/<pool>/questions/`): search, filter and sort every question, see your status and last practice result, expand a row for answers and explanation, flag it there, or open it in study. The view is kept in the URL.
+- **Buttons stay put**: Back, Next and the two flag buttons sit above the question and stick to the top; the set flag shows as pressed (press it again to clear).
+- **Footer** on every page: license, utility links (the list is `UTILITY_LINKS` in `src/lib/links.ts`; add an entry there to show another), a disclaimer, and an [acknowledgements](src/pages/acknowledgements.astro) page listing the sources.
+- **Flags**: mark any question "Know it" or "Need follow-up", or just go to the next one.
+- **Runs**: in order or shuffled, whole pool or chosen sections, with flag filters; reload resumes where you left off.
+- **End-of-run summary** with one-tap restart or a follow-ups-only run.
+- **Figures** from the pool shown with their questions, tap to enlarge.
+- **Portable progress**: save your session to a JSON file and restore it later.
+- **Keyboard shortcuts**, light and dark themes, two panes on wide screens and one column on phones.
+
+## Run, build, test
+
+Requires Node 22.23.4 or later (developed on Node 24).
+
+```sh
+npm install
+npm run dev           # local dev server
+npm run build         # static site in dist/
+npm run preview       # serve the build
+npm test              # unit tests
+npm run check:links   # build under /ham-study/ and verify every internal link
+npm run import:pool   # regenerate pool data and figures
+npm run import:rules  # regenerate the Part 97 data
+```
+
+## Layout
+
+| Path | Contents |
+|---|---|
+| `data/source/russolsen/` | Vendored question source (Apache-2.0), verbatim |
+| `data/source/syllabus/` | Subelement and group titles from the NCVEC syllabus |
+| `data/source/ecfr/` | Vendored 47 CFR Part 97 XML (public domain) |
+| `scripts/` | Importers; source-specific pool adapters in `scripts/sources/` |
+| `src/data/pools/`, `src/data/rules/` | Generated, committed data. Do not edit by hand |
+| `src/data/explanations/<pool>/` | Explanations, one file per question group |
+| `public/figures/<pool>/` | Figure images, copied by the importer |
+| `src/lib/` | Framework-free logic (unit tested) |
+| `src/components/` | The Preact study app |
+| `src/pages/` | Home, `/<pool>/`, `/rules/`, and the `/data/<pool>.json` endpoint |
+
+## Deploying
+
+The site is published at <https://rouslan.zenetl.com/ham-study/> by GitHub Actions ([deploy.yml](.github/workflows/deploy.yml)): every push to `main`, or a manual run, tests, builds, checks the links and deploys to GitHub Pages. Once per repository, set **Settings → Pages → Source** to **GitHub Actions**.
+
+The address is derived from the repository's Pages settings, not configured here. The workflow passes what GitHub reports to the build as two environment variables:
+
+| Variable | Meaning | When unset |
+|---|---|---|
+| `SITE_URL` | Origin the site is served from | none |
+| `BASE_PATH` | Path under that origin, such as `/ham-study` | `/` |
+
+Local `npm run dev` and `npm run build` set neither, so they serve at `/`.
+
+**Custom domain or rename:** change it in the Pages settings (of this repository, or of the user site whose domain it inherits), then run the workflow again. No code changes.
+
+**Internal links** go through `withBase()` in [src/lib/url.ts](src/lib/url.ts). Paths stored in data stay root-relative (`/figures/...`); the base is added when pages and `/data/*.json` are built. A link that skips this fails `npm run check:links`, and with it the deployment.
+
+## Pool data
+
+Each question in `src/data/pools/<pool>.json` has `id`, `group`, `question`,
+four `answers` and `correct` (0–3), plus optionally `figure` and `refs`, an
+array of rule citations such as `["97.221(c)(1)", "97.115(c)"]`. The source
+adapter normalizes them (shorthand such as `97.305(a), (c)`, `97.301(a-e)` or
+`97.5a` is expanded), and the import fails on one it cannot parse. Authorities
+outside the CFR that the pools cite (FCC Record, PRB orders, ITU Radio
+Regulations) are kept as plain text in `otherRefs`. A cited paragraph that does
+not exist links to its section.
+
+## Adding explanations
+
+Create `src/data/explanations/<pool>/<GROUP>.json`, for example `extra/E1B.json` or `technician/T1A.json`:
+
+```json
+{
+  "E1B01": {
+    "why": "First paragraph.\n\nSecond paragraph with **bold** and `code`.",
+    "tip": "Optional memory aid",
+    "refs": ["97.307(f)(1)"]
+  }
+}
+```
+
+- `why` is plain text: blank lines separate paragraphs; only `**bold**` and `` `code` `` are formatted, and HTML shows as literal text.
+- `refs` (optional) lists the provisions that justify the answer. Each cited Part 97 paragraph is quoted in the explanation pane. A Part 97 citation that does not resolve fails the build and the tests. Other parts (such as `1.931`) link to eCFR only.
+
+`npm test` also checks that each id exists and is in the right file. Questions
+without an explanation say so in the app.
+
+## Updating data
+
+- **Titles**: edit `data/source/syllabus/<pool>-<edition>.json`, then `npm run import:pool`.
+- **Part 97**: add the newer eCFR XML under `data/source/ecfr/`, change `SOURCE` and `AS_OF` in `scripts/import-rules.mjs`, then `npm run import:rules`.
+- **A new pool or edition**: put the source files and license in `data/source/russolsen/<pool>-<edition>/` (named `<pool>-<edition>.json`, figures beside it), add `data/source/syllabus/<pool>-<edition>.json`, then add or change the pool's row in `REGISTRY` in `scripts/import-pool.mjs` (pool id, title, edition, valid through, question id prefix) and run `npm run import:pool`. A source in another format also needs an adapter in `scripts/sources/`. Update the expected counts in `tests/import.test.ts`. Pages and the data endpoint pick the pool up.
+
+Saved progress is keyed by pool and question id. A new edition reuses ids, so
+decide what happens to old progress before replacing a pool.
+
+## Adding a reference card
+
+Cards are shared between license pools and live in `src/data/cards/<id>.json`; the file name is the id. `data/cards/catalog.json` lists the planned cards and the questions each belongs to (its outlines are sketches, not checked facts).
+
+1. Write the card: `id`, `title`, `summary`, `blocks` and `sources`. Block types are `table` (`columns`, `rows` of `{ key?, cells }`), `formulas` (`items` of `{ expr, label }`), `list` (`items` of `{ term, text }`), `text` and `figure` (`src` under `/cards/`, plus `alt`). Text takes the same `**bold**` and `` `code` `` subset as explanations; there is no raw HTML. A source is `{ label, cite }` for Part 97 or `{ label, url }`.
+2. If the card is not in the catalog, add it there with its `questions`, then run `npm run cards:attach`. This rewrites `src/data/cards/attach/<pool>.json`.
+3. To highlight a table row for a question, edit its entry in the attach file from `"card-id"` to `{ "card": "card-id", "row": "<row key>" }`. Re-running the script keeps these.
+4. `npm test` checks the files, question ids, row keys and rule citations.
+
+Attachments to cards that are not written yet are ignored. The band table is also checked against `src/data/rules/part97.json`, so a rules update that moves a band edge fails the tests.
+
+## Licensing
+
+The site's own code and original content (explanations, reference cards) are under the MIT License, in [LICENSE](LICENSE). Third-party data keeps its own terms:
+
+### Third-party data
+
+| What | Where | Terms |
+|---|---|---|
+| Question pool data and figure images, from [russolsen/ham_radio_question_pool](https://github.com/russolsen/ham_radio_question_pool); originally NCVEC's | `data/source/russolsen/`, `src/data/pools/`, `public/figures/` | Apache-2.0 (`LICENSE.txt` in each vendored directory). The NCVEC pools are released for public use |
+| Syllabus headings, transcribed from the NCVEC pool documents | `data/source/syllabus/` | NCVEC |
+| 47 CFR Part 97, from eCFR | `data/source/ecfr/`, `src/data/rules/` | US government work, public domain |
+
+[NOTICE](NOTICE) records the same.
+

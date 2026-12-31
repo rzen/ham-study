@@ -1,0 +1,23 @@
+---
+import { withBase } from '../../lib/url';
+import type { GetStaticPaths } from 'astro';
+import StudyApp from '../../components/StudyApp';
+import { availablePools } from '../../data';
+import Base from '../../layouts/Base.astro';
+
+export const getStaticPaths = (() =>
+  availablePools.map((p) => ({ params: { pool: p.pool }, props: { id: p.pool, title: p.title } }))) satisfies GetStaticPaths;
+
+const { id, title } = Astro.props;
+---
+
+<Base title={`${title} · Ham Study`} wide layoutSwitch>
+  <header class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+    <a class="callsign hover:underline" href={withBase('/')}>&larr; All licenses</a>
+    <h1 class="text-xl font-semibold tracking-tight">{title} class</h1>
+    <a class="link text-sm" href={withBase(`/${id}/questions/`)}>All questions</a>
+    <a class="link text-sm" href={withBase('/reference/')}>Reference</a>
+  </header>
+  <noscript><p class="mt-4">This study tool needs JavaScript.</p></noscript>
+  <StudyApp client:load poolId={id} />
+</Base>

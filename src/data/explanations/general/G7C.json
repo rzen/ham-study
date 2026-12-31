@@ -1,0 +1,45 @@
+{
+  "G7C01": {
+    "why": "A balanced modulator produces both sidebands, the copies of the audio just above and just below the carrier frequency. Because they sit at different frequencies, a sharp **filter** can pass one and reject the other, leaving single sideband (SSB)."
+  },
+  "G7C02": {
+    "why": "A **balanced modulator** mixes audio with an RF carrier and is balanced so that the carrier itself cancels out. What remains are the two sidebands: **double-sideband** RF with the carrier suppressed.\n\nRemoving one sideband with a filter then gives SSB."
+  },
+  "G7C03": {
+    "why": "A transmitter delivers its power properly into a particular load impedance, usually 50 ohms. A matching transformer converts whatever is on the output side so that the transmitter and feed line each see **the impedance they were designed for**. That gives good power transfer and keeps the amplifier safe."
+  },
+  "G7C04": {
+    "why": "An SSB signal arrives with no carrier. A **product detector** multiplies (mixes) it with a locally generated replacement carrier from the beat frequency oscillator, and out comes the original audio. So it is the stage in an SSB receiver that **extracts the modulated signal**."
+  },
+  "G7C05": {
+    "why": "A **DDS** builds its output digitally, stepping through a waveform in time with a crystal-controlled clock. You change frequency by changing a number, and the output keeps the **stability of the crystal**.\n\nIts output is not perfectly pure: the digital steps leave small unwanted signals (spurs)."
+  },
+  "G7C06": {
+    "why": "A **DSP** filter is a calculation performed on digitized signals. Changing the numbers changes the filter, so one radio can offer **many bandwidths and shapes** without extra hardware. An analog filter's shape is fixed by its physical parts."
+  },
+  "G7C07": {
+    "why": "A real filter is not perfect: even the signals it is meant to pass lose a little strength. That loss inside the passband is the **insertion loss**, the price of inserting the filter.\n\nUltimate rejection describes how well it blocks signals outside the passband."
+  },
+  "G7C08": {
+    "why": "**Sensitivity** is how weak a signal the receiver can usefully hear. **Gain** builds up a faint signal, **noise figure** says how much noise the input amplifier adds on its own, and a wider **demodulator bandwidth** lets in more noise. All three play a part.\n\nIn practice, once there is enough gain, noise figure and bandwidth matter most."
+  },
+  "G7C09": {
+    "why": "**I** (in-phase) and **Q** (quadrature) are two copies of the signal a quarter cycle apart, or **90 degrees**. Like the two axes of a graph, they let software work out both the amplitude and the phase of a signal at every moment.",
+    "tip": "Quadrature means a quarter: 360 / 4 = 90."
+  },
+  "G7C10": {
+    "why": "I and Q together describe any combination of amplitude and phase. Every kind of modulation (AM, FM, SSB, digital modes) is just a pattern of changes in those two, so with suitable software **any of them can be created** or decoded using the same hardware."
+  },
+  "G7C11": {
+    "why": "In a **software-defined radio**, the signal is turned into numbers, and jobs once done by dedicated circuits are done by calculation. **Filtering**, **detection** (recovering the information) and **modulation** (putting information onto a signal) can all be done in software."
+  },
+  "G7C12": {
+    "why": "A **low-pass** filter passes low frequencies and weakens high ones, gradually rather than like a wall. By convention the dividing line is the **cutoff frequency**, where output power has fallen to half the input (the `-3 dB` point). Above it, less than half gets through.\n\nRolloff is how steeply the response falls, not a single frequency."
+  },
+  "G7C13": {
+    "why": "**Ultimate rejection** is the greatest attenuation a filter can give to signals outside its passband, the best it ever does at keeping them out.\n\nInsertion loss is the loss inside the passband, and rolloff is how quickly the response goes from passing to rejecting."
+  },
+  "G7C14": {
+    "why": "A band-pass filter has no sharp edges, so an agreed reference is needed. Its **bandwidth** is the span between the **upper and lower half-power** points, where output has dropped to half (`-3 dB`) on each side of the passband."
+  }
+}

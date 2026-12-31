@@ -1,0 +1,36 @@
+{
+  "G9C01": {
+    "why": "**Bandwidth** here means the range of frequencies over which the antenna performs well. **Thicker elements** have a lower Q, so their impedance changes more gently as you move off the design frequency.\n\nLoading coils do the opposite: they shorten an element but make it sharper and narrower."
+  },
+  "G9C02": {
+    "why": "A Yagi's **driven element** is the one connected to the feed line, and it is essentially a dipole: about **half a wavelength** long. The other elements are not connected; they pick up and re-radiate energy from it, and are called parasitic elements."
+  },
+  "G9C03": {
+    "why": "The **reflector**, behind the driven element, is a little **longer** (about 5 percent). The **director**, in front, is a little **shorter**.\n\nThose length differences, with the spacing, set the timing of the currents induced in them so that their radiation adds in the forward direction and cancels toward the back.",
+    "tip": "The reflector is the big one at the back."
+  },
+  "G9C04": {
+    "why": "Gain is always a comparison with a reference antenna. **dBi** compares with an isotropic radiator, an imaginary antenna that radiates equally in all directions. **dBd** compares with a half-wave dipole.\n\nA dipole already has 2.15 dB of gain over isotropic, so the same antenna's figure is **2.15 dB higher** in dBi: `dBi = dBd + 2.15`."
+  },
+  "G9C05": {
+    "why": "Adding directors on a longer boom focuses the energy into a narrower beam in the forward direction, which means **more gain**.\n\nBeamwidth therefore gets smaller, not larger. The resonant frequency is set mainly by element lengths."
+  },
+  "G9C07": {
+    "why": "A beam antenna sends most of its signal forward but some still goes backward. **Front-to-back ratio** compares the strength in the main (forward) lobe with that in the exactly opposite direction, usually in dB.\n\nA high ratio helps reject interference from behind. Comparing with a dipole describes gain in dBd instead."
+  },
+  "G9C08": {
+    "why": "A radiation pattern usually has several bulges, called lobes. The **main lobe** is the biggest one: the **direction in which the antenna's radiated field is strongest**. It is where you point a beam."
+  },
+  "G9C09": {
+    "why": "Two identical antennas fed together can at best **double** the power sent in the favored direction, and a doubling is:\n\n`10 × log10(2) = 3 dB`\n\nSo stacking gives **about 3 dB** more than one Yagi. At only half a wavelength spacing, a real stack often achieves a little less than this ideal."
+  },
+  "G9C10": {
+    "why": "A Yagi's performance comes from how its elements interact. **Boom length**, the **number of elements** and the **spacing** between them all change that interaction, so each can be adjusted to favor gain, front-to-back ratio or SWR bandwidth.\n\nThe best setting for one is usually not the best for the others, so design involves trade-offs."
+  },
+  "G9C11": {
+    "why": "A Yagi's driven element usually has a feed point impedance well below 50 ohms. The **beta** or **hairpin** match fixes this with a U-shaped piece of conductor across the feed point: a short transmission line **shorted at the far end**.\n\nIt acts as an inductance that, combined with a slightly shortened driven element, steps the impedance up to the coax value."
+  },
+  "G9C12": {
+    "why": "A **gamma match** is a rod running alongside one half of the driven element. The coax shield connects to the center of the element, and the center conductor feeds the rod, usually through a capacitor.\n\nBecause the element's center can be grounded, it **does not need to be insulated from the boom**. Since it normally uses a capacitor, the other statements do not hold."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "T3A01": {
+    "why": "Your signal reaches the other station by several routes at once: directly, and by bouncing off buildings, hills and the ground. Where the copies arrive in step they add, and where they arrive out of step they cancel. This is **multipath**.\n\nAt 2 meters, a few feet is a good fraction of a wavelength, so moving the antenna slightly can change a dead spot into a strong one."
+  },
+  "T3A02": {
+    "why": "Leaves and branches contain water, which soaks up energy from UHF and microwave signals. Their wavelengths are short, comparable to the size of leaves and twigs, so foliage gets in the way. Strong signals may still get through, but weak ones can be lost."
+  },
+  "T3A03": {
+    "why": "**Polarization** is the direction of the radio wave’s electric field, set by how the antenna is mounted. By convention, stations making long-distance Morse code (CW) and single-sideband (SSB) contacts on VHF and UHF use **horizontal** antennas, so both ends match.\n\nVertical is the usual choice for FM and repeaters.",
+    "tip": "Weak-signal SSB and CW: horizontal. FM: vertical."
+  },
+  "T3A04": {
+    "why": "An antenna picks up best when it is oriented the same way as the incoming wave. With one vertical and one horizontal (**cross-polarized**), much less signal is collected. On a direct line-of-sight path the loss can be large, enough to lose a weak station completely. The audio itself is not altered."
+  },
+  "T3A05": {
+    "why": "VHF and UHF signals travel in nearly straight lines but bounce off buildings, towers and hills. With a **directional antenna** you can aim at a reflecting surface the repeater can also “see,” much like using a mirror to look around a corner. Turn the antenna until the signal is strongest, even if that is not the direction of the repeater."
+  },
+  "T3A06": {
+    "why": "While you drive, your antenna passes quickly through spots where the multipath copies of a signal add and spots where they cancel. The signal flickers rapidly in and out, like the sound of running a stick along a **picket fence**."
+  },
+  "T3A07": {
+    "why": "At microwave frequencies the wavelength is small enough that raindrops and other **precipitation** absorb and scatter the signal, weakening it over distance. Satellite TV dropping out in a downpour is the same effect."
+  },
+  "T3A08": {
+    "why": "The ionosphere is constantly shifting. A signal often arrives by more than one route through it, and the path lengths keep changing. The copies sometimes reinforce and sometimes cancel, so the strength rises and falls irregularly."
+  },
+  "T3A09": {
+    "why": "The ionosphere twists and reshapes a wave so that its electric field rotates as it travels, called **elliptical polarization**. By the time it arrives, it has some vertical and some horizontal part. Either kind of antenna can therefore pick it up, and the two stations need not match.\n\nThis differs from direct VHF paths, where matching matters."
+  },
+  "T3A10": {
+    "why": "With **multipath**, copies of your signal arrive by routes of different length, so some are slightly delayed. In digital transmission these echoes smear one piece of data into the next and cause fading, and the receiver gets some of it wrong. So **error rates** go up. FM does not prevent this."
+  },
+  "T3A11": {
+    "why": "The **ionosphere** is a high region, roughly 30 miles and more above the ground, where sunlight knocks electrons loose from gas atoms. These charged layers can bend HF waves back toward Earth, allowing contacts far beyond the horizon. Hams call this reflection, although it is really a gradual bending.\n\nThe troposphere and stratosphere are lower and not ionized."
+  },
+  "T3A12": {
+    "why": "The wavelengths of 10-meter and 6-meter signals are enormous compared with a drop of rain or fog, so the drops barely disturb them. Weather losses of this kind matter at much higher, microwave frequencies."
+  }
+}

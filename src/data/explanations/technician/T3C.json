@@ -1,0 +1,37 @@
+{
+  "T3C01": {
+    "why": "HF signals are often bent back to Earth by the ionosphere, but **UHF** signals usually pass straight through it into space. That leaves mainly the near line-of-sight path, which ends around the **radio horizon**.\n\nThe cause is not weak transmitters or an FCC distance limit, and the D region has very little effect at UHF."
+  },
+  "T3C02": {
+    "why": "On HF (3 to 30 MHz) the ionosphere regularly bends signals back to Earth, often in several hops, so worldwide contacts are common. On VHF and higher, this happens only occasionally or not at all.\n\nHF antennas are generally **larger**, signals are narrower, and static is worse, which rules out the other ideas."
+  },
+  "T3C03": {
+    "why": "An **aurora** (northern or southern lights) is a curtain of ionized gas that can scatter VHF signals back down. Because that curtain is constantly moving and rippling, the returned signal is smeared and fluttery, giving a **raspy** or buzzing sound. Stations aim their antennas toward the pole, not west."
+  },
+  "T3C04": {
+    "why": "**Sporadic E** is patches of unusually dense ionization that appear unpredictably in the E region of the ionosphere. They can reflect 10-, 6- and even 2-meter signals, suddenly bringing in strong stations many hundreds of miles away. It is most common in late spring and summer.",
+    "tip": "Sporadic: it shows up only now and then."
+  },
+  "T3C05": {
+    "why": "When a radio wave passes a sharp edge, such as a mountain ridge or the top of a building, some of it bends into the “shadow” behind. This is **knife-edge diffraction**, and it can let a signal reach a station that has no direct line of sight."
+  },
+  "T3C06": {
+    "why": "The **troposphere** is the lowest layer of the atmosphere, where weather happens. Layers of air with different temperature and humidity can trap VHF and UHF waves and guide them along the curve of the Earth, like a pipe. This **tropospheric ducting** can carry signals about 300 miles or more.\n\nThe ionosphere does not normally bend UHF."
+  },
+  "T3C07": {
+    "why": "Meteors burning up leave brief trails of ionized gas high in the atmosphere, and radio signals can bounce off them. The **6-meter** band works best: its frequency is low enough that the faint trails reflect it well and for longer than they reflect higher-frequency signals."
+  },
+  "T3C08": {
+    "why": "Normally air gets colder as you go up. In a **temperature inversion**, a layer of warmer air sits above cooler air. The boundary bends VHF and UHF signals back downward and can trap them in a duct that carries them far past the usual horizon."
+  },
+  "T3C09": {
+    "why": "The **F region** bends 10-meter signals only when it is strongly ionized. Sunlight does the ionizing, so the best time is daytime, from dawn to shortly after sunset. More **sunspots** mean more of the radiation that causes ionization, so years of high sunspot activity are best.",
+    "tip": "10 meters wants sun: daytime and many sunspots."
+  },
+  "T3C10": {
+    "why": "Around the peak of the roughly 11-year **sunspot cycle**, the F region becomes ionized enough to bend higher frequencies than usual. This can open **10 meters** (about 28 MHz) often, and sometimes **6 meters** (about 50 MHz), to long-distance contacts.\n\nBands such as 70 cm and 23 cm are far too high in frequency and pass through."
+  },
+  "T3C11": {
+    "why": "The atmosphere gets thinner with height, and this gradually **refracts** (bends) VHF and UHF waves slightly downward. The signal follows the curve of the Earth a little, so it reaches somewhat beyond the point you could see by eye. The waves do not travel faster than light."
+  }
+}

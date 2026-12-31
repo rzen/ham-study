@@ -1,0 +1,72 @@
+{
+  "E1B01": {
+    "why": "A spurious emission is one **outside the necessary bandwidth** whose level can be reduced without affecting the information being sent. Harmonics and parasitic oscillations are typical examples: removing them costs the signal nothing.\n\nThe definition has nothing to do with identification, secrecy, or whether anyone is actually being interfered with.",
+    "refs": [
+      "97.3(a)(43)"
+    ]
+  },
+  "E1B02": {
+    "why": "On HF, a non-phone emission such as slow-scan TV may be no wider than a communications-quality phone emission using the same type of modulation. A communications-quality SSB voice signal is about `3 kHz` wide, so that is the practical limit, and digital voice fits the same width.\n\nThe other choices are several times wider than an SSB voice channel.",
+    "refs": [
+      "97.307(f)(2)"
+    ]
+  },
+  "E1B03": {
+    "why": "An amateur station within `1600 m` (**1 mile**) of an FCC monitoring facility must protect it from harmful interference. These facilities listen for weak signals, and a nearby transmitter could easily overload them. Failing to protect them can lead to operating restrictions.",
+    "refs": [
+      "97.13(b)"
+    ]
+  },
+  "E1B04": {
+    "why": "Amateurs are a lower-priority user of the 70-centimeter band. They must not cause harmful interference to US Government **radiolocation** (radar) stations, and must accept interference from them.\n\nSo the burden is on the repeater: stop transmitting, or change something (power, antenna, location, frequency) until the interference is gone. Filing notices or publishing station data does not satisfy that duty.",
+    "refs": [
+      "97.303(b)"
+    ]
+  },
+  "E1B05": {
+    "why": "The National Radio Quiet Zone protects the very sensitive receivers of the **National Radio Astronomy Observatory** at Green Bank, West Virginia (along with a Navy research site at Sugar Grove). It covers a rectangle of parts of Maryland, Virginia and West Virginia.\n\nAmateurs meet it mainly when setting up an automatically controlled beacon there, which requires advance written notice to the observatory.",
+    "tip": "Quiet Zone = radio astronomy.",
+    "refs": [
+      "97.3(a)(33)",
+      "97.203(e)"
+    ]
+  },
+  "E1B06": {
+    "why": "Antenna structures near a public use airport can be a hazard to aircraft. Owners of certain structures there, or taller than `200 feet` (`60.96 m`), must **notify the FAA** and **register with the FCC** as required by Part 17.\n\nThe rules say \"certain\" structures, which is why the answer says you may have to. No EPA statement or airport zoning permit is part of this requirement.",
+    "refs": [
+      "97.15(a)"
+    ]
+  },
+  "E1B07": {
+    "why": "PRB-1 is an FCC policy about **state and local** regulation, such as city or county zoning limits on antenna height. It says such rules must not preclude amateur communications.\n\nIt does not reach private agreements like homeowners association covenants, which is the classic trap here. FAA height rules are separate.",
+    "tip": "PRB-1 binds governments, not HOAs.",
+    "refs": [
+      "97.15(b)"
+    ]
+  },
+  "E1B08": {
+    "why": "When an amateur station causes general interference to broadcast reception on well-designed receivers, the remedy is limited to **quiet hours**: the station may not use the offending frequency or frequencies from `8 p.m.` to `10:30 p.m.` local time daily, plus `10:30 a.m.` to `1 p.m.` on Sunday.\n\nIt is not shut down completely or barred from whole frequency ranges under this rule.",
+    "refs": [
+      "97.121(a)"
+    ]
+  },
+  "E1B09": {
+    "why": "RACES is civil defense communication, so the gatekeeper is the **civil defense organization**. The station must be registered with and certified by it, and the control operator must hold an FCC amateur license and be certified as enrolled.\n\nNo particular license class is required. The station must be a primary, club or military recreation station.",
+    "refs": [
+      "97.407(a)"
+    ]
+  },
+  "E1B10": {
+    "why": "RACES has no separate frequencies of its own. A station may use **whatever bands, segments and emissions its control operator is licensed for**, sharing them with ordinary amateur use.\n\nThe exception is a national emergency in which the President's War Emergency Powers are invoked; then RACES stations are confined to specified segments.",
+    "refs": [
+      "97.407(b)"
+    ]
+  },
+  "E1B11": {
+    "why": "Under PRB-1, state and local rules may regulate amateur antennas, but they must **reasonably accommodate** amateur communications and be the minimum practicable regulation needed to meet a legitimate local purpose.\n\nSo it is neither a ban on all limits nor an automatic approval for emergency use or an engineer's certificate.",
+    "tip": "PRB-1: reasonable accommodation.",
+    "refs": [
+      "97.15(b)"
+    ]
+  }
+}

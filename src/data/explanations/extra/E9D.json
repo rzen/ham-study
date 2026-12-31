@@ -1,0 +1,40 @@
+{
+  "E9D01": {
+    "why": "The gain of a parabolic dish depends on how large it is in wavelengths:\n\n`G = η × (πD / λ)²`\n\nDoubling the frequency halves `λ`, so the gain ratio is `2² = 4`. In decibels:\n\n`10 × log10(4) = 6.02 dB`, about **6 dB**\n\n3 dB would be only a doubling of gain. Gain here grows with the square of the frequency.",
+    "tip": "Double the dish frequency (or diameter): +6 dB."
+  },
+  "E9D02": {
+    "why": "Circular polarization needs two equal signals that are at **right angles in space** and **90 degrees apart in time**. The electric field then rotates as the wave travels.\n\nTwo Yagis on a common boom with perpendicular elements provide the right angle, and feeding the driven elements 90 degrees out of phase provides the time offset. With the driven elements at the same point on the boom, no extra phase difference is introduced by spacing. Yagis with parallel elements stay linearly polarized."
+  },
+  "E9D03": {
+    "why": "A short whip with the coil at the base has current that tapers off quickly above it. Moving the coil up keeps the current high over more of the radiator, which raises radiation resistance.\n\nMove it too high, though, and there is less capacitance above the coil, so far more inductance, with more loss, is needed. The best compromise is **near the center** of the vertical radiator."
+  },
+  "E9D04": {
+    "why": "A loading coil has reactance, which does the useful job of tuning the antenna, and resistance, which only turns power into heat. The ratio of the two is the coil's `Q = X / R`.\n\nA high ratio means little loss resistance for the inductance needed, so more of the power reaches the radiation resistance: **higher efficiency**. This matters especially in short antennas, whose radiation resistance is only a few ohms."
+  },
+  "E9D05": {
+    "why": "The driven element of a Yagi is essentially a dipole, so it is made close to resonance: about **half a wavelength**. A reflector is usually a little longer and a director a little shorter.\n\nIn feet, a half-wave element is roughly `468 / f(MHz)`. The other numbers offered belong to other things: 234 gives a quarter wave and 1005 a full-wave loop."
+  },
+  "E9D06": {
+    "why": "A short antenna has low radiation resistance and large capacitive reactance. A loading coil cancels that reactance at one frequency, but both reactances change quickly as you move away from it, and there is little resistance to soften the effect.\n\nThe result is a high-Q antenna whose SWR rises rapidly off resonance: **SWR bandwidth is decreased**, wherever the coil is placed."
+  },
+  "E9D07": {
+    "why": "Top loading, usually a \"capacity hat\" of spokes or wires, adds capacitance at the top of a short vertical. Current must flow up to charge it, so the current stays high along more of the radiator. That raises radiation resistance, and it also reduces the size of any loading coil needed.\n\nMore radiation resistance and less loss mean **better radiation efficiency**."
+  },
+  "E9D08": {
+    "why": "**Q** measures how much energy is stored in a resonant system compared with how much is radiated or lost each cycle. A high-Q antenna behaves like a sharply tuned circuit: its reactance changes quickly with frequency, so SWR stays low only over a narrow range.\n\nBandwidth and Q are inversely related, so **SWR bandwidth decreases**. High Q by itself does not reduce gain."
+  },
+  "E9D09": {
+    "why": "An antenna shorter than resonant length looks like a small resistance in series with a capacitor: it has **capacitive reactance**. A loading coil adds an equal amount of inductive reactance, which cancels it and brings the antenna to **resonance**, so power can be transferred into it.\n\nThe coil does not reduce losses, since its own resistance adds some, and the resulting antenna has a narrower bandwidth, not a wider one."
+  },
+  "E9D10": {
+    "why": "Radiation resistance reflects how effectively the antenna's current produces radiation, and that depends on the antenna's length measured in wavelengths. Below resonance the wavelength is longer, so the same whip is **electrically shorter** and radiation resistance **decreases**, roughly with the square of the frequency for a very short whip.\n\nThe imaginary part of the feed point impedance is the reactance (capacitive here), not the radiation resistance."
+  },
+  "E9D11": {
+    "why": "With typical element spacing (around 0.15 to 0.2 wavelength), a driven element plus a slightly longer **reflector** produces somewhat **more forward gain** than a driven element plus a director.\n\nThis is a generalization: at close spacing a well-tuned director can do as well or better, often with a narrower bandwidth."
+  },
+  "E9D12": {
+    "why": "Parasitic elements have no feed line. They carry current induced by the driven element and re-radiate it. Making an element longer or shorter than resonance makes it inductive or capacitive, which **shifts the phase** of that current.\n\nTogether with the spacing, this phase shift makes the fields add in the forward direction and cancel toward the back. A longer element acts as a reflector, a shorter one as a director.",
+    "tip": "Longer reflects, shorter directs."
+  }
+}

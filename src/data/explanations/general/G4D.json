@@ -1,0 +1,44 @@
+{
+  "G4D01": {
+    "why": "Speech has occasional high peaks but a much lower average level. A **speech processor** compresses or clips the audio so that the quiet parts come up closer to the peaks. Your voice sounds **louder** and is easier to copy in weak conditions, at the cost of sounding less natural."
+  },
+  "G4D02": {
+    "why": "The transmitter's **peak** power is limited by its design, and the processor does not raise that ceiling. It fills in the quieter parts of speech, so the **average power** of the SSB signal goes up. It tends to add distortion rather than reduce it.",
+    "tip": "Processor: same peak, more average."
+  },
+  "G4D03": {
+    "why": "Too much processing clips and over-compresses the audio. The voice becomes **distorted**, the clipping and overdrive create **intermodulation products** that splatter onto nearby frequencies, and the extra gain brings up fans and room sounds as **background noise**. All three effects happen, so all are correct."
+  },
+  "G4D04": {
+    "why": "An **S meter** (signal strength meter) on a receiver indicates how strong the incoming signal is, on a scale from S1 to S9 and then in decibels above S9. It tells you nothing about your own transmitter's output, although many radios reuse the same needle for that while transmitting."
+  },
+  "G4D05": {
+    "why": "Decibels compare powers: `ratio = 10^(dB / 10)`. A reading of 20 dB over S9 means the signal is 20 dB stronger than S9:\n\n`10^(20 / 10) = 10^2 = 100`\n\nSo it is **100 times more powerful**. The number 20 is decibels, not \"20 times\".",
+    "tip": "Every 10 dB is ×10, so 20 dB is ×100."
+  },
+  "G4D06": {
+    "why": "By the usual convention one **S unit** equals **6 dB**, which is about four times the power (or twice the signal voltage). Real receivers often differ from this, especially at the weak end of the scale, so treat S meter readings as approximate."
+  },
+  "G4D07": {
+    "why": "One S unit is 6 dB. Convert that to a power ratio:\n\n`ratio = 10^(dB / 10) = 10^(6 / 10) = 10^0.6 = 3.98`\n\nSo you need about **4 times** the power. Another way to see it: each 3 dB doubles power, and 6 dB is two doublings, `2 × 2 = 4`. This assumes an S meter calibrated at 6 dB per unit."
+  },
+  "G4D08": {
+    "why": "With **lower** sideband, your signal lies **below** the displayed (suppressed) carrier frequency, extending down by the signal's width.\n\n`width = 3 kHz = 0.003 MHz`\n\n`7.178 MHz - 0.003 MHz = 7.175 MHz`\n\nThe signal occupies **7.175 to 7.178 MHz**. It is not centred on the displayed frequency.",
+    "tip": "LSB goes down from the dial; USB goes up."
+  },
+  "G4D09": {
+    "why": "With **upper** sideband, your signal lies **above** the displayed (suppressed) carrier frequency.\n\n`width = 3 kHz = 0.003 MHz`\n\n`14.347 MHz + 0.003 MHz = 14.350 MHz`\n\nThe signal occupies **14.347 to 14.350 MHz**. Since 14.350 MHz is the top of the 20 meter band, this is as high as a 3 kHz signal can go."
+  },
+  "G4D10": {
+    "why": "An LSB signal extends **downward** from the displayed carrier frequency. With a 3 kHz wide signal, the dial must be **at least 3 kHz above** the lower edge of the segment, or the bottom of your signal spills outside it. Your whole emission, not just the dial reading, must be inside the frequencies you are allowed to use.",
+    "refs": [
+      "97.307(b)"
+    ]
+  },
+  "G4D11": {
+    "why": "A USB signal extends **upward** from the displayed carrier frequency. With a 3 kHz wide signal, the dial must be **at least 3 kHz below** the upper edge, or the top of your signal spills over it. In practice leave a little extra margin, since real signals can be somewhat wider than planned.",
+    "refs": [
+      "97.307(b)"
+    ]
+  }
+}

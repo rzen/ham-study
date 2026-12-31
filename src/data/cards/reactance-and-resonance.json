@@ -1,0 +1,22 @@
+{
+ "id": "reactance-and-resonance",
+ "title": "Reactance and resonance",
+ "summary": "Reactance, resonant frequency, and how series and parallel circuits behave at resonance.",
+ "blocks": [
+  { "type": "formulas", "items": [
+    { "expr": "X_L = 2πfL", "label": "inductive reactance, rises with frequency" },
+    { "expr": "X_C = 1 / (2πfC)", "label": "capacitive reactance, falls with frequency" },
+    { "expr": "f₀ = 1 / (2π√(LC))", "label": "resonant frequency, where X_L = X_C" }
+  ] },
+  { "type": "table", "columns": ["At resonance", "Series", "Parallel"], "rows": [
+    { "key": "impedance", "cells": ["Impedance", "**Minimum**, about R", "**Maximum**, about R"] },
+    { "key": "current", "cells": ["Current from the source", "**Maximum**", "**Minimum**"] },
+    { "key": "phase", "cells": ["Voltage vs current", "In phase", "In phase"] },
+    { "key": "inside", "cells": ["Inside the circuit", "Voltage across L or C can far exceed the applied voltage", "Current circulating between L and C can far exceed the source current"] },
+    { "key": "below", "cells": ["Below f₀ it looks", "Capacitive", "Inductive"] },
+    { "key": "above", "cells": ["Above f₀ it looks", "Inductive", "Capacitive"] }
+  ] },
+  { "type": "text", "text": "Units: enter henries, farads and hertz. **µ** = 10⁻⁶, **n** = 10⁻⁹, **p** = 10⁻¹²; **k** = 10³, **M** = 10⁶." }
+ ],
+ "sources": []
+}

@@ -1,0 +1,37 @@
+{
+  "E6F01": {
+    "why": "A photovoltaic cell works when light delivers energy to **electrons** in the semiconductor. An electron that absorbs a photon's energy is freed to move, and the cell's internal junction sweeps it out to produce current.\n\nPhotons are the light that brings the energy, so they are what is absorbed, not what absorbs it."
+  },
+  "E6F02": {
+    "why": "In a photoconductive material, light energy frees additional charge carriers. With more carriers available, the material conducts better, so its **resistance decreases**. This is how a light-dependent resistor (photocell) works.",
+    "tip": "More light, more carriers, less resistance."
+  },
+  "E6F03": {
+    "why": "An optoisolator puts a light source and a light detector together in one sealed package: usually an **LED** facing a **phototransistor**. Input current lights the LED, and the light turns on the transistor, so the signal crosses without any electrical connection."
+  },
+  "E6F04": {
+    "why": "\"Photo\" means light and \"voltaic\" means producing voltage: in the photovoltaic effect, **light is converted directly into electrical energy**. Light frees electrons near a semiconductor junction, and the junction separates the charges. Solar cells work this way.\n\nA diode giving off light when powered is the reverse process, used in LEDs."
+  },
+  "E6F05": {
+    "why": "An optical shaft encoder has a slotted or patterned disc on the shaft between a light source and a sensor. As the shaft turns, the disc **interrupts the light**, and the pulses tell how far and, with two sensors, which way it turned. Many transceiver tuning knobs use one."
+  },
+  "E6F06": {
+    "why": "Photoconductivity depends on light freeing charge carriers inside a material. **Crystalline semiconductors** have a band gap that light photons can bridge, so illumination greatly changes their conductivity. That makes them the usual choice.\n\nArgon is an inert gas, not a solid photoconductor."
+  },
+  "E6F07": {
+    "why": "A **solid-state relay** does the job of a mechanical relay, letting a small control signal switch a separate circuit, but uses semiconductors with no coil or moving contacts. That means no contact wear, arcing or clicking."
+  },
+  "E6F08": {
+    "why": "120 VAC line voltage can injure people and destroy low-voltage electronics. An optoisolator passes the control signal as **light**, so there is **no electrical connection** between the control circuit and the line-powered circuit being switched.\n\nIts purpose is safety and protection, not impedance matching."
+  },
+  "E6F09": {
+    "why": "Cell efficiency describes how much of the light falling on the cell ends up as electrical output, which the exam words as the **fraction of light converted to current**.\n\nStrictly, engineers define it as electrical power out divided by light power in. RF output and lumens of light output do not apply to a solar cell."
+  },
+  "E6F10": {
+    "why": "**Silicon** is abundant, well understood from the semiconductor industry, and has a band gap reasonably well suited to sunlight, so it is used in most solar panels.\n\nSelenium and cadmium sulfide appear in older or specialized light-sensing devices."
+  },
+  "E6F11": {
+    "why": "A silicon cell is essentially a large PN junction, and in full light with nothing connected it produces only about **0.5 V** (roughly `0.5` to `0.6 V` in practice). Higher voltages come from wiring cells in series: a nominal 12 V panel typically has about 36 of them, `36 × 0.5 V = 18 V` open circuit, or a little more.",
+    "tip": "One silicon cell is about half a volt."
+  }
+}

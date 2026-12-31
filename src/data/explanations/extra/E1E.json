@@ -1,0 +1,75 @@
+{
+  "E1E01": {
+    "why": "Volunteer examining is unpaid, but VEs and VECs should not lose money. Examinees may reimburse their out-of-pocket costs of **preparing, processing, administering or coordinating** an examination.\n\nTeaching courses and supplying study material are not examination expenses under this rule.",
+    "refs": [
+      "97.527"
+    ]
+  },
+  "E1E02": {
+    "why": "The **VECs** (Volunteer Examiner Coordinators) must cooperate in maintaining one question pool for each written examination element. Each pool must be at least ten times the size of an exam and be published before use.\n\nVEs may write individual questions, but the VECs maintain the pools; the FCC and ARRL as such are not given this task.",
+    "refs": [
+      "97.523"
+    ]
+  },
+  "E1E03": {
+    "why": "A VEC is an **organization** that has a written agreement with the FCC to coordinate the work of VEs in preparing and administering amateur license examinations.\n\nIt is not an individual volunteer (that is a VE), not a publicity service paid by a VE team, and not the session manager.",
+    "tip": "VE = a person; VEC = the coordinating organization.",
+    "refs": [
+      "97.521",
+      "97.519(a)"
+    ]
+  },
+  "E1E04": {
+    "why": "Accreditation comes from a **VEC**, not from the FCC and not automatically with a license. A VE must be accredited by the coordinating VEC, and the VEC may not accredit anyone who fails to meet the qualifications in the rules, such as being at least 18 and holding a suitable license class.",
+    "refs": [
+      "97.509(b)",
+      "97.525(a)"
+    ]
+  },
+  "E1E05": {
+    "why": "When the examinee does not pass, there is nothing to send forward for a license grant. The VEs **return the application document to the examinee** and tell the examinee the grade. It is not destroyed, filed with the VEC or sent to the FCC.",
+    "refs": [
+      "97.509(j)"
+    ]
+  },
+  "E1E06": {
+    "why": "Responsibility for proper conduct and supervision rests with **each administering VE**. All of them must observe the examinee throughout, and none can hand that duty to the VEC or to a session manager, a role that is optional and mainly organizational.",
+    "refs": [
+      "97.509(c)",
+      "97.513"
+    ]
+  },
+  "E1E07": {
+    "why": "Examinees must follow the VEs' instructions, and if one does not, the VEs **must immediately terminate that candidate's examination**. The rule provides no warning step and no option to finish and void the result. It does not call for ending the session for everyone else.",
+    "refs": [
+      "97.509(c)",
+      "97.511"
+    ]
+  },
+  "E1E08": {
+    "why": "A VE may not examine a **relative** on the rule's list: spouse, children, grandchildren, stepchildren, parents, grandparents, stepparents, siblings and step-siblings, aunts, uncles, nieces, nephews, and in-laws.\n\nFriends and employees are not on the list.",
+    "refs": [
+      "97.509(d)"
+    ]
+  },
+  "E1E09": {
+    "why": "A VE who administers or certifies an examination fraudulently may have the **amateur station license revoked** and the **operator license suspended**. The penalty named in the VE rule is loss of license; it does not list a fine amount or a prison term.",
+    "refs": [
+      "97.509(e)"
+    ]
+  },
+  "E1E10": {
+    "why": "After a successful examination, the VEs **submit the application document to the coordinating VEC**, following that VEC's instructions. The VEC then checks it and forwards the data to the FCC.\n\nGrading is done by the VEs themselves, not by the VEC, and nothing goes to the FCC directly or through the applicant.",
+    "refs": [
+      "97.509(m)",
+      "97.509(h)",
+      "97.519(b)"
+    ]
+  },
+  "E1E11": {
+    "why": "Once the examinee has credit for every element needed, **three VEs must certify** that the examinee is qualified for the license grant and that the VEs followed the administering VE requirements. The application then goes to the VEC.\n\nVEs do not issue licenses; only the FCC grants them.",
+    "refs": [
+      "97.509(i)"
+    ]
+  }
+}

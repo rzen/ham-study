@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import { withBase } from '../lib/url';
+---
+
+<Base title="Page not found · Ham Study">
+  <a class="callsign hover:underline" href={withBase('/')}>&larr; Ham Study</a>
+  <h1 class="mt-2 text-2xl font-bold">Page not found</h1>
+  <p class="mt-2 text-muted">There is nothing at this address. <a class="link" href={withBase('/')}>Choose a license to study</a>.</p>
+</Base>

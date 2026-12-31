@@ -1,0 +1,39 @@
+{
+  "G4C01": {
+    "why": "A **bypass capacitor** passes high frequencies easily and blocks low ones. Connected from an audio lead to ground, it gives stray RF an easy path away from the amplifier while leaving the audio largely untouched.\n\nA diode would do the opposite of what you want: it rectifies RF and turns it into audible interference."
+  },
+  "G4C02": {
+    "why": "A loose or corroded connection that **arcs** produces a rapid stream of tiny sparks. Each spark is a very sharp pulse, and sharp pulses contain energy spread over a very wide range of frequencies. That is why the crackle can be heard across many bands."
+  },
+  "G4C03": {
+    "why": "Audio equipment picking up RF usually **rectifies** it in some semiconductor junction, which recovers the signal's amplitude changes. An SSB signal has no carrier to demodulate it properly, so what comes out is **distorted, garbled speech** that rises and falls with the talking.",
+    "tip": "SSB sounds garbled; CW clicks and hums."
+  },
+  "G4C04": {
+    "why": "A CW transmitter is simply a carrier switched on and off. An audio device that rectifies it has no beat oscillator to turn the carrier into a tone, so you hear only the changes: **clicking, thumping or humming that follows the keying**."
+  },
+  "G4C05": {
+    "why": "A ground wire has inductance, so at radio frequencies it can present a **high impedance** even though its DC resistance is nearly zero, especially when it is long compared with the wavelength. RF current then develops high voltage along it, and the equipment at the far end can give you an RF burn when touched.\n\nShort, wide connections keep the impedance low."
+  },
+  "G4C06": {
+    "why": "A ground wire whose length is near a quarter wavelength (or an odd multiple) on the operating frequency behaves like a resonant antenna. It can then have a very high impedance at the station end, leaving **high RF voltage on equipment cases** that you expected to be at ground potential."
+  },
+  "G4C07": {
+    "why": "A lightning strike drives an enormous current through the ground system and heats every joint. **Solder melts at a low temperature**, so a soldered joint can fail just when it is needed. Lightning grounds use mechanical clamps or exothermic welds instead."
+  },
+  "G4C08": {
+    "why": "**Common-mode current** is RF flowing in the same direction on all conductors of a cable, as if the cable were an antenna. A **ferrite choke** around the cable presents a high impedance to that current, while the wanted audio, whose two currents are equal and opposite, passes through unaffected."
+  },
+  "G4C09": {
+    "why": "A **ground loop** forms when equipment is connected to ground by more than one path and small voltage differences push current around the loop. **Bonding** the enclosures together with short, heavy conductors holds them at nearly the same voltage, so very little current flows through the audio cable shields.\n\nThe AC neutral must never be tied to equipment ground at your station."
+  },
+  "G4C10": {
+    "why": "Ground loop current usually comes from the AC power system, at 60 Hz and its multiples. When it flows through an audio cable shield it adds to the microphone or sound card signal, and you transmit it. Other operators report **hum** on your audio."
+  },
+  "G4C11": {
+    "why": "An RF **hot spot** is a place where RF voltage is high relative to other equipment, so you feel a tingle or burn. **Bonding** all the enclosures together keeps them at about the same RF voltage, leaving nothing to jump between. A metal box by itself or a filter on a feed line does not do that."
+  },
+  "G4C12": {
+    "why": "If a fault lets a live wire touch a metal case, an ungrounded case stays at line voltage and waits for someone to touch it. A grounded case gives the fault current a low-resistance path, so the **chassis cannot sit at a hazardous voltage**, and the fuse or breaker opens.\n\nGrounding does not stop the fuse from blowing; blowing is what should happen."
+  }
+}

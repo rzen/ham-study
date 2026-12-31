@@ -1,0 +1,38 @@
+{
+  "E6E01": {
+    "why": "At UHF and above, the time charge carriers take to cross a device becomes a significant part of each cycle. Electrons in GaAs have **higher mobility** than in silicon, so they cross sooner, giving useful gain at higher frequencies and usually less noise."
+  },
+  "E6E02": {
+    "why": "A **DIP** (dual in-line package) has two rows of leads that pass through holes in the circuit board and are soldered on the other side.\n\nPLCC, BGA (ball grid array) and SOT (small outline transistor) packages are designed for surface mounting."
+  },
+  "E6E03": {
+    "why": "**Gallium nitride** is a semiconductor with fast electrons and a wide band gap, so its devices work far into the microwave range while handling relatively high voltage and power.\n\nSilicon tops out lower, and silicon nitride and silicon dioxide are insulators used within chips, not the active material."
+  },
+  "E6E04": {
+    "why": "An MMIC (monolithic microwave integrated circuit) is meant to drop into an RF signal path as a complete gain block. Its input and output are usually matched internally to **50 ohms**, the standard impedance for RF coax, filters and test equipment, so little or no external matching is needed."
+  },
+  "E6E05": {
+    "why": "**Noise figure** says how much a stage degrades the signal-to-noise ratio, in dB; 0 dB would be a perfect, noiseless amplifier. A good low-noise UHF preamp adds very little, around **0.5 dB**.\n\nA noise figure cannot be below 0 dB, and values in dBm are power levels, not noise figures."
+  },
+  "E6E06": {
+    "why": "An MMIC is a small amplifier designed to behave predictably: it has a **set amount of gain**, a **low noise figure**, and input and output impedances that stay **constant** (usually 50 Ω) across a wide frequency range. It can be used with very few external parts and little or no tuning.\n\nNearly infinite gain and very high input impedance describe an ideal op-amp."
+  },
+  "E6E07": {
+    "why": "**Microstrip** is a flat conductor on an insulating board with a ground plane underneath. Its impedance is set by the trace width and board material, so a 50 Ω line can be printed right up to the MMIC's leads with very little parasitic inductance.\n\nCoax and waveguide are awkward to attach to a tiny surface-mounted part."
+  },
+  "E6E08": {
+    "why": "In the most common MMIC amplifier, the output lead also carries the DC supply. Current reaches it from the supply through a **resistor and/or RF choke**: the resistor sets the bias current, and the choke keeps the output signal from being lost into the power supply. A blocking capacitor keeps the DC out of the following stage."
+  },
+  "E6E09": {
+    "why": "Every lead is a small inductor, and nearby conductors add stray capacitance. These parasitics matter more as frequency rises. **Surface mount** parts have no wire leads and are physically small, so they have the least.\n\nTO-220, axial and radial packages all have comparatively long leads."
+  },
+  "E6E10": {
+    "why": "Surface-mount parts are small and solder directly onto pads. So the circuit takes **less area**, the traces between parts are **shorter**, and with no wire leads the components have **less parasitic inductance and capacitance**. Each of these helps at RF, so all of them apply."
+  },
+  "E6E11": {
+    "why": "DIP stands for **dual in-line package**: a rectangular body with two parallel rows of pins, one along each long side. The name refers to the pin layout, not to insulation or to the number of chips inside."
+  },
+  "E6E12": {
+    "why": "A DIP's pins, and the internal wires from the chip out to them, are relatively long. That **lead length** adds inductance and capacitance that are negligible at low frequencies but at UHF can spoil gain and matching or cause instability."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "E8A01": {
+    "why": "**Fourier analysis** breaks any repeating waveform into a set of sine waves: a fundamental at the repetition frequency plus harmonics, each with its own amplitude and phase.\n\nFor an ideal square wave the result is the fundamental plus only the odd harmonics (3rd, 5th, 7th and so on), with amplitudes falling off as 1/3, 1/5, 1/7. The more of them you add together, the sharper the corners become. This is also why a signal with fast edges occupies a wide bandwidth."
+  },
+  "E8A02": {
+    "why": "A **successive approximation** converter finds the digital value one bit at a time. It compares the input voltage with a trial voltage from an internal digital-to-analog converter, starting with the most significant bit, and keeps or discards each bit depending on whether the trial is too high. It works like a binary search, so an 8-bit conversion takes 8 steps.\n\nThe other terms describe signal processing or circuit effects, not ways of turning a voltage into a number."
+  },
+  "E8A03": {
+    "why": "The **time domain** shows how a signal's amplitude changes as time passes, with time on the horizontal axis. An oscilloscope displays exactly this.\n\nThe companion view is the **frequency domain**, which shows amplitude against frequency, as on a spectrum analyzer. Both describe the same signal, and Fourier analysis converts between them.",
+    "tip": "Oscilloscope: time. Spectrum analyzer: frequency."
+  },
+  "E8A04": {
+    "why": "A converter must round every sample to the nearest available step. With small or repetitive signals that rounding error follows the signal, and shows up as distortion and spurious tones.\n\n**Dither** is a small amount of noise deliberately added before conversion. It randomizes the rounding, turning those spurs into a smooth, low-level noise floor, and lets averaging recover detail smaller than one step. The exam describes this as reducing quantization noise; more precisely, it trades correlated distortion for slightly higher but harmless random noise."
+  },
+  "E8A05": {
+    "why": "RMS is the value that describes a waveform's heating power: the same as the DC voltage that would deliver the same power into a resistor.\n\nMany inexpensive meters actually measure the average or peak and then apply a scale factor that is only right for a sine wave. A **true-RMS** meter squares the signal, averages it, and takes the square root, so it reads correctly for square waves, triangle waves, distorted signals and other non-sinusoidal shapes, within the meter's frequency and crest-factor limits."
+  },
+  "E8A06": {
+    "why": "Speech has occasional strong peaks but much lower energy most of the time, including pauses between words. An SSB transmitter's output follows the audio directly, so **peak envelope power** is well above the average power. For unprocessed voice the usual rule of thumb is about **2.5 to 1**.\n\nSo a transmitter running 100 W PEP might average only around `100 W / 2.5 = 40 W`. Real ratios vary with the voice and can be higher. A ratio of 1 to 1 applies to a steady carrier, such as FM."
+  },
+  "E8A07": {
+    "why": "In SSB there is no constant carrier, so the RF output rises and falls with the audio fed into the transmitter. The relationship between peaks and average therefore depends on the **speech characteristics** of the person talking: their voice, inflection and pauses.\n\nLinear amplifier gain raises peaks and average by the same factor, leaving the ratio unchanged. Speech processing does change it, which is why the question specifies an unprocessed signal."
+  },
+  "E8A08": {
+    "why": "A software defined radio that samples RF directly has to take samples at more than twice the highest frequency it wants to represent (the Nyquist criterion).\n\nA **flash** converter uses a bank of comparators that all act at once, producing a result in a single step. That makes it extremely fast, so it can digitize high frequencies. The price is high power consumption and limited resolution, because the number of comparators roughly doubles with every added bit."
+  },
+  "E8A09": {
+    "why": "Each bit can be 0 or 1, so every added bit doubles the number of distinct codes:\n\n`levels = 2^n`\n\n`2^8 = 256`\n\nThe codes run from 0 through 255. Input amplifier gain changes what voltage range those levels cover, but not how many there are.",
+    "tip": "n bits give 2^n levels."
+  },
+  "E8A10": {
+    "why": "A digital-to-analog converter produces a **staircase**: it holds each value until the next sample arrives. Those abrupt steps contain high-frequency energy, including images of the signal around multiples of the sample rate.\n\nA **low-pass filter** (often called a reconstruction filter) passes the wanted signal and removes these sampling artifacts, smoothing the steps. It cannot fix bad input codes or add resolution."
+  },
+  "E8A11": {
+    "why": "An ideal converter adds nothing of its own to the signal. A real one has uneven steps and other nonlinearities, which create harmonics of the input. **Total harmonic distortion** (THD) compares the power in those unwanted harmonics with the fundamental, so lower is better.\n\nPeak envelope power and power factor describe transmitted or AC power, and reciprocal mixing is a receiver problem caused by oscillator phase noise."
+  }
+}

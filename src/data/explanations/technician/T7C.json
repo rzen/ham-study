@@ -1,0 +1,35 @@
+{
+  "T7C01": {
+    "why": "A **dummy load** stands in for the antenna. It soaks up the transmitter's power and turns it into heat instead of radiating it, so you can test or adjust a transmitter without putting a signal on the air and disturbing others."
+  },
+  "T7C02": {
+    "why": "An antenna is **resonant** at the frequency where it naturally accepts power, with no leftover reactance. An **antenna analyzer** sends a tiny test signal into the antenna over a range of frequencies and shows SWR and impedance, so you can see where resonance falls and whether to lengthen or shorten the antenna.\n\nA frequency counter only measures the frequency of a signal you feed it."
+  },
+  "T7C03": {
+    "why": "A dummy load should look to the transmitter like an ideal 50-ohm antenna. A **resistor** turns the power into heat, and a **heat sink** carries the heat away. It must be **non-inductive**, meaning it does not also act like a coil, because a coil's reactance would change with frequency and spoil the match.\n\nPure reactance would not absorb power at all."
+  },
+  "T7C04": {
+    "why": "**SWR** (standing wave ratio) compares the impedances on each side of a connection. **1:1** means they are equal, so none of the power is reflected back. Higher first numbers, such as 2:1 or 3:1, mean a worse match.\n\nZero is not possible: the lowest SWR is 1:1."
+  },
+  "T7C05": {
+    "why": "A high SWR means power is being reflected back toward the transmitter. This can create high voltages or currents in the final stage that can destroy the **output transistors**. The radio senses the reflection and turns its power down to protect them.\n\nThis is self-protection, not an FCC requirement, and reducing power does not change the SWR itself."
+  },
+  "T7C06": {
+    "why": "SWR of 1:1 is a perfect match, and the farther above that, the worse. **4:1** is a significant **mismatch**: a lot of power is reflected, and many radios will cut back their output. The cause might be an antenna of the wrong length or a fault in the feed line or a connector.\n\nSWR is a ratio of the match, not a gain or loss in decibels."
+  },
+  "T7C07": {
+    "why": "A **feed line** is the cable between radio and antenna. Its conductors have resistance and its insulation absorbs a little energy, so some power turns into **heat** along the way and never reaches the antenna. The loss grows with cable length and with frequency."
+  },
+  "T7C08": {
+    "why": "A **directional wattmeter** measures power traveling toward the antenna (forward) and power coming back (reflected) separately. Comparing the two gives the SWR: the less that comes back, the closer to 1:1.\n\nA voltmeter or ohmmeter cannot tell the two directions apart."
+  },
+  "T7C09": {
+    "why": "Water is coax's main enemy. If **moisture** gets in through a damaged jacket or an unsealed connector, it corrodes the braided shield and soaks into the insulation. Losses rise and the cable eventually fails. This is why outdoor connectors are carefully weatherproofed."
+  },
+  "T7C10": {
+    "why": "Sunlight contains **ultraviolet (UV)** light, which over months and years makes many plastics brittle and cracked. Once the outer jacket cracks, **water** gets in and ruins the cable. UV-resistant jackets are made to survive outdoors."
+  },
+  "T7C11": {
+    "why": "The **dielectric** is the insulation between the center wire and the shield. Foam is largely tiny gas bubbles, and gas wastes less signal energy than solid plastic, so foam cable has **less loss per foot**.\n\nThe trade-off: it generally withstands less voltage and can be damaged more easily by moisture or crushing."
+  }
+}

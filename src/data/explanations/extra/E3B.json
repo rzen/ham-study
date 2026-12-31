@@ -1,0 +1,45 @@
+{
+  "E3B01": {
+    "why": "Transequatorial propagation (TEP) relies on two areas of dense F-region ionization that lie on either side of the **geomagnetic** equator. A signal crossing both can be refracted from one to the other without touching the ground in between, even at frequencies such as 50 MHz.\n\nThe best paths therefore run **perpendicular to the geomagnetic equator** (roughly magnetic north-south), with stations **2,000 to 3,000 miles** apart on opposite sides. A path along the equator does not cross the two regions."
+  },
+  "E3B02": {
+    "why": "TEP uses two successive F-region refractions, one on each side of the geomagnetic equator, with no lossy ground reflection between them. That carries signals much farther than a single ordinary hop, up to about **5,000 miles**.",
+    "tip": "TEP maximum: about 5,000 miles."
+  },
+  "E3B03": {
+    "why": "The dense ionization on each side of the geomagnetic equator is built up by solar radiation and by daytime movement of ionized gas away from the equator. It takes hours to develop, so it is strongest in the **afternoon or early evening**.\n\nIn the morning it has not yet built up, and late at night it has largely decayed."
+  },
+  "E3B04": {
+    "why": "The ionosphere sits in the Earth's magnetic field, which makes it **birefringent**: a radio wave entering it splits into two waves that see different refractive indexes.\n\nThese are the **ordinary** and **extraordinary** waves. Each is generally elliptically polarized, and they travel independently, possibly along slightly different paths. The name has nothing to do with unusually long skip."
+  },
+  "E3B05": {
+    "why": "At 1.8 MHz the main obstacle is absorption in the **D region**, which is created by sunlight and soaks up low frequencies on each pass. After dark the D region largely disappears and signals can reach the higher layers and return with far less loss.\n\nSo long 160-meter paths need **darkness along the whole path**. High-latitude paths are often worse because of geomagnetic disturbance."
+  },
+  "E3B06": {
+    "why": "**Long path** means the signal goes the long way around the great circle, more than halfway round the world. That requires a band where the ionosphere will refract the signal and where absorption is low enough to survive the distance.\n\n**40 and 20 meters** meet both conditions most often. On 160 and 80 meters the long path is rarely dark and absorption-free all the way, and 10 meters and above need MUF conditions that seldom hold over such a path."
+  },
+  "E3B07": {
+    "why": "A signal launched at a **lower elevation angle** meets the ionosphere at a more grazing angle and farther from the transmitter, so it comes back down farther away. Each hop covers **more distance**.\n\nFewer hops then span a given path, which usually means less loss. The critical frequency is a property of the ionosphere (measured straight up) and is not changed by your antenna. The MUF for a low angle is higher, not lower.",
+    "tip": "Low angle, long hop."
+  },
+  "E3B08": {
+    "why": "A ground wave follows the Earth's surface and loses energy into the ground as it goes. Those losses rise with frequency, and higher frequencies also bend (diffract) less around the Earth's curvature.\n\nSo the maximum ground-wave range **decreases** as frequency increases. It is far greater on 160 meters than on 10 meters."
+  },
+  "E3B09": {
+    "why": "**Sporadic E** consists of patches of unusually dense ionization in the E region that can refract 10-, 6- and even 2-meter signals. It is strongly seasonal, peaking **around the solstices**, with the main season near the **summer** solstice and a smaller peak near the winter one.",
+    "tip": "Sporadic E: summer first, a smaller show in December."
+  },
+  "E3B10": {
+    "why": "In a chordal hop the signal goes from one ionospheric refraction to the next **without coming down to Earth** in between.\n\nThat avoids the loss that a ground reflection causes, and also avoids two extra trips through the absorbing D region. The signal therefore arrives **stronger than with ordinary multi-hop**. It does not travel any faster."
+  },
+  "E3B11": {
+    "why": "Sporadic E is most common during daylight, **between sunrise and sunset**, with peaks often around late morning and again in early evening. It can occur at night, which is why it is called sporadic, but this is much less likely."
+  },
+  "E3B12": {
+    "why": "Ordinary multi-hop propagation alternates: ionosphere, ground, ionosphere. **Chordal hop** skips the ground: the signal is refracted by the ionosphere **successive times**, travelling along a chord between those points like a line cutting across an arc.\n\nThis depends on the ionosphere being tilted or shaped favorably. Transequatorial propagation is one example, but crossing the equator is not what defines it.",
+    "tip": "Chord = a straight cut across the curve, never touching ground."
+  },
+  "E3B13": {
+    "why": "A ground wave travels right along the surface of the Earth, which is a conductor. A horizontal electric field lies parallel to the ground and drives currents in it that quickly short it out and absorb it.\n\nA **vertical** electric field meets the ground at a right angle and survives much better, which is why AM broadcast stations use vertical antennas."
+  }
+}

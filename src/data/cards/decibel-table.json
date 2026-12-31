@@ -1,0 +1,193 @@
+{
+ "id": "decibel-table",
+ "title": "Decibels and power ratios",
+ "summary": "dB to power and voltage ratios, and dBm landmarks.",
+ "blocks": [
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "dB = 10 log₁₀(P₂ / P₁)",
+     "label": "from a power ratio"
+    },
+    {
+     "expr": "dB = 20 log₁₀(V₂ / V₁)",
+     "label": "from a voltage ratio, same impedance"
+    },
+    {
+     "expr": "dBm = 10 log₁₀(P / 1 mW)",
+     "label": "absolute power"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "dB",
+    "Power ×",
+    "Voltage ×",
+    "−dB: power ×",
+    "−dB: voltage ×"
+   ],
+   "rows": [
+    {
+     "key": "0db",
+     "cells": [
+      "0",
+      "1",
+      "1",
+      "1",
+      "1"
+     ]
+    },
+    {
+     "key": "1db",
+     "cells": [
+      "1",
+      "≈ 1.26",
+      "≈ 1.12",
+      "≈ 0.794",
+      "≈ 0.891"
+     ]
+    },
+    {
+     "key": "3db",
+     "cells": [
+      "3",
+      "≈ 2",
+      "≈ 1.41",
+      "≈ 0.501",
+      "≈ 0.708"
+     ]
+    },
+    {
+     "key": "6db",
+     "cells": [
+      "6",
+      "≈ 3.98",
+      "≈ 2",
+      "≈ 0.251",
+      "≈ 0.501"
+     ]
+    },
+    {
+     "key": "10db",
+     "cells": [
+      "10",
+      "10",
+      "≈ 3.16",
+      "0.1",
+      "≈ 0.316"
+     ]
+    },
+    {
+     "key": "20db",
+     "cells": [
+      "20",
+      "100",
+      "10",
+      "0.01",
+      "0.1"
+     ]
+    },
+    {
+     "key": "30db",
+     "cells": [
+      "30",
+      "1,000",
+      "≈ 31.6",
+      "0.001",
+      "≈ 0.0316"
+     ]
+    },
+    {
+     "key": "40db",
+     "cells": [
+      "40",
+      "10,000",
+      "100",
+      "0.0001",
+      "0.01"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "dBm",
+    "Power"
+   ],
+   "rows": [
+    {
+     "key": "-100dbm",
+     "cells": [
+      "−100",
+      "0.1 pW"
+     ]
+    },
+    {
+     "key": "-30dbm",
+     "cells": [
+      "−30",
+      "1 µW"
+     ]
+    },
+    {
+     "key": "0dbm",
+     "cells": [
+      "0",
+      "1 mW"
+     ]
+    },
+    {
+     "key": "10dbm",
+     "cells": [
+      "10",
+      "10 mW"
+     ]
+    },
+    {
+     "key": "20dbm",
+     "cells": [
+      "20",
+      "100 mW"
+     ]
+    },
+    {
+     "key": "30dbm",
+     "cells": [
+      "30",
+      "1 W"
+     ]
+    },
+    {
+     "key": "40dbm",
+     "cells": [
+      "40",
+      "10 W"
+     ]
+    },
+    {
+     "key": "50dbm",
+     "cells": [
+      "50",
+      "100 W"
+     ]
+    },
+    {
+     "key": "60dbm",
+     "cells": [
+      "60",
+      "1 kW"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Decibels **add** where ratios multiply: 9 dB is 3 + 3 + 3, about 8 times the power; 13 dB is 10 + 3, about 20 times."
+  }
+ ],
+ "sources": []
+}

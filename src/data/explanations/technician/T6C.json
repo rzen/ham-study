@@ -1,0 +1,41 @@
+{
+  "T6C01": {
+    "why": "A **schematic** is the circuit's map: each part is drawn as a standard symbol, and lines show what connects to what. Anyone who knows the symbols can read it, whatever the actual parts look like."
+  },
+  "T6C02": {
+    "why": "Component 1 is the **zigzag line**, the standard symbol for a resistor. It sits in the lead from the input terminal to the transistor, where it limits the current into the transistor's base.",
+    "tip": "Zigzag = resistor."
+  },
+  "T6C03": {
+    "why": "Component 2 is the symbol for a **transistor**: a circle containing a thick bar with three leads, the base on one side and two slanted leads on the other. The arrowhead marks the emitter. This one is a bipolar junction transistor."
+  },
+  "T6C04": {
+    "why": "Component 3 is a **lamp**: a dome-shaped bulb with a loop inside it representing the filament. In this circuit it lies between the battery and the transistor, so the transistor switches it on and off."
+  },
+  "T6C05": {
+    "why": "Component 4 is a **battery**: a stack of parallel lines alternating long and short. Each long and short pair represents one cell, and several cells together make a battery. The long line is the positive side.",
+    "tip": "Long line = plus."
+  },
+  "T6C06": {
+    "why": "Component 6 is a **capacitor**: two parallel plates with a gap between them, one drawn straight and one curved. The curved plate is often used to show a capacitor with a positive and negative side. Here it smooths the bumpy DC coming from the diode."
+  },
+  "T6C07": {
+    "why": "Component 8 is the diode symbol (a triangle pointing into a bar) with **two small arrows pointing away** from it. The arrows mean light coming out, so it is a light emitting diode (LED). Here it shows that the power supply is on.",
+    "tip": "Arrows out = gives off light."
+  },
+  "T6C08": {
+    "why": "Component 9 is the resistor zigzag with an **arrow touching it**. The arrow is a movable contact that changes how much resistance is in the circuit, making it a **variable resistor**. A capacitor would show plates and an inductor would show coils."
+  },
+  "T6C09": {
+    "why": "Component 4 shows **two coils side by side** with straight lines between them. That is a **transformer**: two windings sharing a magnetic core, which the lines represent. Here it lowers the AC from the wall plug."
+  },
+  "T6C10": {
+    "why": "Component 3 is a **coil**, the inductor symbol, with an **arrow** touching it. The arrow is a movable tap that changes how much of the coil is in use, so it is a **variable inductor**. The variable capacitors in this figure are the two plate symbols with arrows through them."
+  },
+  "T6C11": {
+    "why": "Component 4 is the **antenna** symbol: a downward-pointing triangle with a line up its middle, at the end of the circuit farthest from the input. The rest of the figure is a matching network like the one in an antenna tuner. Ground is the slanted-line symbol at the bottom."
+  },
+  "T6C12": {
+    "why": "A schematic shows **how the parts are connected** electrically. It does not show what they look like, how big they are, where they sit on the board or how long the wires are. Two very different-looking builds can share one schematic."
+  }
+}

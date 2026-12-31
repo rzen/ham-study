@@ -1,0 +1,31 @@
+---
+import { withBase } from '../lib/url';
+import SiteFooter from '../components/SiteFooter.astro';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  /** room for two panes on the study screen */
+  wide?: boolean;
+  /** offer the study screen's layouts in the footer */
+  layoutSwitch?: boolean;
+}
+const { title, wide = false, layoutSwitch = false } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <main class:list={['mx-auto w-full px-4 py-5 sm:px-6', wide ? 'max-w-[1200px]' : 'max-w-[760px] sm:py-10']}>
+      <slot />
+      <SiteFooter layoutSwitch={layoutSwitch} />
+    </main>
+  </body>
+</html>

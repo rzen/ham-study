@@ -1,0 +1,40 @@
+{
+  "G3B01": {
+    "why": "Both signals carry the same audio, but the long-path one travels much farther, so it arrives slightly later. You hear it as a faint **echo**.\n\nFor example, if the paths are `10,000 km` and `30,000 km`, the extra `20,000 km` at `300,000 km/s` adds about `0.07 s`."
+  },
+  "G3B02": {
+    "why": "The **MUF** (maximum usable frequency) is the highest frequency the ionosphere will return to Earth for a particular path. It depends on how strongly the ionosphere is ionized and on the angle at which the signal meets it. That is set by **path distance and location, time of day, season, solar radiation and disturbances**, so all of them matter."
+  },
+  "G3B03": {
+    "why": "Absorption in the ionosphere gets weaker as frequency goes up. So the best choice is as high as you can go while the signal still returns to Earth: **just below the MUF**. Near the LUF the signal is heavily absorbed.\n\nThe critical frequency refers to signals sent straight up, not to a long-distance path."
+  },
+  "G3B04": {
+    "why": "Networks such as PSK Reporter, the Reverse Beacon Network and WSPRnet use **automated receivers** around the world that report what they hear. Send a short transmission and check online **where you were received**: a live test of propagation from your own station on that band.\n\nThe A-index describes general geomagnetic conditions, not where your signal is going."
+  },
+  "G3B05": {
+    "why": "Between the lowest and maximum usable frequencies, the ionosphere gradually **bends (refracts)** a wave until it heads back down, so it lands far away. That is skywave, or “skip”.\n\nAbove the MUF the wave is not bent enough and goes off into space. The ionosphere does not amplify anything."
+  },
+  "G3B06": {
+    "why": "The **LUF** (lowest usable frequency) is the point below which a path stops working. Lower frequencies are **absorbed** more, mostly by the D region, so below the LUF the signal is **too weakened to be useful when it reaches the destination**.\n\nPassing through into space is what happens to frequencies that are too high."
+  },
+  "G3B07": {
+    "why": "**LUF** is the **Lowest Usable Frequency** for communication **between two specific points**. Below it, absorption and noise make the signal unreadable at the far end. It changes with time of day and solar conditions.",
+    "tip": "LUF is the floor, MUF the ceiling, for one particular path."
+  },
+  "G3B08": {
+    "why": "**MUF** is the **Maximum Usable Frequency** for communication **between two points**. Above it, the ionosphere does not bend the signal back enough to complete that path. It belongs to a particular path at a particular time, not to a whole day or to everywhere at once."
+  },
+  "G3B09": {
+    "why": "A **hop** is one trip up to the ionosphere and back down. The **F2 region** is the highest, so a signal leaving at a low angle can come down up to about **2,500 miles** (roughly 4,000 km) away. Longer distances take several hops.",
+    "tip": "F2 is about 2,500 miles; E about half that, 1,200."
+  },
+  "G3B10": {
+    "why": "The **E region** is much lower than the F2 region, so a signal bouncing off it cannot cover as much ground: about **1,200 miles** (roughly 2,000 km) in one hop, about half the F2 figure."
+  },
+  "G3B11": {
+    "why": "A skywave path needs a frequency that is below the **MUF** (so it comes back down) and above the **LUF** (so it survives absorption). If the LUF is higher than the MUF, **no frequency meets both conditions**, and ordinary skywave communication over that path is not possible."
+  },
+  "G3B12": {
+    "why": "Summer brings frequent thunderstorms, and every lightning flash is a burst of radio noise that is strongest at low frequencies. So the lower HF bands, such as 160, 80 and 40 meters, tend to have **high static levels** in summer. They can still be used, especially at night."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "E7G01": {
+    "why": "An ideal op-amp acts as a perfect voltage source at its output, so its output impedance is zero. Real devices come close: it is **very low**, often around tens to hundreds of ohms open loop, and negative feedback reduces the effective value much further.\n\nThis lets the output drive a load without the voltage sagging.",
+    "tip": "Op-amp: high impedance in, low impedance out."
+  },
+  "E7G02": {
+    "why": "In the figure RF sits in the feedback path from the output to the minus input, so the gain is `RF / R1`. A capacitor across RF puts its reactance in parallel with RF.\n\n`X_C = 1 / (2πfC)`\n\nAt low frequencies `X_C` is large and the gain stays near `RF / R1`. At high frequencies `X_C` becomes small, the feedback impedance drops, and the gain falls. Lows pass and highs are reduced: a **low-pass** filter."
+  },
+  "E7G03": {
+    "why": "The op-amp's inputs connect to a differential transistor pair that draws very little current, especially in FET-input types. The input impedance is therefore **very high**, typically megohms or far more.\n\nSo the op-amp hardly loads the circuit driving it. Note this is the impedance of the op-amp itself; the inverting circuit in this subelement's figure presents roughly R1 to its source."
+  },
+  "E7G04": {
+    "why": "With both inputs at exactly the same voltage, an ideal op-amp would put out zero. Small mismatches between the internal input transistors make a real one put out something else.\n\nThe **input offset voltage** is the small difference you must apply between the two inputs to bring the output back to zero. It matters in high-gain DC circuits, where it is amplified along with the signal."
+  },
+  "E7G05": {
+    "why": "An active filter with high **gain** and high **Q** is sharply peaked and close to oscillating. It tends to ring, meaning it keeps sounding after a pulse, and can become unstable.\n\nKeeping both moderate prevents this. When more selectivity is needed, it is usual to cascade several modest stages instead of pushing one stage hard. Raising either gain or Q makes the problem worse."
+  },
+  "E7G06": {
+    "why": "An op-amp's open-loop gain is enormous at DC and falls as frequency rises. The exam defines gain-bandwidth as the frequency at which that open-loop gain has fallen to **one** (unity).\n\nFor a typical internally compensated op-amp, gain times frequency is roughly constant over the falling part of the curve, so this unity-gain frequency equals the gain-bandwidth product. A 1 MHz part can give a gain of about 10 up to roughly 100 kHz."
+  },
+  "E7G07": {
+    "why": "The figure shows an **inverting** amplifier: the input goes through R1 to the minus input, RF feeds the output back to that same point, and the plus input is grounded. Its voltage gain is `-RF / R1`.\n\n`|gain| = RF / R1 = 470 Ω / 10 Ω = 47`\n\nThe minus sign means the output is inverted; the size of the voltage gain is **47**. This is a plain voltage ratio, not decibels.",
+    "tip": "Figure E7-3: gain = RF ÷ R1."
+  },
+  "E7G08": {
+    "why": "An **ideal** op-amp is a theoretical model with infinite gain and infinite bandwidth, so its gain is the same at every frequency.\n\nReal op-amps differ: their open-loop gain falls steadily as frequency rises. In practical circuits negative feedback keeps the closed-loop gain flat up to the point where the open-loop gain runs short."
+  },
+  "E7G09": {
+    "why": "The figure shows an **inverting** amplifier: the input goes through R1 to the minus input, RF feeds the output back to that same point, and the plus input is grounded. Its voltage gain is `-RF / R1`.\n\n`gain = -RF / R1 = -10,000 Ω / 1,000 Ω = -10`\n\n`V_out = gain × V_in = -10 × 0.23 V = -2.3 V`\n\nThe negative sign matters: a positive DC input on the minus side drives the output negative."
+  },
+  "E7G10": {
+    "why": "The figure shows an **inverting** amplifier: the input goes through R1 to the minus input, RF feeds the output back to that same point, and the plus input is grounded. Its voltage gain is `-RF / R1`. Absolute gain means ignoring the minus sign.\n\nConvert `68 kΩ = 68,000 Ω`.\n\n`|gain| = RF / R1 = 68,000 Ω / 1,800 Ω = 37.8`\n\nThis rounds to **38**, a voltage ratio rather than decibels."
+  },
+  "E7G11": {
+    "why": "The figure shows an **inverting** amplifier: the input goes through R1 to the minus input, RF feeds the output back to that same point, and the plus input is grounded. Its voltage gain is `-RF / R1`. Absolute gain means ignoring the minus sign.\n\nConvert `47 kΩ = 47,000 Ω`.\n\n`|gain| = RF / R1 = 47,000 Ω / 3,300 Ω = 14.2`\n\nThe nearest value is **14**. Dividing the other way round gives 0.07, which is the classic mistake."
+  },
+  "E7G12": {
+    "why": "An **operational amplifier** is an integrated circuit that amplifies the **difference** between two inputs. It is direct-coupled (no capacitors between stages), so it works down to DC, and it has very high gain, very high input impedance and very low output impedance.\n\nThose properties let external feedback components set what the circuit does: amplify, filter, add, compare and so on. It is an analog device, not a digital or RF power amplifier."
+  }
+}

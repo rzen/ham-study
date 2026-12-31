@@ -1,0 +1,38 @@
+{
+  "E8B01": {
+    "why": "The **modulation index** of FM says how far the carrier swings compared with how fast it is being swung:\n\n`modulation index = deviation / modulating frequency`\n\nIt is a pure number, since both quantities are in hertz. It matters because it determines how the signal's power is divided between the carrier and the sidebands, and therefore how much bandwidth the signal uses."
+  },
+  "E8B02": {
+    "why": "In phase modulation the modulating signal shifts the carrier's phase by an amount that depends on the audio amplitude. The modulation index is essentially that peak phase shift, in radians.\n\nNothing in it refers to the carrier frequency: a phase swing of 1 radian is the same modulation index on 2 meters as on 10 meters. So the index **does not depend on the RF carrier frequency**."
+  },
+  "E8B03": {
+    "why": "Modulation index is peak deviation divided by modulating frequency. Use the deviation to one side of the carrier.\n\n`m = Δf / f_m`\n\n`m = 3000 Hz / 1000 Hz = 3`\n\n\"Either side\" means the deviation is already 3000 Hz, so do not double it to 6000 Hz."
+  },
+  "E8B04": {
+    "why": "Modulation index is peak deviation divided by modulating frequency.\n\n`m = Δf / f_m`\n\n`m = 6 kHz / 2 kHz = 3`\n\n\"Plus or minus 6 kHz\" means the peak deviation is 6 kHz. Using the 12 kHz total swing would wrongly give 6."
+  },
+  "E8B05": {
+    "why": "Deviation ratio compares the **maximum** deviation with the **highest** modulating frequency.\n\n`deviation ratio = Δf_max / f_max`\n\n`5 kHz / 3 kHz = 1.667 ≈ 1.67`\n\nThe deviation is the one-sided 5 kHz, not the 10 kHz total. Turning the fraction upside down gives 0.6.",
+    "tip": "Deviation on top, audio on the bottom."
+  },
+  "E8B06": {
+    "why": "`deviation ratio = Δf_max / f_max`\n\nDeviation is the one-sided value, 7.5 kHz, and the highest modulating frequency is 3.5 kHz.\n\n`7.5 kHz / 3.5 kHz = 2.143 ≈ 2.14`\n\nInverting the fraction gives about 0.47, which is the tempting wrong answer."
+  },
+  "E8B07": {
+    "why": "**OFDM** splits a stream of data across many closely spaced subcarriers, each carrying a small part of the total. Creating and separating those subcarriers is done with digital signal processing, and what they carry is data, so it is used for **digital modes**, including digitized voice and high-speed data networks.\n\nAmateurs are allowed to use it. Its peak-to-average ratio is high, which makes it a poor choice for squeezing the most out of very weak signals."
+  },
+  "E8B08": {
+    "why": "OFDM sends data on many subcarriers in parallel. Their spacing is chosen to equal the reciprocal of the symbol duration, which makes them **orthogonal**: although their spectra overlap, the receiver can separate each one without picking up its neighbors.\n\nThe exam says the frequencies are chosen to avoid intersymbol interference. Strictly, orthogonality prevents interference between subcarriers, while the long symbols (often with a guard interval) are what reduce intersymbol interference."
+  },
+  "E8B09": {
+    "why": "**Deviation ratio** is the maximum carrier frequency deviation divided by the highest audio modulating frequency:\n\n`deviation ratio = Δf_max / f_max`\n\nIt is the worst-case modulation index of a transmitter. For example, common amateur FM with 5 kHz deviation and 3 kHz audio has a ratio of about 1.67. The carrier's center frequency plays no part in it.",
+    "tip": "Modulation index uses the tone being sent; deviation ratio uses the maximums."
+  },
+  "E8B10": {
+    "why": "Multiplexing means sending several streams over one link. In **frequency division** multiplexing the available spectrum is divided into separate frequency slots, and each carries its own data stream at the same time, much as different broadcast stations share a band.\n\nJumping between frequencies over time is frequency hopping, and cutting data into packets is packet transmission."
+  },
+  "E8B11": {
+    "why": "In **time division** multiplexing, several signals take turns using the same channel. Each is assigned its own recurring time slot, and the receiver, synchronized to the slots, sorts the pieces back into separate streams. DMR digital voice does this with two time slots on one frequency.\n\nSeparating the streams by subcarrier frequency instead would be frequency division.",
+    "tip": "TDM shares time; FDM shares frequency."
+  }
+}

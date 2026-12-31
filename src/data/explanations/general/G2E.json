@@ -1,0 +1,48 @@
+{
+  "G2E01": {
+    "why": "**RTTY** (radioteletype) switches between two tones called mark and space. With **AFSK** (audio frequency shift keying), you feed those tones as audio into an SSB transmitter. By convention, this is done on **LSB**.\n\nLower sideband flips the audio frequencies on the air, so both stations must agree on the sideband or mark and space come out swapped. Most other digital modes use USB."
+  },
+  "G2E02": {
+    "why": "**VARA** is a software modem: a digital protocol that turns data into audio tones for a radio and handles error correction. It is widely used to carry **Winlink** messages (radio email) on HF and VHF.\n\nIt is not the moonbounce mode or a spotting network."
+  },
+  "G2E03": {
+    "why": "PACTOR and VARA are **error-checking** modes: the receiving station confirms each block of data, and anything damaged is sent again. Interference therefore shows up as **repeated retries or timeouts, long pauses, and sometimes no connection at all**."
+  },
+  "G2E04": {
+    "why": "FT8 stations take turns in fixed **15-second time slots**: one transmits while the other listens. To answer a CQ you must transmit in the **other slot**, when the caller is listening.\n\nYou also do not need to be on the caller’s exact audio frequency, since its software decodes the whole passband. Picking a clear spot in the waterfall (the scrolling display of signals) avoids colliding with others."
+  },
+  "G2E05": {
+    "why": "The weak-signal modes JT65, JT9, FT4 and FT8 are used on **upper sideband** on every band, including 40 and 80 meters where voice uses LSB. Because everyone uses the same sideband, tones appear the right way up and the software can decode them."
+  },
+  "G2E06": {
+    "why": "RTTY sends text by shifting between two frequencies, the **mark** and the **space**. The gap between them is the **shift**, and the usual amateur HF value is **170 Hz**.\n\nMuch wider shifts such as `850 Hz` were used in the past but take more spectrum."
+  },
+  "G2E07": {
+    "why": "FT8 transmissions start and stop on a shared schedule of 15-second slots. Your computer and the other station’s must agree on the time, to **within about 1 second**, or signals will not be decoded. Operators usually sync the clock over the internet or from GPS.\n\nNo special hardware modem is needed; a sound card connection to the radio is enough."
+  },
+  "G2E08": {
+    "why": "On 20 meters, digital operation gathers in the stretch from **14.070 to 14.100 MHz**, near the upper part of the CW and data portion of the band. Narrow modes such as PSK31, RTTY and FT8 are found there.\n\nThe frequencies near `14.230 MHz` and `14.325 MHz` are in the phone and image segment, where data is not permitted."
+  },
+  "G2E09": {
+    "why": "PACTOR works as a private, **two-station link**: one sends a block of data and the other acknowledges it or asks for it again. There is no place in that exchange for a third station, so **you cannot join** a contact already in progress. Wait until it ends."
+  },
+  "G2E10": {
+    "why": "A gateway station sits on a published frequency waiting for callers, and connects messages sent by radio to the wider email system. To use it, tune to that frequency and have your software **transmit a connect message** addressed to the gateway. The gateway answers and the two form a link."
+  },
+  "G2E11": {
+    "why": "**AREDN** turns modified commercial Wi-Fi equipment into a self-organizing network on amateur microwave bands. Each station (node) can relay for others, so the network covers an area without relying on the internet.\n\nThe point is **high-speed data**, such as video, voice and file sharing, during **emergencies and community events**."
+  },
+  "G2E12": {
+    "why": "**Winlink** is a worldwide system that lets hams send and receive **email by radio**, linked to internet email through gateway stations. It works on **HF and VHF**, and can run over **packet radio** as well as modes such as PACTOR and VARA.\n\nThe exam counts all these descriptions as correct. Strictly, packet is one of the ways Winlink can be carried, so calling Winlink “a form of packet radio” is a simplification."
+  },
+  "G2E13": {
+    "why": "A Winlink **Remote Message Server** (RMS) is the station that passes messages between radio users and the Winlink system, usually over the internet. Because it is the doorway between the two, it is also called a **gateway**.\n\nA Terminal Node Controller is the modem used for packet radio, not a server."
+  },
+  "G2E14": {
+    "why": "FSK signals carry data by jumping between two frequencies, and the decoder must interpret them exactly. It will print nonsense if **mark and space are swapped**, if the **baud rate** (symbols per second) is set wrong, or if you are on the **wrong sideband**, which itself flips mark and space. A signal can look well tuned in all three cases."
+  },
+  "G2E15": {
+    "why": "FT8 has agreed spots on each band so that stations can find each other. On 20 meters, radios are set to `14.074 MHz` on USB, and the FT8 signals sit in the roughly `3 kHz` above it: **about 14.074 to 14.077 MHz**.",
+    "tip": "FT8 on 20 meters: dial 14.074."
+  }
+}

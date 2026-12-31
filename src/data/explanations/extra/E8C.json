@@ -1,0 +1,50 @@
+{
+  "E8C01": {
+    "why": "**QAM** combines two carriers on the same frequency that are 90 degrees apart, called the I (in-phase) and Q (quadrature) carriers. Because they are at right angles they do not interfere, so each can be amplitude modulated with its own data.\n\nThe sum is a single signal whose amplitude and phase both vary. Each allowed combination stands for a group of bits, so one symbol can carry several bits."
+  },
+  "E8C02": {
+    "why": "A **symbol** is one distinct state of the transmitted signal, such as a particular tone, phase or amplitude. The symbol rate is how often the waveform changes state to convey information, measured in baud.\n\nIt is not the same as bit rate or character rate: if each symbol can take four states it carries 2 bits, so the bit rate is twice the symbol rate."
+  },
+  "E8C03": {
+    "why": "An abrupt change in a waveform spreads energy over a wide range of frequencies. Switching phase while the RF voltage is passing through zero avoids a sudden step in the signal, so fewer unwanted sidebands are produced and **bandwidth is minimized**.\n\nThis is the same idea as avoiding key clicks on CW: keep transitions smooth."
+  },
+  "E8C04": {
+    "why": "PSK31 sends data by reversing the carrier phase. Instead of flipping it abruptly, the transmitter shapes the amplitude with a **sinusoidal** (raised cosine) envelope that falls smoothly to zero at each phase reversal and rises again.\n\nWith no sharp edges there are few high-frequency components, so the signal stays very narrow. Straight-line (linear) ramps would still have corners that spread energy."
+  },
+  "E8C05": {
+    "why": "The exam uses a rule of thumb. For Morse code, the symbol rate in baud is about `0.8 × WPM`, and the bandwidth of a normally shaped keyed signal is about 5 times that.\n\n`baud = 0.8 × 13 = 10.4`\n\n`BW ≈ 5 × 10.4 = 52 Hz`\n\nIn short, bandwidth is about `4 × WPM`. The true figure depends on the rise and fall times of the keying.",
+    "tip": "CW bandwidth in Hz ≈ 4 × WPM."
+  },
+  "E8C06": {
+    "why": "FT8 uses frequency shift keying with **8 tones** spaced **6.25 Hz** apart, so the whole signal occupies about\n\n`8 × 6.25 Hz = 50 Hz`\n\nThat is why many FT8 stations fit side by side within a single SSB-width slice of a band. The 2.4 kHz figure is the passband of the SSB transceiver, not the width of one FT8 signal."
+  },
+  "E8C07": {
+    "why": "For frequency shift keyed data the exam formula is\n\n`BW = (K × shift) + B`\n\nwhere `B` is the symbol rate in baud and `K` is a constant of about 1.2.\n\n`K × shift = 1.2 × 4800 Hz = 5760 Hz`\n\n`BW = 5760 Hz + 9600 Hz = 15,360 Hz = 15.36 kHz`\n\nStopping after the first step gives 5.76 kHz, one of the wrong choices. The result is an engineering approximation.",
+    "tip": "FSK bandwidth = 1.2 × shift + baud."
+  },
+  "E8C08": {
+    "why": "**ARQ** stands for Automatic Repeat reQuest. The sender adds error-detecting information to each block. The receiver checks it, acknowledges good blocks, and asks for bad ones to be **retransmitted**.\n\nThis differs from forward error correction, where enough redundancy is sent in advance for the receiver to repair errors by itself. ARQ needs a two-way link.",
+    "tip": "ARQ: ask to repeat."
+  },
+  "E8C09": {
+    "why": "In **Gray code** each value differs from the next in only one bit. In ordinary binary, going from 3 (`011`) to 4 (`100`) changes three bits at once, and if they do not change at exactly the same instant a wrong value can be read.\n\nWith Gray code a misread between neighboring values costs only one bit. That is useful in rotary encoders and for arranging the points of a digital modulation constellation."
+  },
+  "E8C10": {
+    "why": "Bandwidth is set mainly by how many symbols are sent each second. A **more efficient digital code** uses fewer bits to represent the same information, for instance by giving common characters shorter codes, so more gets through at the same symbol rate.\n\nForward error correction does the opposite: it adds redundant bits to improve reliability. Higher converter resolution produces more data, not a faster link."
+  },
+  "E8C11": {
+    "why": "**Baud** is the unit of symbol rate: one baud is one symbol per second. So symbol rate and baud **are the same** thing.\n\nThe common confusion is with bits per second. Bit rate equals the symbol rate multiplied by the number of bits each symbol carries, so it matches the baud figure only when each symbol carries one bit. (Saying \"baud rate\" is strictly redundant.)"
+  },
+  "E8C12": {
+    "why": "A CW signal is a carrier switched on and off, which is a form of amplitude modulation. Its sidebands depend on how often the switching happens (**keying speed**) and how abruptly (**shape factor**, the rise and fall times). Faster sending or sharper edges both widen the signal.\n\nThe receiver's IF bandwidth and the output power do not change the width of what is transmitted, apart from distortion in an overdriven stage."
+  },
+  "E8C13": {
+    "why": "A **constellation diagram** plots each symbol as a point on the I and Q axes. The point's distance from the center is the signal amplitude, and its angle is the phase. The pattern therefore shows all the **phase and amplitude states** a symbol can take.\n\nQPSK shows four points at one amplitude in four phases; 16-QAM shows a grid of 16. Points that look smeared indicate noise or distortion."
+  },
+  "E8C14": {
+    "why": "Amateur mesh networks are computer networks, commonly built from modified Wi-Fi routers running on amateur frequencies. They use standard internet networking protocols, so each node is identified by an **Internet Protocol (IP) address** and ordinary network software works across the mesh.\n\nTalk groups belong to digital voice systems such as DMR."
+  },
+  "E8C15": {
+    "why": "A mesh network has no fixed central controller. Each node listens for neighbors and uses **discovery and link establishment protocols** to find them, form links, and work out routes. If a node appears or disappears, the network adjusts automatically.\n\nPacket digipeaters, by contrast, only repeat along a path that the sender typically specifies."
+  }
+}

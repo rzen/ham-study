@@ -1,0 +1,43 @@
+{
+  "E3C01": {
+    "why": "A **solar flare** releases a burst of X-rays and ultraviolet light that reaches Earth in about 8 minutes. The X-rays sharply increase ionization in the **D region** on the sunlit side, which absorbs HF signals. The result is a sudden blackout lasting minutes to hours.\n\nA coronal mass ejection is different: its material takes one to several days to arrive and causes geomagnetic storms.",
+    "tip": "Flare = fast blackout; CME = delayed storm."
+  },
+  "E3C02": {
+    "why": "The **K-index** measures how much the Earth's magnetic field has been disturbed over a 3-hour period, on a scale of 0 to 9. The **A-index** is a daily figure derived from the same measurements on a linear scale.\n\nRising values therefore mean **increasing geomagnetic disturbance**, which tends to degrade HF. Solar UV output is tracked by the solar flux index instead."
+  },
+  "E3C03": {
+    "why": "Geomagnetic disturbance sends more charged particles into the atmosphere in the ring-shaped **auroral ovals** around the magnetic poles. The extra ionization at low altitude absorbs HF energy.\n\nA path that passes **through the auroral oval**, such as many polar routes, therefore suffers most. Paths that stay at low latitudes are affected much less."
+  },
+  "E3C04": {
+    "why": "The Sun's magnetic field is carried outward by the solar wind as the **interplanetary magnetic field (IMF)**. `Bz` is its component along the **north-south** axis: the sign tells which way it points and the size tells how strong it is.\n\nIt is measured by spacecraft upstream of Earth and is not a measure of the Earth's own field.",
+    "tip": "z is the north-south axis."
+  },
+  "E3C05": {
+    "why": "The Earth's magnetic field on the side facing the Sun points **northward**. When the interplanetary field points **southward** (negative `Bz`), the two are opposed and can connect with each other, letting solar wind energy and particles into the magnetosphere.\n\nWith a northward `Bz` the Earth's field deflects most of it.",
+    "tip": "South is trouble."
+  },
+  "E3C06": {
+    "why": "The atmosphere's density, and so its refractive index, decreases with height. This bends VHF/UHF waves slightly downward, so they reach a little past what you could see.\n\nThe usual model treats the Earth as having `4/3` of its real radius. Horizon distance grows with the square root of radius, and `√(4/3) = 1.155`, so the radio horizon is about **15 percent farther**."
+  },
+  "E3C07": {
+    "why": "Solar flares are classified by their peak X-ray output using the letters **A, B, C, M, X**, from weakest to strongest. Each letter is ten times the one before, so **class X** is the most intense. There is no class Z.",
+    "tip": "A, B, C, then M for medium-large and X for extreme."
+  },
+  "E3C08": {
+    "why": "NOAA rates geomagnetic storms on a **G scale** from G1 (minor) to **G5 (extreme)**.\n\nThe other choices are letters and numbers from the solar flare X-ray scale (B, M and X classes), which rates flares, not geomagnetic storms.",
+    "tip": "G for geomagnetic."
+  },
+  "E3C09": {
+    "why": "Networks such as the Reverse Beacon Network and PSK Reporter collect automatic reception reports from receivers running decoding software. Software can identify callsigns and measure signal strength from **CW and digital-mode signals**, showing which paths are open right now.\n\nThey do not measure solar flux or magnetic data; those come from observatories."
+  },
+  "E3C10": {
+    "why": "`304A` means a wavelength of **304 angstroms** (30.4 nm), an **ultraviolet** emission from ionized helium on the Sun. It indicates solar radiation that helps ionize the F region, and it tracks with the **solar flux index**.\n\nThe number is a wavelength, not a frequency in GHz or an angle on the Sun."
+  },
+  "E3C11": {
+    "why": "**VOACAP** (Voice of America Coverage Analysis Program) predicts **HF** ionospheric propagation. Given the two locations, time, month, solar activity, power and antennas, it estimates the MUF, signal strength and reliability for a path on each band.\n\nIt is not a circuit or impedance calculator, despite \"AC\" appearing in the name."
+  },
+  "E3C12": {
+    "why": "A solar flare can come with intense **radio bursts**, and solar eruptions disturb the ionosphere and magnetosphere, so noise can rise suddenly across much of the HF spectrum. A broad, abrupt change like this points to a **solar event**: a flare or a coronal mass ejection.\n\nTemperature inversions affect VHF and higher, not HF noise. In practice, a CME impact more typically shows up as a geomagnetic storm with absorption and unstable signals."
+  }
+}

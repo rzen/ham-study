@@ -1,0 +1,68 @@
+---
+import { withBase } from '../../lib/url';
+import type { GetStaticPaths } from 'astro';
+import { rules } from '../../data';
+import Base from '../../layouts/Base.astro';
+import { officialUrl, sectionHref } from '../../lib/cite';
+
+export const getStaticPaths = (() =>
+  rules.sections.map((s, i) => ({
+    params: { section: s.id },
+    props: { section: s, previous: rules.sections[i - 1], next: rules.sections[i + 1] },
+  }))) satisfies GetStaticPaths;
+
+const { section, previous, next } = Astro.props;
+const appendix = !section.subpart;
+const heading = appendix ? section.title : `§ ${section.id} ${section.title}`;
+const official = appendix ? 'https://www.ecfr.gov/current/title-47/part-97' : officialUrl(section.id);
+---
+
+<Base title={`${heading} · Ham Study`}>
+  <nav class="flex flex-wrap gap-x-4">
+    <a class="callsign hover:underline" href={withBase('/rules/')}>&larr; Part 97 contents</a>
+    <a class="callsign hover:underline" href={withBase('/extra/')}>Back to studying</a>
+  </nav>
+  <h1 class="mt-3 text-2xl font-semibold tracking-tight">{heading}</h1>
+  <p class="mt-1 text-sm text-muted">As of {rules.asOf}. <a class="link" href={official}>Official text on eCFR</a></p>
+
+  <div class="mt-4">
+    {
+      section.blocks.map((block) => {
+        if (block.type === 'p')
+          return (
+            <p class="rule-p" id={block.anchor} style={`margin-left:${Math.max(block.level - 1, 0) * 1.1}rem`}>{block.runs.map((r) => (typeof r === 'string' ? r : <em>{r.i}</em>))}</p>
+          );
+        if (block.type === 'table')
+          return (
+            <div class="rule-table" tabindex="0" role="region" aria-label="Table">
+              <table>
+                <thead>
+                  {block.head.map((row) => (
+                    <tr>{row.map((c) => (<th colspan={c.colspan} rowspan={c.rowspan}>{c.text}</th>))}</tr>
+                  ))}
+                </thead>
+                <tbody>
+                  {block.body.map((row) => (
+                    <tr>{row.map((c) => (<td colspan={c.colspan} rowspan={c.rowspan}>{c.text}</td>))}</tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
+        if (block.type === 'note')
+          return (
+            <aside class="panel mt-4 text-sm">
+              {block.title && <p class="callsign">{block.title}</p>}
+              {block.paragraphs.map((p) => (<p class="mt-1">{p}</p>))}
+            </aside>
+          );
+        return <p class="mt-4 text-sm text-muted">{block.text}</p>;
+      })
+    }
+  </div>
+
+  <nav class="mt-8 flex justify-between gap-4 border-t border-line pt-3 text-sm" aria-label="Sections">
+    <span>{previous && <a class="link" href={withBase(sectionHref(previous.id))}>&larr; {previous.id}</a>}</span>
+    <span>{next && <a class="link" href={withBase(sectionHref(next.id))}>{next.id} &rarr;</a>}</span>
+  </nav>
+</Base>

@@ -1,0 +1,74 @@
+{
+  "G1B01": {
+    "why": "An antenna structure taller than **200 feet** (60.96 meters) above ground is a potential hazard to aircraft, so it requires notifying the FAA and registering with the FCC.\n\nBelow that height no notification is needed, **unless** the structure is near a public use airport, where lower limits can apply. That is why the question specifies a site away from airports.",
+    "refs": [
+      "97.15(a)"
+    ]
+  },
+  "G1B02": {
+    "why": "A beacon transmits on its own over and over, so each one permanently occupies a bit of spectrum. The rules therefore allow no more than **one beacon signal at a time in any one band from the same station location**.\n\nThere is no national beacon organization that must coordinate the frequency, and no requirement to publish it online or in a periodical.",
+    "refs": [
+      "97.203(b)"
+    ]
+  },
+  "G1B03": {
+    "why": "A **beacon** is like a lighthouse for radio: it transmits regularly from a known place so others can tell whether signals are getting through. The FCC defines its purpose as observation of **propagation and reception**, or related experiments. Propagation means how radio waves travel to distant places.\n\nIdentifying repeaters and sending bulletins are not what makes a station a beacon.",
+    "refs": [
+      "97.3(a)(9)"
+    ]
+  },
+  "G1B04": {
+    "why": "Amateurs generally may not retransmit other radio services, but there is an exception: **weather and propagation forecasts from US government stations** may be passed along, occasionally, as part of normal ham communication, not on a regular schedule.\n\nThe others are prohibited. Stations must be identified, so there is no 10-second unidentified test. Only auxiliary, repeater and space stations may automatically retransmit other hams, and messages encoded to hide their meaning are banned.",
+    "refs": [
+      "97.113(c)",
+      "97.113(d)",
+      "97.119(a)",
+      "97.113(a)(4)"
+    ]
+  },
+  "G1B05": {
+    "why": "Ham radio is normally two-way, and one-way transmissions are allowed only for listed purposes. One of them is helping people **learn or improve their International Morse code**.\n\nUnidentified transmissions are never permitted, however short. Regularly offering equipment for sale is also prohibited: you may tell other hams about ham gear for sale or trade only if you do not do it on a regular basis.",
+    "refs": [
+      "97.111(b)(5)",
+      "97.119(a)",
+      "97.113(a)(3)(ii)"
+    ]
+  },
+  "G1B06": {
+    "why": "This is the FCC policy known as **PRB-1**. State and local governments may regulate amateur antennas, for example for safety or appearance, but they may not effectively shut amateur radio out. Their rules must **reasonably accommodate** amateur communications and be the **minimum practical** regulation needed to achieve a legitimate purpose.\n\nFederal rules do not wipe out local authority entirely, and there is no 50-foot visibility test.",
+    "tip": "PRB-1: reasonable accommodation, minimum regulation.",
+    "refs": [
+      "97.15(b)"
+    ]
+  },
+  "G1B07": {
+    "why": "Abbreviations and procedural signals are everyday tools of ham radio, such as `CQ`, `DE`, `73` or Q signals. What the rules forbid is using codes **to obscure the meaning** of a message. A widely understood abbreviation saves time without hiding anything, so it is fine.\n\nPart 97 does not contain an approved list of abbreviations.",
+    "refs": [
+      "97.113(a)(4)"
+    ]
+  },
+  "G1B08": {
+    "why": "Amateurs may talk with hams in other countries by default. The exception is a country whose government has **notified the ITU** (International Telecommunication Union, the UN agency that coordinates radio) that it objects.\n\nNo third-party agreement is needed for ordinary contacts between hams; those agreements matter only when passing messages for non-licensed people. UN or IARU membership plays no part.",
+    "refs": [
+      "97.111(a)(1)"
+    ]
+  },
+  "G1B09": {
+    "why": "An automatically controlled beacon runs with no operator watching, so it is confined to specific segments. On HF the only one is on 10 meters: **28.20 to 28.30 MHz**.\n\nThe other permitted places are on 6 meters and higher frequencies. Low power or Morse code does not let a beacon run unattended anywhere else.",
+    "refs": [
+      "97.203(d)"
+    ]
+  },
+  "G1B10": {
+    "why": "A beacon's job is to show whether a path is open, and it transmits repeatedly without anyone on the other end. The rules cap its transmitter power at **100 watts**. A modest signal makes a more informative propagation test and causes less interference.",
+    "refs": [
+      "97.203(c)"
+    ]
+  },
+  "G1B11": {
+    "why": "Part 97 cannot spell out every situation, so it requires stations to be run according to **good engineering and good amateur practice** wherever no specific rule applies. Because this is an FCC rule, the **FCC** is the authority that decides what meets that standard.\n\nThe rule text itself sets out only the requirement; the IEEE and ITU do not judge how your station complies with Part 97.",
+    "refs": [
+      "97.101(a)"
+    ]
+  }
+}

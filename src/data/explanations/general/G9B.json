@@ -1,0 +1,40 @@
+{
+  "G9B01": {
+    "why": "A **random wire** is a length of wire that is not cut to any particular resonant length. Connected straight to the transmitter, with no feed line, the radiating antenna effectively begins **in your station**.\n\nSo equipment, cables and microphone can carry significant RF current, which may cause RF burns, distorted audio or misbehaving electronics. A good RF ground or counterpoise helps."
+  },
+  "G9B02": {
+    "why": "A quarter-wave vertical with flat, horizontal radials has a feed point impedance of roughly 35 ohms. **Sloping the radials downward** raises it, and at around 45 degrees it is close to **50 ohms**, a good match for coax.\n\nSloping them upward goes the wrong way, lowering the impedance."
+  },
+  "G9B03": {
+    "why": "A vertical antenna looks the same from every compass direction, so it radiates equally all around the horizon: **omnidirectional in azimuth** (azimuth means compass direction).\n\nThat does not make it isotropic. An isotropic antenna radiates equally in every direction including straight up, while a vertical radiates very little off its tip."
+  },
+  "G9B04": {
+    "why": "A dipole radiates most strongly **broadside** (at right angles) to the wire and very little off its ends. Seen in a plane that includes the wire, that traces a **figure-eight** with one lobe on each side."
+  },
+  "G9B05": {
+    "why": "A horizontal antenna's pattern includes reflections from the ground beneath it. When the dipole is **lower than a half wavelength**, much of its energy goes upward at steep angles, and at those high angles the signal is **nearly the same in all compass directions**.\n\nThe familiar figure-eight with weak ends shows up mainly at low angles from a higher antenna."
+  },
+  "G9B06": {
+    "why": "A ground-mounted vertical uses the earth as its other half, and soil is a poor, lossy conductor. Radial wires give the return current a low-resistance path, so they go **on the ground or just below the surface**, spreading out from the base.\n\nElevated radials are a different design, used with a vertical whose feed point is raised."
+  },
+  "G9B07": {
+    "why": "The ground acts like a mirror, forming an \"image\" antenna below the real one with opposite current. As a horizontal dipole gets very close to the ground, the image's field increasingly cancels the antenna's own, and the **feed point impedance falls**.\n\nAt greater heights the impedance swings above and below its free-space value of about 73 ohms, so the steady drop applies to the low heights in this question."
+  },
+  "G9B08": {
+    "why": "A half-wave dipole has **maximum current and minimum voltage** at its center, and little current but high voltage at its ends. Impedance is voltage divided by current.\n\nSo it is lowest at the center (about 73 ohms in free space) and **rises steadily** toward the ends, reaching thousands of ohms."
+  },
+  "G9B09": {
+    "why": "A vertical antenna sends strong current into the lossy earth near its base, and vertically polarized waves lose more energy in the ground. A **horizontally polarized** antenna, such as a dipole up in the air, couples less power into the soil, so it has **lower ground losses**.\n\nIt also needs no radial system, but that is not the same as having shorter radials."
+  },
+  "G9B10": {
+    "why": "A practical rule for a half-wave wire dipole, which includes a small shortening for end effects:\n\n`length (feet) = 468 / f (MHz)`\n\n`468 / 14.250 = 32.8 ft`\n\nThat rounds to **33 feet**, total end to end, about 16.5 feet on each side of the center.",
+    "tip": "Half wave: 468 ÷ MHz."
+  },
+  "G9B11": {
+    "why": "Use the half-wave dipole rule:\n\n`length (feet) = 468 / f (MHz)`\n\n`468 / 3.550 = 131.8 ft`\n\nThat rounds to **132 feet**. It is about four times the length of a 20-meter dipole, since the frequency is about one quarter as high."
+  },
+  "G9B12": {
+    "why": "A quarter-wave monopole is half the length of a half-wave dipole, so the rule becomes:\n\n`length (feet) = 234 / f (MHz)`\n\n`234 / 28.5 = 8.2 ft`\n\nThat rounds to **8 feet**. 16 feet would be a half wave.",
+    "tip": "Quarter wave: 234 ÷ MHz."
+  }
+}

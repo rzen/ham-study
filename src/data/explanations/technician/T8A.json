@@ -1,0 +1,39 @@
+{
+  "T8A01": {
+    "why": "**Amplitude modulation** carries information by varying a signal's strength. **Single sideband (SSB)** is AM with parts removed: ordinary AM sends a carrier plus two mirror-image sidebands, and SSB sends just one sideband. That saves power and space.\n\nPhase shift keying changes the signal's phase instead."
+  },
+  "T8A02": {
+    "why": "VHF packet radio sends digital data as audio tones through an ordinary **FM** radio. FM and **PM** (phase modulation) are closely related, and both vary the angle of the signal rather than its strength.\n\nThis lets everyday 2-meter FM equipment be used for data."
+  },
+  "T8A03": {
+    "why": "**SSB** puts all its power into one narrow sideband with the voice information. The receiver can use a narrow filter that lets in less noise, so weak voices can be understood over much greater distances than with FM.\n\nFM is clearer for strong local signals but fades into noise sooner."
+  },
+  "T8A04": {
+    "why": "Voice repeaters on VHF and UHF use **FM** (or the closely related **PM**). It gives clear audio and resists static when signals are reasonably strong, which suits local coverage through a repeater. SSB is used on these bands mainly for direct long-distance contacts."
+  },
+  "T8A05": {
+    "why": "**Bandwidth** is how much of the radio spectrum a signal occupies. **CW** (Morse code) is just a carrier switched on and off, so it takes only about 150 Hz. SSB voice needs about 3 kHz, FM voice roughly 10 to 15 kHz, and slow-scan TV about as much as SSB voice."
+  },
+  "T8A06": {
+    "why": "By long-standing convention, voice on the higher bands, including **10 meters, VHF and UHF**, uses **upper sideband (USB)**. Both stations must use the same sideband or the voice sounds garbled.\n\nThe habit is different on 160, 80 and 40 meters, where lower sideband is normal.",
+    "tip": "Above 9 MHz, use upper; below, lower (60 meters is an exception: upper)."
+  },
+  "T8A07": {
+    "why": "An SSB voice signal is about 3 kHz wide, while FM voice takes roughly 10 to 15 kHz. **Narrower** means more stations fit in the same band and less noise gets into the receiver.\n\nSSB is actually harder to tune: slightly off and voices sound too high or too low."
+  },
+  "T8A08": {
+    "why": "SSB sends one copy of the voice frequencies, and speech is understandable using a range up to about 3,000 Hz. So the signal occupies about **3 kHz**. Ordinary AM, with two sidebands, needs about twice that: 6 kHz."
+  },
+  "T8A09": {
+    "why": "An FM signal swings above and below its center frequency as you talk, so it needs far more room than the voice itself. A typical repeater signal occupies **about 10 to 15 kHz**, several times the 3 kHz of SSB.\n\nAbout 150 kHz is the neighborhood of broadcast FM stations, not ham repeaters."
+  },
+  "T8A10": {
+    "why": "Moving color pictures carry far more information every second than a voice, so they need much more bandwidth. Amateur fast-scan TV in AM form uses the same kind of signal as old analog broadcast television, with channels **about 6 MHz** wide. That is why it is found on the 70-centimeter band and higher."
+  },
+  "T8A11": {
+    "why": "**CW** only switches a carrier on and off to form dots and dashes. Because that switching is slow compared with speech, the signal is very narrow, **about 150 Hz**. This is why CW filters can cut out most noise and why CW works well with weak signals."
+  },
+  "T8A12": {
+    "why": "FM receivers have a **capture effect**: when two signals arrive on one frequency, the stronger one takes over and the weaker is suppressed or both turn into noise. So you hear **only one at a time**. With SSB you can often hear several voices together and pick one out.\n\nFM audio quality is good and FM is easy to tune."
+  }
+}

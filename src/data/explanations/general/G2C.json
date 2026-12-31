@@ -1,0 +1,41 @@
+{
+  "G2C01": {
+    "why": "In **full break-in** (QSK), the radio switches between transmit and receive so quickly that you can hear the band in the tiny gaps between your dots and dashes. The other operator can interrupt you mid-word, and you hear it right away.\n\nThe prosign “BK” is something you send; it is not what full break-in means."
+  },
+  "G2C02": {
+    "why": "`QRS` is the Q signal for “send more slowly”. With a question mark it asks “shall I send slower?”, and hearing it is your cue to **slow down** so the other operator can copy you.\n\nThe opposite is `QRQ`, send faster.",
+    "tip": "QRS: S for Slower."
+  },
+  "G2C03": {
+    "why": "A plain “K” means “go ahead, anyone”. Adding the N, **KN**, means “go ahead, but only the station I am talking to”: the operator is listening for a specific station or stations and is not asking others to join.",
+    "tip": "KN: K, but Not everyone."
+  },
+  "G2C04": {
+    "why": "`QRL` means “I am busy”, and with a question mark it asks **“are you busy?”**, in practice “is this frequency in use?”. Send it, with your call sign, before calling CQ so you do not land on a contact you cannot fully hear.",
+    "tip": "QRL: is anyone Running on this Line?"
+  },
+  "G2C05": {
+    "why": "Sending speed tells others what you can understand. Answer a CQ at the fastest speed you can copy comfortably, but **no faster than the station calling**, because that speed is what its operator chose and can be expected to handle. If they sent slowly, reply slowly.\n\nThere is no required standard calling speed."
+  },
+  "G2C06": {
+    "why": "When two signals are close in frequency you hear a “beat” note equal to their difference. As the difference shrinks, the beat slows, and at zero the two match.\n\nSo **zero beat** means setting your transmit frequency to the frequency of the station you are hearing, so it finds your reply where it is listening. It has nothing to do with sending speed."
+  },
+  "G2C07": {
+    "why": "**RST** rates Readability, Strength and Tone. Extra letters can be appended to flag a problem with the signal. **C** stands for **chirp**: the pitch shifts each time the key is pressed, usually because the transmitter’s frequency is unstable.\n\nFor comparison, a “K” added to the report means key clicks.",
+    "tip": "C for Chirp."
+  },
+  "G2C08": {
+    "why": "A **prosign** is a short Morse procedure signal, usually two letters sent run together. **AR** marks the end of a message.\n\n`SK` ends the whole contact, `BK` is a break or quick turnover, and `KN` invites only a specific station to transmit.",
+    "tip": "AR: All Received, the message ends here."
+  },
+  "G2C09": {
+    "why": "`QSL` means **“I have received and understood”** (with a question mark, “can you confirm receipt?”). It is also why the postcards hams exchange to confirm contacts are called QSL cards."
+  },
+  "G2C10": {
+    "why": "`QRN` means **“I am troubled by static”**: natural noise such as lightning crashes. Its neighbor `QRM` means interference from other stations.",
+    "tip": "N for Natural noise, M for Man-made."
+  },
+  "G2C11": {
+    "why": "`QRV` means **“I am ready”**: ready to receive or to go ahead. Sent as `QRV?`, it asks “are you ready?”"
+  }
+}

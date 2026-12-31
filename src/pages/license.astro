@@ -1,0 +1,14 @@
+---
+import { withBase } from '../lib/url';
+import license from '../../LICENSE?raw';
+import Base from '../layouts/Base.astro';
+
+const [title, ...paragraphs] = license.trim().split(/\n\s*\n/);
+---
+
+<Base title="License · Ham Study">
+  <a class="callsign hover:underline" href={withBase('/')}>&larr; Ham Study</a>
+  <h1 class="mt-3 text-2xl font-semibold tracking-tight">{title}</h1>
+  {paragraphs.map((p) => <p class="mt-4 leading-relaxed">{p.replace(/\n/g, ' ')}</p>)}
+  <p class="mt-6 text-muted">This covers the site's own code and original content. Third-party data keeps its own terms; see <a class="link" href={withBase('/acknowledgements/')}>Acknowledgements</a>.</p>
+</Base>

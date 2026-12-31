@@ -1,0 +1,45 @@
+{
+  "E4E01": {
+    "why": "An **automatic notch filter** looks for steady tones and removes them. That is ideal for an unwanted carrier heard during voice reception, but a CW signal is itself a steady tone while the key is down. The filter cannot tell which carrier you want, so it may **remove the CW signal too**.\n\nWhen copying CW, turn it off or use a manual notch."
+  },
+  "E4E02": {
+    "why": "Digital noise reduction uses DSP to tell wanted speech or tones apart from noise, based on their statistical character, and suppresses what looks like noise. It can often help with steady **broadband hiss**, **ignition** pulses and **power line** noise, so all of these apply.\n\nResults vary, and heavy settings can make audio sound watery or hollow."
+  },
+  "E4E03": {
+    "why": "A **noise blanker** watches for short, sharp pulses much stronger than the signal and briefly mutes the receiver during each one. It suits **impulse noise** such as ignition spikes.\n\nBroadband hiss is continuous, so there is no brief instant to blank; that calls for noise reduction or a narrower filter. Hum and buzz from audio or power problems are not short isolated pulses either."
+  },
+  "E4E04": {
+    "why": "Conducted noise travels along wires. A **ferrite choke** on the charging system leads adds impedance to high-frequency noise currents, which impedes them while the DC charging current passes essentially unaffected.\n\nA capacitor in **series** would block the DC and stop the battery from charging, and a high-pass filter in the radio's power lead would block its DC supply."
+  },
+  "E4E05": {
+    "why": "A running motor's sparking and switching put RF noise onto its power cord, which then radiates. A **brute-force AC-line filter** (series inductors with capacitors to ground, built to carry the motor's current) placed in the power leads keeps that noise off the house wiring while passing 60 Hz.\n\nA high-pass filter would do the reverse, blocking the 60 Hz power and passing the RF."
+  },
+  "E4E06": {
+    "why": "Network equipment is full of high-speed digital clocks and switching circuits, and the cables attached to it can act as antennas. The result in a receiver is carriers at **specific frequencies**, sometimes clean and sometimes carrying data modulation, which may drift or change with network activity.\n\nTurning equipment or cables off one at a time helps find the source."
+  },
+  "E4E07": {
+    "why": "Shielding works when the currents on the inner conductors and the shield are equal and opposite, so their fields cancel. **Common-mode current** flows the same direction on the shield and conductors together. Nothing cancels it, so the cable behaves as an antenna, radiating noise or picking it up.\n\nLow-inductance grounds and braided shields are normally good practice."
+  },
+  "E4E08": {
+    "why": "**Common-mode current** flows in the same direction and in step on all the conductors of a cable, returning by some other path such as ground. That lets the whole cable act as one antenna.\n\nDifferential-mode current is the normal signal: equal and opposite on a pair of conductors, so the fields largely cancel.",
+    "tip": "Common mode: all together. Differential: opposite."
+  },
+  "E4E09": {
+    "why": "A noise blanker decides what to mute by looking for sharp peaks, usually over a wide bandwidth. **Strong signals** nearby can have peaks that trigger it, and chopping the receiver on and off modulates whatever is being received. That creates distortion and splatter that sound like **spurious emissions** from the other station.\n\nIf a strong signal seems dirty, switch the blanker off before blaming it."
+  },
+  "E4E10": {
+    "why": "Anything that makes intermittent electrical arcs or unstable discharges on the AC line can produce loud roaring or buzzing interference. **Thermostat contacts**, a faulty **doorbell transformer** and a failing **illuminated sign** are all known sources, so each of them qualifies.\n\nIt may come from a neighbor's home, and a portable receiver helps track it down."
+  },
+  "E4E11": {
+    "why": "A corroded joint between two pieces of metal behaves like a crude diode, which is nonlinear. Strong local AM broadcast signals induced in the metal **mix** in that joint, and the metal then **reradiates** the sum and difference products on MF and HF. This is often called the rusty bolt effect.\n\nThe mixing happens outside your receiver, so receiver filtering cannot remove products that land on your frequency."
+  },
+  "E4E12": {
+    "why": "A **switch-mode power supply** chops current on and off at a fixed rate, typically tens to hundreds of kilohertz. Such a sharp waveform is rich in harmonics, which appear as carriers or buzzing signals **spaced by the switching frequency** across a wide range.\n\nElectric fences make periodic clicks, not a comb of evenly spaced carriers."
+  },
+  "E4E13": {
+    "why": "The **single point ground panel** is where every cable entering the station passes and where their protectors share one ground reference. Putting the AC surge protector there lets the power wiring be clamped to the same potential as the antenna, rotator and other lines during a surge.\n\nMounted elsewhere, it would let a voltage difference develop between the AC line and everything else, pushing current through your equipment."
+  },
+  "E4E14": {
+    "why": "Lightning damages equipment mainly through **voltage differences** between the cables connected to it. A single point ground panel gives every protector the same reference, so when a surge arrives they act together and all lines rise and fall together.\n\nThe keyed wording, that the protectors activate at the same time, is a simplification: the practical goal is to keep everything at nearly the same potential."
+  }
+}

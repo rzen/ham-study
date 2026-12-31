@@ -1,0 +1,37 @@
+{
+  "G6B01": {
+    "why": "Ferrite is a ceramic made from iron oxide mixed with other metal oxides. The recipe, called the **mix**, decides how strongly it magnetizes and how much energy it loses at each frequency. That is why cores are sold by mix number: one suits HF, another VHF.\n\nSize and shape affect inductance and power handling, but the frequency behavior comes from the material."
+  },
+  "G6B02": {
+    "why": "**MMIC** stands for **Monolithic Microwave Integrated Circuit**. *Monolithic* means built on a single piece of semiconductor, and *microwave* refers to the very high frequencies it is made for.\n\nMMICs are commonly small ready-made amplifier blocks for UHF and microwave equipment."
+  },
+  "G6B03": {
+    "why": "**CMOS** logic uses pairs of complementary field-effect transistors, arranged so that one of each pair is off whenever the circuit is sitting still. Almost no current flows except during switching, giving **low power consumption**.\n\nTTL uses bipolar transistors that draw current continuously. Neither is a way to handle high power.",
+    "tip": "CMOS sips power."
+  },
+  "G6B04": {
+    "why": "A **BNC** is the small twist-and-lock (bayonet) coax connector common on test equipment. A 50-ohm BNC keeps SWR low, meaning little signal is reflected at the connector, up to roughly **4 GHz**.\n\nAbove that, the slight gap and play in the bayonet fit matter more, and threaded connectors are preferred."
+  },
+  "G6B05": {
+    "why": "A **toroid** is a doughnut-shaped core. Each benefit listed is real: ferrite greatly increases inductance for a given number of turns; the ferrite mix can be chosen to suit a particular frequency range; and the closed ring keeps most of the magnetic field **inside the core**, so it couples little into nearby parts.\n\nSo all the choices are correct."
+  },
+  "G6B06": {
+    "why": "An **operational amplifier** takes a smoothly varying voltage and produces an amplified, smoothly varying voltage, so it is an **analog** device. Digital circuits work only with distinct on and off states.\n\nOp-amps are widely used for audio amplifiers and active filters."
+  },
+  "G6B07": {
+    "why": "The **type N** is a sturdy threaded RF connector with a gasket that keeps out moisture, and it works well up to about **10 GHz**. That makes it popular for outdoor VHF, UHF and microwave antenna connections.\n\nThe small bayonet connector is the BNC, and type N is a different design from the PL-259, not a plated version of it.",
+    "tip": "N: weather resistant, to 10 GHz."
+  },
+  "G6B08": {
+    "why": "An **LED** (light-emitting diode) gives off light when current flows through it in the **forward** direction: electrons and holes combine at the junction and release energy as light.\n\nReverse biased, it passes essentially no current and stays dark. A series resistor is normally used to limit the forward current."
+  },
+  "G6B10": {
+    "why": "**Common-mode** current is unwanted RF that flows along the outside of the coax shield, turning the cable into part of the antenna. A ferrite slipped over the cable makes that path act like it has a large **impedance** (opposition to AC) inserted in it, so less current flows.\n\nThe wanted signal inside the coax is unaffected, because its magnetic fields cancel outside the cable."
+  },
+  "G6B11": {
+    "why": "**SMA** connectors are **small threaded** RF connectors that work up to **several GHz** and beyond. The screw-on fit gives a solid, repeatable connection at high frequencies. Many handheld radios use one for the antenna.\n\nThe name has nothing to do with adapting between other types or with serial data access."
+  },
+  "G6B12": {
+    "why": "The **RCA phono** plug is the familiar push-in connector from home audio. It is cheap and fine for audio, control lines and DC, so transceivers often use it for jobs such as keying an external amplifier.\n\nPL-259, BNC and type N are coax connectors meant for radio-frequency signals."
+  }
+}

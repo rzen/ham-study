@@ -1,0 +1,41 @@
+{
+  "T6B01": {
+    "why": "A diode needs a small voltage across it before it conducts well, and loses that much while conducting. This **forward voltage drop** depends on how the diode is made: typically about 0.6 to 0.7 V for silicon, noticeably less for Schottky and germanium diodes, and more for LEDs. It is normal, not a fault."
+  },
+  "T6B02": {
+    "why": "A **diode** is a one-way valve for electricity: it conducts when voltage is applied in one direction and blocks it in the other. That is why diodes are used to turn AC into DC. A fuse conducts both ways until too much current melts it."
+  },
+  "T6B03": {
+    "why": "In a **transistor**, a small signal on one terminal controls a much larger current between the other two. Drive it fully on or fully off and it acts as a switch with no moving parts. A potentiometer is a hand-adjusted resistor; varistors and thermistors change resistance with voltage and temperature."
+  },
+  "T6B04": {
+    "why": "A **transistor** can be built as a sandwich of three semiconductor regions, arranged N-P-N or P-N-P. A semiconductor is a material, such as silicon, between a conductor and an insulator. Triodes and pentodes also amplify, but they are vacuum tubes, not semiconductor layers."
+  },
+  "T6B05": {
+    "why": "The **field-effect transistor** (FET) names its three terminals gate, drain and source. Voltage on the gate creates an electric field that controls the current between source and drain. A bipolar junction transistor uses the names base, collector and emitter.",
+    "tip": "FET: gate, drain, source. BJT: base, collector, emitter."
+  },
+  "T6B06": {
+    "why": "A diode only works one way round, so its package has to show which lead is which. The usual mark is a **stripe** or band printed around the body next to the **cathode** end. It matches the bar in the diode's schematic symbol.",
+    "tip": "Stripe = bar in the symbol = cathode."
+  },
+  "T6B07": {
+    "why": "An LED is a diode that gives off light when current flows through it in the **forward** direction, from anode to cathode. Electrons crossing the junction give up energy as light. Connected backwards, it blocks the current and stays dark."
+  },
+  "T6B08": {
+    "why": "**FET** stands for Field Effect Transistor. The name describes how it works: the electric **field** from the voltage on its gate controls the current flowing through the device."
+  },
+  "T6B09": {
+    "why": "A diode has two electrodes, the **anode** and the **cathode**. Conventional current flows easily from anode to cathode and is blocked the other way. Source, drain and gate belong to FETs; base belongs to bipolar transistors."
+  },
+  "T6B10": {
+    "why": "**Power gain** means the output signal has more power than the input. A **transistor** can do this by using a weak signal to control energy drawn from a power supply.\n\nA transformer can raise voltage, but its current drops to match, so power does not increase. Resistors only lose power."
+  },
+  "T6B11": {
+    "why": "**Gain** is how much bigger the output is than the input, a ratio of output to input. It can be stated for **voltage, current or power**, so each description is a valid kind of gain. In radio it is often given in decibels."
+  },
+  "T6B12": {
+    "why": "A **bipolar junction transistor** has an **emitter**, a **base** and a **collector**. A small current into or out of the base controls a much larger current flowing between emitter and collector.",
+    "tip": "BJT = EBC."
+  }
+}

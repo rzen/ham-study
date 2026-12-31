@@ -1,0 +1,37 @@
+{
+  "G3C01": {
+    "why": "The ionosphere is made of layers, named from the bottom up: **D, E, F1, F2**. The **D region** is the lowest, very roughly 30 to 55 miles (50 to 90 km) above the ground. It mostly absorbs signals rather than returning them.",
+    "tip": "Alphabetical order is height order."
+  },
+  "G3C02": {
+    "why": "The higher the frequency, the less the ionosphere bends a wave. For a given angle at which the wave hits it, there is a top frequency that still comes back: **the highest frequency refracted back to Earth** is what this question calls the critical frequency. Above it, the signal escapes into space.\n\nIn most textbooks, “critical frequency” specifically means this limit for a signal sent straight up."
+  },
+  "G3C03": {
+    "why": "A signal that turns around higher up lands farther away, much as a ball bounced off a higher ceiling travels farther. The **F2 region is the highest** ionospheric region, so it gives the longest single hop, up to about 2,500 miles."
+  },
+  "G3C04": {
+    "why": "A wave sent at a low angle meets the ionosphere at a glancing slant and is easy to bend back. Aim steeper and at some point it passes through instead. The **critical angle** is the **highest takeoff angle** (measured up from the horizon) that still returns to Earth, at a given frequency under the current conditions."
+  },
+  "G3C05": {
+    "why": "In daylight the Sun ionizes the **D region**, and it **soaks up** energy from lower-frequency signals passing through it, both going up and coming down. That weakens long-distance signals on 40, 60, 80 and 160 meters.\n\nAfter sunset the D region fades quickly and these bands open up over long distances."
+  },
+  "G3C06": {
+    "why": "**Scatter** happens when irregular patches of the ionosphere, or the ground, send small bits of a signal in many directions. Those bits arrive over several routes with slightly different delays and keep drifting in and out of step, giving the signal a **fluttering**, wavering sound.\n\nPhone signals are therefore harder, not easier, to understand."
+  },
+  "G3C07": {
+    "why": "Scattered energy reaches the listener in the skip zone by **several different paths** at once. The paths differ in length, so copies of the signal arrive slightly out of step and interfere with one another, which **distorts** the sound."
+  },
+  "G3C08": {
+    "why": "Scattering sends energy off in many directions, and **only a small fraction** happens to head into the skip zone. So what arrives there is weak compared with an ordinary skywave signal."
+  },
+  "G3C09": {
+    "why": "The **skip zone** is the ring of places too far away to hear your ground wave but too close for the normal skywave, which comes down farther out. **Scatter** can sprinkle a little signal into that gap, so stations there may still hear you."
+  },
+  "G3C10": {
+    "why": "**NVIS** means aiming the signal nearly **straight up**. The ionosphere returns it steeply and it rains down over the surrounding area, typically out to a few hundred miles, filling in the skip zone.\n\nIt is used on **MF and lower HF**, such as 80 or 40 meters, with a low horizontal antenna, and the frequency must be below the critical frequency."
+  },
+  "G3C11": {
+    "why": "The **D region** is the great absorber. In daylight it takes a heavy toll on signals **below about 10 MHz**, with the effect growing as frequency drops. The E and F regions are the ones that mostly bend signals back to Earth.",
+    "tip": "D for Daytime absorption."
+  }
+}

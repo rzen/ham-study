@@ -1,0 +1,215 @@
+{
+  "source": "https://ncvec.org/downloads/2026-2030%20Technician%20Pool%20and%20Syllabus%20Public%20Release%20Feb%2019%202026.docx",
+  "subelements": [
+    {
+      "id": "T1",
+      "title": "Commission’s Rules",
+      "examQuestions": 6,
+      "groups": [
+        {
+          "id": "T1A",
+          "title": "Purpose and permissible use of the Amateur Radio Service; Operator/primary station license grant; Meanings of basic terms used in FCC rules; Interference; RACES rules; Phonetics; Frequency Coordinator; Beacon"
+        },
+        {
+          "id": "T1B",
+          "title": "Frequency allocations; Emission modes; Spectrum sharing; Transmissions near band edges; Contacting the International Space Station; Power output"
+        },
+        {
+          "id": "T1C",
+          "title": "Licensing: classes, sequential and vanity call sign systems, places where the Amateur Radio Service is regulated by the FCC, name and address on FCC license database, term, renewal, grace period, maintaining mailing address; International communications"
+        },
+        {
+          "id": "T1D",
+          "title": "Authorized and prohibited transmissions; Sale of equipment"
+        },
+        {
+          "id": "T1E",
+          "title": "Control operator: eligibility, designating, privileges, duties, location, required; Control point; Control types: automatic, remote"
+        },
+        {
+          "id": "T1F",
+          "title": "Station identification; Repeaters; Third-party communications; Club stations; FCC inspection"
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Operating Procedures",
+      "examQuestions": 3,
+      "groups": [
+        {
+          "id": "T2A",
+          "title": "Station operation: choosing an operating frequency, calling another station, test transmissions; Band plans: calling frequencies, repeater offsets"
+        },
+        {
+          "id": "T2B",
+          "title": "VHF/UHF operating practices: FM repeater, simplex, reverse splits; Access tones: CTCSS, DTMF; DMR operation; Resolving operating problems; Q signals"
+        },
+        {
+          "id": "T2C",
+          "title": "Public service: emergency operations, applicability of FCC rules, RACES and ARES, net and traffic procedures, operating restrictions during emergencies, use of phonetics in message handling"
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "title": "Radio Wave Propagation",
+      "examQuestions": 3,
+      "groups": [
+        {
+          "id": "T3A",
+          "title": "Radio wave characteristics: how a radio signal travels, fading, multipath, polarization, wavelength vs absorption; Antenna orientation"
+        },
+        {
+          "id": "T3B",
+          "title": "Electromagnetic wave properties: wavelength vs frequency, nature and velocity of electromagnetic waves, relationship of wavelength and frequency; Electromagnetic Spectrum Definitions: UHF, VHF, HF"
+        },
+        {
+          "id": "T3C",
+          "title": "Propagation modes: sporadic E, meteor scatter, auroral propagation, tropospheric ducting; F region skip; Line of sight and radio horizon"
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "title": "Amateur Radio Practices",
+      "examQuestions": 2,
+      "groups": [
+        {
+          "id": "T4A",
+          "title": "Station setup: connecting a microphone, RF power meter, a power source, a computer, digital equipment, an SWR meter; bonding; Mobile radio installation"
+        },
+        {
+          "id": "T4B",
+          "title": "Operating controls: frequency tuning, use of filters, squelch function, AGC, memory channels, noise blanker, microphone gain, receiver incremental tuning (RIT), bandwidth selection, scanning function; Digital transceiver configuration; DMR code plugs and talk groups"
+        }
+      ]
+    },
+    {
+      "id": "T5",
+      "title": "Electrical Principles",
+      "examQuestions": 4,
+      "groups": [
+        {
+          "id": "T5A",
+          "title": "Current and voltage: terminology and units, conductors and insulators, alternating and direct current"
+        },
+        {
+          "id": "T5B",
+          "title": "Math for electronics: conversion of electrical units, decibels"
+        },
+        {
+          "id": "T5C",
+          "title": "Capacitance and inductance terminology and units; Radio frequency definition and units; Impedance definition and units; Calculating power"
+        },
+        {
+          "id": "T5D",
+          "title": "Ohm’s Law; Series and parallel circuits"
+        }
+      ]
+    },
+    {
+      "id": "T6",
+      "title": "Electronic and Electrical Components",
+      "examQuestions": 4,
+      "groups": [
+        {
+          "id": "T6A",
+          "title": "Fixed and variable resistors; Capacitors; Inductors; Fuses; Switches; Batteries"
+        },
+        {
+          "id": "T6B",
+          "title": "Semiconductors: basic principles and applications of solid-state devices, diodes and transistors; Gain"
+        },
+        {
+          "id": "T6C",
+          "title": "Circuit diagrams: use of term schematic, basic structure; Schematic symbols of basic components"
+        },
+        {
+          "id": "T6D",
+          "title": "Component functions: rectifiers, relays, voltage regulators, meters, indicators, integrated circuits, transformers; Resonant circuit; Shielding"
+        }
+      ]
+    },
+    {
+      "id": "T7",
+      "title": "Practical Circuits",
+      "examQuestions": 4,
+      "groups": [
+        {
+          "id": "T7A",
+          "title": "Station equipment: receivers, transceivers, transmitter amplifiers, RF preamplifiers, transverters; Basic radio circuit concepts and terminology: sensitivity, selectivity, mixers, oscillators, Push-To-Talk (PTT), VFO, modulation"
+        },
+        {
+          "id": "T7B",
+          "title": "Symptoms, causes, and cures of common transmitter and receiver problems: overload and overdrive, distortion, interference and consumer electronics, RF feedback"
+        },
+        {
+          "id": "T7C",
+          "title": "Antenna and transmission line measurements and troubleshooting: measuring SWR, effects of high SWR, causes of feed line failures; Basic coaxial cable characteristics; Use of dummy loads when testing"
+        },
+        {
+          "id": "T7D",
+          "title": "Using basic test instruments: voltmeter, ammeter, and ohmmeter; Soldering"
+        }
+      ]
+    },
+    {
+      "id": "T8",
+      "title": "Signals and Emissions",
+      "examQuestions": 4,
+      "groups": [
+        {
+          "id": "T8A",
+          "title": "Basic characteristics of FM and SSB; Bandwidth of various modulation modes: CW, SSB, FM, fast-scan TV; Choice of emission type: selection of USB vs LSB, use of SSB for weak signal work, use of FM for VHF packet and repeaters"
+        },
+        {
+          "id": "T8B",
+          "title": "Amateur satellite operation: Doppler shift, basic orbits, operating protocols, modulation mode selection, transmitter power considerations, telemetry, satellite tracking programs, beacons, uplink and downlink mode definitions, spin fading, definition of “LEO”, setting uplink power"
+        },
+        {
+          "id": "T8C",
+          "title": "Operating activities: radio direction finding, contests, linking over the internet, exchanging grid locators"
+        },
+        {
+          "id": "T8D",
+          "title": "Non-voice and digital communications: image signals and definition of NTSC, CW, packet radio, PSK, APRS, error detection and correction, amateur radio networking, DMR, WSJT modes, Broadband-Hamnet"
+        }
+      ]
+    },
+    {
+      "id": "T9",
+      "title": "Antennas and Feed Lines",
+      "examQuestions": 2,
+      "groups": [
+        {
+          "id": "T9A",
+          "title": "Antennas: vertical and horizontal polarization, concept of antenna gain, definition and types of beam antennas, antenna loading, common portable and mobile antennas, relationships between resonant length and frequency, dipole pattern"
+        },
+        {
+          "id": "T9B",
+          "title": "Feed lines: types, attenuation vs frequency, selecting; SWR concepts; Antenna tuners (couplers); RF Connectors: selecting, weather protection"
+        }
+      ]
+    },
+    {
+      "id": "T0",
+      "title": "Safety",
+      "examQuestions": 3,
+      "groups": [
+        {
+          "id": "T0A",
+          "title": "Power circuits and hazards: hazardous voltages, fuses and circuit breakers, grounding, electrical code compliance; Lightning protection; Battery safety"
+        },
+        {
+          "id": "T0B",
+          "title": "Antenna safety: tower safety and grounding, installing antennas, antenna supports"
+        },
+        {
+          "id": "T0C",
+          "title": "RF hazards: radiation exposure, proximity to antennas, recognized safe power levels, radiation types, duty cycle"
+        }
+      ]
+    }
+  ]
+}

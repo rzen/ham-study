@@ -1,0 +1,47 @@
+{
+  "G5C01": {
+    "why": "A transformer is two coils sharing a magnetic field, often on a common core. AC in the primary makes a constantly changing magnetic field, and that changing field passes through the secondary and induces a voltage there. This linking of two coils is **mutual inductance**.\n\nSteady DC makes no changing field, so it is not passed along."
+  },
+  "G5C02": {
+    "why": "Voltage in a transformer follows the turns ratio in whichever direction you use it. A 4:1 step-down has four times as many turns on the primary as on the secondary. Feed the secondary instead and it becomes a 1:4 step-up: the output is **4 times** the input.\n\nIn practice, a real transformer must also be rated to handle those voltages."
+  },
+  "G5C03": {
+    "why": "Parallel resistors add by reciprocals:\n\n`1 / R = 1/10 + 1/20 + 1/50`\n\n`1 / R = 0.10 + 0.05 + 0.02 = 0.17`\n\n`R = 1 / 0.17 = 5.9 Ω`\n\n0.17 is the trap of forgetting the last flip. The answer must be smaller than the smallest resistor (10 Ω)."
+  },
+  "G5C04": {
+    "why": "For two resistors in parallel, use product over sum:\n\n`R = (R1 × R2) / (R1 + R2)`\n\n`R = (100 × 200) / (100 + 200) = 20,000 / 300 = 66.7 Ω`, about 67 ohms.\n\n300 Ω would be the series total."
+  },
+  "G5C05": {
+    "why": "A transformer delivers roughly the same power on both sides (less small losses), and `P = E × I`. In a step-up transformer the primary has the **lower** voltage, so it must carry the **higher** current. Thicker wire has less resistance and handles that current without overheating."
+  },
+  "G5C06": {
+    "why": "Voltage scales with the number of turns:\n\n`V_s = V_p × (N_s / N_p)`\n\n`V_s = 120 V × (1500 / 500) = 120 V × 3 = 360 V`\n\nThe secondary has more turns, so the voltage steps up."
+  },
+  "G5C07": {
+    "why": "A transformer changes impedance by the **square** of its turns ratio, so the turns ratio is the square root of the impedance ratio.\n\n`impedance ratio = 600 Ω / 50 Ω = 12`\n\n`turns ratio = √12 = 3.46`, about 3.5 to 1.\n\n12 to 1 is the impedance ratio, not the turns ratio.",
+    "tip": "Turns ratio = √(impedance ratio)."
+  },
+  "G5C08": {
+    "why": "Capacitors in **parallel** simply add, because together they act like one capacitor with more plate area. First use the same unit:\n\n`750 pF = 0.750 nF`\n\n`C = 5.0 + 5.0 + 0.750 = 10.750 nF`",
+    "tip": "1 nF = 1,000 pF."
+  },
+  "G5C09": {
+    "why": "Capacitors in **series** combine by reciprocals, the way resistors do in parallel. For equal values, divide one value by the number of parts:\n\n`1 / C = 1/100 + 1/100 + 1/100 = 3/100`\n\n`C = 100 / 3 = 33.3 µF`\n\n300 µF would be the parallel total."
+  },
+  "G5C10": {
+    "why": "Inductors combine like resistors (assuming their magnetic fields do not interact). Equal values in **parallel** give one value divided by the count:\n\n`L = 10 mH / 3 = 3.3 mH`\n\nWatch the unit: 3.3 henries would be a thousand times too big."
+  },
+  "G5C11": {
+    "why": "Inductors in **series** add, just like resistors (assuming their magnetic fields do not interact):\n\n`L = 20 mH + 50 mH = 70 mH`"
+  },
+  "G5C12": {
+    "why": "Capacitors in **series** use product over sum:\n\n`C = (C1 × C2) / (C1 + C2)`\n\n`C = (20 × 50) / (20 + 50) = 1,000 / 70 = 14.3 µF`\n\nThe result is smaller than the smallest capacitor. 70 µF would be the parallel total."
+  },
+  "G5C13": {
+    "why": "A capacitor added **in parallel** gives more plate area to store charge, so the capacitances add.\n\nA capacitor added in series does the reverse: the total drops below the smaller of the two.",
+    "tip": "Capacitors combine the opposite way to resistors and inductors."
+  },
+  "G5C14": {
+    "why": "Inductors in **series** add their values, like winding a longer coil.\n\nPutting an inductor in parallel gives the current a second path and lowers the total inductance."
+  }
+}

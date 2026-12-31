@@ -1,0 +1,35 @@
+{
+  "E9B01": {
+    "why": "The 3 dB beamwidth is the angle between the two points where the main lobe has dropped 3 dB (half power) from its peak.\n\nIn the figure the peak touches the outer ring at 0 degrees, which is 0 dB. Follow the curve up and down to where it crosses the ring labeled **-3**. It does so at about 25 degrees above the axis and 25 degrees below it, between the spokes drawn every 15 degrees.\n\n`beamwidth = 25° + 25° = 50°`\n\nReading only one side gives 25, a tempting wrong answer."
+  },
+  "E9B02": {
+    "why": "Front-to-back ratio is the peak of the forward lobe minus the response directly behind, at 180 degrees.\n\nThe front touches the outer ring, `0 dB`. At 180 degrees the curve lies between the **-12** and **-24** rings, about halfway, or `-18 dB`.\n\n`front-to-back = 0 dB - (-18 dB) = 18 dB`\n\nThe rings are not evenly spaced in decibels, so always read between the labeled circles."
+  },
+  "E9B03": {
+    "why": "Front-to-side ratio compares the forward peak with the response at 90 degrees from it.\n\nThe front reaches the outer ring, `0 dB`. At +90 and -90 degrees (straight up and straight down on the plot) the side lobes reach a little inside the **-12** ring, still well outside **-24**, at about `-14 dB`.\n\n`front-to-side = 0 dB - (-14 dB) = 14 dB`\n\nThis is an estimate by eye between rings; 14 dB is the offered value that fits."
+  },
+  "E9B04": {
+    "why": "The forward peak is the lowest lobe on the right, which touches the outer ring (`0 dB`). The rings inside it are marked -10, -20, -30 and -40 dB.\n\nThe rear response is the group of small lobes toward 180 degrees. The largest of them reach just beyond the **-30** ring, about `-28 dB`.\n\n`front-to-back = 0 dB - (-28 dB) = 28 dB`"
+  },
+  "E9B05": {
+    "why": "This is an **elevation** pattern: a side view showing radiation at different angles above the horizon. The clues are that the plot is only a half circle, with 0 and 180 degrees along a flat baseline that represents the ground, and 90 degrees pointing straight up. It is labeled \"Over Real Ground\", and the stack of lobes comes from ground reflections.\n\nAn azimuth pattern is a view from above and uses the full 360 degrees."
+  },
+  "E9B06": {
+    "why": "Peak response is the lobe that extends farthest from the center. In the figure that is the **lowest** lobe on the right, which reaches the outer 0 dB ring.\n\nThe spokes are drawn every 15 degrees, and the tip of this lobe sits about midway between the 0 degree baseline and the 15 degree spoke: **7.5 degrees**. The higher lobes are visibly shorter, so they are weaker even though they are more noticeable."
+  },
+  "E9B07": {
+    "why": "Antenna gain does not create power. A **lossless** antenna radiates all the power fed to it, and so does an isotropic radiator, so with equal input the **total** radiated power is identical.\n\nA gain antenna only redistributes that power, sending more in some directions and correspondingly less in others. Gain describes the strength in a particular direction, not the total."
+  },
+  "E9B08": {
+    "why": "Close to an antenna, stored (reactive) fields and contributions from different parts of the antenna combine in ways that change with distance. Far enough away, the paths from all parts of the antenna are effectively parallel, and the **shape** of the pattern stays the same however much farther you go.\n\nThat is the **far field**. Field strength is not constant there: it keeps falling as distance increases. Gain and pattern measurements are made in this region."
+  },
+  "E9B09": {
+    "why": "Antenna modeling programs such as those based on NEC use the **Method of Moments**. It turns the problem of finding the unknown current along the wires into a large set of simultaneous equations that a computer can solve.\n\nOnce the currents are known, the program can calculate the radiation pattern, gain and feed point impedance."
+  },
+  "E9B10": {
+    "why": "The Method of Moments divides each wire into many short **segments** and treats the **current** in each one as having a single value. The program solves for all those currents at once, including how every segment affects every other, then adds up their radiation.\n\nThe key word is current: it is the current distribution that determines what an antenna radiates."
+  },
+  "E9B11": {
+    "why": "Segments approximate the smooth change of current along a wire with a series of steps. With too few segments the steps are coarse, especially near the feed point, where impedance is calculated from the current. The computed **feed point impedance** may therefore be wrong.\n\nThis is an error in the model only. It changes nothing about the real antenna's harmonics or mechanical strength."
+  }
+}

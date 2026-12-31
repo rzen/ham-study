@@ -1,0 +1,39 @@
+{
+  "E8D01": {
+    "why": "A spread spectrum receiver applies the same spreading sequence or hopping pattern as the transmitter. That process gathers the wanted signal back into its original narrow form.\n\nInterference that does not follow the sequence gets the opposite treatment: it is spread out or missed, and mostly rejected by the following filter. So signals **not using the algorithm are suppressed**. The benefit comes from this processing, not from high power."
+  },
+  "E8D02": {
+    "why": "In **direct sequence** spread spectrum, a fast pseudorandom bit stream (much faster than the data) is combined with the data and used to shift the carrier's phase. This spreads the energy over a wide bandwidth.\n\nThe modulation may well be binary phase shift keying, but that names only the keying method; the spreading technique is direct sequence. Frequency hopping instead changes the carrier frequency.",
+    "tip": "Direct sequence shifts phase; hopping shifts frequency."
+  },
+  "E8D03": {
+    "why": "A **frequency hopping** transmitter changes its frequency many times in a pseudorandom sequence that the receiver also knows and follows in step. To anyone without the sequence it sounds like brief bursts scattered across the band.\n\nThe pattern is set in advance and is not a reaction to detected interference. Shifting the carrier's phase with a fast bit stream describes direct sequence."
+  },
+  "E8D04": {
+    "why": "Keying a CW transmitter amplitude modulates its carrier. If the signal switches on or off almost instantly, that sharp edge contains a wide spread of frequencies, producing sidebands far from the carrier. Nearby operators hear them as **key clicks**.\n\nThese are not harmonics: harmonics fall at multiples of the carrier frequency, while clicks appear right beside the signal."
+  },
+  "E8D05": {
+    "why": "Key clicks come from edges that are too sharp, so the usual cure is to shape the keying waveform: **increase the rise and fall times** so the carrier builds up and decays gradually, typically over a few milliseconds.\n\nLow-pass or high-pass filters at the output cannot help, because the click sidebands lie very close to the carrier, well inside what those filters pass.",
+    "tip": "Clicks: slow the edges."
+  },
+  "E8D06": {
+    "why": "A **parity bit** is an extra bit chosen so that the total number of 1 bits in the character is even (or odd). If one bit is flipped in transit, the count no longer matches and the receiver knows the character is bad.\n\nIt cannot tell which bit was wrong, so it detects rather than corrects, and two flipped bits cancel out and go unnoticed. The extra bit slightly slows throughput."
+  },
+  "E8D07": {
+    "why": "**AFSK** feeds audio tones into a transmitter's voice input, usually on SSB. If the **transmit audio level is too high**, the audio stages or the ALC and power amplifier are driven into nonlinearity. The result is distortion and splatter onto adjacent frequencies.\n\nThe usual practice is to reduce the audio level until there is little or no ALC action."
+  },
+  "E8D08": {
+    "why": "Overdriving a transmitter makes it nonlinear, and nonlinearity mixes the signal's frequency components with one another. The new frequencies are **intermodulation distortion** products, appearing as extra sidebands beside the wanted signal.\n\nMeasuring their level relative to the main signal (IMD, in dB) shows how clean the signal is. Error and retry rates may suffer too, but they do not measure the distortion itself."
+  },
+  "E8D09": {
+    "why": "An idling PSK signal consists of two tones. Distortion creates intermodulation products on either side, and IMD states how far below the wanted tones they are. **-30 dB** means they carry one thousandth of the power, which is considered clean; a more negative number is better still.\n\nThe positive values would mean the distortion products were stronger than the signal itself.",
+    "tip": "PSK IMD: -30 dB or better."
+  },
+  "E8D10": {
+    "why": "**Baudot** uses 5 data bits, which allows only `2^5 = 32` codes. That is too few for letters, digits and punctuation, so two special characters, LTRS and FIGS, switch the meaning of the codes that follow.\n\n**ASCII** uses 7 or 8 bits, giving `2^7 = 128` or `2^8 = 256` codes. Every character has its own code, so no letters/figures shift is needed.",
+    "tip": "Baudot: 5 bits and two shift characters."
+  },
+  "E8D11": {
+    "why": "ASCII's 7 bits give `2^7 = 128` codes, enough for separate **uppercase and lowercase** letters along with digits and punctuation. Baudot's 5-bit code has only a single case.\n\nThe cost is more bits per character, not fewer. Plain ASCII has no error correction, and it does not need a shift code to send numbers."
+  }
+}

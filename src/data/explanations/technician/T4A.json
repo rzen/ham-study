@@ -1,0 +1,41 @@
+{
+  "T4A01": {
+    "why": "Mobile radios are built to run from a car’s electrical system, about `13.8 V` with the engine running, so `24 V` is the wrong voltage.\n\nFor current, note that a transmitter is not perfectly efficient: making 50 W of radio power takes more than 100 W from the supply. At `13.8 V × 4 A ≈ 55 W` there is not enough, while `13.8 V × 12 A ≈ 166 W` covers it.",
+    "tip": "Car radio: `13.8 V`, and plenty of amps."
+  },
+  "T4A02": {
+    "why": "An **SWR meter** shows how well your antenna system is matched to the transmitter. A given meter works accurately only over a certain **frequency** range and **power** level. An HF meter may read wrongly at UHF, and too much power can damage it.\n\nThe meter only measures the match; it does not fix it."
+  },
+  "T4A03": {
+    "why": "All wire has some resistance, and by Ohm’s law current through it loses voltage: `V = I × R`. A transceiver draws a lot of current when transmitting. Short, thick wires keep `R` small. For example, at `12 A`, just `0.1 Ω` would lose `1.2 V`, possibly enough to make the radio misbehave."
+  },
+  "T4A04": {
+    "why": "**FT8** is a digital mode decoded by software, with the signals passing to and from the radio as audio tones. The radio’s audio **output** feeds the computer’s audio **input** so the software can decode what you receive. The computer’s audio **output** feeds the radio’s audio **input** to transmit.",
+    "tip": "Out goes to in, both ways."
+  },
+  "T4A05": {
+    "why": "An RF power meter measures the radio-frequency energy traveling to the antenna, so it goes **in the feed line** (the coax) between the transmitter and the antenna, where that energy passes through it. The power supply cable carries only DC, not the transmitted signal."
+  },
+  "T4A06": {
+    "why": "The computer needs three things from the link: **receive audio**, to decode what the radio hears; **transmit audio**, the tones it wants sent; and **keying** (push-to-talk), to switch the radio between receiving and transmitting."
+  },
+  "T4A07": {
+    "why": "Received audio comes out of the radio’s **speaker** connector and must go into the computer. The computer’s input jack is called **line in**, so connect line in to the speaker connector.\n\nThe pattern is always output to input. Connecting “line out” to the speaker would join two outputs together.",
+    "tip": "The computer’s “in” takes the radio’s “out.”"
+  },
+  "T4A08": {
+    "why": "**Bonding** means connecting equipment together so it stays at the same voltage. Radio-frequency current flows mainly on the surface of a conductor (the **skin effect**), and long thin wires resist it through inductance. A wide **flat copper strap** offers lots of surface and low inductance.\n\nBraid stripped from coax corrodes and makes poor contact between its many strands."
+  },
+  "T4A09": {
+    "why": "A battery’s **ampere-hour** (Ah) rating says how much current it can supply for how long. Divide it by the **average** current your equipment draws:\n\n`hours = Ah / A`\n\nFor example, `7 Ah / 1 A = 7 hours`. Use the average, not the peak, because a radio spends much of its time receiving. Real batteries usually give somewhat less than the ideal figure."
+  },
+  "T4A10": {
+    "why": "A **hotspot** is a tiny, low-power radio gateway connected to the internet. Your nearby digital handheld talks to it, and it links you to a **digital voice or data network**. It is useful when no suitable digital repeater is in range."
+  },
+  "T4A11": {
+    "why": "Connect the radio’s negative lead at the **12-volt battery chassis ground**, the point where the battery’s negative side is bolted to the vehicle body, or follow the maker’s instructions. This gives a solid, low-resistance return path.\n\nA random metal part may have poor or no connection, which causes voltage drop and noise. Mounting brackets are not meant to carry the current."
+  },
+  "T4A12": {
+    "why": "An **electronic keyer** helps you send Morse code by hand. You operate a **paddle**, and the keyer produces evenly timed dots and dashes. You still do the sending, but the timing is cleaner than with a simple straight key."
+  }
+}

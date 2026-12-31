@@ -1,0 +1,45 @@
+{
+  "E5A01": {
+    "why": "At **resonance** the inductive and capacitive reactances are equal in size and opposite in phase. Their voltages cancel each other, so the source sees mostly just the resistance and can drive a comparatively large current.\n\nThat same current flows through L and C, developing `V = I × X` across each one. When the reactance is much larger than the resistance, each of those voltages is many times the applied voltage: roughly `Q × V`. A low Q would make this effect weaker, not stronger."
+  },
+  "E5A02": {
+    "why": "Resonant frequency depends only on L and C. The 22 Ω resistance is a distractor.\n\n`f = 1 / (2π√(LC))`\n\nConvert units: `L = 50 µH = 50 × 10^-6 H`, `C = 40 pF = 40 × 10^-12 F`.\n\n`LC = 2 × 10^-15`\n\n`√(LC) = 4.472 × 10^-8 s`\n\n`2π × 4.472 × 10^-8 = 2.810 × 10^-7 s`\n\n`f = 1 / (2.810 × 10^-7 s) = 3.56 × 10^6 Hz = 3.56 MHz`"
+  },
+  "E5A03": {
+    "why": "In a series circuit the total impedance is `Z = R + j(X_L - X_C)`. At resonance `X_L = X_C`, so the two reactances cancel and only the **resistance** remains.\n\nNeither reactance is zero by itself; it is their sum, with opposite signs, that vanishes. That is also why a series resonant circuit has its lowest impedance at resonance."
+  },
+  "E5A04": {
+    "why": "In a parallel circuit the inductor and capacitor currents are equal and 180 degrees apart at resonance. They circulate between L and C and draw almost nothing from the source, so the LC pair behaves like a nearly open circuit.\n\nWhat the source still sees is the parallel **resistance**, so the impedance is about equal to R. This is the highest impedance the circuit reaches, but the question compares it with the circuit resistance, and the two are approximately equal.",
+    "tip": "Series or parallel, at resonance Z ≈ R."
+  },
+  "E5A05": {
+    "why": "Q describes how sharply a resonant circuit responds. Bandwidth and Q are inversely related: `BW = f / Q`.\n\nRaising the Q of a matching network therefore **narrows** the range of frequencies over which it provides a good match. You may have to retune after a smaller change in frequency. A narrower response also tends to suppress harmonics more, not less."
+  },
+  "E5A06": {
+    "why": "In a parallel LC circuit at resonance, energy sloshes back and forth between the capacitor's electric field and the inductor's magnetic field. The two branch currents are equal and opposite, and this **circulating current** reaches its maximum, often many times the current supplied from outside.\n\nThe source only has to replace the energy lost in resistance, so line current is small while circulating current is large. The formula-like choices describe frequency or period, not current."
+  },
+  "E5A07": {
+    "why": "At resonance the inductor and capacitor currents are equal and opposite, so they cancel at the input terminals. A parallel circuit then presents its **highest impedance**, and by `I = V / Z` the current drawn from the source is at a **minimum**.\n\nDon't confuse this with the circulating current inside the L and C loop, which is at its maximum.",
+    "tip": "Parallel resonance: little current in, lots going round."
+  },
+  "E5A08": {
+    "why": "At resonance `X_L = X_C`. The voltage across the inductor and the voltage across the capacitor are 180 degrees apart and cancel, leaving the circuit looking purely **resistive**.\n\nIn a resistance, voltage and current rise and fall together, so they are in phase. A 90 degree shift would require a purely reactive circuit."
+  },
+  "E5A09": {
+    "why": "For a **parallel** circuit, `Q = R / X`, where X is the reactance of either L or C at resonance (they are equal).\n\nA larger parallel resistance diverts less current and wastes less energy, so Q goes up. A **series** circuit is the other way round, `Q = X / R`, because there a larger resistance adds loss.",
+    "tip": "Series: Q = X/R. Parallel: Q = R/X."
+  },
+  "E5A10": {
+    "why": "Only L and C set the resonant frequency; ignore the 33 Ω resistance.\n\n`f = 1 / (2π√(LC))`\n\nConvert units: `L = 50 µH = 50 × 10^-6 H`, `C = 10 pF = 10 × 10^-12 F`.\n\n`LC = 5 × 10^-16`\n\n`√(LC) = 2.236 × 10^-8 s`\n\n`2π × 2.236 × 10^-8 = 1.405 × 10^-7 s`\n\n`f = 1 / (1.405 × 10^-7 s) = 7.12 × 10^6 Hz = 7.12 MHz`"
+  },
+  "E5A11": {
+    "why": "The half-power (-3 dB) bandwidth of a resonant circuit is its resonant frequency divided by its Q.\n\n`BW = f / Q`\n\n`BW = 7,100,000 Hz / 150 = 47,333 Hz ≈ 47.3 kHz`\n\nThis is the full width between the two half-power points, so don't divide it by 2.",
+    "tip": "Bandwidth = frequency ÷ Q."
+  },
+  "E5A12": {
+    "why": "The half-power (-3 dB) bandwidth is the resonant frequency divided by Q.\n\n`BW = f / Q`\n\n`BW = 3,700,000 Hz / 118 = 31,356 Hz ≈ 31.4 kHz`\n\nThis is already the total width, from the lower half-power point to the upper one. Halving it would give only the distance from the center to one side."
+  },
+  "E5A13": {
+    "why": "In a series resonant circuit `Q = X / R`, and the voltage across the inductor or capacitor is about `Q` times the applied voltage.\n\nSo raising Q **increases the internal voltages**. For example, 100 V applied to a circuit with a Q of 10 puts about `1000 V` across each reactance. Components must be rated for that, which matters in antenna tuners and high-power filters."
+  }
+}

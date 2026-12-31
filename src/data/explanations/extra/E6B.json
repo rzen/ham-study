@@ -1,0 +1,37 @@
+{
+  "E6B01": {
+    "why": "A Zener diode is operated in reverse breakdown. Once there, the voltage across it stays **nearly constant** even as the current through it changes over a wide range. That makes it a simple voltage reference or regulator.\n\nVoltage that varies capacitance describes a varactor, and negative resistance describes a tunnel diode."
+  },
+  "E6B02": {
+    "why": "A rectifier wastes power equal to its forward voltage times its current. A Schottky diode drops roughly `0.2` to `0.4 V`, compared with about `0.7 V` for a silicon junction diode, so it runs cooler and more efficiently. It also switches off very quickly, which helps in switching supplies.\n\nIts reverse voltage rating is generally lower, not higher."
+  },
+  "E6B03": {
+    "why": "An LED emits light when an electron falls across the semiconductor's **band gap** and releases that energy as a photon. A wider gap means more energy per photon (shorter wavelength) and also more voltage needed to push current through.\n\nThat is why a red LED drops about `2 V` while blue and white LEDs drop about `3 V`."
+  },
+  "E6B04": {
+    "why": "A reverse-biased PN junction behaves like a capacitor: the two conducting regions are the plates and the depletion region is the gap. Raising the reverse voltage widens the gap and **lowers the capacitance**. A **varactor** is built to make use of this, for example to tune an oscillator electronically.",
+    "tip": "**Var**actor: **var**iable capacitor."
+  },
+  "E6B05": {
+    "why": "A PIN diode has an undoped (**intrinsic**) layer between its P and N regions. That keeps the two sides far apart, so junction capacitance is very **low** and little RF leaks through when the diode is off. Forward bias fills the layer with carriers, and it then passes RF with low resistance.\n\nThis lets a DC voltage switch RF paths, as in transmit/receive switching."
+  },
+  "E6B06": {
+    "why": "Mixing and detecting at VHF and UHF require a diode that switches on and off cleanly hundreds of millions of times a second. A Schottky diode has very low junction capacitance, no significant stored charge and a low forward voltage, so it makes an efficient **mixer or detector**.\n\nThe other listed jobs belong to tunnel, varactor and Zener diodes."
+  },
+  "E6B07": {
+    "why": "Current flowing through the diode's forward voltage drop (and internal resistance) produces heat. Too much current raises the **junction temperature** until the semiconductor is permanently damaged. That is why heavy-duty rectifiers are mounted on heat sinks.\n\nExcessive reverse voltage can also destroy a diode, but that is a voltage failure, not a current one."
+  },
+  "E6B08": {
+    "why": "A Schottky barrier diode replaces one side of the usual PN junction with metal: the rectifying barrier forms where **metal meets semiconductor**. Conduction uses only majority carriers, which gives its fast switching and low forward drop."
+  },
+  "E6B09": {
+    "why": "A point-contact diode is a fine metal wire touching a small piece of semiconductor. The tiny contact area gives **very low capacitance**, so it can still rectify at radio frequencies, which makes it a good **RF detector**. The germanium diode in a crystal radio is the classic example.\n\nThe same tiny contact cannot handle high voltage or much current."
+  },
+  "E6B10": {
+    "why": "Symbol **6** is a diode whose cathode bar has hooked ends bent into an **S shape**, the Schottky mark.\n\nIn the same figure, symbol 4 (straight bar) is an ordinary diode, symbol 3 (bar with slanted ends) is a Zener, and symbol 1 has an extra curved line through the diode.",
+    "tip": "**S** shape for **S**chottky."
+  },
+  "E6B11": {
+    "why": "At RF, a forward-biased PIN diode acts like a resistor rather than a rectifier, because the carriers stored in its intrinsic layer do not clear out within one RF cycle. **More forward DC bias current** puts more carriers in that layer and lowers the resistance, so the DC current sets how much the signal is attenuated."
+  }
+}

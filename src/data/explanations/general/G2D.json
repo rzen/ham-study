@@ -1,0 +1,39 @@
+{
+  "G2D01": {
+    "why": "The **Volunteer Monitor Program** uses trained amateur volunteers, formally enlisted under an agreement between ARRL and the FCC, to **listen for rule violations** (and to note good operating). It is how the amateur service helps police itself.\n\nExams are run by volunteer examiners and repeater channels are arranged by frequency coordinators, which are different jobs."
+  },
+  "G2D02": {
+    "why": "The amateur service has a long tradition of policing itself. Volunteer Monitors observe the bands and point out problems, with the goal of **encouraging hams to self-regulate and follow the rules**; serious or repeated cases can be passed to the FCC.\n\nLicensing exams, emergency communications and repeater coordination are handled by others."
+  },
+  "G2D03": {
+    "why": "A directional antenna shows which direction a signal comes from. One bearing gives only a line; when several monitors at different places each take a **beam heading** on the repeater’s input frequency, the lines cross near the offending transmitter.\n\nThe input frequency is what matters, because the repeater’s output comes from the repeater, not from the culprit."
+  },
+  "G2D04": {
+    "why": "On an ordinary world map, directions and distances from home are distorted. An **azimuthal** (equidistant) projection puts your chosen location at the center, so a straight line outward shows the **true compass bearing**, and its length the true distance.\n\nThat makes it the map to use when aiming a directional antenna. Land shapes far from the center look badly stretched."
+  },
+  "G2D05": {
+    "why": "**CQ** is the general call meaning “any station, please answer”. Say it a few times, then “this is” and your call sign a few times so listeners can copy it, then **pause to listen**, and repeat if needed.\n\nA single call sign or an unmodulated carrier does not tell anyone you want a contact."
+  },
+  "G2D06": {
+    "why": "Radio signals follow a great circle around the globe, and there are two ways along it. The **short path** is the direct way; the **long path** goes the other way round the world. To use it, turn the antenna **180 degrees** from the short-path heading.\n\nExample: a short-path bearing of `40°` gives a long-path bearing of `220°`."
+  },
+  "G2D07": {
+    "why": "A phonetic alphabet replaces each letter with a word that is hard to mistake through noise. The NATO (also ITU) alphabet begins **Alpha, Bravo, Charlie, Delta**.\n\nThe other lists are older military or police-style alphabets, or place names that are not the standard."
+  },
+  "G2D08": {
+    "why": "US rules generally do not require amateurs to keep a logbook. Many keep one anyway, for awards and memories, and because a record of when, where and how you transmitted is **very useful if the FCC asks** about your station, for instance after an interference complaint.\n\nA log is not needed to renew a license."
+  },
+  "G2D09": {
+    "why": "A contest changes nothing about FCC rules. You must still **identify** with your call sign at the end of each contact and at least every 10 minutes during a longer one.\n\nSending in a log or QSL cards is optional as far as the FCC is concerned; those matter only to the contest sponsor or the other operator.",
+    "refs": [
+      "97.119(a)"
+    ]
+  },
+  "G2D10": {
+    "why": "`QRP` is the Q signal for “reduce power”, and hams use it for **low-power operating** as a pastime, commonly `5 W` or less on CW and `10 W` on SSB. The fun is making contacts with little more than good antennas and skill.",
+    "tip": "QRP: P for reduced Power."
+  },
+  "G2D11": {
+    "why": "A signal report tells the other station how well you are receiving them. Getting it early lets both sides **adapt to conditions**: with strong reports you can chat at leisure; with weak ones you keep it short, repeat important items, speak or send more slowly, or raise power."
+  }
+}
