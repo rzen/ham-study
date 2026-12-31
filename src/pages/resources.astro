@@ -1,0 +1,91 @@
+---
+import data from '../data/resources.json';
+import Base from '../layouts/Base.astro';
+import { longDate } from '../lib/pool';
+import { ALL_TOPICS, isInternal, parseTopic, siteName, startTopics, validateResources } from '../lib/resources';
+import { withBase } from '../lib/url';
+
+const { checked, groups } = validateResources(data);
+const topics = [
+  ...groups.map(({ id, title, short, entries }) => ({ id, title, short, count: entries.length })),
+  { id: ALL_TOPICS, title: 'All', short: 'All', count: groups.reduce((n, g) => n + g.entries.length, 0) },
+];
+const script = `(${startTopics})(${JSON.stringify(topics.map((t) => t.id))}, ${parseTopic});`;
+// One rule per topic: with that topic chosen, every other group is hidden.
+const hiding = groups.map(({ id }) => `html[data-topic="${id}"] #topic-list > :not([data-group="${id}"])`).join(',\n') + ' { display: none; }';
+---
+
+<Base title="Resources · Ham Study" wide>
+  <style is:inline set:html={hiding}></style>
+  <a class="callsign hover:underline" href={withBase('/')}>&larr; Ham Study</a>
+  <h1 class="mt-2 text-2xl font-semibold tracking-tight">Resources</h1>
+  <p class="mt-1 font-normal text-muted">Other sites worth knowing while you study for a US amateur license and after you pass. Links to other sites open in a new tab.</p>
+
+  <div class="layout mt-4">
+    <div id="topics" class="segmented topics" role="group" aria-label="Topic" hidden>
+      {topics.map(({ id, title, short, count }) => (
+        <button type="button" data-topic={id} aria-pressed="false">
+          <span class="max-lg:hidden">{title}</span><span class="lg:hidden">{short}</span> <span class="count">{count}</span>
+        </button>
+      ))}
+    </div>
+    <script is:inline set:html={script}></script>
+    <noscript>
+      <ul class="flex flex-wrap gap-x-5">
+        {groups.map(({ id, title }) => <li><a class="link inline-block py-1" href={`#${id}`}>{title}</a></li>)}
+      </ul>
+    </noscript>
+
+    <div id="topic-list" class="grid min-w-0 scroll-mt-4 content-start gap-5">
+      {groups.map((group) => (
+        <section data-group={group.id} aria-labelledby={group.id}>
+          <h2 id={group.id} class="scroll-mt-4 text-lg leading-snug font-semibold">{group.title}</h2>
+          <p class="font-normal text-muted">{group.intro}</p>
+          <ul class="panel entries mt-2">
+            {group.entries.map(({ name, url, note }) => (
+              <li>
+                {isInternal(url) ? (
+                  <a class="link font-medium" href={withBase(url)}>{name}</a>
+                ) : (
+                  <>
+                    <a class="link font-medium" href={url} target="_blank" rel="noopener noreferrer">{name}</a>{' '}
+                    <span class="site">{siteName(url)}</span>
+                  </>
+                )}
+                <p class="text-sm leading-snug text-muted">{note}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </div>
+
+  <p class="mt-4 text-sm text-muted">Links checked on {longDate(checked)}. Not affiliated with any of these sites.</p>
+</Base>
+
+<style>
+  .layout { display: grid; gap: 1rem; }
+  /* A row of choices that wraps; from 1024px a rail beside the list. */
+  .topics { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; }
+  .topics[hidden] { display: none; }
+  .topics button { padding: 0 0.7rem; font-size: 0.9375rem; font-weight: 500; }
+  .topics button:hover:not([aria-pressed='true']) { background: var(--accent-soft); }
+  .count { margin: 0; padding: 0; font-family: var(--font-mono); font-size: 0.75rem; color: var(--muted); }
+  [aria-pressed='true'] .count { color: inherit; }
+
+  .entries { padding-block: 0.6rem; }
+  .entries li { padding-block: 0.3rem; break-inside: avoid; line-height: 1.4; }
+  /* Margin on the name, so a site that wraps starts at the edge. */
+  .entries a { margin-right: 0.35rem; }
+  .site { font-family: var(--font-mono); font-size: 0.75rem; color: var(--muted); white-space: nowrap; }
+
+  @media (min-width: 760px) {
+    .entries { columns: 2; column-gap: 2rem; }
+  }
+  @media (min-width: 1024px) {
+    :global(html[data-topic]) .layout { grid-template-columns: 15rem minmax(0, 1fr); gap: 1.75rem; }
+    .topics { position: sticky; top: 1rem; align-self: start; flex-direction: column; flex-wrap: nowrap; width: auto; }
+    .topics button { justify-content: space-between; min-height: 2.1rem; text-align: left; }
+  }
+</style>

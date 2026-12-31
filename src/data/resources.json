@@ -1,0 +1,437 @@
+{
+  "checked": "2026-12-31",
+  "groups": [
+    {
+      "id": "official",
+      "title": "Authoritative sites",
+      "short": "Official",
+      "intro": "The regulator, the national association, and the groups that write and run the exams.",
+      "entries": [
+        {
+          "name": "FCC Amateur Radio Service",
+          "url": "https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service",
+          "note": "The regulator’s own pages on exams, operator classes, call signs and club stations."
+        },
+        {
+          "name": "FCC license search (ULS)",
+          "url": "https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp",
+          "note": "The official license database; look here after an exam, because you may transmit once your grant appears."
+        },
+        {
+          "name": "FCC registration (CORES)",
+          "url": "https://apps.fcc.gov/cores/userLogin.do",
+          "note": "Where you get the FCC Registration Number (FRN) you need before exam day.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "FCC list of exam coordinators",
+          "url": "https://www.fcc.gov/volunteer-examiner-coordinators-vecs",
+          "note": "The Volunteer Examiner Coordinators (VECs) the FCC recognizes to run amateur exams."
+        },
+        {
+          "name": "NCVEC",
+          "url": "https://www.ncvec.org/",
+          "note": "Publishes the official question pools and their errata; the questions on this site come from here."
+        },
+        {
+          "name": "ARRL: Getting Licensed",
+          "url": "https://www.arrl.org/getting-licensed",
+          "note": "The national association’s overview of the three license classes and how to earn each one.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "ARRL exam session search",
+          "url": "https://www.arrl.org/find-an-amateur-radio-license-exam-session",
+          "note": "Finds in-person and remote exams by location, including sessions run by other VECs.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "ARRL band plan",
+          "url": "https://www.arrl.org/band-plan",
+          "note": "The voluntary plan for which modes go where in each band, on top of what the rules allow.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "GLAARG VEC",
+          "url": "https://glaarg.org/",
+          "note": "An exam coordinator that holds most of its sessions online, with in-person ones too.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "Laurel VEC",
+          "url": "https://larc-vec.org/",
+          "note": "An exam coordinator whose exams are free; its site searches sessions by ZIP code or state.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "W5YI-VEC",
+          "url": "https://www.w5yi-vec.org/",
+          "note": "A nationwide exam coordinator, and a source of material for people who want to become examiners."
+        },
+        {
+          "name": "IARU",
+          "url": "https://www.iaru.org/",
+          "note": "The worldwide union of national amateur radio societies, with band plans for all three ITU regions.",
+          "verified": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "regulations",
+      "title": "Regulations",
+      "short": "Regulations",
+      "intro": "The rules themselves. The exams ask about them, and they bind you once you are on the air.",
+      "entries": [
+        {
+          "name": "Part 97 on this site",
+          "url": "/rules/",
+          "note": "Our own copy of the amateur rules, one page per section, linked from the questions that cite them.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "47 CFR Part 97 on eCFR",
+          "url": "https://www.ecfr.gov/current/title-47/part-97",
+          "note": "The current text of the amateur service rules, kept up to date by the federal government.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "Part 97 at Cornell LII",
+          "url": "https://www.law.cornell.edu/cfr/text/47/part-97",
+          "note": "The same rules from Cornell’s Legal Information Institute, useful as a second place to read them.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "47 CFR 1.1307",
+          "url": "https://www.ecfr.gov/current/title-47/section-1.1307",
+          "note": "The environmental rule whose paragraph (b) says when a station needs an RF exposure evaluation.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "47 CFR 1.1310",
+          "url": "https://www.ecfr.gov/current/title-47/section-1.1310",
+          "note": "The RF exposure limits themselves, for controlled and uncontrolled environments.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "FCC Radio Frequency Safety",
+          "url": "https://www.fcc.gov/general/radio-frequency-safety-0",
+          "note": "Background on RF exposure, with OET Bulletin 65 and its Supplement B for amateur stations."
+        },
+        {
+          "name": "ARRL RF exposure page",
+          "url": "https://www.arrl.org/rf-exposure",
+          "note": "Explains the exposure rules in effect since 2021 and links to a calculator for checking your station.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "FCC comment system (ECFS)",
+          "url": "https://www.fcc.gov/ecfs",
+          "note": "Where proposed rule changes and the public’s comments on them are filed and can be searched."
+        },
+        {
+          "name": "FCC in the Federal Register",
+          "url": "https://www.federalregister.gov/agencies/federal-communications-commission",
+          "note": "Proposed and final FCC rules as they are published, for following changes to Part 97.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "ITU Radio Regulations",
+          "url": "https://www.itu.int/pub/R-REG-RR",
+          "note": "The international treaty text that national rules build on, as free PDF downloads for personal use.",
+          "verified": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "forums",
+      "title": "Forums and communities",
+      "short": "Forums",
+      "intro": "Places to ask a question, or to read the answers other newcomers were given.",
+      "entries": [
+        {
+          "name": "QRZ Forums",
+          "url": "https://forums.qrz.com/",
+          "note": "A busy general forum with sections for news, contests, hamfests, and buying and selling.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "eHam forums",
+          "url": "https://www.eham.net/forum",
+          "note": "Long-running discussion boards, on the same site as a collection of equipment reviews.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "r/amateurradio",
+          "url": "https://www.reddit.com/r/amateurradio/",
+          "note": "A Reddit community whose wiki has a getting-started page for the United States."
+        },
+        {
+          "name": "r/HamRadio",
+          "url": "https://www.reddit.com/r/HamRadio/",
+          "note": "A second Reddit community, where questions about first radios and antennas are common."
+        },
+        {
+          "name": "Amateur Radio Stack Exchange",
+          "url": "https://ham.stackexchange.com/",
+          "note": "Question-and-answer format with voting, good for technical points that have a definite answer.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "Ham groups on Groups.io",
+          "url": "https://groups.io/search?q=ham+radio",
+          "note": "A search of public email groups, many of them devoted to one radio, mode or club.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "SOTA Reflector",
+          "url": "https://reflector.sota.org.uk/",
+          "note": "The official Summits on the Air forum, for portable operating and lightweight antennas.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "ARRL club search",
+          "url": "https://www.arrl.org/find-a-club",
+          "note": "Finds affiliated clubs near you, which is often the quickest way to get help in person.",
+          "verified": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Information and tools",
+      "short": "Tools",
+      "intro": "Practice exams first, then the sites you will use once you have a call sign.",
+      "entries": [
+        {
+          "name": "HamStudy.org",
+          "url": "https://hamstudy.org/",
+          "note": "Free flash cards, practice tests and explanations for the current pools, plus an exam session finder.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "ARRL Exam Review",
+          "url": "https://www.arrl.org/exam-practice",
+          "note": "Free practice exams drawn from the current pools; needs its own login but not an ARRL membership.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "QRZ call sign lookup",
+          "url": "https://www.qrz.com/",
+          "note": "Look up who holds a call sign and read the page they have written about their station.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "RepeaterBook",
+          "url": "https://www.repeaterbook.com/",
+          "note": "A directory of repeaters by place, frequency or call sign, handy for programming a first handheld.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "PSK Reporter",
+          "url": "https://pskreporter.info/",
+          "note": "Maps which stations are hearing each other on digital modes such as FT8, including yours."
+        },
+        {
+          "name": "Reverse Beacon Network",
+          "url": "https://www.reversebeacon.net/",
+          "note": "Automatic receivers report the signals they hear, so a short CQ shows you where you are getting out.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "NCDXF/IARU beacons",
+          "url": "https://www.ncdxf.org/beacon/",
+          "note": "The schedule of beacons that transmit in turn on five HF bands, for judging propagation by ear.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "NOAA space weather for radio",
+          "url": "https://www.spaceweather.gov/communities/radio-communications",
+          "note": "Current solar and geomagnetic conditions and radio blackout alerts from the Space Weather Prediction Center.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "VOACAP Online",
+          "url": "https://www.voacap.com/hf/",
+          "note": "Predicts which HF bands should work between two places, by hour, power and antenna.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "WebSDR",
+          "url": "http://websdr.org/",
+          "note": "A list of receivers you can tune from a browser, so you can listen to the bands before you own a radio.",
+          "httpOnly": "The site redirects https to http.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "aprs.fi",
+          "url": "https://aprs.fi/",
+          "note": "A live map of APRS stations, showing the positions, weather and messages they send by radio."
+        },
+        {
+          "name": "AMSAT",
+          "url": "https://www.amsat.org/",
+          "note": "Amateur satellites: which ones are working, when they pass over you, and how to start.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "Summits on the Air",
+          "url": "https://www.sota.org.uk/",
+          "note": "An award scheme for operating from mountain tops, and for contacting the people who do.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "Parks on the Air",
+          "url": "https://parksontheair.com/",
+          "note": "A program for operating from parks, with a getting-started guide and live spots of who is on the air.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "Winlink",
+          "url": "https://winlink.org/",
+          "note": "A volunteer-run system for sending email by radio, often used in emergency communications."
+        }
+      ]
+    },
+    {
+      "id": "blogs",
+      "title": "Blogs and newsletters",
+      "short": "Blogs",
+      "intro": "Written by people who are on the air. All had new posts in 2026.",
+      "entries": [
+        {
+          "name": "KB6NU’s Ham Radio Blog",
+          "url": "https://www.kb6nu.com/",
+          "note": "News and opinion from Dan Romanchik, who also writes the No-Nonsense study guides; the Technician PDF is free."
+        },
+        {
+          "name": "Ham Radio School articles",
+          "url": "https://www.hamradioschool.com/articles/",
+          "note": "Free explanations of radio topics for newcomers, from a publisher of paid license courses.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "K0NR: Above Average Terrain",
+          "url": "https://www.k0nr.com/wordpress/",
+          "note": "Bob Witte on VHF and UHF operating and mountain-top radio, with a guide to using VHF FM.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "OnAllBands",
+          "url": "https://www.onallbands.com/",
+          "note": "How-to articles with a Ham Radio 101 section, published by the equipment retailer DX Engineering.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "QRPer",
+          "url": "https://qrper.com/",
+          "note": "Field reports on low-power portable operating, much of it Morse code from parks.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "The SWLing Post",
+          "url": "https://swling.com/blog/",
+          "note": "Shortwave listening and receivers, a side of radio you can enjoy without a license.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "EI7GL",
+          "url": "https://ei7gl.blogspot.com/",
+          "note": "Notes from Ireland on VHF propagation, beacons and experiments on unusual bands.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "Zero Retries",
+          "url": "https://www.zeroretries.org/",
+          "note": "A newsletter on new technology in amateur radio, mostly digital and data modes.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "RTL-SDR Blog",
+          "url": "https://www.rtl-sdr.com/",
+          "note": "News and tutorials on low-cost software-defined receivers and what they can decode, from a seller of them.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "AmateurRadio.com",
+          "url": "https://www.amateurradio.com/",
+          "note": "Collects posts from many ham radio bloggers, a simple way to find others worth following.",
+          "verified": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "youtube",
+      "title": "YouTube channels",
+      "short": "YouTube",
+      "intro": "For seeing how things are done. Check that a license course matches the question pool you will be tested on.",
+      "entries": [
+        {
+          "name": "Ham Radio Crash Course",
+          "url": "https://www.youtube.com/@HamRadioCrashCourse",
+          "note": "Playlists for the General exam and the 2022–2026 Technician pool, along with equipment and operating videos.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "David Casler, Ask Dave",
+          "url": "https://www.youtube.com/@davecasler",
+          "note": "Dave Casler, KE0OG, answers viewers’ questions, with playlists on antennas, grounding and getting started.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "ARRL",
+          "url": "https://www.youtube.com/@ARRLHQ",
+          "note": "The association’s channel, which includes a Technician course made for the 2022–2026 pool.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "AmateurLogic.TV",
+          "url": "https://www.youtube.com/@AmateurLogicTV",
+          "note": "A long-running show whose Ham College episodes work through exam questions group by group.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "w2aew",
+          "url": "https://www.youtube.com/@w2aew",
+          "note": "Bench demonstrations of electronics and test equipment that help with the theory questions.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "TheSmokinApe",
+          "url": "https://www.youtube.com/@TheSmokinApe",
+          "note": "Tutorials on antennas, RF theory and station power, mixed with equipment reviews.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "Ham Radio 2.0",
+          "url": "https://www.youtube.com/@HamRadio2",
+          "note": "Digital voice, mesh networking and off-grid communication, from Jason, KC5HWB.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "Ham Radio Tube",
+          "url": "https://www.youtube.com/@hamradiotube",
+          "note": "Portable operating, antennas, batteries and equipment reviews from Mike, K8MRD.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "HamRadioConcepts",
+          "url": "https://www.youtube.com/@HamRadioConcepts",
+          "note": "Projects, homebrewing and trying out different modes, aimed at helping other operators.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "Ham Radio DX",
+          "url": "https://www.youtube.com/@HamRadioDX",
+          "note": "Hayden, VK7HH, shows operating and station projects from Tasmania.",
+          "verified": "2026-12-31"
+        },
+        {
+          "name": "Temporarily Offline",
+          "url": "https://www.youtube.com/@TemporarilyOffline",
+          "note": "Building kits, opening up radios and experimenting on the way to getting on the air.",
+          "verified": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

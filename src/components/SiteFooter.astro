@@ -4,10 +4,6 @@ import { UTILITY_LINKS } from '../lib/links';
 ---
 
 <footer class="site-footer">
-  <p>
-    &copy; 2026 Rouslan Zenetl<br />
-    <a href={withBase('/license/')}>ISC License</a>
-  </p>
   <nav aria-label="Utility links">
     <ul>
       {UTILITY_LINKS.map(({ label, href, external }) => (
@@ -30,4 +26,5 @@ import { UTILITY_LINKS } from '../lib/links';
       Explanations are study aids and may contain errors; check the official rules.
     </p>
   </div>
+  <p class="copyright">&copy; 2026 Rouslan Zenetl</p>
 </footer>

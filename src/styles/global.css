@@ -581,10 +581,13 @@
   .site-footer a[aria-current] { color: var(--ink); font-weight: 700; text-decoration: none; }
   .site-footer nav ul { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }
   .site-footer div p { max-width: 34rem; }
+  .site-footer .copyright { grid-column: 1 / -1; text-align: center; padding-top: 0.6rem; border-top: 1px solid var(--line); }
   @media (min-width: 640px) {
-    .site-footer { grid-template-columns: auto auto minmax(0, 1fr); }
-    .site-footer nav { border-left: 1px solid var(--line); padding-left: 2.5rem; margin-left: -0.25rem; }
-    .site-footer nav ul { display: block; }
+    .site-footer { grid-template-columns: auto minmax(0, 1fr); }
+    /* The links run down two columns, filled top to bottom. */
+    .site-footer nav ul { display: block; columns: 2; column-gap: 2.5rem; }
+    .site-footer nav li { break-inside: avoid; }
+    .site-footer div { border-left: 1px solid var(--line); padding-left: 2.5rem; }
   }
 
   .prose-page h2 { margin-top: 1.75rem; font-size: 1.125rem; font-weight: 600; }

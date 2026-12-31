@@ -1,0 +1,22 @@
+---
+import { compiledContent } from '../../CONTRIBUTING.md';
+import Base from '../layouts/Base.astro';
+import { siteLinks } from '../lib/contribute';
+import { withBase } from '../lib/url';
+
+const html = siteLinks(await compiledContent());
+---
+
+<Base title="Contribute · Ham Study">
+  <a class="callsign hover:underline" href={withBase('/')}>&larr; Ham Study</a>
+  <div class="prose-page contribute" set:html={html} />
+</Base>
+
+<style>
+  .contribute { overflow-wrap: break-word; }
+  .contribute :global(h1) { margin-top: 0.75rem; font-size: 1.5rem; line-height: 2rem; font-weight: 600; letter-spacing: -0.025em; }
+  .contribute :global(li) { margin-top: 0.3rem; }
+  .contribute :global(code) { font-family: var(--font-mono); font-size: 0.875em; }
+  .contribute :global(pre) { margin-top: 0.75rem; padding: 0.75rem 0.9rem; border: 1px solid var(--line); border-radius: 0.6rem; overflow-x: auto; font-size: 0.8125rem; line-height: 1.55; }
+  .contribute :global(pre code) { font-size: inherit; overflow-wrap: normal; }
+</style>

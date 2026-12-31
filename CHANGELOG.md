@@ -1,5 +1,11 @@
 **December 2026**
 
+New to ham radio? A Licensing basics page now explains the three license classes, how to get your first call sign, what it costs and how the question pools work.
+
+A new Resources page gathers useful sites for studying and getting on the air, sorted by topic, from the FCC and exam finders to forums, tools, blogs and YouTube channels.
+
+A new Contribute page explains how to report a mistake, suggest a resource or help improve the site.
+
 Formulas in explanations and on reference cards are now typeset as proper maths, with real fractions, roots and superscripts.
 
 In study mode the highlight on the correct answer now fades in a moment after the question opens, to draw your eye to it.

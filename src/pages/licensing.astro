@@ -1,0 +1,117 @@
+---
+import RuleRef from '../components/RuleRef.astro';
+import { availablePools, rules } from '../data';
+import Base from '../layouts/Base.astro';
+import { writtenExams } from '../lib/licensing';
+import { longDate } from '../lib/pool';
+import type { PoolId } from '../lib/types';
+import { withBase } from '../lib/url';
+
+/** The day the facts from outside Part 97 (fees, exam sessions) were last looked up. */
+const CHECKED = '2026-12-31';
+
+const exams = writtenExams(rules).map((exam) => {
+  const pool = availablePools.find((p) => p.pool === exam.pool);
+  if (!pool) throw new Error(`No pool "${exam.pool}"`);
+  return { ...exam, data: pool };
+});
+const nextToExpire = exams.reduce((a, b) => (b.data.validThrough < a.data.validThrough ? b : a));
+// Said in the text below, so it has to hold for every pool.
+for (const { name, questions, data } of exams) {
+  const groups = data.subelements.reduce((n, s) => n + s.groups.length, 0);
+  if (groups !== questions) throw new Error(`${name}: ${groups} groups for ${questions} exam questions`);
+}
+
+const adds: Record<PoolId, { text: string; links: [label: string, href: string][] }> = {
+  technician: {
+    text: 'All amateur bands above 30 MHz, plus small parts of the 80, 40, 15 and 10 meter bands.',
+    links: [['Band map', '/charts/bands-technician/'], ['Privileges', '/reference/technician-privileges/']],
+  },
+  general: {
+    text: 'Most of the amateur shortwave (HF) frequencies, where long-distance contacts are made.',
+    links: [['Band map', '/charts/bands-general/'], ['Privileges', '/reference/general-hf-privileges/']],
+  },
+  extra: {
+    text: 'Every amateur frequency, including the parts of 80, 40, 20 and 15 meters held back from General.',
+    links: [['Band map', '/charts/bands-extra/'], ['Privileges', '/reference/us-amateur-bands/']],
+  },
+};
+const external = { class: 'link', target: '_blank', rel: 'noopener noreferrer' };
+---
+
+<Base title="Licensing basics · Ham Study">
+  <a class="callsign hover:underline" href={withBase('/')}>&larr; Ham Study</a>
+  <h1 class="mt-3 text-2xl font-semibold tracking-tight">Licensing basics</h1>
+  <p class="mt-2 text-muted">How a US amateur radio license works, for someone who has never held one.</p>
+
+  <div class="prose-page">
+    <h2>What a license is</h2>
+    <p>An amateur license lets you transmit on the amateur bands with your own station and your own call sign, for personal enjoyment and learning, not for business (<RuleRef cite="97.3(a)(4)" />). It is issued by the Federal Communications Commission (FCC), under a set of rules called <a class="link" href={withBase('/rules/')}>Part 97</a>.</p>
+    <p>You earn it by passing a written exam. Anyone who passes may apply, except a representative of a foreign government; the rule sets no minimum age and does not ask for US citizenship (<RuleRef cite="97.5(b)(1)" />). There is no Morse code test: the FCC <a {...external} href="https://www.govinfo.gov/content/pkg/FR-2007-01-24/html/E7-729.htm">dropped the last one</a> on February 23, 2007.</p>
+
+    <h2>The three classes</h2>
+    <p>Each class has its own exam, called an element, and adds to what the class before it allows. The exam sizes and passing scores are set by <RuleRef cite="97.503" />.</p>
+    <div class="card-scroll">
+      <table class="card-table stack">
+        <thead>
+          <tr>
+            <th scope="col">Class</th>
+            <th scope="col">Exam</th>
+            <th scope="col">To pass</th>
+            <th scope="col">Question pool here</th>
+            <th scope="col">What it adds</th>
+          </tr>
+        </thead>
+        <tbody>
+          {exams.map(({ pool, name, element, questions, toPass, data }) => (
+            <tr>
+              <th scope="row">{name}</th>
+              <td data-label="Exam"><span>Element {element}, <span class="whitespace-nowrap">{questions} questions</span></span></td>
+              <td data-label="To pass"><span class="whitespace-nowrap">{toPass} of {questions}</span></td>
+              <td data-label="Question pool here">
+                <span><a class="link" href={withBase(`/${pool}/`)}>{data.questions.length} questions</a>, valid {longDate(data.validFrom)} to {longDate(data.validThrough)}</span>
+              </td>
+              <td data-label="What it adds">
+                <span>{adds[pool].text}{' '}{adds[pool].links.map(([label, href], i) => <>{i > 0 && ' · '}<a class="link whitespace-nowrap" href={withBase(href)} aria-label={`${name}: ${label.toLowerCase()}`}>{label}</a></>)}</span>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p>You may also meet people with a Novice or Advanced license. Those can still be held and renewed, but no new ones are issued (<RuleRef cite="97.9(a)" />, <RuleRef cite="97.17(a)" />).</p>
+
+    <h2>How to get licensed</h2>
+    <ol>
+      <li><strong>Get an FRN.</strong> The FCC Registration Number identifies you to the FCC. Register in the FCC&rsquo;s <a {...external} href="https://apps.fcc.gov/cores/userLogin.do">CORES system</a> before exam day; you also need an email address for the application.</li>
+      <li><strong>Study.</strong> Start with <a class="link" href={withBase('/technician/')}>Technician</a>; <a class="link" href={withBase('/general/')}>General</a> and <a class="link" href={withBase('/extra/')}>Extra</a> build on it. Study mode shows the answer and an explanation with each question. Practice mode has you answer first and keeps score.</li>
+      <li><strong>Find an exam session.</strong> Exams are given by teams of at least three volunteer examiners (<RuleRef cite="97.509(a)" />), in person or online by video. <a {...external} href="https://www.arrl.org/find-an-amateur-radio-license-exam-session">ARRL&rsquo;s session search</a> lists both, and our <a class="link" href={withBase('/resources/#official')}>Resources page</a> has more places to look. Examiners may charge for their expenses (<RuleRef cite="97.527" />). The fee varies: sessions run under ARRL <a {...external} href="https://www.arrl.org/arrl-vec-exam-fees">charge $15</a>, for example, and those of the online-focused <a {...external} href="https://glaarg.org/">GLAARG</a> $10.</li>
+      <li><strong>Take the exam.</strong> General also requires the Technician element, and Extra requires all three (<RuleRef cite="97.501" />). You do not need separate days for them: ARRL&rsquo;s fee covers one try at each element. For every element you pass you get a certificate, the CSCE, which is good for exam credit for 365 days (<RuleRef cite="97.509(l)" />, <RuleRef cite="97.505(b)" />).</li>
+      <li><strong>Pay the FCC.</strong> The FCC charges its own application fee for a new license, separate from the session fee. It is <strong>$35 through January 26, 2027, and $45 from January 27, 2027</strong>, when a <a {...external} href="https://www.federalregister.gov/documents/2026/12/28/2026-26317/schedule-of-application-fees">new fee schedule</a> takes effect. You pay online in CORES, <a {...external} href="https://www.arrl.org/fcc-application-fee">within 10 calendar days</a> of the FCC giving your application a file number.</li>
+      <li><strong>Get on the air.</strong> Your license is granted when it appears, with your call sign, in the FCC&rsquo;s <a {...external} href="https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp">license database (ULS)</a>. From then on you may transmit; for a first license, the CSCE alone is not enough (<RuleRef cite="97.5(a)" />).</li>
+      <li><strong>Upgrade when you like.</strong> You take only the elements you have not passed. Once you hold the CSCE and your application is in, you may use the new privileges right away, adding &ldquo;AG&rdquo; (General) or &ldquo;AE&rdquo; (Extra) after your call sign until the FCC has processed it, for up to 365 days after the exam (<RuleRef cite="97.9(b)" />, <RuleRef cite="97.119(f)" />). ARRL lists upgrades as <a {...external} href="https://www.arrl.org/fcc-application-fee">free of the FCC fee</a>.</li>
+    </ol>
+
+    <h2>After you pass</h2>
+    <ul>
+      <li><strong>Term.</strong> A license normally lasts 10 years (<RuleRef cite="97.25" />).</li>
+      <li><strong>Renewal.</strong> You can renew from 90 days before it expires (<a {...external} href="https://www.ecfr.gov/current/title-47/section-1.949">47 CFR 1.949</a>), with no new exam. The FCC application fee applies again.</li>
+      <li><strong>If it expires.</strong> You have a two-year grace period to renew, but you may not transmit until the renewal is granted (<RuleRef cite="97.21(b)" />).</li>
+      <li><strong>Your address.</strong> Keep your name, mailing address and email address correct with the FCC. If its mail to you bounces because the email address is wrong, you can lose the license (<RuleRef cite="97.21(a)(1)" />, <RuleRef cite="97.23" />).</li>
+      <li><strong>Call signs.</strong> Your first call sign is the next one in sequence (<RuleRef cite="97.17(d)" />). Once licensed you may apply, for a fee, for a &ldquo;vanity&rdquo; call sign you choose; your class limits the formats (<RuleRef cite="97.19" />). See the <a class="link" href={withBase('/reference/licensing-and-call-signs/')}>license and call sign card</a>.</li>
+    </ul>
+
+    <h2>How the question pools work</h2>
+    <p>Nothing on the exam is secret. There is one pool of questions for each element, it must be published before it is used, and every exam question must come from it (<RuleRef cite="97.523" />, <RuleRef cite="97.507(b)" />). So if you have worked through the whole pool, you have already seen every question you can be asked.</p>
+    <p>The pools are maintained by the exam coordinators through their national body, <a {...external} href="https://www.ncvec.org/">NCVEC</a>. Each is sorted into as many topic groups as the exam has questions, and the syllabus says how many questions come from each section. The <a class="link" href={withBase('/reference/volunteer-exam-system/')}>volunteer examiner card</a> has more on who does what.</p>
+    <p>A pool is <a {...external} href="https://www.arrl.org/question-pools">normally valid for four years</a>, then replaced. <strong>Study the pool that will be in force on the day of your exam</strong>, not the day you start. On this site, the {nextToExpire.name} pool is the next to expire, on {longDate(nextToExpire.data.validThrough)}; the table above has the dates for all three.</p>
+
+    <h2>Check the official sources</h2>
+    <p>This page is a study aid, not legal advice, and this site is not affiliated with the FCC. The rules cited are our copy of Part 97 as of {longDate(rules.asOf)}; fees and exam arrangements were checked on {longDate(CHECKED)}. For anything that matters, go by the <a {...external} href="https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service">FCC&rsquo;s amateur radio pages</a> and the <a {...external} href="https://www.ecfr.gov/current/title-47/part-97">current rules</a>.</p>
+  </div>
+</Base>
+
+<style>
+  ol { margin-top: 0.6rem; padding-left: 1.5rem; list-style: decimal; line-height: 1.65; }
+  li + li { margin-top: 0.5rem; }
+</style>

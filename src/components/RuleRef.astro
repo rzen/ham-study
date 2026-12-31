@@ -1,0 +1,14 @@
+---
+import { rules } from '../data';
+import { ruleQuote } from '../lib/rules';
+import { withBase } from '../lib/url';
+
+interface Props {
+  /** a Part 97 provision, like "97.5(b)(1)"; one that does not exist fails the build */
+  cite: string;
+}
+const rule = ruleQuote(Astro.props.cite, rules);
+if (!rule.href) throw new Error(`"${rule.cite}" is not in the local rules`);
+---
+
+<a class="link whitespace-nowrap" href={withBase(rule.href)}>&sect;&nbsp;{rule.cite}</a>

@@ -47,6 +47,9 @@ Reference cards (117) are attached to questions in all three pools: 393 Technici
 - **Question list** (`/<pool>/questions/`): search, filter and sort every question, see your status and last practice result, expand a row for answers and explanation, flag it there, or open it in study. The view is kept in the URL.
 - **Buttons stay put**: Back, Next and the two flag buttons sit above the question and stick to the top; the set flag shows as pressed (press it again to clear).
 - **Changelog** (`/changelog/`), generated from [CHANGELOG.md](CHANGELOG.md).
+- **Licensing basics** (`/licensing/`): a short primer on the three license classes, the steps from FRN to call sign, fees, renewal and how the question pools work, with each rule linked to the local Part 97 text.
+- **Resources** (`/resources/`): a curated list of external links by topic (official sites, regulations, forums, tools, blogs, YouTube channels), kept in `src/data/resources.json` and checked by tests.
+- **Contributing** (`/contribute/`): how to report a mistake, improve an explanation or card, suggest a resource or change the code; rendered from [CONTRIBUTING.md](CONTRIBUTING.md).
 - **Footer** on every page: license, utility links (the list is `UTILITY_LINKS` in `src/lib/links.ts`; add an entry there to show another), a disclaimer, and an [acknowledgements](src/pages/acknowledgements.astro) page listing the sources.
 - **Flags**: mark any question "Know it" or "Need follow-up" (K, F). Flagging stays on the question; pressing the set flag clears it. Next moves on.
 - **Jump** within the current run: the position line is editable (a number, a question id such as `E1C09`, or a group id such as `E5B`), with a section picker beside it. J focuses it. Only the position moves.
