@@ -66,6 +66,14 @@
       "UV at 304 ångströms, tracks solar flux",
       "low: less F-region ionization"
      ]
+    },
+    {
+     "key": "sunspot",
+     "cells": [
+      "**Sunspot number**",
+      "More spots: higher frequencies more likely open",
+      "low: 15, 12, 10 m poor"
+     ]
     }
    ]
   },
@@ -78,7 +86,19 @@
     },
     {
      "term": "CME",
-     "text": "arrives in about 1–3 days: geomagnetic storm, absorption on paths through the **auroral oval**"
+     "text": "arrives in about 15 hours to several days: geomagnetic storm, absorption on paths through the **auroral oval**"
+    },
+    {
+     "term": "Coronal hole",
+     "text": "fast charged particles from the Sun disturb HF"
+    },
+    {
+     "term": "26–28 days",
+     "text": "the Sun’s rotation makes conditions recur"
+    },
+    {
+     "term": "20 m",
+     "text": "usually open worldwide by day at **any point** of the solar cycle"
     },
     {
      "term": "Sudden HF noise",

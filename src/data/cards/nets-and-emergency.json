@@ -1,0 +1,105 @@
+{
+ "id": "nets-and-emergency",
+ "title": "Nets and emergency service",
+ "summary": "Net practice, formal messages, ARES, RACES and emergency rules.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Compare",
+    "ARES",
+    "RACES"
+   ],
+   "rows": [
+    {
+     "key": "what",
+     "cells": [
+      "What it is",
+      "Volunteers for public service communication (ARRL)",
+      "Civil defense radio service in Part 97"
+     ]
+    },
+    {
+     "key": "join",
+     "cells": [
+      "To take part",
+      "Register your qualifications and equipment",
+      "FCC license plus civil defense certification"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Net control (NCS)",
+     "text": "Calls the net to order and directs stations checking in"
+    },
+    {
+     "term": "In a net",
+     "text": "Transmit only when NCS directs, unless reporting an emergency"
+    },
+    {
+     "term": "Backup frequency",
+     "text": "Have one in case of interference or poor conditions"
+    },
+    {
+     "term": "Traffic",
+     "text": "Formal messages passed by net stations"
+    },
+    {
+     "term": "Preamble",
+     "text": "Information needed to track a message"
+    },
+    {
+     "term": "Check",
+     "text": "Number of words (or word equivalents) in the message text"
+    },
+    {
+     "term": "Winlink",
+     "text": "Radio email; addresses are based on call signs"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Rules",
+     "text": "FCC rules always apply, drills and emergencies included"
+    },
+    {
+     "term": "Priority",
+     "text": "Stations in distress and emergency traffic come first; answer and find out what is needed"
+    },
+    {
+     "term": "Beyond your privileges",
+     "text": "Only for immediate safety of life or protection of property, with no normal communications"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.101(c)",
+   "cite": "97.101(c)"
+  },
+  {
+   "label": "47 CFR 97.403",
+   "cite": "97.403"
+  },
+  {
+   "label": "47 CFR 97.405",
+   "cite": "97.405"
+  },
+  {
+   "label": "47 CFR 97.407(a)",
+   "cite": "97.407(a)"
+  },
+  {
+   "label": "ARRL ARES",
+   "url": "https://www.arrl.org/ares"
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "basic-components",
+ "title": "Basic components and what they do",
+ "summary": "Resistor to integrated circuit: the job of each part.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Part",
+    "What it does",
+    "Remember"
+   ],
+   "rows": [
+    {
+     "key": "resistor",
+     "cells": [
+      "**Resistor**",
+      "Opposes current",
+      "Measured in ohms (Ω)"
+     ]
+    },
+    {
+     "key": "potentiometer",
+     "cells": [
+      "**Potentiometer**",
+      "Adjustable **resistance**",
+      "Volume control"
+     ]
+    },
+    {
+     "key": "capacitor",
+     "cells": [
+      "**Capacitor**",
+      "Stores energy in an **electric** field",
+      "Conductors separated by an insulator"
+     ]
+    },
+    {
+     "key": "inductor",
+     "cells": [
+      "**Inductor**",
+      "Stores energy in a **magnetic** field",
+      "Usually a coil of wire"
+     ]
+    },
+    {
+     "key": "transformer",
+     "cells": [
+      "**Transformer**",
+      "Changes AC voltage",
+      "120 V AC to a lower AC voltage"
+     ]
+    },
+    {
+     "key": "rectifier",
+     "cells": [
+      "**Rectifier**",
+      "Turns AC into varying DC",
+      "Built from diodes"
+     ]
+    },
+    {
+     "key": "regulator",
+     "cells": [
+      "**Regulator**",
+      "Controls supply voltage",
+      "Holds the output steady"
+     ]
+    },
+    {
+     "key": "transistor",
+     "cells": [
+      "**Transistor**",
+      "Switches or amplifies",
+      "Can give **power gain**"
+     ]
+    },
+    {
+     "key": "led",
+     "cells": [
+      "**LED**",
+      "Lights with forward current",
+      "Visual indicator"
+     ]
+    },
+    {
+     "key": "relay",
+     "cells": [
+      "**Relay**",
+      "Switch worked by electricity",
+      "A coil moves the contacts"
+     ]
+    },
+    {
+     "key": "meter",
+     "cells": [
+      "**Meter**",
+      "Displays an electrical quantity",
+      "Numbers or a needle"
+     ]
+    },
+    {
+     "key": "ic",
+     "cells": [
+      "**Integrated circuit**",
+      "Many parts in one package",
+      "Semiconductors plus other parts"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "SPST switch",
+     "text": "Single pole, single throw: opens or closes one circuit"
+    },
+    {
+     "term": "SPDT switch",
+     "text": "Single pole, double throw: connects one circuit to either of two others"
+    },
+    {
+     "term": "DPST, DPDT",
+     "text": "Double pole: the same actions on two circuits at once"
+    },
+    {
+     "term": "Tuned circuit",
+     "text": "An **inductor** plus a **capacitor**, in series or parallel, resonates"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

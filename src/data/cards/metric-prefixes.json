@@ -1,0 +1,86 @@
+{
+  "id": "metric-prefixes",
+  "title": "Metric prefixes and unit conversion",
+  "summary": "pico to giga, with radio examples and correct capital letters.",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Prefix",
+        "Symbol",
+        "Times the base unit",
+        "Example"
+      ],
+      "rows": [
+        {
+          "key": "giga",
+          "cells": [
+            "giga",
+            "G",
+            "1,000,000,000",
+            "2.425 GHz = 2425 MHz"
+          ]
+        },
+        {
+          "key": "mega",
+          "cells": [
+            "mega",
+            "M",
+            "1,000,000",
+            "3.525 MHz = 3525 kHz"
+          ]
+        },
+        {
+          "key": "kilo",
+          "cells": [
+            "kilo",
+            "k",
+            "1,000",
+            "1 kV = 1000 V"
+          ]
+        },
+        {
+          "key": "milli",
+          "cells": [
+            "milli",
+            "m",
+            "0.001",
+            "500 mW = 0.5 W"
+          ]
+        },
+        {
+          "key": "micro",
+          "cells": [
+            "micro",
+            "µ",
+            "0.000001",
+            "1 µV = 0.000001 V"
+          ]
+        },
+        {
+          "key": "nano",
+          "cells": [
+            "nano",
+            "n",
+            "0.000000001",
+            "1 nF = 1000 pF"
+          ]
+        },
+        {
+          "key": "pico",
+          "cells": [
+            "pico",
+            "p",
+            "0.000000000001",
+            "1,000,000 pF = 1 µF"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Neighbouring prefixes here differ by **1000**: move the decimal point three places. Going to a smaller unit gives a bigger number (1.5 A = 1500 mA). Capitals matter: `kHz`, `MHz`, `GHz`; `m` is milli but `M` is mega."
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,77 @@
+{
+ "id": "vacuum-tubes-amplifier-tuning",
+ "title": "Tubes and external amplifiers",
+ "summary": "What each tube element does and how an RF amplifier is adjusted.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Tube element",
+    "Job"
+   ],
+   "rows": [
+    {
+     "key": "cathode",
+     "cells": [
+      "Cathode",
+      "Heated; gives off electrons"
+     ]
+    },
+    {
+     "key": "control-grid",
+     "cells": [
+      "**Control grid**",
+      "Regulates electron flow from cathode to plate"
+     ]
+    },
+    {
+     "key": "screen-grid",
+     "cells": [
+      "**Screen grid**",
+      "Reduces grid-to-plate capacitance"
+     ]
+    },
+    {
+     "key": "suppressor-grid",
+     "cells": [
+      "Suppressor grid",
+      "Turns back electrons knocked off the plate"
+     ]
+    },
+    {
+     "key": "plate",
+     "cells": [
+      "Plate (anode)",
+      "Positive; collects the electrons"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "TUNE",
+     "text": "Adjust for a pronounced **dip** in plate current"
+    },
+    {
+     "term": "LOAD (coupling)",
+     "text": "Get the wanted output without exceeding maximum plate current"
+    },
+    {
+     "term": "ALC",
+     "text": "Prevents excessive drive from the transceiver"
+    },
+    {
+     "term": "Keying delay",
+     "text": "Lets the amplifier switch the antenna over before RF arrives"
+    },
+    {
+     "term": "Neutralization",
+     "text": "Cancels internal feedback to stop self-oscillation"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

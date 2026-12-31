@@ -1,7 +1,7 @@
 {
  "id": "mixer-products",
  "title": "Mixing and unwanted products",
- "summary": "Mixer output frequencies and how unwanted products arise.",
+ "summary": "Mixer output frequencies, superheterodyne basics and how unwanted products arise.",
  "blocks": [
   {
    "type": "formulas",
@@ -23,6 +23,18 @@
   {
    "type": "list",
    "items": [
+    {
+     "term": "Heterodyning",
+     "text": "Another name for mixing two RF signals"
+    },
+    {
+     "term": "Superheterodyne",
+     "text": "Tune the **local oscillator** so the wanted signal lands on a fixed IF"
+    },
+    {
+     "term": "Frequency multiplier",
+     "text": "Makes a harmonic, not a mix: in FM, 12 MHz × 12 = 144 MHz, deviation × 12 too"
+    },
     {
      "term": "Balanced mixer",
      "text": "Designed to suppress one or both input frequencies at the output"

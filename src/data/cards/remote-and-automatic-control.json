@@ -75,6 +75,14 @@
     {
      "term": "Latency",
      "text": "delay between your action and the change in the transmitted signal"
+    },
+    {
+     "term": "Auto digital (RTTY/data)",
+     "text": "anywhere on 6 m and shorter; on HF only in small segments of 80–10 m"
+    },
+    {
+     "term": "Outside those segments",
+     "text": "may only answer a locally or remotely controlled station, 500 Hz wide at most"
     }
    ]
   }
@@ -123,6 +131,14 @@
   {
    "label": "47 CFR 97.221",
    "cite": "97.221"
+  },
+  {
+   "label": "47 CFR 97.221(b)",
+   "cite": "97.221(b)"
+  },
+  {
+   "label": "47 CFR 97.221(c)",
+   "cite": "97.221(c)"
   }
  ]
 }

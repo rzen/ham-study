@@ -34,9 +34,18 @@
      "key": "f2",
      "cells": [
       "F2 skip",
-      "HF",
+      "HF; sometimes 6 m at the solar peak",
       "Daylight, high solar activity",
       "≤ about 2,500 mi per hop; drop bands as MUF falls"
+     ]
+    },
+    {
+     "key": "scatter",
+     "cells": [
+      "HF scatter",
+      "HF",
+      "Heard in the skip zone",
+      "Weak, fluttery, distorted: several paths"
      ]
     },
     {

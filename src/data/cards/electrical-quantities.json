@@ -1,0 +1,107 @@
+{
+  "id": "electrical-quantities",
+  "title": "Electrical quantities and units",
+  "summary": "Each quantity with its symbol, unit and plain meaning.",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Quantity",
+        "Unit",
+        "Meaning"
+      ],
+      "rows": [
+        {
+          "key": "voltage",
+          "cells": [
+            "Voltage `E` or `V`",
+            "volt (V)",
+            "Difference in potential that pushes electrons"
+          ]
+        },
+        {
+          "key": "current",
+          "cells": [
+            "Current `I`",
+            "ampere (A)",
+            "Flow of electrons"
+          ]
+        },
+        {
+          "key": "resistance",
+          "cells": [
+            "Resistance `R`",
+            "ohm (Ω)",
+            "Opposes DC, AC and RF current"
+          ]
+        },
+        {
+          "key": "reactance",
+          "cells": [
+            "Reactance `X`",
+            "ohm (Ω)",
+            "AC opposition from capacitance or inductance"
+          ]
+        },
+        {
+          "key": "impedance",
+          "cells": [
+            "Impedance `Z`",
+            "ohm (Ω)",
+            "Total opposition to AC; voltage ÷ current"
+          ]
+        },
+        {
+          "key": "power",
+          "cells": [
+            "Power `P`",
+            "watt (W)",
+            "Rate of using energy"
+          ]
+        },
+        {
+          "key": "frequency",
+          "cells": [
+            "Frequency `f`",
+            "hertz (Hz)",
+            "AC cycles per second"
+          ]
+        },
+        {
+          "key": "capacitance",
+          "cells": [
+            "Capacitance `C`",
+            "farad (F)",
+            "Stores energy in an **electric** field"
+          ]
+        },
+        {
+          "key": "inductance",
+          "cells": [
+            "Inductance `L`",
+            "henry (H)",
+            "Stores energy in a **magnetic** field"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "term": "DC and AC",
+          "text": "DC flows one way; AC keeps reversing between positive and negative"
+        },
+        {
+          "term": "Conductor",
+          "text": "has many free electrons: metals; also graphite and salt water"
+        },
+        {
+          "term": "Insulator",
+          "text": "lets very little current flow: glass, ceramic, most plastics"
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

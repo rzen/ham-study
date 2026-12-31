@@ -1,7 +1,7 @@
 {
  "id": "volunteer-exam-system",
  "title": "The volunteer examiner system",
- "summary": "Who does what from the question pool to the license grant.",
+ "summary": "Who does what from the question pool to the license grant, and what exam credit is worth.",
  "blocks": [
   {
    "type": "table",
@@ -129,6 +129,36 @@
      ]
     }
    ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Exam credit",
+    "Rule"
+   ],
+   "rows": [
+    {
+     "key": "csce",
+     "cells": [
+      "CSCE",
+      "Gives credit for the elements passed for **365 days**"
+     ]
+    },
+    {
+     "key": "csce-upgrade",
+     "cells": [
+      "Upgrading",
+      "With a CSCE and the application filed, use the new privileges at once, adding AG or AE until ULS shows them (up to 365 days)"
+     ]
+    },
+    {
+     "key": "expired",
+     "cells": [
+      "Expired past grace",
+      "General or Advanced (or Technician before 3/21/1987): element 3 credit; Extra: 3 and 4. Element 2 must still be passed"
+     ]
+    }
+   ]
   }
  ],
  "sources": [
@@ -159,6 +189,18 @@
   {
    "label": "47 CFR 97.527",
    "cite": "97.527"
+  },
+  {
+   "label": "47 CFR 97.9(b)",
+   "cite": "97.9(b)"
+  },
+  {
+   "label": "47 CFR 97.119(f)",
+   "cite": "97.119(f)"
+  },
+  {
+   "label": "47 CFR 97.505",
+   "cite": "97.505"
   }
  ]
 }

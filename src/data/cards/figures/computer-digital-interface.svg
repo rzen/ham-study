@@ -1,0 +1,27 @@
+<svg viewBox="0 0 400 190">
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9"
+            markerUnits="userSpaceOnUse" orient="auto">
+      <path class="f-fg" d="M0 0L8 4L0 8z"/>
+    </marker>
+  </defs>
+  <rect class="f-faint s-fg" x="10" y="10" width="92" height="170" rx="6"/>
+  <text class="b" x="56" y="100" text-anchor="middle">Radio</text>
+  <rect class="f-faint s-fg" x="298" y="10" width="92" height="170" rx="6"/>
+  <text class="b" x="344" y="100" text-anchor="middle">Computer</text>
+
+  <text class="t-sm" x="200" y="30" text-anchor="middle">receive audio</text>
+  <line class="s-fg" x1="102" y1="42" x2="298" y2="42" marker-end="url(#arrow)"/>
+  <text class="t-sm f-muted" x="110" y="59">speaker</text>
+  <text class="t-sm f-muted" x="290" y="59" text-anchor="end">line in</text>
+
+  <text class="t-sm" x="200" y="86" text-anchor="middle">transmit audio</text>
+  <line class="s-fg" x1="298" y1="98" x2="102" y2="98" marker-end="url(#arrow)"/>
+  <text class="t-sm f-muted" x="110" y="115">mic / data</text>
+  <text class="t-sm f-muted" x="290" y="115" text-anchor="end">line out</text>
+
+  <text class="t-sm" x="200" y="142" text-anchor="middle">keying</text>
+  <line class="s-fg dash" x1="298" y1="154" x2="102" y2="154" marker-end="url(#arrow)"/>
+  <text class="t-sm f-muted" x="110" y="171">PTT</text>
+  <text class="t-sm f-muted" x="290" y="171" text-anchor="end">interface</text>
+</svg>

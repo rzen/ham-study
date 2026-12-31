@@ -1,0 +1,133 @@
+{
+ "id": "rfi-and-station-bonding",
+ "title": "Interference, bad audio and stray RF",
+ "summary": "Which fix fits which symptom, on the air and in the shack.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Problem",
+    "What helps"
+   ],
+   "rows": [
+    {
+     "key": "own-station",
+     "cells": [
+      "Neighbor reports interference",
+      "First check your station, and your own TV on the same channel"
+     ]
+    },
+    {
+     "key": "overload",
+     "cells": [
+      "Nearby radio or TV overloaded",
+      "Filter at **its** antenna input"
+     ]
+    },
+    {
+     "key": "broadcast",
+     "cells": [
+      "FM broadcast station overloads your 2 m rig",
+      "**Band-reject** filter"
+     ]
+    },
+    {
+     "key": "cable-tv",
+     "cells": [
+      "Cable TV interference",
+      "First check all coax connectors"
+     ]
+    },
+    {
+     "key": "neighbor-device",
+     "cells": [
+      "Neighbor's device interferes with you",
+      "Find it together; Part 15 devices must not cause harmful interference"
+     ]
+    },
+    {
+     "key": "over-deviation",
+     "cells": [
+      "FM over-deviating",
+      "Speak farther from the mic, or more softly"
+     ]
+    },
+    {
+     "key": "repeater-audio",
+     "cells": [
+      "Distorted through an FM repeater",
+      "Check frequency, voice level and your location"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Stray RF or grounding",
+    "Symptom",
+    "Cure"
+   ],
+   "rows": [
+    {
+     "key": "audio-rfi",
+     "cells": [
+      "RF in audio gear",
+      "SSB: garbled speech; CW: clicks or hum",
+      "Bypass capacitor"
+     ]
+    },
+    {
+     "key": "common-mode",
+     "cells": [
+      "RF on a mic or audio cable",
+      "Distorted audio",
+      "**Ferrite choke** on the cable"
+     ]
+    },
+    {
+     "key": "hot-spots",
+     "cells": [
+      "RF hot spots",
+      "RF burns",
+      "Bond all enclosures together"
+     ]
+    },
+    {
+     "key": "ground-wire",
+     "cells": [
+      "Long or resonant ground wire",
+      "High RF voltage on cases",
+      "Short, wide connection"
+     ]
+    },
+    {
+     "key": "ground-loop",
+     "cells": [
+      "Ground loop",
+      "**Hum** on your transmitted audio",
+      "Bond enclosures together"
+     ]
+    },
+    {
+     "key": "chassis",
+     "cells": [
+      "Ungrounded metal case",
+      "Shock hazard after a fault",
+      "Ground every enclosure"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Interference can come from **fundamental overload** (the victim cannot reject your strong signal), **harmonics** or other **spurious emissions**."
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 15.5",
+   "url": "https://www.ecfr.gov/current/title-47/section-15.5"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "schematic-symbols",
+ "title": "Schematic symbols",
+ "summary": "Common symbols, including those in the exam figures, and how to tell them apart.",
+ "blocks": [
+  {
+   "type": "figure",
+   "name": "schematic-symbols",
+   "alt": "Twenty schematic symbols. Resistor: zigzag; variable resistor: zigzag with an arrow touching it. Capacitor: a straight and a curved plate; variable capacitor: the same with an arrow through it. Inductor: row of loops; variable inductor: loops with an arrow through them; tapped inductor: loops with an extra lead from partway. Transformer: two coils with two lines between them for the core. Diode: triangle into a bar; Zener: bar with bent ends; LED: diode with two arrows pointing away; varactor: diode with a capacitor plate. NPN transistor: circle, bar with base lead, slanted collector and emitter, emitter arrow pointing out. FET: circle, bar with leads meeting it squarely, arrow on the gate. Lamp: bulb with a filament loop. Battery: alternating long and short lines. Switch (SPST): one hinged bar between two contacts. Fuse: small narrow box in the line. Antenna: downward triangle with a line up the middle. Ground: a level line with three slanted strokes.",
+   "caption": "Exam figures may draw a symbol a little differently: a variable arrow may touch from one side."
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Schematic",
+     "text": "Shows how parts **connect**, not their looks, size, position or wire length"
+    },
+    {
+     "term": "Arrow on a part",
+     "text": "Through or touching R, C or L: adjustable"
+    },
+    {
+     "term": "Small arrows outward",
+     "text": "Light coming out: an LED"
+    },
+    {
+     "term": "Transistor arrow",
+     "text": "On the emitter: out is NPN, in is PNP"
+    },
+    {
+     "term": "Lines between coils",
+     "text": "A transformer with a solid core; air core has none"
+    },
+    {
+     "term": "Transistor’s job",
+     "text": "Controls current: a small signal switches or amplifies a larger one"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

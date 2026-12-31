@@ -21,7 +21,7 @@
      "key": "cw",
      "cells": [
       "CW at 13 WPM",
-      "52 Hz"
+      "≈ 52 Hz (general figure: about 150 Hz)"
      ]
     },
     {
@@ -56,7 +56,7 @@
      "key": "ssb",
      "cells": [
       "SSB voice; SSTV or digital voice on HF",
-      "≈ 3 kHz or less"
+      "≈ 2.4–3 kHz"
      ]
     },
     {
@@ -77,7 +77,7 @@
      "key": "fm",
      "cells": [
       "FM voice, ±5 kHz deviation",
-      "≈ 16 kHz"
+      "≈ 16 kHz (repeaters typically 10–15 kHz)"
      ]
     }
    ]
@@ -101,7 +101,7 @@
   },
   {
    "type": "text",
-   "text": "**CW width** depends on keying speed and rise/fall time. Edges that are too short cause **key clicks**; lengthen rise and fall times. PSK31 uses **sinusoidal** pulse shaping to stay narrow. Current US rules: RTTY/data on HF, and everything on 60 m, is limited to **2.8 kHz**; image on HF may be no wider than comparable phone."
+   "text": "**CW width** depends on keying speed and rise/fall time. Edges that are too short cause **key clicks**; lengthen rise and fall times. PSK31 uses **sinusoidal** pulse shaping to stay narrow. Current US rules: RTTY/data on HF, and everything on 60 m, is limited to **2.8 kHz**; image on HF may be no wider than comparable phone. Matching **receive filters**: about 2,400 Hz for SSB, 500 Hz for CW."
   }
  ],
  "sources": [

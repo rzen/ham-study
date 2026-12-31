@@ -3,7 +3,12 @@
  "title": "Satellites: modes, transponders, orbits",
  "summary": "Band letters, how an inverting linear transponder works, and orbit terms.",
  "blocks": [
-  {"type": "figure", "name": "satellite-modes-transponders", "alt": "An inverting linear transponder shown as an uplink passband above a downlink passband, frequency rising to the right in both. Signal A, sent USB near the bottom of the uplink, appears near the top of the downlink as LSB. Signal B, CW near the top of the uplink, appears near the bottom of the downlink. The downlink frequency is the local oscillator frequency minus the uplink frequency, so USB up comes down as LSB.", "caption": "Inverting: the whole passband is flipped."},
+  {
+   "type": "figure",
+   "name": "satellite-modes-transponders",
+   "alt": "An inverting linear transponder shown as an uplink passband above a downlink passband, frequency rising to the right in both. Signal A, sent USB near the bottom of the uplink, appears near the top of the downlink as LSB. Signal B, CW near the top of the uplink, appears near the bottom of the downlink. The downlink frequency is the local oscillator frequency minus the uplink frequency, so USB up comes down as LSB.",
+   "caption": "Inverting: the whole passband is flipped."
+  },
   {
    "type": "table",
    "columns": [
@@ -116,6 +121,27 @@
     {
      "term": "Perigee / apogee",
      "text": "Closest to / farthest from Earth"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Beacon",
+     "text": "Satellite's own transmission of status: health telemetry. Anyone may receive it"
+    },
+    {
+     "term": "Doppler shift",
+     "text": "Frequency change caused by motion between satellite and ground station"
+    },
+    {
+     "term": "Tracking programs",
+     "text": "Give a map, pass times, azimuth and elevation, and Doppler shift"
+    },
+    {
+     "term": "LEO period",
+     "text": "Low Earth orbit takes about 100 minutes"
     }
    ]
   }

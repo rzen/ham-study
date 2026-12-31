@@ -1,0 +1,101 @@
+{
+ "id": "repeaters-and-fm",
+ "title": "Repeaters and FM operating",
+ "summary": "Offsets, calling frequencies, access tones and FM habits.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "FM",
+    "2 m",
+    "70 cm"
+   ],
+   "rows": [
+    {
+     "key": "offset",
+     "cells": [
+      "Usual repeater offset",
+      "±600 kHz",
+      "±5 MHz"
+     ]
+    },
+    {
+     "key": "calling",
+     "cells": [
+      "Simplex calling frequency",
+      "146.520 MHz",
+      "446.000 MHz"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Offset",
+     "text": "Difference between a repeater's transmit and receive frequencies"
+    },
+    {
+     "term": "CTCSS",
+     "text": "Sub-audible tone sent with your voice to open the repeater's squelch"
+    },
+    {
+     "term": "DCS",
+     "text": "Digital code that does the same job as CTCSS"
+    },
+    {
+     "term": "DTMF",
+     "text": "Keypad signaling: two audio tones at once"
+    },
+    {
+     "term": "Can hear, can't get in",
+     "text": "Check the offset, CTCSS tone and DCS code"
+    },
+    {
+     "term": "Distorted or dropping audio",
+     "text": "Talking too loud or close, off frequency, or poor location"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Simplex",
+     "text": "Same frequency both ways; keeps the repeater free"
+    },
+    {
+     "term": "Reverse button",
+     "text": "Listen on the repeater's input: can you hear the other station directly?"
+    },
+    {
+     "term": "Squelch",
+     "text": "Mutes the noise when no signal; open it fully to hear a very weak one"
+    },
+    {
+     "term": "Linked repeaters",
+     "text": "What one receives, all of them transmit"
+    },
+    {
+     "term": "Frequency coordinator",
+     "text": "Recommends repeater and auxiliary channels; chosen by local amateurs eligible to run them"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.3(a)(22)",
+   "cite": "97.3(a)(22)"
+  },
+  {
+   "label": "47 CFR 97.205",
+   "cite": "97.205"
+  },
+  {
+   "label": "ARRL band plan",
+   "url": "https://www.arrl.org/band-plan"
+  }
+ ]
+}

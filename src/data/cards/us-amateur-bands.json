@@ -1,6 +1,6 @@
 {
  "id": "us-amateur-bands",
- "title": "US amateur bands",
+ "title": "US amateur bands (Amateur Extra)",
  "summary": "Band edges and phone segments for an Amateur Extra in ITU Region 2, from 2200 m to 13 cm.",
  "blocks": [
   {
@@ -8,7 +8,7 @@
    "columns": [
     "Band",
     "Range",
-    "Phone and image",
+    "Extra phone and image",
     "Notes"
    ],
    "rows": [
@@ -144,7 +144,7 @@
       "2 m",
       "144–148 MHz",
       "144.1–148 MHz",
-      ""
+      "144.0–144.1 MHz is CW only."
      ]
     },
     {

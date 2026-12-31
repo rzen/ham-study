@@ -1,0 +1,100 @@
+{
+ "id": "dipole-and-vertical-basics",
+ "title": "Dipoles, verticals and other basic antennas",
+ "summary": "Cut lengths, patterns and feed point impedance.",
+ "blocks": [
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "½ λ dipole (ft) ≈ 468 / f(MHz)",
+     "label": "end to end: 132 ft at 3.550 MHz, 33 ft at 14.250 MHz"
+    },
+    {
+     "expr": "¼ λ vertical (ft) ≈ 234 / f(MHz)",
+     "label": "8 ft at 28.5 MHz; about 19 in at 146 MHz (2 m)"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Antenna",
+    "Pattern",
+    "Worth knowing"
+   ],
+   "rows": [
+    {
+     "key": "dipole",
+     "cells": [
+      "½ λ dipole",
+      "Strongest broadside (figure-eight)",
+      "About 73 Ω at center in free space; rises toward the ends"
+     ]
+    },
+    {
+     "key": "low-dipole",
+     "cells": [
+      "Low horizontal dipole",
+      "Under ½ λ high: nearly omni at high angles",
+      "Impedance falls steadily as lowered toward 1/10 λ"
+     ]
+    },
+    {
+     "key": "ground-plane",
+     "cells": [
+      "¼ λ ground plane",
+      "Omnidirectional",
+      "Flat radials about 35 Ω; slope them down for about 50 Ω"
+     ]
+    },
+    {
+     "key": "ground-mounted",
+     "cells": [
+      "Ground-mounted vertical",
+      "Omnidirectional",
+      "Radials on or just below the surface"
+     ]
+    },
+    {
+     "key": "five-eighths",
+     "cells": [
+      "5/8 λ mobile whip",
+      "Omnidirectional",
+      "More gain than a ¼ λ"
+     ]
+    },
+    {
+     "key": "beam",
+     "cells": [
+      "Beam (such as a Yagi)",
+      "Concentrated one way",
+      "Much more gain than a dipole or whip"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Length",
+     "text": "Shorter antenna, higher resonant frequency. A loading coil makes it electrically longer."
+    },
+    {
+     "term": "Polarization",
+     "text": "Horizontal antennas lose less in the ground than vertical ones on HF."
+    },
+    {
+     "term": "Handheld",
+     "text": "The short flexible antenna is inefficient; inside a car, the metal body shields it."
+    },
+    {
+     "term": "Random wire",
+     "text": "Fed straight from the radio, it can put strong RF current on station equipment."
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

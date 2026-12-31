@@ -63,7 +63,7 @@
     },
     {
      "term": "What you may say",
-     "text": "only matters incidental to amateur radio and personal remarks"
+     "text": "matters incidental to amateur radio and personal remarks; third party messages may also be for emergencies or disaster relief"
     },
     {
      "term": "Third party abroad",
@@ -72,6 +72,10 @@
     {
      "term": "Eligible third party",
      "text": "the agreement rule does not apply if they could be a control operator"
+    },
+    {
+     "term": "Barred third party",
+     "text": "anyone whose amateur license was revoked and not reinstated may not take part"
     },
     {
      "term": "Third party ID",
@@ -116,6 +120,10 @@
   {
    "label": "ARRL: IARP",
    "url": "https://www.arrl.org/iarp"
+  },
+  {
+   "label": "47 CFR 97.115(b)(2)",
+   "cite": "97.115(b)(2)"
   }
  ]
 }

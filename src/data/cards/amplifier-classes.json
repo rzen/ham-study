@@ -82,6 +82,14 @@
     {
      "term": "Class C on SSB",
      "text": "distorted audio and excessive bandwidth (splatter)"
+    },
+    {
+     "term": "Efficiency",
+     "text": "RF output power ÷ DC input power"
+    },
+    {
+     "term": "A, AB, B, C",
+     "text": "Efficiency rises in that order, so **C** is highest of the four; D is a switching class"
     }
    ]
   }

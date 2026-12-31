@@ -1,0 +1,90 @@
+{
+ "id": "control-operator",
+ "title": "Control operator and responsibility",
+ "summary": "Who is in charge of a station and whose privileges apply.",
+ "blocks": [
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Always",
+     "text": "every transmitting station has a control operator, even under automatic control"
+    },
+    {
+     "term": "Control operator",
+     "text": "a licensed amateur (FCC grant or reciprocal authority) designated by the station licensee"
+    },
+    {
+     "term": "Default",
+     "text": "the FCC presumes it is the licensee unless station records show otherwise"
+    },
+    {
+     "term": "Privileges",
+     "text": "follow the control operator's license class, not the owner's or a bystander's"
+    },
+    {
+     "term": "Control point",
+     "text": "the place where the control operator function is performed"
+    },
+    {
+     "term": "Responsibility",
+     "text": "if the control operator is not the licensee, both are equally responsible"
+    },
+    {
+     "term": "Repeaters",
+     "text": "the originating station answers for violations a repeater passes on inadvertently"
+    },
+    {
+     "term": "Repeater privileges",
+     "text": "a repeater's control operator is limited to their own class's privileges"
+    },
+    {
+     "term": "Inspection",
+     "text": "station and records available whenever an FCC representative asks"
+    },
+    {
+     "term": "Emergency",
+     "text": "to protect life or property when normal communications are unavailable, any means may be used"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.3(a)(13)",
+   "cite": "97.3(a)(13)"
+  },
+  {
+   "label": "47 CFR 97.3(a)(14)",
+   "cite": "97.3(a)(14)"
+  },
+  {
+   "label": "47 CFR 97.7",
+   "cite": "97.7"
+  },
+  {
+   "label": "47 CFR 97.103",
+   "cite": "97.103"
+  },
+  {
+   "label": "47 CFR 97.105",
+   "cite": "97.105"
+  },
+  {
+   "label": "47 CFR 97.109",
+   "cite": "97.109"
+  },
+  {
+   "label": "47 CFR 97.205(a)",
+   "cite": "97.205(a)"
+  },
+  {
+   "label": "47 CFR 97.205(g)",
+   "cite": "97.205(g)"
+  },
+  {
+   "label": "47 CFR 97.403",
+   "cite": "97.403"
+  }
+ ]
+}

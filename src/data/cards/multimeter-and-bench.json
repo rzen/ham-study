@@ -1,0 +1,83 @@
+{
+ "id": "multimeter-and-bench",
+ "title": "Using a multimeter, and soldering",
+ "summary": "How to connect the meter, what damages it, and solder basics.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Measure",
+    "Connect",
+    "Watch out"
+   ],
+   "rows": [
+    {
+     "key": "voltage",
+     "cells": [
+      "Voltage (voltmeter)",
+      "In **parallel**",
+      "High input impedance, so little circuit loading"
+     ]
+    },
+    {
+     "key": "current",
+     "cells": [
+      "Current (ammeter)",
+      "In **series**",
+      "Across a source it can blow the fuse"
+     ]
+    },
+    {
+     "key": "resistance",
+     "cells": [
+      "Resistance (ohmmeter)",
+      "Across the part, **power off**",
+      "Applying voltage on ohms can damage the meter"
+     ]
+    },
+    {
+     "key": "capacitor",
+     "cells": [
+      "Large discharged capacitor, on ohms",
+      "Across it",
+      "Reading **rises** with time as it charges"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Ohmmeter",
+     "text": "sends a small current and measures the resulting voltage"
+    },
+    {
+     "term": "High voltage",
+     "text": "use a meter and leads rated for it"
+    },
+    {
+     "term": "Digital meter",
+     "text": "higher precision"
+    },
+    {
+     "term": "Analog meter",
+     "text": "easier for adjusting to a peak or dip"
+    },
+    {
+     "term": "Solder",
+     "text": "**rosin-core** for electronics, never acid-core"
+    },
+    {
+     "term": "Cold joint",
+     "text": "tin-lead solder looks rough or lumpy instead of smooth and shiny"
+    },
+    {
+     "term": "Lead",
+     "text": "wash your hands after handling lead-tin solder, before eating"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

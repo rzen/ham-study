@@ -78,6 +78,10 @@
   {
    "type": "text",
    "text": "A **digital oscilloscope** has the same limit: sampling rate caps the highest frequency shown correctly, and aliasing draws a false low-frequency waveform. Very fast **flash** ADCs make direct RF sampling possible."
+  },
+  {
+   "type": "text",
+   "text": "**I and Q** are two signals **90°** apart. Together they carry amplitude and phase, so software can create or decode **any** modulation. In an SDR, filtering, detection and modulation are all software jobs."
   }
  ],
  "sources": []

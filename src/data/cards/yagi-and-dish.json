@@ -59,6 +59,22 @@
     {
      "term": "Dish gain",
      "text": "Twice the frequency **or** twice the diameter: 4 × gain, **+6 dB**, about half the beamwidth."
+    },
+    {
+     "term": "More directors",
+     "text": "A longer boom with more directors gives **more gain** and a narrower beam."
+    },
+    {
+     "term": "Thicker elements",
+     "text": "Larger diameter gives wider bandwidth."
+    },
+    {
+     "term": "Design knobs",
+     "text": "Boom length, element count and spacing trade off gain, front-to-back ratio and SWR bandwidth."
+    },
+    {
+     "term": "Stacking two",
+     "text": "Up to about **+3 dB**; stacked vertically, the elevation lobe narrows."
     }
    ]
   },

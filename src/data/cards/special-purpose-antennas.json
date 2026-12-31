@@ -1,0 +1,82 @@
+{
+ "id": "special-purpose-antennas",
+ "title": "Special-purpose antennas",
+ "summary": "The one thing to remember about each.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Antenna",
+    "What it is",
+    "Key fact"
+   ],
+   "rows": [
+    {
+     "key": "efhw",
+     "cells": [
+      "End-fed half-wave",
+      "½ λ wire fed at one end",
+      "**Very high** feed impedance"
+     ]
+    },
+    {
+     "key": "inverted-v",
+     "cells": [
+      "Inverted V",
+      "Dipole on one central support",
+      "Ends slope down"
+     ]
+    },
+    {
+     "key": "halo",
+     "cells": [
+      "Halo (VHF/UHF)",
+      "Dipole bent into a horizontal circle",
+      "Omnidirectional in its plane"
+     ]
+    },
+    {
+     "key": "traps",
+     "cells": [
+      "Trap antenna",
+      "Tuned circuits in the elements",
+      "**Multiband** operation"
+     ]
+    },
+    {
+     "key": "multiband",
+     "cells": [
+      "Any multiband antenna",
+      "One antenna, several bands",
+      "Poor harmonic rejection"
+     ]
+    },
+    {
+     "key": "log-periodic",
+     "cells": [
+      "Log periodic",
+      "Element length and spacing vary logarithmically",
+      "**Wide bandwidth**"
+     ]
+    },
+    {
+     "key": "stacked",
+     "cells": [
+      "Vertically stacked Yagis",
+      "Horizontal Yagis one above another",
+      "Narrower main lobe in elevation; more gain"
+     ]
+    },
+    {
+     "key": "screwdriver",
+     "cells": [
+      "Screwdriver (mobile)",
+      "Motor-adjusted whip",
+      "Varies base loading inductance"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

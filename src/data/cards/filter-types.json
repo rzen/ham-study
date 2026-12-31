@@ -89,6 +89,27 @@
    ]
   },
   {
+   "type": "list",
+   "items": [
+    {
+     "term": "Cutoff frequency",
+     "text": "Where output falls to half power (−3 dB), by the usual convention"
+    },
+    {
+     "term": "Insertion loss",
+     "text": "Attenuation inside the passband"
+    },
+    {
+     "term": "Ultimate rejection",
+     "text": "The most a filter can attenuate signals outside the passband"
+    },
+    {
+     "term": "Band-pass bandwidth",
+     "text": "Between the upper and lower **half-power** frequencies"
+    }
+   ]
+  },
+  {
    "type": "formulas",
    "items": [
     {

@@ -14,7 +14,7 @@
      "key": "ground-rod",
      "cells": [
       "Ground rod (earth connection)",
-      "Gives **lightning** charge a path to dissipate into the soil"
+      "Gives **lightning** charge a path into the soil, **outside** the building"
      ]
     },
     {
@@ -28,7 +28,7 @@
      "key": "protectors",
      "cells": [
       "Surge protectors (coax, AC, control)",
-      "Mount them **on the single point ground panel**"
+      "Mount them **on the single point ground panel**, where feed lines enter the building"
      ]
     },
     {
@@ -36,6 +36,34 @@
      "cells": [
       "Bonding",
       "Join all rods and the AC service ground; use short, wide conductors"
+     ]
+    },
+    {
+     "key": "tower-ground",
+     "cells": [
+      "Tower ground",
+      "An 8 ft rod for **each leg**, bonded to the tower and each other"
+     ]
+    },
+    {
+     "key": "ground-runs",
+     "cells": [
+      "Lightning ground wires",
+      "Short and direct, **no sharp bends**"
+     ]
+    },
+    {
+     "key": "joints",
+     "cells": [
+      "Lightning ground joints",
+      "**Never soldered**: use clamps or exothermic welds"
+     ]
+    },
+    {
+     "key": "codes",
+     "cells": [
+      "Grounding requirements",
+      "Set by **local electrical codes**"
      ]
     },
     {
@@ -71,7 +99,36 @@
     },
     {
      "term": "Harness",
-     "text": "Use a full-body fall-arrest harness, not just a climbing belt"
+     "text": "Full-body fall-arrest harness rated for your weight and within its service life"
+    },
+    {
+     "term": "Helper",
+     "text": "**Never** climb without a helper or observer"
+    },
+    {
+     "term": "Powered gear",
+     "text": "Lock out and tag every circuit feeding the tower before climbing"
+    },
+    {
+     "term": "Crank-up tower",
+     "text": "Do not climb unless retracted or mechanically locked"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Power lines",
+     "text": "If it falls, no part may come within **10 feet** of the wires"
+    },
+    {
+     "term": "Utility poles",
+     "text": "Never attach an antenna: it could contact high voltage"
+    },
+    {
+     "term": "Turnbuckles",
+     "text": "A safety wire stops vibration loosening guy lines"
     }
    ]
   }

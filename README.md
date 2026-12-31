@@ -31,7 +31,7 @@ npm run dev     # then open the URL it prints
 | General (Element 3) | 2023–2027 | July 1, 2023 – June 30, 2027 | 423 | 1 | 35 questions, 26 to pass |
 | Extra (Element 4) | 2024–2028 | July 1, 2024 – June 30, 2028 | 599 | 10 | 50 questions, 37 to pass |
 
-Reference cards are attached to Extra questions only so far.
+Reference cards (115) are attached to questions in all three pools: 393 Technician, 400 General and 592 Extra questions show at least one.
 
 ## Key features
 

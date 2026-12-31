@@ -186,7 +186,7 @@
   },
   {
    "type": "text",
-   "text": "Decibels **add** where ratios multiply: 9 dB is 3 + 3 + 3, about 8 times the power; 13 dB is 10 + 3, about 20 times."
+   "text": "Decibels **add** where ratios multiply: 9 dB is 3 + 3 + 3, about 8 times the power; 13 dB is 10 + 3, about 20 times. On an S meter, one **S unit** is conventionally 6 dB (4 × power), and S9 + 20 dB is 100 × the power of S9; real meters vary."
   }
  ],
  "sources": []

@@ -1,0 +1,93 @@
+{
+ "id": "station-identification",
+ "title": "Station identification",
+ "summary": "When to send your call sign, how, and what to add to it.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Situation",
+    "What to do"
+   ],
+   "rows": [
+    {
+     "key": "when",
+     "cells": [
+      "Any communication",
+      "Send your call sign at least every **10 minutes** and at the end"
+     ]
+    },
+    {
+     "key": "test",
+     "cells": [
+      "Test transmissions",
+      "Identify them too; no unidentified signals"
+     ]
+    },
+    {
+     "key": "phone",
+     "cells": [
+      "Phone",
+      "In **English** (phonetics encouraged, not required) or by CW"
+     ]
+    },
+    {
+     "key": "cw",
+     "cells": [
+      "Automatic CW identifier",
+      "No faster than 20 WPM"
+     ]
+    },
+    {
+     "key": "tactical",
+     "cells": [
+      "Tactical call (“Race HQ”)",
+      "Fine to use, but it does not replace your call sign"
+     ]
+    },
+    {
+     "key": "indicator",
+     "cells": [
+      "Self-assigned indicator",
+      "Optional; say “stroke”, “slant” or “slash” (KL7CC/W3)"
+     ]
+    },
+    {
+     "key": "upgrade",
+     "cells": [
+      "Using new privileges before ULS shows them",
+      "Add **AG** (General) or **AE** (Extra)"
+     ]
+    },
+    {
+     "key": "third-party",
+     "cells": [
+      "International third-party traffic",
+      "At the end, also give the other station's call sign"
+     ]
+    },
+    {
+     "key": "model",
+     "cells": [
+      "Controlling a model craft",
+      "No on-air ID: label the transmitter with call sign, name, address; 1 W max"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.119",
+   "cite": "97.119"
+  },
+  {
+   "label": "47 CFR 97.115(d)",
+   "cite": "97.115(d)"
+  },
+  {
+   "label": "47 CFR 97.215",
+   "cite": "97.215"
+  }
+ ]
+}

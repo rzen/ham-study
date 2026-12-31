@@ -1,0 +1,87 @@
+{
+ "id": "swr-and-feed-lines",
+ "title": "SWR, matching and dummy loads",
+ "summary": "What an SWR reading means, where it comes from and what to do about it.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Load on 50 Ω line",
+    "SWR",
+    "Meaning"
+   ],
+   "rows": [
+    {
+     "key": "r50",
+     "cells": [
+      "50 Ω",
+      "1:1",
+      "Perfect match, nothing reflected"
+     ]
+    },
+    {
+     "key": "r100",
+     "cells": [
+      "100 Ω or 25 Ω",
+      "2:1",
+      "Moderate mismatch"
+     ]
+    },
+    {
+     "key": "r200",
+     "cells": [
+      "200 Ω",
+      "4:1",
+      "Large mismatch"
+     ]
+    },
+    {
+     "key": "r10",
+     "cells": [
+      "10 Ω",
+      "5:1",
+      "Large mismatch"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "SWR",
+     "text": "How well a load is matched to a line. Resistive load: larger ohms ÷ smaller ohms."
+    },
+    {
+     "term": "Cause",
+     "text": "Feed point impedance differs from the line’s Z₀, so power reflects. Only matching there removes it."
+    },
+    {
+     "term": "Line Z₀",
+     "text": "Set by conductor size and spacing (and insulation). Coax 50/75 Ω, twin-lead 300 Ω, window line 450 Ω."
+    },
+    {
+     "term": "High SWR",
+     "text": "Solid-state radios cut power to protect the output transistors."
+    },
+    {
+     "term": "Line loss",
+     "text": "Lost power becomes heat. High SWR adds loss; loss makes SWR read **lower** at the radio end."
+    },
+    {
+     "term": "Antenna tuner",
+     "text": "Gives the radio a 50 Ω match so power transfers. SWR on the line beyond it is unchanged."
+    },
+    {
+     "term": "Erratic SWR",
+     "text": "Suspect a loose connection in the antenna or feed line."
+    },
+    {
+     "term": "Dummy load",
+     "text": "50 Ω non-inductive resistor on a heat sink: test a transmitter without radiating."
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

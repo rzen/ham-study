@@ -74,11 +74,11 @@
    "items": [
     {
      "term": "Pay",
-     "text": "no communications for hire or material compensation, except as the rules allow"
+     "text": "no communications for hire or material compensation; exceptions include a teacher using a station in classroom instruction"
     },
     {
      "term": "Business",
-     "text": "no matters in which you or your employer have a financial interest, with few exceptions"
+     "text": "no matters in which you or your employer have a financial interest; you may occasionally (not regularly) offer ham gear for sale or trade"
     },
     {
      "term": "Hidden meaning",
@@ -90,11 +90,19 @@
     },
     {
      "term": "Broadcasting",
-     "text": "no broadcasting, and no program production or news gathering for it"
+     "text": "no broadcasting (meant for the general public), program production or news gathering; exception: immediate safety of life or property, with no other means"
     },
     {
      "term": "Content",
      "text": "no music on phone (rare exception), obscenity, false signals or help to crime"
+    },
+    {
+     "term": "Beacon limits",
+     "text": "one signal per band per location, 100 W; automatic on HF only in 28.20–28.30 MHz"
+    },
+    {
+     "term": "Beacon limits",
+     "text": "one signal per band per location, 100 W; automatic on HF only in 28.20–28.30 MHz"
     }
    ]
   },
@@ -159,6 +167,22 @@
   {
    "label": "47 CFR 97.217",
    "cite": "97.217"
+  },
+  {
+   "label": "47 CFR 97.3(a)(10)",
+   "cite": "97.3(a)(10)"
+  },
+  {
+   "label": "47 CFR 97.203(b)",
+   "cite": "97.203(b)"
+  },
+  {
+   "label": "47 CFR 97.203(c)",
+   "cite": "97.203(c)"
+  },
+  {
+   "label": "47 CFR 97.203(d)",
+   "cite": "97.203(d)"
   }
  ]
 }

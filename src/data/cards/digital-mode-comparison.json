@@ -116,8 +116,17 @@
      "cells": [
       "PACTOR",
       "Data and binary files",
-      "ARQ (repeats bad blocks); PACTOR IV is fastest",
+      "ARQ (repeats bad blocks); two stations only; IV is fastest",
       "IV: 2.4 kHz"
+     ]
+    },
+    {
+     "key": "vara",
+     "cells": [
+      "VARA",
+      "Winlink data",
+      "Software modem; error-checked (ARQ)",
+      "HF: 0.5–2.75 kHz"
      ]
     }
    ]
@@ -140,6 +149,18 @@
     {
      "term": "ALE",
      "text": "Radio scans a frequency list and stops when it hears its own call sign"
+    },
+    {
+     "term": "PACTOR / VARA trouble",
+     "text": "Interference shows as retries, timeouts, long pauses or no connection"
+    },
+    {
+     "term": "FT8 report",
+     "text": "Signal-to-noise ratio in dB, referred to a 2.5 kHz bandwidth"
+    },
+    {
+     "term": "QPSK31",
+     "text": "About PSK31's width, adds error correction; sideband matters"
     }
    ]
   }

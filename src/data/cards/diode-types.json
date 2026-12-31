@@ -100,6 +100,10 @@
     {
      "term": "Current failure",
      "text": "Too much current overheats the **junction**"
+    },
+    {
+     "term": "One-way valve",
+     "text": "Conducts from **anode** to **cathode**; a package stripe marks the cathode"
     }
    ]
   }

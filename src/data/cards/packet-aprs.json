@@ -1,7 +1,7 @@
 {
  "id": "packet-aprs",
- "title": "Packet, APRS and mesh networks",
- "summary": "How APRS packets are sent and relayed, and what a ham mesh network is.",
+ "title": "Packet, APRS, Winlink and mesh",
+ "summary": "How packet and APRS data move, radio email, and what a ham mesh network is.",
  "blocks": [
   {
    "type": "list",
@@ -12,7 +12,7 @@
     },
     {
      "term": "Protocol",
-     "text": "AX.25 packet radio; beacons use **Unnumbered Information** (UI) frames: no connection, no ACK"
+     "text": "AX.25 packet radio; APRS uses **Unnumbered Information** (UI) frames: no connection, no ACK"
     },
     {
      "term": "Relaying",
@@ -41,11 +41,32 @@
     },
     {
      "term": "Mesh networking",
-     "text": "Nodes use IP addresses and discovery and link-establishment protocols"
+     "text": "IP addresses and discovery protocols; if a node fails, data may go via another"
     },
     {
      "term": "Mesh content",
      "text": "Ham rules apply: no encoding to obscure meaning, no business interest"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Packet frame",
+     "text": "Header (addresses, routing), data and a checksum to detect errors"
+    },
+    {
+     "term": "Connected packet",
+     "text": "Bad or missing frames are sent again (automatic repeat request)"
+    },
+    {
+     "term": "Winlink",
+     "text": "Email by radio on HF and VHF, via packet, PACTOR or VARA"
+    },
+    {
+     "term": "Winlink gateway",
+     "text": "The Remote Message Server; send a connect message on its published frequency"
     }
    ]
   }
@@ -62,6 +83,10 @@
   {
    "label": "AREDN",
    "url": "https://www.arednmesh.org/"
+  },
+  {
+   "label": "Winlink",
+   "url": "https://winlink.org/"
   }
  ]
 }

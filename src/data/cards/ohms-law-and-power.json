@@ -1,0 +1,67 @@
+{
+  "id": "ohms-law-and-power",
+  "title": "Ohm's law, power and simple circuits",
+  "summary": "Voltage, current, resistance and power formulas, plus series against parallel.",
+  "blocks": [
+    {
+      "type": "formulas",
+      "items": [
+        {
+          "expr": "E = I × R",
+          "label": "voltage = current × resistance"
+        },
+        {
+          "expr": "I = E / R",
+          "label": "current"
+        },
+        {
+          "expr": "R = E / I",
+          "label": "resistance"
+        },
+        {
+          "expr": "P = E × I",
+          "label": "power; also I = P / E and E = P / I"
+        },
+        {
+          "expr": "P = I² × R = E² / R",
+          "label": "power when resistance is known"
+        },
+        {
+          "expr": "E = √(P × R)",
+          "label": "voltage from power and resistance"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "In the circuit",
+        "Series (one path)",
+        "Parallel (side by side)"
+      ],
+      "rows": [
+        {
+          "key": "current",
+          "cells": [
+            "Current",
+            "**Same** through every part",
+            "Splits; total = **sum** of the branches"
+          ]
+        },
+        {
+          "key": "voltage",
+          "cells": [
+            "Voltage",
+            "Divides between the parts",
+            "**Same** across every part"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Use volts, amperes, ohms and watts (7 mA = `0.007` A first); for AC use RMS values. Wire has resistance too, so heavy current drops voltage along it. A mobile radio runs on about 13.8 V and draws more power than it transmits."
+    }
+  ],
+  "sources": []
+}

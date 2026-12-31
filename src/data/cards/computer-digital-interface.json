@@ -1,0 +1,65 @@
+{
+ "id": "computer-digital-interface",
+ "title": "Connecting a computer for digital modes",
+ "summary": "The three signals between radio and computer, and which jack goes where.",
+ "blocks": [
+  {
+   "type": "figure",
+   "name": "computer-digital-interface",
+   "alt": "Three connections between a transceiver and a computer. Receive audio goes from the radio's speaker or data output to the computer's line in. Transmit audio goes from the computer's line out to the radio's microphone or data input. Keying goes from the computer, through an interface, to the radio's push-to-talk line.",
+   "caption": "Always **output to input**."
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Signal",
+    "Computer",
+    "Transceiver"
+   ],
+   "rows": [
+    {
+     "key": "rx-audio",
+     "cells": [
+      "Receive audio",
+      "Line in",
+      "Speaker or data out"
+     ]
+    },
+    {
+     "key": "tx-audio",
+     "cells": [
+      "Transmit audio",
+      "Line out",
+      "Mic or data in"
+     ]
+    },
+    {
+     "key": "keying",
+     "cells": [
+      "Transmitter keying",
+      "Serial / USB interface",
+      "PTT"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Software",
+     "text": "decodes and creates the audio tones, for example for FT8"
+    },
+    {
+     "term": "Built-in USB",
+     "text": "many newer radios carry audio and keying over one USB cable"
+    },
+    {
+     "term": "Level",
+     "text": "keep transmit audio low enough that ALC does little or nothing"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

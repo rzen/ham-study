@@ -1,0 +1,67 @@
+{
+  "id": "series-parallel-components",
+  "title": "Series and parallel component values",
+  "summary": "How resistors, inductors and capacitors combine.",
+  "blocks": [
+    {
+      "type": "table",
+      "columns": [
+        "Part",
+        "In series",
+        "In parallel"
+      ],
+      "rows": [
+        {
+          "key": "resistor",
+          "cells": [
+            "Resistors",
+            "**Add**",
+            "Reciprocals"
+          ]
+        },
+        {
+          "key": "inductor",
+          "cells": [
+            "Inductors",
+            "**Add**",
+            "Reciprocals"
+          ]
+        },
+        {
+          "key": "capacitor",
+          "cells": [
+            "Capacitors",
+            "Reciprocals",
+            "**Add**"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "formulas",
+      "items": [
+        {
+          "expr": "Total = A + B + C",
+          "label": "where the table says add"
+        },
+        {
+          "expr": "1 / Total = 1/A + 1/B + 1/C",
+          "label": "reciprocals; flip the sum at the end"
+        },
+        {
+          "expr": "Total = (A × B) / (A + B)",
+          "label": "reciprocals, two parts"
+        },
+        {
+          "expr": "Total = A / n",
+          "label": "reciprocals, n equal parts of value A"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Adding values gives more than the largest part; reciprocals give less than the smallest. Use one unit throughout (1 nF = 1000 pF). Inductor rules assume the coils’ magnetic fields do not interact."
+    }
+  ],
+  "sources": []
+}

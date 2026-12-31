@@ -1,0 +1,86 @@
+{
+ "id": "on-air-procedure",
+ "title": "Calling and answering",
+ "summary": "What to say to start, answer or join a contact, and the phonetic alphabet.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "To…",
+    "Say or do"
+   ],
+   "rows": [
+    {
+     "key": "clear",
+     "cells": [
+      "Check a frequency",
+      "Listen, then ask if it is in use and give your call sign"
+     ]
+    },
+    {
+     "key": "cq",
+     "cells": [
+      "Call anyone (HF, simplex)",
+      "“CQ” a few times, “this is”, your call sign; listen; repeat"
+     ]
+    },
+    {
+     "key": "answer",
+     "cells": [
+      "Answer a CQ",
+      "Their call sign, then yours"
+     ]
+    },
+    {
+     "key": "cq-dx",
+     "cells": [
+      "Answer “CQ DX” (lower 48)",
+      "Meant for stations outside the lower 48"
+     ]
+    },
+    {
+     "key": "repeater-listen",
+     "cells": [
+      "Seek a contact on a repeater",
+      "Your call sign, then “listening”"
+     ]
+    },
+    {
+     "key": "repeater-call",
+     "cells": [
+      "Call someone on a repeater",
+      "Their call sign, then yours"
+     ]
+    },
+    {
+     "key": "break",
+     "cells": [
+      "Break into a phone contact",
+      "Say your call sign once"
+     ]
+    },
+    {
+     "key": "report",
+     "cells": [
+      "Start an HF contact",
+      "Swap signal reports early, to suit conditions"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "**Phonetics** (ITU/NATO): Alpha, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu."
+  },
+  {
+   "type": "text",
+   "text": "Use them to spell unusual words. For voice identification the FCC **encourages** phonetics but does not require them. **CQ** means “calling any station”."
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.119(b)(2)",
+   "cite": "97.119(b)(2)"
+  }
+ ]
+}

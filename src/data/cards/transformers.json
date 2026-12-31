@@ -1,0 +1,62 @@
+{
+  "id": "transformers",
+  "title": "Transformers",
+  "summary": "How the turns ratio sets voltage, current and impedance.",
+  "blocks": [
+    {
+      "type": "formulas",
+      "items": [
+        {
+          "expr": "Vₛ = Vₚ × (Nₛ / Nₚ)",
+          "label": "secondary voltage from primary voltage and turns"
+        },
+        {
+          "expr": "Iₛ = Iₚ × (Nₚ / Nₛ)",
+          "label": "current goes the opposite way"
+        },
+        {
+          "expr": "Zₚ / Zₛ = (Nₚ / Nₛ)²",
+          "label": "impedance ratio is the turns ratio squared"
+        },
+        {
+          "expr": "Nₚ / Nₛ = √(Zₚ / Zₛ)",
+          "label": "turns ratio needed for an impedance match"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "columns": [
+        "Type",
+        "Secondary turns",
+        "Voltage",
+        "Current"
+      ],
+      "rows": [
+        {
+          "key": "step-up",
+          "cells": [
+            "Step-up",
+            "More than primary",
+            "Goes up",
+            "Goes down"
+          ]
+        },
+        {
+          "key": "step-down",
+          "cells": [
+            "Step-down",
+            "Fewer than primary",
+            "Goes down",
+            "Goes up"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "AC in the primary induces voltage in the secondary by **mutual inductance**; steady DC does not pass. Power out is about power in, so the higher-current winding gets thicker wire. Fed backwards, a 4:1 step-down becomes a 1:4 step-up."
+    }
+  ],
+  "sources": []
+}

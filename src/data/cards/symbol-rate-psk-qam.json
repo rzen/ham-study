@@ -27,7 +27,7 @@
    "items": [
     {
      "term": "Symbol rate",
-     "text": "How often the waveform changes to convey information; measured in baud"
+     "text": "Changes per second, in baud; a higher rate needs more bandwidth"
     },
     {
      "term": "QAM",
@@ -51,7 +51,7 @@
     },
     {
      "term": "ARQ",
-     "text": "Errors detected, so a retransmission is requested"
+     "text": "Bad blocks are resent; after too many failed tries the link drops"
     },
     {
      "term": "FEC",
@@ -79,7 +79,7 @@
      "key": "baudot",
      "cells": [
       "Baudot (RTTY)",
-      "5 data bits",
+      "5 data bits, plus start and stop",
       "Letters and figures shift codes; one letter case"
      ]
     },

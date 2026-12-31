@@ -1,0 +1,106 @@
+{
+ "id": "vhf-uhf-path-effects",
+ "title": "VHF/UHF signals along the way",
+ "summary": "Multipath, obstructions, the radio horizon, weather and polarization.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Effect",
+    "What happens"
+   ],
+   "rows": [
+    {
+     "key": "multipath",
+     "cells": [
+      "**Multipath**",
+      "Copies by different routes add or cancel; moving a few feet matters"
+     ]
+    },
+    {
+     "key": "picket",
+     "cells": [
+      "**Picket fencing**",
+      "Rapid flutter from multipath while mobile"
+     ]
+    },
+    {
+     "key": "data",
+     "cells": [
+      "Multipath on data",
+      "More errors"
+     ]
+    },
+    {
+     "key": "reflect",
+     "cells": [
+      "Blocked path",
+      "Aim a beam at a building or hill that reflects to the other end"
+     ]
+    },
+    {
+     "key": "knife",
+     "cells": [
+      "**Knife-edge diffraction**",
+      "Signal bends over a ridge or roof into the shadow"
+     ]
+    },
+    {
+     "key": "horizon",
+     "cells": [
+      "**Radio horizon**",
+      "Beyond the visual one: the atmosphere refracts slightly"
+     ]
+    },
+    {
+     "key": "beyond",
+     "cells": [
+      "UHF past the horizon",
+      "Rare: the ionosphere usually does not return UHF"
+     ]
+    },
+    {
+     "key": "leaves",
+     "cells": [
+      "Vegetation",
+      "Absorbs UHF and microwaves"
+     ]
+    },
+    {
+     "key": "rain",
+     "cells": [
+      "Rain and other precipitation",
+      "Can cut range at microwave; little effect on 10 and 6 m"
+     ]
+    },
+    {
+     "key": "horizontal",
+     "cells": [
+      "Weak-signal CW and SSB",
+      "**Horizontal** polarization by custom"
+     ]
+    },
+    {
+     "key": "vertical",
+     "cells": [
+      "FM and repeaters",
+      "**Vertical** polarization by custom"
+     ]
+    },
+    {
+     "key": "cross",
+     "cells": [
+      "Mismatched polarization",
+      "Much weaker signal on a line-of-sight path"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "ARRL: propagation",
+   "url": "https://www.arrl.org/propagation-of-rf-signals"
+  }
+ ]
+}

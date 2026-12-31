@@ -78,7 +78,11 @@
     },
     {
      "term": "Evaluate",
-     "text": "Required on every band unless an exemption in §1.1307(b)(3) applies; if limits could be exceeded, prevent exposure."
+     "text": "An evaluation must always be performed, on 80 m as on any band, unless a §1.1307(b)(3) exemption applies."
+    },
+    {
+     "term": "Hand-helds",
+     "text": "Hand-held transceivers sold before May 3, 2021 are treated as exempt."
     },
     {
      "term": "Shared sites",
@@ -91,8 +95,41 @@
    ]
   },
   {
-   "type": "text",
-   "text": "Exam answers to know: on 80 m an evaluation “must always be performed” (the current rule allows exemptions), and hand-helds sold before May 3, 2021 are treated as exempt."
+   "type": "list",
+   "items": [
+    {
+     "term": "RF and tissue",
+     "text": "Non-ionizing: it does not damage DNA, but it **heats** tissue. Touching a live antenna can burn."
+    },
+    {
+     "term": "Exposure depends on",
+     "text": "Frequency (absorption varies), power, distance, antenna pattern and duty cycle."
+    },
+    {
+     "term": "Duty cycle",
+     "text": "Share of the averaging time spent transmitting. At 50%, the level while transmitting may be doubled."
+    },
+    {
+     "term": "How to check",
+     "text": "Calculate (OET Bulletin 65), computer model, or measure with a calibrated meter and antenna."
+    },
+    {
+     "term": "If too high",
+     "text": "Prevent exposure: move the antenna, cut power or transmit time, or don’t aim it at people."
+    },
+    {
+     "term": "Indoor antennas",
+     "text": "Make sure limits are not exceeded in occupied areas."
+    },
+    {
+     "term": "Changes",
+     "text": "Re-evaluate after changing the transmitter or antenna system."
+    },
+    {
+     "term": "Scope",
+     "text": "The station licensee is responsible. Rules reach stations above 1 mW time-averaged."
+    }
+   ]
   }
  ],
  "sources": [

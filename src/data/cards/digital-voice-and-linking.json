@@ -1,0 +1,102 @@
+{
+ "id": "digital-voice-and-linking",
+ "title": "Digital voice and internet linking",
+ "summary": "What to set up for digital voice, and ways radio links to the internet.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Digital voice",
+    "What to know"
+   ],
+   "rows": [
+    {
+     "key": "dmr",
+     "cells": [
+      "DMR",
+      "Load a code plug; two time slots share a 12.5 kHz channel"
+     ]
+    },
+    {
+     "key": "dstar",
+     "cells": [
+      "D-STAR",
+      "Program your call sign before transmitting"
+     ]
+    },
+    {
+     "key": "fusion",
+     "cells": [
+      "System Fusion",
+      "Yaesu's system; also identifies you by call sign"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Code plug",
+     "text": "Settings file for a DMR radio: frequencies, color codes, talkgroups"
+    },
+    {
+     "term": "Color code",
+     "text": "Access number your DMR radio must match to use a repeater"
+    },
+    {
+     "term": "Talkgroup",
+     "text": "ID that groups DMR traffic; enter it to join, and hear only that group"
+    },
+    {
+     "term": "Hotspot",
+     "text": "Very low power radio link from your handheld to a digital voice or data network"
+    },
+    {
+     "term": "VoIP",
+     "text": "Voice sent over the internet as digital data"
+    },
+    {
+     "term": "Gateway",
+     "text": "Amateur station that connects other amateur stations to the internet"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Linking system",
+    "Access",
+    "Note"
+   ],
+   "rows": [
+    {
+     "key": "irlp",
+     "cells": [
+      "IRLP",
+      "By radio; DTMF tones pick the node",
+      "Links repeaters over the internet"
+     ]
+    },
+    {
+     "key": "echolink",
+     "cells": [
+      "EchoLink",
+      "Computer or phone, or by radio",
+      "First register your call sign with proof of license"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "IRLP",
+   "url": "https://www.irlp.net/"
+  },
+  {
+   "label": "EchoLink",
+   "url": "https://www.echolink.org/"
+  }
+ ]
+}

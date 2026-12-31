@@ -1,0 +1,156 @@
+{
+ "id": "q-signals-and-cw-procedure",
+ "title": "Q signals, prosigns and CW habits",
+ "summary": "Common Q signals, Morse procedure signals and CW practice.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Q signal",
+    "Meaning (add ? to ask)"
+   ],
+   "rows": [
+    {
+     "key": "qrl",
+     "cells": [
+      "QRL",
+      "I am busy; QRL? = is this frequency in use?"
+     ]
+    },
+    {
+     "key": "qrm",
+     "cells": [
+      "QRM",
+      "Interference from other stations"
+     ]
+    },
+    {
+     "key": "qrn",
+     "cells": [
+      "QRN",
+      "Troubled by static (natural noise)"
+     ]
+    },
+    {
+     "key": "qrp",
+     "cells": [
+      "QRP",
+      "Reduce power; also low-power operating"
+     ]
+    },
+    {
+     "key": "qrq",
+     "cells": [
+      "QRQ",
+      "Send faster"
+     ]
+    },
+    {
+     "key": "qrs",
+     "cells": [
+      "QRS",
+      "Send more slowly"
+     ]
+    },
+    {
+     "key": "qrv",
+     "cells": [
+      "QRV",
+      "I am ready to receive"
+     ]
+    },
+    {
+     "key": "qrz",
+     "cells": [
+      "QRZ",
+      "Who is calling me?"
+     ]
+    },
+    {
+     "key": "qsb",
+     "cells": [
+      "QSB",
+      "Your signal is fading"
+     ]
+    },
+    {
+     "key": "qsl",
+     "cells": [
+      "QSL",
+      "I have received and understood"
+     ]
+    },
+    {
+     "key": "qsy",
+     "cells": [
+      "QSY",
+      "Change frequency"
+     ]
+    },
+    {
+     "key": "qth",
+     "cells": [
+      "QTH",
+      "My location is …"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "AR",
+     "text": "End of a formal message"
+    },
+    {
+     "term": "K",
+     "text": "Go ahead (anyone)"
+    },
+    {
+     "term": "KN",
+     "text": "Go ahead, specific station(s) only"
+    },
+    {
+     "term": "BK",
+     "text": "Break: back to you"
+    },
+    {
+     "term": "SK",
+     "text": "End of the contact"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Full break-in (QSK)",
+     "text": "You can receive between your own dots and dashes"
+    },
+    {
+     "term": "Zero beat",
+     "text": "Match your transmit frequency to the received signal"
+    },
+    {
+     "term": "Answering a CQ",
+     "text": "Fastest speed you can copy, but no faster than the CQ"
+    },
+    {
+     "term": "RST",
+     "text": "Readability 1–5, Strength 1–9, Tone 1–9"
+    },
+    {
+     "term": "RST suffixes",
+     "text": "C = chirp (unstable pitch); K = key clicks"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "ARRL",
+   "url": "https://www.arrl.org/"
+  }
+ ]
+}

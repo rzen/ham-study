@@ -25,7 +25,7 @@
      "cells": [
       "E",
       "55–75 mi",
-      "Sporadic E; most meteor trails and aurora"
+      "Sporadic E; most meteor trails and aurora; up to about 1,200 mi per hop"
      ]
     },
     {
@@ -54,12 +54,20 @@
      "text": "Highest frequency refracted back over a given path; falls after dark, so move to a lower band"
     },
     {
+     "term": "LUF",
+     "text": "Lowest usable frequency; below it, absorbed. LUF above MUF: no skywave path"
+    },
+    {
      "term": "Critical frequency",
-     "text": "Highest frequency returned when sent straight up"
+     "text": "Highest frequency refracted back at a given incidence angle; usually quoted for straight up"
     },
     {
      "term": "Takeoff angle",
      "text": "Lower angle: longer hops and a higher MUF"
+    },
+    {
+     "term": "Critical angle",
+     "text": "Highest takeoff angle that still returns to Earth"
     },
     {
      "term": "Multi-hop",

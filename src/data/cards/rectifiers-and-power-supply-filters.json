@@ -1,0 +1,67 @@
+{
+ "id": "rectifiers-and-power-supply-filters",
+ "title": "Rectifiers, filters and bleeders",
+ "summary": "From AC to smooth DC: rectifier types, ripple and filter parts.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Rectifier",
+    "Diodes",
+    "Cycle used",
+    "Ripple (60 Hz in)"
+   ],
+   "rows": [
+    {
+     "key": "half-wave",
+     "cells": [
+      "**Half-wave**",
+      "1",
+      "180°",
+      "60 Hz"
+     ]
+    },
+    {
+     "key": "center-tap",
+     "cells": [
+      "**Full-wave**, center-tapped transformer",
+      "2",
+      "360°",
+      "120 Hz"
+     ]
+    },
+    {
+     "key": "bridge",
+     "cells": [
+      "**Full-wave bridge**, no center tap needed",
+      "4",
+      "360°",
+      "120 Hz"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Unfiltered output",
+     "text": "Pulses of DC; full-wave pulses come at **twice** the input frequency"
+    },
+    {
+     "term": "Filter network",
+     "text": "**Capacitors** and **inductors** (chokes) smooth the pulses"
+    },
+    {
+     "term": "Bleeder resistor",
+     "text": "Discharges the filter capacitors when power is removed"
+    },
+    {
+     "term": "Safety",
+     "text": "Filter capacitors can hold a charge after switch-off: verify before touching"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

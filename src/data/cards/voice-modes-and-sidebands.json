@@ -1,0 +1,122 @@
+{
+ "id": "voice-modes-and-sidebands",
+ "title": "Voice and CW modes, and sidebands",
+ "summary": "How wide each mode is, where it is used, and which sideband is customary.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Mode",
+    "Typical width",
+    "Use and traits"
+   ],
+   "rows": [
+    {
+     "key": "cw",
+     "cells": [
+      "CW",
+      "≈ 150 Hz",
+      "Narrowest; good for weak signals"
+     ]
+    },
+    {
+     "key": "ssb",
+     "cells": [
+      "SSB voice",
+      "≈ 2.4–3 kHz",
+      "A form of AM; usual HF voice and VHF/UHF weak-signal"
+     ]
+    },
+    {
+     "key": "am",
+     "cells": [
+      "AM voice",
+      "≈ 6 kHz",
+      "Carrier plus both sidebands"
+     ]
+    },
+    {
+     "key": "fm",
+     "cells": [
+      "FM / PM voice",
+      "≈ 10–15 kHz",
+      "VHF/UHF repeaters, packet; only the strongest signal is heard"
+     ]
+    },
+    {
+     "key": "fstv",
+     "cells": [
+      "AM fast-scan TV",
+      "≈ 6 MHz",
+      "70 cm and higher"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Operating",
+    "Sideband"
+   ],
+   "rows": [
+    {
+     "key": "lsb-low",
+     "cells": [
+      "Voice on 160, 75/80, 40 m",
+      "**LSB**"
+     ]
+    },
+    {
+     "key": "usb-60",
+     "cells": [
+      "Voice on 60 m",
+      "**USB** (channel dial settings assume it)"
+     ]
+    },
+    {
+     "key": "usb-high",
+     "cells": [
+      "Voice on 20 m and higher HF",
+      "**USB**"
+     ]
+    },
+    {
+     "key": "usb-vhf",
+     "cells": [
+      "SSB on VHF and UHF",
+      "**USB**"
+     ]
+    },
+    {
+     "key": "rtty",
+     "cells": [
+      "RTTY by AFSK",
+      "**LSB**"
+     ]
+    },
+    {
+     "key": "weak-digital",
+     "cells": [
+      "FT8, FT4, JT65, JT9",
+      "**USB** on every band"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "**SSB** sends one sideband and suppresses the carrier and the other one: less bandwidth and more efficient than AM, but it must be tuned carefully. LSB or USB is mostly accepted practice, not a rule."
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.303(h)(3)",
+   "cite": "97.303(h)(3)"
+  },
+  {
+   "label": "47 CFR 97.305(c)",
+   "cite": "97.305(c)"
+  }
+ ]
+}

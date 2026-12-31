@@ -1,0 +1,94 @@
+{
+ "id": "radio-building-blocks",
+ "title": "Inside the radio: basic terms",
+ "summary": "Names of radio circuits, station boxes and receiver qualities.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Term",
+    "Meaning"
+   ],
+   "rows": [
+    {
+     "key": "sensitivity",
+     "cells": [
+      "Sensitivity",
+      "Ability to **detect** weak signals"
+     ]
+    },
+    {
+     "key": "selectivity",
+     "cells": [
+      "Selectivity",
+      "Ability to **separate** signals on nearby frequencies"
+     ]
+    },
+    {
+     "key": "transceiver",
+     "cells": [
+      "Transceiver",
+      "Transmitter and receiver in one unit"
+     ]
+    },
+    {
+     "key": "transverter",
+     "cells": [
+      "Transverter",
+      "Moves a transceiver's transmit and receive to **another band**"
+     ]
+    },
+    {
+     "key": "oscillator",
+     "cells": [
+      "Oscillator",
+      "Generates a signal at a specific frequency (amplifier plus filtered feedback)"
+     ]
+    },
+    {
+     "key": "vfo",
+     "cells": [
+      "VFO",
+      "Adjustable oscillator that sets receive and transmit frequency"
+     ]
+    },
+    {
+     "key": "mixer",
+     "cells": [
+      "Mixer",
+      "Converts frequency by mixing with a local oscillator, which is tuned to pick the signal"
+     ]
+    },
+    {
+     "key": "modulation",
+     "cells": [
+      "Modulation",
+      "Combining speech or data with an RF carrier"
+     ]
+    },
+    {
+     "key": "ptt",
+     "cells": [
+      "PTT input",
+      "**Grounding** it switches from receive to transmit"
+     ]
+    },
+    {
+     "key": "power-amp",
+     "cells": [
+      "RF power amplifier",
+      "Added at the output to raise transmit power"
+     ]
+    },
+    {
+     "key": "mode-switch",
+     "cells": [
+      "SSB / CW-FM switch",
+      "On a VHF amplifier: sets it up for the mode; does not change your mode"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

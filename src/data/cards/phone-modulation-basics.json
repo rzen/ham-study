@@ -1,0 +1,88 @@
+{
+ "id": "phone-modulation-basics",
+ "title": "Modulation basics for phone",
+ "summary": "What AM, SSB, FM and PM change, and what overdriving and duty cycle do.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Type",
+    "What it does",
+    "Voice width"
+   ],
+   "rows": [
+    {
+     "key": "am",
+     "cells": [
+      "**AM**",
+      "Varies the amplitude (instantaneous power)",
+      "≈ 6 kHz"
+     ]
+    },
+    {
+     "key": "ssb",
+     "cells": [
+      "**SSB**",
+      "AM with the carrier and one sideband removed",
+      "≈ 3 kHz"
+     ]
+    },
+    {
+     "key": "fm",
+     "cells": [
+      "**FM**",
+      "Varies the instantaneous frequency",
+      "≈ 10–16 kHz"
+     ]
+    },
+    {
+     "key": "pm",
+     "cells": [
+      "**PM**",
+      "Varies the phase angle",
+      "Similar to FM"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Modulation",
+     "text": "Combining speech or data with an RF carrier"
+    },
+    {
+     "term": "AM envelope",
+     "text": "The outline joining the peaks of the RF waveform"
+    },
+    {
+     "term": "Overmodulation",
+     "text": "Too much audio or drive: distortion and excess bandwidth"
+    },
+    {
+     "term": "Flat-topping",
+     "text": "AM or SSB peaks clipped by overdrive; set mic gain so ALC stays in range"
+    },
+    {
+     "term": "FM over-deviation",
+     "text": "Talking too loudly or too close; audio may drop out on peaks"
+    },
+    {
+     "term": "Duty cycle",
+     "text": "FM, RTTY and many digital modes run near full power; reduce power if the rig’s rating requires"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.307(a)",
+   "cite": "97.307(a)"
+  },
+  {
+   "label": "47 CFR 97.307(b)",
+   "cite": "97.307(b)"
+  }
+ ]
+}

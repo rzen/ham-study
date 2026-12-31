@@ -1,0 +1,77 @@
+{
+ "id": "frequency-and-wavelength",
+ "title": "Frequency, wavelength and ranges",
+ "summary": "The 300 rule, the HF/VHF/UHF ranges and how bands get their names.",
+ "blocks": [
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "λ (m) ≈ 300 ÷ f (MHz)",
+     "label": "wavelength; higher frequency means shorter wave"
+    },
+    {
+     "expr": "c ≈ 300,000,000 m/s",
+     "label": "speed of every radio wave in free space, whatever the frequency"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Range",
+    "Frequency",
+    "Wavelength",
+    "Ham bands (examples)"
+   ],
+   "rows": [
+    {
+     "key": "mf",
+     "cells": [
+      "MF",
+      "300 kHz–3 MHz",
+      "1 km–100 m",
+      "630 m, 160 m"
+     ]
+    },
+    {
+     "key": "hf",
+     "cells": [
+      "HF",
+      "3–30 MHz",
+      "100–10 m",
+      "80 m to 10 m"
+     ]
+    },
+    {
+     "key": "vhf",
+     "cells": [
+      "VHF",
+      "30–300 MHz",
+      "10–1 m",
+      "6 m, 2 m, 1.25 m"
+     ]
+    },
+    {
+     "key": "uhf",
+     "cells": [
+      "UHF",
+      "300–3000 MHz",
+      "1 m–10 cm",
+      "70, 33, 23 cm"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Bands are named by **approximate** wavelength: `52.525 MHz` ≈ 5.7 m (6 m band), `146 MHz` ≈ 2.05 m (2 m), `446 MHz` ≈ 0.67 m (70 cm)."
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.301(a)",
+   "cite": "97.301(a)"
+  }
+ ]
+}

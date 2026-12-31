@@ -1,0 +1,91 @@
+{
+ "id": "coax-and-connectors",
+ "title": "Coax cable and RF connectors",
+ "summary": "Common connectors, and what adds loss or kills a cable.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Connector",
+    "Useful to",
+    "Notes"
+   ],
+   "rows": [
+    {
+     "key": "pl259",
+     "cells": [
+      "PL-259 / SO-239",
+      "HF and VHF",
+      "Screw-on; not watertight"
+     ]
+    },
+    {
+     "key": "bnc",
+     "cells": [
+      "BNC",
+      "About 4 GHz",
+      "Small twist-and-lock (bayonet)"
+     ]
+    },
+    {
+     "key": "type-n",
+     "cells": [
+      "Type N",
+      "About 10 GHz",
+      "Threaded, moisture resistant; best choice above 400 MHz"
+     ]
+    },
+    {
+     "key": "sma",
+     "cells": [
+      "SMA",
+      "Several GHz",
+      "Small threaded; common on handhelds"
+     ]
+    },
+    {
+     "key": "rca",
+     "cells": [
+      "RCA phono",
+      "Audio and DC",
+      "Low-frequency signal and control jacks"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Why coax",
+     "text": "Easy to use, few installation precautions. Amateur standard is **50 Ω** (TV: 75 Ω)."
+    },
+    {
+     "term": "Loss",
+     "text": "Rises with frequency and length; quoted in **dB per 100 feet**."
+    },
+    {
+     "term": "RG-58 / RG-213",
+     "text": "RG-213 is thicker and has less loss at the same frequency."
+    },
+    {
+     "term": "Dielectric",
+     "text": "Foam has less loss than solid. Air-insulated **hardline** has the lowest loss."
+    },
+    {
+     "term": "Extra losses",
+     "text": "Water in connectors, high SWR, and each added connector."
+    },
+    {
+     "term": "Failure",
+     "text": "Moisture gets in. A UV-resistant jacket keeps sunlight from cracking it."
+    },
+    {
+     "term": "Outdoors",
+     "text": "Tape every connector against weather, even Type N."
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

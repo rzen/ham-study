@@ -1,2442 +1,3765 @@
 {
- "cards": [
-  {
-   "id": "us-amateur-bands",
-   "title": "US amateur bands and their edges",
-   "kind": "table",
-   "summary": "Every band from 2200 m to microwaves with its edges, so one edge question teaches the whole map.",
-   "outline": [
-    "Band (wavelength)",
-    "Frequency edges",
-    "Extra class CW/data segment",
-    "Extra class phone segment",
-    "Power note (LF/MF, 60 m, 30 m)"
-   ],
-   "questions": [
-    "E1A01",
-    "E1A02",
-    "E1A03",
-    "E1A04",
-    "E1A07",
-    "E1A09",
-    "E1F05",
-    "E2A09",
-    "E2C03"
-   ],
-   "pools": [
-    "extra",
-    "general",
-    "technician"
-   ],
-   "source": "47 CFR 97.301 and 97.305 (src/data/rules/part97.json)",
-   "value": "high",
-   "notes": "The user's example card. Highlight the row the question is about."
-  },
-  {
-   "id": "sideband-at-band-edge",
-   "title": "Where a signal sits relative to the dial",
-   "kind": "diagram",
-   "summary": "Shows which side of the carrier USB, LSB, CW and data occupy and the resulting highest or lowest legal dial setting.",
-   "outline": [
-    "USB: carrier to carrier + bandwidth",
-    "LSB: carrier - bandwidth to carrier",
-    "CW / channelized centre",
-    "Worked edge arithmetic for each"
-   ],
-   "questions": [
-    "E1A01",
-    "E1A02",
-    "E1A03",
-    "E1A04"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "47 CFR 97.307(b) (src/data/rules/part97.json) plus standard SSB practice",
-   "value": "high",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "60m-rules",
-   "title": "60 meter segment and channels",
-   "kind": "table",
-   "summary": "The contiguous 60 m segment, the four channels (carrier and centre), bandwidth, power and how to set the dial.",
-   "outline": [
-    "Segment edges",
-    "Channel carrier / centre pairs",
-    "Maximum bandwidth",
-    "Power limits",
-    "Permitted emissions"
-   ],
-   "questions": [
-    "E1A06",
-    "E1C01"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "47 CFR 97.303(h), 97.305, 97.313 (src/data/rules/part97.json)",
-   "value": "medium",
-   "notes": "Rules changed recently; the local rules data (as of 2026-12-28) shows a 5351.5-5366.5 kHz segment plus four channels. Verify wording against it and not against memory."
-  },
-  {
-   "id": "lf-mf-2200-630",
-   "title": "2200 m and 630 m: the LF/MF rules",
-   "kind": "table",
-   "summary": "Side-by-side limits and the UTC notification steps for the two lowest bands.",
-   "outline": [
-    "Band edges",
-    "Power limit (EIRP)",
-    "Emissions permitted",
-    "UTC notification: what is filed, waiting period, 1 km PLC condition",
-    "Antenna height limit"
-   ],
-   "questions": [
-    "E1A07",
-    "E1A09",
-    "E1C03",
-    "E1C07",
-    "E1C12"
-   ],
-   "pools": [
-    "extra"
-   ],
-   "source": "47 CFR 97.301, 97.303(g), 97.313(k)-(l) (src/data/rules/part97.json)",
-   "value": "medium"
-  },
-  {
-   "id": "power-and-bandwidth-limits",
-   "title": "Part 97 numeric limits: power, bandwidth, spurious",
-   "kind": "table",
-   "summary": "Collects the number-style limits scattered across the rules into one table.",
-   "outline": [
-    "Maximum power by band or use (general, 30 m, 60 m, LF/MF, telecommand of model craft)",
-    "Bandwidth limits (60 m, HF image/voice)",
-    "Angle modulation index below 29 MHz",
-    "Amplifier certification test power",
-    "Definition of spurious emission",
-    "Suppression required below 30 MHz",
-    "Suppression required 30-225 MHz",
-    "Good-practice IMD level for digital signals (not a rule)"
-   ],
-   "questions": [
-    "E1A07",
-    "E1A09",
-    "E1B01",
-    "E1B02",
-    "E1C01",
-    "E1C09",
-    "E1C10",
-    "E1D06",
-    "E1F11"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "47 CFR 97.307 and 97.313 (src/data/rules/part97.json); 47 CFR 97.3(a), 97.307(d)-(e) (src/data/rules/part97.json)",
-   "value": "high",
-   "notes": "E0A10 attaches because the exemption test is power-based; drop if the RF exposure card suffices. Verify where the 3 kHz digital voice/SSTV figure (E1B02) comes from in 97.307(f)."
-  },
-  {
-   "id": "station-location-limits",
-   "title": "Where you may operate and when you must give way",
-   "kind": "table",
-   "summary": "Site, craft and sharing restrictions in one place: monitoring stations, quiet zone, airports, zoning, Line A, ships and aircraft, secondary allocations.",
-   "outline": [
-    "Situation",
-    "Distance or trigger",
-    "What the operator must do",
-    "Rule section: FCC monitoring facility, NRQZ, antennas near airports (Part 17), PRB-1, broadcast interference quiet hours, Line A",
-    "70 cm vs radiolocation",
-    "420-430 MHz north of Line A",
-    "Unlicensed (Part 15) sharing on mesh frequencies",
-    "Broadcast reception interference"
-   ],
-   "questions": [
-    "E1A05",
-    "E1A10",
-    "E1A11",
-    "E1B03",
-    "E1B04",
-    "E1B05",
-    "E1B06",
-    "E1B07",
-    "E1B08",
-    "E1B11",
-    "E1F04",
-    "E1F05",
-    "E2C04",
-    "E0A02"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "47 CFR 97.13, 97.15, 97.121, 97.303 (src/data/rules/part97.json); 47 CFR 97.303, 97.121 (src/data/rules/part97.json)",
-   "value": "high"
-  },
-  {
-   "id": "remote-and-automatic-control",
-   "title": "Local, remote and automatic control",
-   "kind": "table",
-   "summary": "The three control types compared, with the rules that attach to each.",
-   "outline": [
-    "Control type",
-    "Who and where the control operator is",
-    "Special rules: 3 minute link failure, third party traffic, posting requirements, auxiliary station licence class, forwarding accountability",
-    "Latency and station ID notes"
-   ],
-   "questions": [
-    "E1A08",
-    "E1C05",
-    "E1C08",
-    "E1D05",
-    "E1F10",
-    "E2C01",
-    "E2C12"
-   ],
-   "pools": [
-    "extra",
-    "general",
-    "technician"
-   ],
-   "source": "47 CFR 97.3, 97.105-97.115, 97.201, 97.213, 97.219 (src/data/rules/part97.json)",
-   "value": "medium"
-  },
-  {
-   "id": "international-operating",
-   "title": "Operating across borders",
-   "kind": "table",
-   "summary": "CEPT, IARP, Canadian reciprocity and third-party rules compared.",
-   "outline": [
-    "Arrangement",
-    "Where it applies",
-    "Paperwork and ID requirement",
-    "Privileges granted"
-   ],
-   "questions": [
-    "E1C02",
-    "E1C04",
-    "E1C06",
-    "E1C11",
-    "E1F02"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "47 CFR 97.107, 97.115, 97.117 (src/data/rules/part97.json) and FCC DA 16-1048",
-   "value": "medium"
-  },
-  {
-   "id": "space-station-rules",
-   "title": "Space, Earth and telecommand stations",
-   "kind": "table",
-   "summary": "Defines the three satellite-related station roles and lists the bands each may use.",
-   "outline": [
-    "Station type and definition",
-    "Who may be its control operator",
-    "HF, VHF, UHF and SHF bands with space station allocations",
-    "Encryption exception"
-   ],
-   "questions": [
-    "E1D02",
-    "E1D03",
-    "E1D04",
-    "E1D05",
-    "E1D07",
-    "E1D08",
-    "E1D09",
-    "E1D10",
-    "E1D11"
-   ],
-   "pools": [
-    "extra"
-   ],
-   "source": "47 CFR 97.3, 97.207, 97.209, 97.211 (src/data/rules/part97.json)",
-   "value": "high"
-  },
-  {
-   "id": "station-type-definitions",
-   "title": "Special station types and what they may send",
-   "kind": "table",
-   "summary": "One-way transmissions, encryption and prohibited content, station by station.",
-   "outline": [
-    "Telemetry, telecommand, beacon, space, repeater, auxiliary",
-    "May transmit one-way?",
-    "May obscure meaning?",
-    "Prohibited communications (hire, pecuniary interest, encrypted on mesh)"
-   ],
-   "questions": [
-    "E1D01",
-    "E1D02",
-    "E1D04",
-    "E1D12",
-    "E1F08",
-    "E1F09"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "47 CFR 97.3, 97.111, 97.113, 97.217 (src/data/rules/part97.json)",
-   "value": "medium"
-  },
-  {
-   "id": "volunteer-exam-system",
-   "title": "The volunteer examiner system",
-   "kind": "list",
-   "summary": "Who does what from question pool to licence grant, as one flow plus the VE rules.",
-   "outline": [
-    "Roles: FCC, VEC, VE team, VE",
-    "Accreditation and conflicts (relatives)",
-    "Session flow: supervise, terminate, grade, certify, submit, return on fail",
-    "Reimbursable expenses",
-    "Penalties"
-   ],
-   "questions": [
-    "E1E01",
-    "E1E02",
-    "E1E03",
-    "E1E04",
-    "E1E05",
-    "E1E06",
-    "E1E07",
-    "E1E08",
-    "E1E09",
-    "E1E10",
-    "E1E11"
-   ],
-   "pools": [
-    "extra",
-    "general",
-    "technician"
-   ],
-   "source": "47 CFR 97.501-97.527 (src/data/rules/part97.json)",
-   "value": "high",
-   "notes": "Covers all of E1E with one card."
-  },
-  {
-   "id": "special-authorisations",
-   "title": "Special permissions and RACES",
-   "kind": "list",
-   "summary": "The odd permissions: spread spectrum range, uncertified amplifiers, STAs and business messages.",
-   "outline": [
-    "Spread spectrum: frequencies",
-    "Amplifier sale exceptions",
-    "Special Temporary Authority purpose",
-    "Pecuniary interest rule",
-    "Registration requirement",
-    "Frequencies",
-    "Permitted communications"
-   ],
-   "questions": [
-    "E1B09",
-    "E1B10",
-    "E1F01",
-    "E1F03",
-    "E1F06",
-    "E1F07"
-   ],
-   "pools": [
-    "extra"
-   ],
-   "source": "47 CFR 97.113, 97.305, 97.311, 97.315, 1.931 (src/data/rules/part97.json); 47 CFR 97.407 (src/data/rules/part97.json)",
-   "value": "low",
-   "notes": "A grab-bag; optional."
-  },
-  {
-   "id": "satellite-modes-transponders",
-   "title": "Satellites: orbits, mode letters and transponders",
-   "kind": "table",
-   "summary": "Band letter designators, mode pairs and how an inverting transponder flips a passband.",
-   "outline": [
-    "Letter to band (H, A, V, U, L, S...)",
-    "Common mode pairs (U/V, V/U, L/S)",
-    "Inverting transponder: LO difference mixing, sideband swap, Doppler",
-    "Operating courtesy: ERP limits, circular polarisation",
-    "LEO, MEO, HEO, geostationary",
-    "Ascending vs descending pass",
-    "Keplerian elements",
-    "Perigee and apogee"
-   ],
-   "questions": [
-    "E2A01",
-    "E2A02",
-    "E2A03",
-    "E2A04",
-    "E2A05",
-    "E2A06",
-    "E2A07",
-    "E2A08",
-    "E2A09",
-    "E2A10",
-    "E2A11"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "AMSAT mode designators; standard mixing theory; standard orbital mechanics / AMSAT",
-   "value": "high",
-   "notes": "Transponder diagram needs drawing. Needs a drawn diagram."
-  },
-  {
-   "id": "amateur-tv-standards",
-   "title": "Fast-scan and slow-scan TV",
-   "kind": "table",
-   "summary": "NTSC, DVB-T and SSTV side by side with their key numbers.",
-   "outline": [
-    "System",
-    "Bandwidth",
-    "Lines / frames / fields",
-    "Modulation",
-    "How picture, colour, sync and mode ID are carried"
-   ],
-   "questions": [
-    "E2B01",
-    "E2B02",
-    "E2B03",
-    "E2B04",
-    "E2B05",
-    "E2B06",
-    "E2B07",
-    "E2B08",
-    "E2B09",
-    "E2B10",
-    "E2B11",
-    "E2B12"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "NTSC and SSTV technical standards; ETSI DVB-T",
-   "value": "high",
-   "notes": "Covers all of E2B; also E1B02 (SSTV bandwidth) if wanted."
-  },
-  {
-   "id": "contest-dx-logging",
-   "title": "Contest, DX and confirmation vocabulary",
-   "kind": "list",
-   "summary": "The acronyms and etiquette of DXing and contesting in one glossary.",
-   "outline": [
-    "ADIF vs Cabrillo",
-    "LoTW",
-    "QSL manager",
-    "Split operation",
-    "Pileup identification",
-    "Bands excluded from contests",
-    "VHF weak-signal calling frequencies"
-   ],
-   "questions": [
-    "E2C02",
-    "E2C03",
-    "E2C05",
-    "E2C06",
-    "E2C07",
-    "E2C08",
-    "E2C10",
-    "E2C11"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL contest rules, ADIF and Cabrillo specifications, ARRL band plan",
-   "value": "medium",
-   "notes": "Band-plan conventions, not regulation."
-  },
-  {
-   "id": "digital-mode-comparison",
-   "title": "Digital modes compared",
-   "kind": "table",
-   "summary": "One table of WSJT-X, keyboard and data modes: use, timing, bandwidth, modulation and error handling.",
-   "outline": [
-    "Mode (FT8, FT4, FST4, WSPR, MSK144, Q65, JT65, RTTY, PSK31, MFSK16, PACTOR, MT63)",
-    "Typical use",
-    "T/R period",
-    "Bandwidth",
-    "Modulation",
-    "FEC or ARQ, binary files, keyboard-to-keyboard",
-    "WSJT-X clock sync and period lengths",
-    "EME alternate sequencing",
-    "ALE scan and selective call"
-   ],
-   "questions": [
-    "E2D01",
-    "E2D02",
-    "E2D03",
-    "E2D05",
-    "E2D06",
-    "E2D09",
-    "E2E01",
-    "E2E02",
-    "E2E03",
-    "E2E04",
-    "E2E05",
-    "E2E06",
-    "E2E07",
-    "E2E08",
-    "E2E09",
-    "E2E10",
-    "E2E11",
-    "E2E12",
-    "E2E13",
-    "E8C06"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "WSJT-X User Guide; mode specifications (PACTOR: SCS); WSJT-X User Guide; MIL-STD-188-141 (ALE)",
-   "value": "high",
-   "notes": "Highest reuse in E2. Highlight the row for the mode asked about."
-  },
-  {
-   "id": "packet-aprs",
-   "title": "Packet, APRS and mesh networking",
-   "kind": "list",
-   "summary": "How an APRS packet is built and relayed.",
-   "outline": [
-    "AX.25 frame types (UI)",
-    "Digipeaters",
-    "WIDEn-N path notation",
-    "Balloon and position tracking",
-    "Hardware and firmware",
-    "Shared frequency bands",
-    "IP addressing and discovery protocols",
-    "No encryption to obscure meaning"
-   ],
-   "questions": [
-    "E1F09",
-    "E2C04",
-    "E2C09",
-    "E2D04",
-    "E2D07",
-    "E2D08",
-    "E2D10",
-    "E2D11",
-    "E8C14",
-    "E8C15"
-   ],
-   "pools": [
-    "extra",
-    "general",
-    "technician"
-   ],
-   "source": "AX.25 and APRS protocol specifications; AREDN documentation; 47 CFR 97.113",
-   "value": "medium"
-  },
-  {
-   "id": "direct-vs-audio-fsk",
-   "title": "Keying a digital signal: FSK, AFSK and levels",
-   "kind": "diagram",
-   "summary": "Signal chain for direct FSK versus sound-card AFSK and where overdrive creates distortion.",
-   "outline": [
-    "Direct FSK path",
-    "AFSK through SSB audio",
-    "Overmodulation symptoms and IMD target"
-   ],
-   "questions": [
-    "E2E01",
-    "E2E11",
-    "E8D07",
-    "E8D08",
-    "E8D09"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard practice; ARRL Handbook",
-   "value": "medium",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "propagation-modes",
-   "title": "Propagation modes by band, season and time",
-   "kind": "table",
-   "summary": "Each mode with its bands, best season and time, typical range and best emission.",
-   "outline": [
-    "Mode (sporadic E, TEP, meteor scatter, aurora, tropo duct, long path, grey line, ground wave, NVIS)",
-    "Bands",
-    "Season / time of day",
-    "Typical range",
-    "What makes it happen"
-   ],
-   "questions": [
-    "E3A06",
-    "E3A07",
-    "E3A08",
-    "E3A09",
-    "E3A11",
-    "E3A12",
-    "E3A13",
-    "E3B01",
-    "E3B02",
-    "E3B03",
-    "E3B05",
-    "E3B06",
-    "E3B09",
-    "E3B11"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Handbook / Antenna Book propagation chapters",
-   "value": "high",
-   "notes": "The best single card for E3."
-  },
-  {
-   "id": "ionosphere-layers-and-paths",
-   "title": "Ionosphere layers and ray paths",
-   "kind": "diagram",
-   "summary": "Cross-section showing D, E, F layers, hop geometry, chordal hop and takeoff angle.",
-   "outline": [
-    "Layers and heights",
-    "Multi-hop vs chordal hop",
-    "Low vs high takeoff angle",
-    "Where meteor trails form"
-   ],
-   "questions": [
-    "E3A06",
-    "E3A08",
-    "E3B07",
-    "E3B10",
-    "E3B12"
-   ],
-   "pools": [
-    "extra",
-    "general",
-    "technician"
-   ],
-   "source": "ARRL Handbook",
-   "value": "medium",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "eme",
-   "title": "Moonbounce essentials",
-   "kind": "list",
-   "summary": "Range, path loss, fading and operating method for EME.",
-   "outline": [
-    "Common-window distance",
-    "Perigee vs apogee",
-    "Libration fading",
-    "Modes and sequencing"
-   ],
-   "questions": [
-    "E3A01",
-    "E3A02",
-    "E3A03",
-    "E2D03",
-    "E2D06"
-   ],
-   "pools": [
-    "extra"
-   ],
-   "source": "ARRL Handbook; WSJT-X User Guide",
-   "value": "medium"
-  },
-  {
-   "id": "em-waves-polarization",
-   "title": "Electromagnetic waves and polarization",
-   "kind": "diagram",
-   "summary": "E, H and travel directions, linear versus circular polarization, and wave speed in a medium.",
-   "outline": [
-    "Orthogonal E, H, propagation",
-    "Linear / circular / elliptical",
-    "Ordinary and extraordinary waves",
-    "Ground wave is vertical",
-    "Index of refraction"
-   ],
-   "questions": [
-    "E3A04",
-    "E3A05",
-    "E3A10",
-    "E3A14",
-    "E3B04",
-    "E3B08",
-    "E3B13",
-    "E2A11",
-    "E9D02"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard physics",
-   "value": "medium",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "space-weather-indices",
-   "title": "Space weather and propagation prediction",
-   "kind": "scale",
-   "summary": "A, K, G, Bz, X-ray flare class and 304A on one set of scales showing which direction is bad.",
-   "outline": [
-    "K and A index ranges",
-    "G1-G5 storm scale",
-    "Flare classes A, B, C, M, X",
-    "Bz sign",
-    "Flux / 304A",
-    "Effects: polar absorption, blackout, noise burst",
-    "Radio vs geometric horizon (4/3 earth, distance formula)",
-    "VOACAP",
-    "PSKReporter / WSPRnet / RBN"
-   ],
-   "questions": [
-    "E3C01",
-    "E3C02",
-    "E3C03",
-    "E3C04",
-    "E3C05",
-    "E3C06",
-    "E3C07",
-    "E3C08",
-    "E3C09",
-    "E3C10",
-    "E3C11",
-    "E3C12"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "NOAA SWPC scales documentation; standard formula; VOACAP documentation",
-   "value": "high"
-  },
-  {
-   "id": "test-instruments",
-   "title": "Which instrument measures what",
-   "kind": "table",
-   "summary": "Instruments matched to quantities and axes.",
-   "outline": [
-    "Instrument (oscilloscope, spectrum analyzer, antenna analyzer, VNA, SWR bridge, directional wattmeter, frequency counter)",
-    "Displays / axes",
-    "Typical measurements",
-    "Limits"
-   ],
-   "questions": [
-    "E4A02",
-    "E4A03",
-    "E4A05",
-    "E4A07",
-    "E4A08",
-    "E4A11",
-    "E4B09",
-    "E4B10",
-    "E4B11"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Handbook",
-   "value": "high"
-  },
-  {
-   "id": "oscilloscope-and-sampling-limits",
-   "title": "Measurement practice and accuracy",
-   "kind": "list",
-   "summary": "Probe handling, triggering, aliasing and the small calculations behind meter readings.",
-   "outline": [
-    "Sample rate and Nyquist limit",
-    "Aliasing appearance",
-    "Probe compensation square wave",
-    "Short ground lead",
-    "Line trigger for ripple",
-    "Ohms-per-volt x full scale = input impedance",
-    "P_load = P_forward - P_reflected",
-    "Q = f0 / bandwidth",
-    "Counter time base and prescaler"
-   ],
-   "questions": [
-    "E4A01",
-    "E4A04",
-    "E4A05",
-    "E4A06",
-    "E4A09",
-    "E4A10",
-    "E4B01",
-    "E4B02",
-    "E4B06",
-    "E4B08"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Handbook; standard formulas",
-   "value": "medium"
-  },
-  {
-   "id": "s-parameters-and-vna",
-   "title": "S parameters and VNA calibration",
-   "kind": "diagram",
-   "summary": "Two-port diagram showing what S11, S21, S12, S22 mean plus SOL calibration.",
-   "outline": [
-    "Two-port block with incident and reflected waves",
-    "S11, S21, S12, S22 meanings",
-    "Subscript order",
-    "Short / open / load calibration"
-   ],
-   "questions": [
-    "E4B03",
-    "E4B04",
-    "E4B05",
-    "E4B07",
-    "E4B09",
-    "E4B11"
-   ],
-   "pools": [
-    "extra"
-   ],
-   "source": "standard S-parameter definitions",
-   "value": "high",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "receiver-noise-figures",
-   "title": "Noise floor, noise figure and MDS",
-   "kind": "formulas",
-   "summary": "The chain from -174 dBm/Hz through bandwidth and noise figure to MDS.",
-   "outline": [
-    "kTB: -174 dBm/Hz",
-    "+10 log(BW)",
-    "+ noise figure",
-    "= MDS",
-    "Bandwidth ratio table in dB",
-    "Why HF atmospheric noise dominates"
-   ],
-   "questions": [
-    "E4C04",
-    "E4C05",
-    "E4C06",
-    "E4C07",
-    "E4C11",
-    "E6E05",
-    "E4D14"
-   ],
-   "pools": [
-    "extra"
-   ],
-   "source": "standard formula",
-   "value": "high"
-  },
-  {
-   "id": "receiver-dynamic-range-imd",
-   "title": "Dynamic range, IMD and intercept point",
-   "kind": "diagram",
-   "summary": "Level chart locating noise floor, blocking and third-order intercept, with IMD product frequencies.",
-   "outline": [
-    "Level diagram: noise floor, MDS, 1 dB compression, IP3",
-    "BDR and IMD3 range definitions",
-    "2f1-f2 and 2f2-f1",
-    "Desensitisation, cross modulation",
-    "Remedies"
-   ],
-   "questions": [
-    "E4C12",
-    "E4D01",
-    "E4D02",
-    "E4D03",
-    "E4D06",
-    "E4D08",
-    "E4D10",
-    "E4D11"
-   ],
-   "pools": [
-    "extra"
-   ],
-   "source": "ARRL Handbook / QST lab test definitions",
-   "value": "high",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "receiver-interference-mechanisms",
-   "title": "Receiver problems and their cures",
-   "kind": "table",
-   "summary": "Symptom to cause to cure: images, phase noise, overload, capture, and the control that fixes each.",
-   "outline": [
-    "Problem (image, reciprocal mixing, overload, desense, capture, adjacent QRM)",
-    "Cause",
-    "Cure (preselector, roofing filter, high IF, attenuator, IF shift, bandwidth, circulator)"
-   ],
-   "questions": [
-    "E4C01",
-    "E4C02",
-    "E4C03",
-    "E4C08",
-    "E4C09",
-    "E4C10",
-    "E4C13",
-    "E4C14",
-    "E4D04",
-    "E4D07",
-    "E4D09"
-   ],
-   "pools": [
-    "extra"
-   ],
-   "source": "ARRL Handbook",
-   "value": "high",
-   "notes": "Split from the dynamic range card to keep each readable."
-  },
-  {
-   "id": "link-budget",
-   "title": "Link budget arithmetic",
-   "kind": "formulas",
-   "summary": "Add gains, subtract losses, compare with MDS plus SNR.",
-   "outline": [
-    "Received level = Ptx + Gtx - Lcable - Lpath + Grx",
-    "Link margin = received - (MDS + required SNR)",
-    "Worked example"
-   ],
-   "questions": [
-    "E4D12",
-    "E4D13",
-    "E4D14",
-    "E9A02",
-    "E9A06",
-    "E9A07"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard formula",
-   "value": "medium"
-  },
-  {
-   "id": "noise-sources-and-cures",
-   "title": "Noise sources and how to suppress them",
-   "kind": "table",
-   "summary": "Each interference type with its signature, source and remedy.",
-   "outline": [
-    "Noise type (impulse, broadband, carriers at intervals, buzz, mixing from corroded joints)",
-    "Likely source",
-    "Remedy (blanker, DSP NR, ANF, ferrite, AC line filter)",
-    "Side effect of the remedy",
-    "Common-mode vs differential-mode current"
-   ],
-   "questions": [
-    "E4E01",
-    "E4E02",
-    "E4E03",
-    "E4E04",
-    "E4E05",
-    "E4E06",
-    "E4E07",
-    "E4E08",
-    "E4E09",
-    "E4E10",
-    "E4E11",
-    "E4E12",
-    "E4E13"
-   ],
-   "pools": [
-    "extra",
-    "general",
-    "technician"
-   ],
-   "source": "ARRL RFI Book / Handbook",
-   "value": "high",
-   "notes": "Covers nearly all of E4E."
-  },
-  {
-   "id": "grounding-and-surge",
-   "title": "Station grounding and tower safety",
-   "kind": "diagram",
-   "summary": "Single point ground and surge layout, plus the fall arrest rules.",
-   "outline": [
-    "Single point ground panel",
-    "Surge protector placement",
-    "Ground rod purpose",
-    "Common-mode vs differential-mode",
-    "100% tie-off",
-    "Attach to tower legs",
-    "Anchor above head"
-   ],
-   "questions": [
-    "E4E07",
-    "E4E13",
-    "E4E14",
-    "E0A01",
-    "E0A07",
-    "E0A11",
-    "E0A12"
-   ],
-   "pools": [
-    "extra",
-    "general",
-    "technician"
-   ],
-   "source": "ARRL Grounding and Bonding book; NEC; OSHA / manufacturer fall-protection guidance",
-   "value": "medium",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "reactance-and-resonance",
-   "title": "Reactance and resonance formulas",
-   "kind": "formulas",
-   "summary": "XL, XC and resonant frequency with the series/parallel behaviour summary.",
-   "outline": [
-    "XL = 2 pi f L",
-    "XC = 1/(2 pi f C)",
-    "f0 = 1/(2 pi sqrt(LC))",
-    "Series vs parallel at resonance: impedance, current, phase",
-    "Unit prefixes worked"
-   ],
-   "questions": [
-    "E5A01",
-    "E5A02",
-    "E5A03",
-    "E5A04",
-    "E5A07",
-    "E5A08",
-    "E5A10",
-    "E5C11",
-    "E5C10",
-    "E5C12",
-    "E5D07",
-    "E9D09"
-   ],
-   "pools": [
-    "extra",
-    "general",
-    "technician"
-   ],
-   "source": "standard formula",
-   "value": "high"
-  },
-  {
-   "id": "q-and-bandwidth",
-   "title": "Q and half-power bandwidth",
-   "kind": "formulas",
-   "summary": "Both Q formulas, BW = f/Q and what high Q does.",
-   "outline": [
-    "Series Q = X/R; parallel Q = R/X",
-    "BW = f0/Q",
-    "Half-power points (-3 dB)",
-    "High Q: narrow, high voltages and circulating currents"
-   ],
-   "questions": [
-    "E5A01",
-    "E5A05",
-    "E5A06",
-    "E5A09",
-    "E5A11",
-    "E5A12",
-    "E5A13",
-    "E4B08",
-    "E9D06",
-    "E9D08"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard formula",
-   "value": "high"
-  },
-  {
-   "id": "time-constants",
-   "title": "RC and RL time constants",
-   "kind": "scale",
-   "summary": "Charge and discharge curve with percentages at 1 to 5 tau and series/parallel combination rules.",
-   "outline": [
-    "tau = RC, tau = L/R",
-    "63.2% / 36.8% at 1 tau, through 5 tau",
-    "Combining R and C in series and parallel"
-   ],
-   "questions": [
-    "E5B01",
-    "E5B04"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard formula",
-   "value": "medium",
-   "notes": "Only 2 questions here but core knowledge for lower classes."
-  },
-  {
-   "id": "phase-eli-ice",
-   "title": "Voltage and current phase (ELI the ICE man)",
-   "kind": "diagram",
-   "summary": "Phasor sketch of who leads in L, C and R, and the phase angle formula for series RLC.",
-   "outline": [
-    "ELI / ICE",
-    "tan(phi) = (XL - XC)/R",
-    "Sign: positive means voltage leads",
-    "0, +90, -90 degree cases"
-   ],
-   "questions": [
-    "E5B07",
-    "E5B08",
-    "E5B09",
-    "E5B10",
-    "E5B11",
-    "E5A08",
-    "E5D03"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard formula",
-   "value": "high",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "impedance-coordinates",
-   "title": "Impedance and admittance: rectangular and polar",
-   "kind": "diagram",
-   "summary": "The impedance plane, polar conversion and the reciprocal admittance family.",
-   "outline": [
-    "Z = R + jX",
-    "|Z| and angle formulas",
-    "Inductive up, capacitive down",
-    "Pure R, L, C positions",
-    "Phasor / rectangular / polar terms",
-    "Z = R + jX (ohms)",
-    "Y = G + jB (siemens)",
-    "Y = 1/Z in polar: reciprocal magnitude, negated angle",
-    "Symbols R, X, Z, G, B, Y"
-   ],
-   "questions": [
-    "E5B02",
-    "E5B03",
-    "E5B05",
-    "E5B06",
-    "E5B12",
-    "E5C01",
-    "E5C02",
-    "E5C03",
-    "E5C05",
-    "E5C06",
-    "E5C07",
-    "E5C08",
-    "E5C09",
-    "E5C10",
-    "E5C11",
-    "E5C12"
-   ],
-   "pools": [
-    "extra"
-   ],
-   "source": "standard maths; standard definitions",
-   "value": "high",
-   "notes": "Needs a drawn diagram. Helps the Figure E5-1 point questions."
-  },
-  {
-   "id": "real-and-reactive-power",
-   "title": "Real, reactive and apparent power",
-   "kind": "diagram",
-   "summary": "Power triangle with power factor.",
-   "outline": [
-    "P = I^2 R",
-    "Q = I^2 X",
-    "S = V I",
-    "Power factor = cos(phi)",
-    "Reactive energy is stored, not dissipated"
-   ],
-   "questions": [
-    "E5D03",
-    "E5D09",
-    "E5D11",
-    "E5D12"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard formula",
-   "value": "medium"
-  },
-  {
-   "id": "parasitics-and-rf-effects",
-   "title": "Real components at RF",
-   "kind": "table",
-   "summary": "Each component with its hidden parasitic and what it causes.",
-   "outline": [
-    "Part (wire, lead, electrolytic, film cap, inductor, resistor)",
-    "Parasitic (L, C, loss)",
-    "Effect (self-resonance, skin effect, phase shift)",
-    "Mitigation: short leads, SMT"
-   ],
-   "questions": [
-    "E5D01",
-    "E5D02",
-    "E5D04",
-    "E5D05",
-    "E5D06",
-    "E5D07",
-    "E5D08",
-    "E5D10",
-    "E6E09",
-    "E6E10",
-    "E6E12",
-    "E9D04"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Handbook",
-   "value": "high"
-  },
-  {
-   "id": "semiconductor-materials",
-   "title": "Semiconductor materials and doping",
-   "kind": "table",
-   "summary": "Si, GaAs, GaN and N/P doping with where each is used.",
-   "outline": [
-    "Donor / N-type, acceptor / P-type",
-    "PN junction reverse bias",
-    "Material vs use vs key property (electron mobility, top frequency)"
-   ],
-   "questions": [
-    "E6A01",
-    "E6A02",
-    "E6A03",
-    "E6A04",
-    "E6E01",
-    "E6E03",
-    "E6F06",
-    "E6F10"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard semiconductor references",
-   "value": "medium"
-  },
-  {
-   "id": "transistor-families",
-   "title": "BJT and FET families and symbols",
-   "kind": "table",
-   "summary": "Bipolar and field-effect devices side by side with schematic symbols.",
-   "outline": [
-    "BJT: beta, alpha cutoff, 0.6-0.7 V bias",
-    "JFET / MOSFET, N and P channel, dual gate",
-    "Enhancement vs depletion",
-    "Input impedance",
-    "Gate protection",
-    "Symbol set"
-   ],
-   "questions": [
-    "E6A05",
-    "E6A06",
-    "E6A07",
-    "E6A08",
-    "E6A09",
-    "E6A10",
-    "E6A11",
-    "E6A12"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard references",
-   "value": "high",
-   "notes": "Needs drawn schematic symbols."
-  },
-  {
-   "id": "diode-types",
-   "title": "Diode types and what each is for",
-   "kind": "table",
-   "summary": "Zener, Schottky, PIN, varactor, point contact and LED compared, with symbols.",
-   "outline": [
-    "Type",
-    "Key property",
-    "Typical use",
-    "Forward drop",
-    "Schematic symbol",
-    "Failure mode (junction heating)"
-   ],
-   "questions": [
-    "E6B01",
-    "E6B02",
-    "E6B03",
-    "E6B04",
-    "E6B05",
-    "E6B06",
-    "E6B07",
-    "E6B08",
-    "E6B09",
-    "E6B10",
-    "E6B11",
-    "E7D03"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard references",
-   "value": "high",
-   "notes": "Needs drawn symbols. Covers all of E6B."
-  },
-  {
-   "id": "logic-gates",
-   "title": "Logic gates: symbols and truth tables",
-   "kind": "table",
-   "summary": "All basic gates with symbol, truth table and plain-words rule.",
-   "outline": [
-    "AND, OR, NOT, NAND, NOR, XOR, XNOR",
-    "Symbol",
-    "Truth table",
-    "Positive vs negative logic",
-    "Tri-state"
-   ],
-   "questions": [
-    "E6C03",
-    "E6C08",
-    "E6C10",
-    "E6C11",
-    "E7A07",
-    "E7A08",
-    "E7A09",
-    "E7A10",
-    "E7A11"
-   ],
-   "pools": [
-    "extra",
-    "general",
-    "technician"
-   ],
-   "source": "standard logic",
-   "value": "high",
-   "notes": "Needs drawn symbols. Highlight the gate asked about."
-  },
-  {
-   "id": "logic-families",
-   "title": "Logic families and IC concepts",
-   "kind": "table",
-   "summary": "CMOS, TTL, BiCMOS and related interfacing ideas.",
-   "outline": [
-    "Family: power, speed, input impedance, noise margin",
-    "Comparator threshold and hysteresis",
-    "Pull-up / pull-down",
-    "FPGA and HDL"
-   ],
-   "questions": [
-    "E6C01",
-    "E6C02",
-    "E6C04",
-    "E6C05",
-    "E6C06",
-    "E6C07",
-    "E6C09"
-   ],
-   "pools": [
-    "extra"
-   ],
-   "source": "standard references",
-   "value": "medium"
-  },
-  {
-   "id": "magnetic-cores",
-   "title": "Inductor core materials",
-   "kind": "table",
-   "summary": "Ferrite, powdered iron, brass and others compared, with core shapes.",
-   "outline": [
-    "Material",
-    "Permeability",
-    "Temperature stability",
-    "Effect on inductance",
-    "Toroid vs solenoid",
-    "Laminations and eddy currents, saturation, beads"
-   ],
-   "questions": [
-    "E6D04",
-    "E6D05",
-    "E6D06",
-    "E6D08",
-    "E6D09",
-    "E6D10",
-    "E6D11",
-    "E6D12"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Handbook",
-   "value": "high"
-  },
-  {
-   "id": "crystals-piezo",
-   "title": "Quartz crystals and piezoelectricity",
-   "kind": "diagram",
-   "summary": "Crystal equivalent circuit and where crystals appear.",
-   "outline": [
-    "Piezoelectric effect both directions",
-    "Series RLC with shunt C",
-    "Series vs parallel resonance, load capacitance",
-    "Uses: Pierce oscillator, lattice filter"
-   ],
-   "questions": [
-    "E6D01",
-    "E6D02",
-    "E6D03",
-    "E7H05",
-    "E7H08",
-    "E7H12",
-    "E7C09"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Handbook",
-   "value": "medium",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "ic-packages-mmic",
-   "title": "MMICs and IC packages",
-   "kind": "table",
-   "summary": "Package styles and the MMIC essentials.",
-   "outline": [
-    "DIP, SOT, PLCC, BGA, TO-220: mount type and parasitics",
-    "MMIC: 50 ohm, gain, bias through resistor/choke on output, microstrip"
-   ],
-   "questions": [
-    "E6E02",
-    "E6E04",
-    "E6E06",
-    "E6E07",
-    "E6E08",
-    "E6E09",
-    "E6E10",
-    "E6E11"
-   ],
-   "pools": [
-    "extra"
-   ],
-   "source": "manufacturer application notes",
-   "value": "medium"
-  },
-  {
-   "id": "optoelectronics",
-   "title": "Light-sensitive devices",
-   "kind": "table",
-   "summary": "Photovoltaic, photoconductive, optoisolator and related devices.",
-   "outline": [
-    "Device",
-    "What light does",
-    "Material",
-    "Use",
-    "Silicon cell voltage and efficiency definition"
-   ],
-   "questions": [
-    "E6F01",
-    "E6F02",
-    "E6F03",
-    "E6F04",
-    "E6F05",
-    "E6F06",
-    "E6F07",
-    "E6F08",
-    "E6F09",
-    "E6F10",
-    "E6F11"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard references",
-   "value": "medium",
-   "notes": "Covers all of E6F."
-  },
-  {
-   "id": "flipflops-and-multivibrators",
-   "title": "Flip-flops, multivibrators and dividers",
-   "kind": "table",
-   "summary": "Bistable, monostable and astable behaviour and divide-by-2^n.",
-   "outline": [
-    "Type and stable states",
-    "Waveform sketch",
-    "n flip-flops divide by 2^n",
-    "Decade counter"
-   ],
-   "questions": [
-    "E7A01",
-    "E7A02",
-    "E7A03",
-    "E7A04",
-    "E7A05",
-    "E7A06"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard logic",
-   "value": "medium"
-  },
-  {
-   "id": "amplifier-classes",
-   "title": "Amplifier classes",
-   "kind": "table",
-   "summary": "Conduction angle, efficiency, linearity and use for A, AB, B, C and D.",
-   "outline": [
-    "Class",
-    "Conduction angle drawing",
-    "Typical efficiency",
-    "Linear?",
-    "Suitable modes",
-    "Output filter requirement"
-   ],
-   "questions": [
-    "E7B01",
-    "E7B02",
-    "E7B03",
-    "E7B04",
-    "E7B07",
-    "E7B08"
-   ],
-   "pools": [
-    "extra",
-    "general",
-    "technician"
-   ],
-   "source": "ARRL Handbook",
-   "value": "high"
-  },
-  {
-   "id": "transistor-amplifier-configurations",
-   "title": "Amplifier configurations, bias and stability",
-   "kind": "diagram",
-   "summary": "Common emitter, base and collector (and grid) with gain, phase and impedance, plus what each bias part does.",
-   "outline": [
-    "CE / CB / CC comparison",
-    "Voltage divider bias, self bias, bypass",
-    "Q point midway",
-    "Neutralisation",
-    "Parasitic suppressors / ferrite beads",
-    "Grounded grid behaviour"
-   ],
-   "questions": [
-    "E6D09",
-    "E7B05",
-    "E7B06",
-    "E7B09",
-    "E7B10",
-    "E7B11",
-    "E7B12"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard circuits; ARRL Handbook",
-   "value": "high",
-   "notes": "Needs schematics."
-  },
-  {
-   "id": "matching-networks",
-   "title": "Pi, T, L and Pi-L networks",
-   "kind": "diagram",
-   "summary": "Schematics of each network with its response and purpose.",
-   "outline": [
-    "Low-pass Pi, high-pass T",
-    "Pi-L for extra harmonic suppression",
-    "Cancel reactance then transform resistance"
-   ],
-   "questions": [
-    "E7C01",
-    "E7C02",
-    "E7C03",
-    "E7C04",
-    "E7C07"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard circuits",
-   "value": "high",
-   "notes": "Needs schematics."
-  },
-  {
-   "id": "filter-types",
-   "title": "Filter families",
-   "kind": "table",
-   "summary": "Response shapes and where each filter technology is used.",
-   "outline": [
-    "Butterworth, Chebyshev, elliptic response sketches",
-    "Cavity, helical, crystal lattice, active, DSP",
-    "Shape factor definition"
-   ],
-   "questions": [
-    "E7C05",
-    "E7C06",
-    "E7C08",
-    "E7C09",
-    "E7C10",
-    "E7C11",
-    "E7G05",
-    "E4C12"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard filter theory",
-   "value": "high",
-   "notes": "Response curves need drawing."
-  },
-  {
-   "id": "voltage-regulators",
-   "title": "Power supplies and regulators",
-   "kind": "table",
-   "summary": "Linear series, shunt and switching regulators with the Figure E7-2 parts named.",
-   "outline": [
-    "Type",
-    "How it regulates",
-    "Pass element role",
-    "Dissipation and dropout formulas",
-    "Zener reference",
-    "Runtime = Ah / A",
-    "Equalising and bleeder resistors",
-    "Step-start",
-    "Inverter DC to AC"
-   ],
-   "questions": [
-    "E7D01",
-    "E7D02",
-    "E7D03",
-    "E7D04",
-    "E7D05",
-    "E7D06",
-    "E7D07",
-    "E7D08",
-    "E7D09",
-    "E7D10",
-    "E7D11",
-    "E7D12",
-    "E7D13",
-    "E7D14",
-    "E7D15"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Handbook",
-   "value": "high"
-  },
-  {
-   "id": "modulators-and-detectors",
-   "title": "Making and recovering AM, SSB and FM",
-   "kind": "table",
-   "summary": "Which circuit generates and which demodulates each mode.",
-   "outline": [
-    "Mode",
-    "Generate (balanced modulator + filter, reactance modulator, DSP quadrature)",
-    "Detect (envelope, product, discriminator, PLL)",
-    "Pre-emphasis / de-emphasis",
-    "Baseband"
-   ],
-   "questions": [
-    "E7E01",
-    "E7E02",
-    "E7E03",
-    "E7E04",
-    "E7E05",
-    "E7E06",
-    "E7E07",
-    "E7E10",
-    "E7E11",
-    "E7F03",
-    "E7F04"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Handbook",
-   "value": "high"
-  },
-  {
-   "id": "mixer-products",
-   "title": "Mixing and unwanted products",
-   "kind": "formulas",
-   "summary": "Sum and difference outputs and what overdrive or corrosion adds.",
-   "outline": [
-    "f1, f2, f1+f2, f1-f2",
-    "Overdrive spurs",
-    "Unintended mixers: corroded joints, phase noise"
-   ],
-   "questions": [
-    "E7E08",
-    "E7E09",
-    "E2A03",
-    "E4E11",
-    "E4C13"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard formula",
-   "value": "medium"
-  },
-  {
-   "id": "sdr-sampling-chain",
-   "title": "SDR sampling chain and Nyquist",
-   "kind": "diagram",
-   "summary": "Block diagram from antenna through anti-alias filter, ADC and DSP to DAC, marking what limits what.",
-   "outline": [
-    "Direct sampling",
-    "Nyquist rate and aliasing",
-    "Sample rate limits bandwidth; bits and reference set sensitivity and overload",
-    "Decimation and filters"
-   ],
-   "questions": [
-    "E7F01",
-    "E7F05",
-    "E7F08",
-    "E7F09",
-    "E7F10",
-    "E7F11",
-    "E8A08",
-    "E8A10",
-    "E4C08",
-    "E4A01",
-    "E4A06"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard DSP theory",
-   "value": "high",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "adc-bits-dynamic-range",
-   "title": "ADC resolution",
-   "kind": "table",
-   "summary": "Bits versus levels, step size and dynamic range, plus converter types.",
-   "outline": [
-    "Bits, levels 2^n, about 6 dB per bit",
-    "Step on a 1 V range",
-    "Flash vs successive approximation",
-    "Dither, THD"
-   ],
-   "questions": [
-    "E7F06",
-    "E7F11",
-    "E8A02",
-    "E8A04",
-    "E8A09",
-    "E8A11"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard formula",
-   "value": "high"
-  },
-  {
-   "id": "dsp-filters",
-   "title": "DSP filtering terms",
-   "kind": "list",
-   "summary": "FIR, adaptive, Hilbert, taps and FFT in one glossary.",
-   "outline": [
-    "Adaptive",
-    "Hilbert transform",
-    "FIR linear phase",
-    "Taps",
-    "FFT time to frequency"
-   ],
-   "questions": [
-    "E7F02",
-    "E7F03",
-    "E7F07",
-    "E7F12",
-    "E7F13",
-    "E7F14"
-   ],
-   "pools": [
-    "extra"
-   ],
-   "source": "standard DSP theory",
-   "value": "medium"
-  },
-  {
-   "id": "op-amp-basics",
-   "title": "Op-amps and gain formulas",
-   "kind": "formulas",
-   "summary": "Ideal op-amp properties and the inverting gain calculation.",
-   "outline": [
-    "Ideal: infinite gain, high Zin, low Zout",
-    "Gain = -Rf/R1, Vout = gain x Vin",
-    "Offset voltage",
-    "Gain-bandwidth",
-    "Feedback capacitor gives low-pass"
-   ],
-   "questions": [
-    "E7G01",
-    "E7G02",
-    "E7G03",
-    "E7G04",
-    "E7G06",
-    "E7G07",
-    "E7G08",
-    "E7G09",
-    "E7G10",
-    "E7G11",
-    "E7G12"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard circuits",
-   "value": "high",
-   "notes": "Include the inverting amplifier schematic."
-  },
-  {
-   "id": "oscillator-types",
-   "title": "Oscillators, synthesizers and stability",
-   "kind": "table",
-   "summary": "Colpitts, Hartley, Pierce, PLL and DDS compared with block diagrams.",
-   "outline": [
-    "Type",
-    "Feedback path or block diagram",
-    "Strengths",
-    "Spectral impurities",
-    "Microphonics and mechanical isolation",
-    "NP0 capacitors",
-    "Crystal load capacitance",
-    "GPSDO, rubidium, dielectric resonator"
-   ],
-   "questions": [
-    "E7H01",
-    "E7H02",
-    "E7H03",
-    "E7H04",
-    "E7H05",
-    "E7H06",
-    "E7H07",
-    "E7H08",
-    "E7H09",
-    "E7H10",
-    "E7H11",
-    "E7H12",
-    "E7H13"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Handbook",
-   "value": "high",
-   "notes": "Needs schematics / block diagrams."
-  },
-  {
-   "id": "waveforms-fourier-rms",
-   "title": "Waveforms, spectra, RMS and PEP",
-   "kind": "diagram",
-   "summary": "Time and frequency views of signals with RMS factors and PEP to average ratios.",
-   "outline": [
-    "Time domain vs frequency domain",
-    "Square wave odd harmonics",
-    "RMS and peak relations",
-    "True-RMS meters",
-    "Unprocessed SSB",
-    "Processed SSB, CW, FM",
-    "PEP formula from peak voltage"
-   ],
-   "questions": [
-    "E7F07",
-    "E8A01",
-    "E8A03",
-    "E8A05",
-    "E8A06",
-    "E8A07"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard maths; ARRL Handbook",
-   "value": "medium",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "modulation-index",
-   "title": "Modulation index and deviation ratio",
-   "kind": "formulas",
-   "summary": "The two ratios side by side with worked examples and the FM vs PM distinction.",
-   "outline": [
-    "m = deviation / modulating frequency",
-    "DR = max deviation / highest audio frequency",
-    "PM index independent of carrier",
-    "Typical values and limit below 29 MHz"
-   ],
-   "questions": [
-    "E8B01",
-    "E8B02",
-    "E8B03",
-    "E8B04",
-    "E8B05",
-    "E8B06",
-    "E8B09",
-    "E1C09"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard formula; 47 CFR 97.307(f)",
-   "value": "high"
-  },
-  {
-   "id": "multiplexing-and-spread-spectrum",
-   "title": "Sharing the channel: FDM, TDM, OFDM, spread spectrum",
-   "kind": "diagram",
-   "summary": "Time-frequency pictures of each scheme.",
-   "outline": [
-    "FDM",
-    "TDM",
-    "OFDM orthogonal subcarriers",
-    "Frequency hopping",
-    "Direct sequence",
-    "Interference rejection"
-   ],
-   "questions": [
-    "E8B07",
-    "E8B08",
-    "E8B10",
-    "E8B11",
-    "E8D01",
-    "E8D02",
-    "E8D03"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard communications theory",
-   "value": "medium",
-   "notes": "Needs a drawn diagram. E1F01 could also link."
-  },
-  {
-   "id": "emission-bandwidths",
-   "title": "Signal bandwidths and bandwidth formulas",
-   "kind": "table",
-   "summary": "Occupied bandwidth of common modes from CW to FM, with the two formulas the exam uses.",
-   "outline": [
-    "Mode to typical bandwidth ladder",
-    "CW: WPM x factor",
-    "FSK/FM: K x shift + baud (Carson-style)",
-    "What shapes bandwidth: rise/fall time, pulse shape",
-    "Hard vs shaped envelope",
-    "Key clicks",
-    "Bandwidth vs speed"
-   ],
-   "questions": [
-    "E1B02",
-    "E2E10",
-    "E8C04",
-    "E8C05",
-    "E8C06",
-    "E8C07",
-    "E8C12",
-    "E8D04",
-    "E8D05"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Handbook; mode specifications",
-   "value": "high",
-   "notes": "Not an emission designator table: the pool text barely uses designators."
-  },
-  {
-   "id": "symbol-rate-psk-qam",
-   "title": "Symbols, bits, codes and error control",
-   "kind": "diagram",
-   "summary": "Constellation diagrams for BPSK, QPSK and 16-QAM with symbol rate vs bit rate.",
-   "outline": [
-    "Baud = symbols per second",
-    "Bits per symbol",
-    "I/Q carriers 90 degrees apart",
-    "Gray code",
-    "Zero-crossing keying, sinusoidal shaping",
-    "Parity detects",
-    "ARQ retransmits",
-    "FEC corrects; coding rate",
-    "Baudot vs ASCII vs Varicode bits and shift"
-   ],
-   "questions": [
-    "E2B01",
-    "E2B07",
-    "E2E09",
-    "E8C01",
-    "E8C02",
-    "E8C03",
-    "E8C04",
-    "E8C08",
-    "E8C09",
-    "E8C10",
-    "E8C11",
-    "E8C13",
-    "E8D06",
-    "E8D10",
-    "E8D11"
-   ],
-   "pools": [
-    "extra"
-   ],
-   "source": "standard communications theory; standard references",
-   "value": "high",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "antenna-gain-references",
-   "title": "Gain references, ERP and EIRP",
-   "kind": "formulas",
-   "summary": "dBi vs dBd and the ERP/EIRP chain.",
-   "outline": [
-    "Isotropic radiator",
-    "dBi = dBd + 2.15",
-    "ERP = TPO - losses + dBd; EIRP with dBi",
-    "Antennas redistribute, not create, power"
-   ],
-   "questions": [
-    "E9A01",
-    "E9A02",
-    "E9A03",
-    "E9A06",
-    "E9A07",
-    "E9A12",
-    "E9B07"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "standard formula",
-   "value": "high"
-  },
-  {
-   "id": "decibel-table",
-   "title": "Decibels and power ratios",
-   "kind": "table",
-   "summary": "dB to ratio table and dBm anchors to do the exam arithmetic in your head.",
-   "outline": [
-    "dB: 1, 3, 6, 10, 20 to power and voltage ratio",
-    "dBm anchors: 0, 30, 40, -100",
-    "10 log vs 20 log"
-   ],
-   "questions": [
-    "E9A02",
-    "E9A06",
-    "E9A07",
-    "E9A12",
-    "E4C06",
-    "E4D12",
-    "E4D14",
-    "E9B02"
-   ],
-   "pools": [
-    "extra",
-    "general",
-    "technician"
-   ],
-   "source": "standard formula",
-   "value": "high",
-   "notes": "Capped at 3 cards per question; the most portable card across licence levels."
-  },
-  {
-   "id": "antenna-efficiency-short-verticals",
-   "title": "Radiation resistance, loading and efficiency",
-   "kind": "diagram",
-   "summary": "Equivalent circuit of an antenna and how loading and radials change efficiency and bandwidth.",
-   "outline": [
-    "Efficiency = Rr / (Rr + Rloss)",
-    "Radials and soil",
-    "Loading coil position, top loading",
-    "Q and SWR bandwidth",
-    "Short antenna is capacitive"
-   ],
-   "questions": [
-    "E9A04",
-    "E9A09",
-    "E9A10",
-    "E9A11",
-    "E9D03",
-    "E9D04",
-    "E9D06",
-    "E9D07",
-    "E9D09",
-    "E9D10"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Antenna Book",
-   "value": "high",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "radiation-pattern-anatomy",
-   "title": "Reading a radiation pattern",
-   "kind": "diagram",
-   "summary": "Labelled polar plot: beamwidth, front-to-back, front-to-side, takeoff angle, azimuth vs elevation.",
-   "outline": [
-    "Main, side, back lobes",
-    "-3 dB beamwidth",
-    "F/B and F/S",
-    "Elevation vs azimuth",
-    "Near vs far field"
-   ],
-   "questions": [
-    "E9B01",
-    "E9B02",
-    "E9B03",
-    "E9B04",
-    "E9B05",
-    "E9B06",
-    "E9B08"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Antenna Book",
-   "value": "high",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "phased-array-patterns",
-   "title": "Two-element vertical array patterns",
-   "kind": "diagram",
-   "summary": "Grid of spacing versus phase with the resulting pattern.",
-   "outline": [
-    "1/4 and 1/2 wave spacing",
-    "0, 90, 180 degrees",
-    "Broadside, end-fire, cardioid"
-   ],
-   "questions": [
-    "E9C01",
-    "E9C02",
-    "E9C03",
-    "E9E11"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Antenna Book",
-   "value": "medium",
-   "notes": "Needs a drawn diagram; small card with strong visual payoff."
-  },
-  {
-   "id": "wire-antenna-gallery",
-   "title": "Wire antenna gallery",
-   "kind": "table",
-   "summary": "Thumbnail sketches of common wire antennas with feed impedance and behaviour.",
-   "outline": [
-    "Folded dipole, OCFD, G5RV, Zepp, extended double Zepp, long wire, rhombic",
-    "Length",
-    "Feed impedance",
-    "Pattern / bands"
-   ],
-   "questions": [
-    "E9C04",
-    "E9C05",
-    "E9C06",
-    "E9C07",
-    "E9C08",
-    "E9C09",
-    "E9C10",
-    "E9C12"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Antenna Book",
-   "value": "high",
-   "notes": "Needs sketches."
-  },
-  {
-   "id": "ground-and-height-effects",
-   "title": "Height and ground effects",
-   "kind": "diagram",
-   "summary": "How height, seawater and slope move the elevation lobes.",
-   "outline": [
-    "Ground reflection gain",
-    "Higher means lower takeoff angle",
-    "Seawater and low angles",
-    "Downhill slope"
-   ],
-   "questions": [
-    "E9A05",
-    "E9C11",
-    "E9C13",
-    "E9C14",
-    "E9A11"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Antenna Book",
-   "value": "medium",
-   "notes": "Needs a drawn diagram."
-  },
-  {
-   "id": "yagi-and-dish",
-   "title": "Yagi and dish design facts",
-   "kind": "table",
-   "summary": "Element roles and lengths plus dish gain scaling.",
-   "outline": [
-    "Reflector, driven, director lengths",
-    "Parasitic element phase",
-    "Crossed Yagis for circular",
-    "Dish: +6 dB per doubling of frequency"
-   ],
-   "questions": [
-    "E9D01",
-    "E9D02",
-    "E9D05",
-    "E9D11",
-    "E9D12"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Antenna Book",
-   "value": "medium"
-  },
-  {
-   "id": "matching-systems",
-   "title": "Antenna matching systems",
-   "kind": "table",
-   "summary": "Gamma, delta, T, hairpin, stub and Q-section sketched with their requirements.",
-   "outline": [
-    "System",
-    "Sketch",
-    "Driven element requirement (insulated, short)",
-    "Q-section formula Z = sqrt(Z1 Z2)",
-    "Typical use"
-   ],
-   "questions": [
-    "E9E01",
-    "E9E02",
-    "E9E03",
-    "E9E04",
-    "E9E05",
-    "E9E06",
-    "E9E09",
-    "E9C07"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Antenna Book",
-   "value": "high",
-   "notes": "Needs sketches."
-  },
-  {
-   "id": "velocity-factor-and-cables",
-   "title": "Velocity factor and feed line types",
-   "kind": "table",
-   "summary": "Typical velocity factor and loss by line type, with the length formula.",
-   "outline": [
-    "Line type",
-    "Dielectric",
-    "Velocity factor",
-    "Relative loss and voltage rating",
-    "Physical length = VF x free-space length",
-    "Reflection coefficient"
-   ],
-   "questions": [
-    "E9F01",
-    "E9F02",
-    "E9F03",
-    "E9F05",
-    "E9F06",
-    "E9F07",
-    "E9F08",
-    "E9E07",
-    "E6E07"
-   ],
-   "pools": [
-    "extra",
-    "general",
-    "technician"
-   ],
-   "source": "manufacturer data; standard formula",
-   "value": "high"
-  },
-  {
-   "id": "stub-impedances",
-   "title": "What a stub looks like: 1/8, 1/4, 1/2 wave",
-   "kind": "table",
-   "summary": "Open and shorted line input impedance at each length, a compact grid.",
-   "outline": [
-    "Length vs termination (open / short)",
-    "Result: very high, very low, inductive, capacitive"
-   ],
-   "questions": [
-    "E9F04",
-    "E9F09",
-    "E9F10",
-    "E9F11",
-    "E9F12",
-    "E9G05",
-    "E9E03"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "transmission line theory",
-   "value": "high",
-   "notes": "Very high payoff for its size."
-  },
-  {
-   "id": "smith-chart-anatomy",
-   "title": "Anatomy of a Smith chart",
-   "kind": "diagram",
-   "summary": "A labelled Smith chart.",
-   "outline": [
-    "Resistance circles, reactance arcs, resistance axis, reactance axis, prime centre",
-    "Normalisation",
-    "SWR circles",
-    "Wavelength scales",
-    "Uses"
-   ],
-   "questions": [
-    "E9G01",
-    "E9G02",
-    "E9G03",
-    "E9G04",
-    "E9G05",
-    "E9G06",
-    "E9G07",
-    "E9G08",
-    "E9G09",
-    "E9G10",
-    "E9G11"
-   ],
-   "pools": [
-    "extra"
-   ],
-   "source": "standard Smith chart references",
-   "value": "high",
-   "notes": "Needs a drawn diagram. Covers all of E9G."
-  },
-  {
-   "id": "receiving-and-df-antennas",
-   "title": "Receiving and direction-finding antennas",
-   "kind": "table",
-   "summary": "Beverage, small loop, sense antenna and pennant with their patterns.",
-   "outline": [
-    "Antenna",
-    "Pattern sketch (nulls)",
-    "Key design point",
-    "Termination resistor role",
-    "RDF definition"
-   ],
-   "questions": [
-    "E9H01",
-    "E9H02",
-    "E9H03",
-    "E9H04",
-    "E9H05",
-    "E9H06",
-    "E9H07",
-    "E9H08",
-    "E9H09",
-    "E9H10",
-    "E9H11"
-   ],
-   "pools": [
-    "extra",
-    "general"
-   ],
-   "source": "ARRL Antenna Book; ON4UN Low-Band DXing",
-   "value": "high",
-   "notes": "Covers all of E9H."
-  },
-  {
-   "id": "rf-exposure-limits",
-   "title": "RF exposure limits and evaluation",
-   "kind": "table",
-   "summary": "MPE by frequency range, controlled vs uncontrolled, and when evaluation or mitigation is required.",
-   "outline": [
-    "Frequency range vs E, H, power density limits",
-    "Controlled vs uncontrolled and averaging time",
-    "Most restrictive range",
-    "5% multi-transmitter rule",
-    "Exemption criteria",
-    "SAR"
-   ],
-   "questions": [
-    "E0A02",
-    "E0A03",
-    "E0A04",
-    "E0A05",
-    "E0A06",
-    "E0A08",
-    "E0A09",
-    "E0A10"
-   ],
-   "pools": [
-    "extra",
-    "general",
-    "technician"
-   ],
-   "source": "47 CFR 1.1307, 1.1310 and 97.13(c); FCC OET Bulletin 65",
-   "value": "high",
-   "notes": "Part 1 sections are not in the local rules data."
-  }
- ],
- "uncovered": {
-  "E1": 0,
-  "E2": 1,
-  "E3": 0,
-  "E4": 0,
-  "E5": 1,
-  "E6": 0,
-  "E7": 0,
-  "E8": 0,
-  "E9": 5,
-  "E0": 0
- },
- "observations": [
-  "Uncovered ids: E2A12, E5C04, E9A08, E9B09, E9B10, E9B11, E9E08. These are one-off facts where a card would only restate the answer.",
-  "Highest reuse comes from comparison tables (bands, digital modes, diode types, logic gates, stub impedances, Smith chart, TV standards): highlighting the asked-about row in a shared table beats a per-question card.",
-  "Several subelement groups map almost one-to-one to a single card (E1E, E2B, E6B, E6F, E9G, E9H), so a group-level default attachment is a cheap first implementation.",
-  "Many cards need drawn diagrams or schematic symbols (see notes); the text/table cards can ship first. The pool's existing figures (E5-1, E6-x, E7-x, E9-x) should not be duplicated by cards that give away the answer before the learner answers: show cards only after answering.",
-  "Volatile facts: the local Part 97 data (as of 2026-12-28) shows the new 60 m arrangement (5351.5-5366.5 kHz segment plus four channels); generate 60 m and band cards from the rules data, not from memory, and re-check them on each rules update. The E2C04 distractor still refers to a 5373 kHz channel, which is still one of the four.",
-  "Sources outside the repo are needed for most non-rules cards (ARRL Handbook / Antenna Book, mode specifications, NOAA SWPC). RF exposure limits live in 47 CFR Part 1, which is not in src/data/rules.",
-  "Considered and rejected: emission designator table (the pool text barely uses designators); SI prefix/unit conversion card (would attach to most calculation questions and become noise; better as a global reference page); antenna modeling / Method of Moments card (only E9B09-E9B11; could be added as a small low-value card); colour-code, Q-signal and phonetic cards (no questions call for them).",
-  "Attachments are capped at 3 per question; 'pools' values for general/technician are judgement calls, not checked against those pools."
- ]
+  "cards": [
+    {
+      "id": "us-amateur-bands",
+      "title": "US amateur bands and their edges",
+      "kind": "table",
+      "summary": "Every band from 2200 m to microwaves with its edges, so one edge question teaches the whole map.",
+      "outline": [
+        "Band (wavelength)",
+        "Frequency edges",
+        "Extra class CW/data segment",
+        "Extra class phone segment",
+        "Power note (LF/MF, 60 m, 30 m)"
+      ],
+      "questions": [
+        "T1B03",
+        "T1B04",
+        "T1B07",
+        "T1B10",
+        "E1A01",
+        "E1A02",
+        "E1A03",
+        "E1A04",
+        "E1A07",
+        "E1A09",
+        "E1F05",
+        "E2A09",
+        "E2C03"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "47 CFR 97.301 and 97.305 (src/data/rules/part97.json)",
+      "value": "high",
+      "notes": "The user's example card. Highlight the row the question is about."
+    },
+    {
+      "id": "sideband-at-band-edge",
+      "title": "Where a signal sits relative to the dial",
+      "kind": "diagram",
+      "summary": "Shows which side of the carrier USB, LSB, CW and data occupy and the resulting highest or lowest legal dial setting.",
+      "outline": [
+        "USB: carrier to carrier + bandwidth",
+        "LSB: carrier - bandwidth to carrier",
+        "CW / channelized centre",
+        "Worked edge arithmetic for each"
+      ],
+      "questions": [
+        "T1B09",
+        "G4D08",
+        "G4D09",
+        "G4D10",
+        "G4D11",
+        "E1A01",
+        "E1A02",
+        "E1A03",
+        "E1A04"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "47 CFR 97.307(b) (src/data/rules/part97.json) plus standard SSB practice",
+      "value": "high",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "60m-rules",
+      "title": "60 meter segment and channels",
+      "kind": "table",
+      "summary": "The contiguous 60 m segment, the four channels (carrier and centre), bandwidth, power and how to set the dial.",
+      "outline": [
+        "Segment edges",
+        "Channel carrier / centre pairs",
+        "Maximum bandwidth",
+        "Power limits",
+        "Permitted emissions"
+      ],
+      "questions": [
+        "G1C03",
+        "G1C04",
+        "E1A06",
+        "E1C01"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "47 CFR 97.303(h), 97.305, 97.313 (src/data/rules/part97.json)",
+      "value": "medium",
+      "notes": "Rules changed recently; the local rules data (as of 2026-12-28) shows a 5351.5-5366.5 kHz segment plus four channels. Verify wording against it and not against memory."
+    },
+    {
+      "id": "lf-mf-2200-630",
+      "title": "2200 m and 630 m: the LF/MF rules",
+      "kind": "table",
+      "summary": "Side-by-side limits and the UTC notification steps for the two lowest bands.",
+      "outline": [
+        "Band edges",
+        "Power limit (EIRP)",
+        "Emissions permitted",
+        "UTC notification: what is filed, waiting period, 1 km PLC condition",
+        "Antenna height limit"
+      ],
+      "questions": [
+        "E1A07",
+        "E1A09",
+        "E1C03",
+        "E1C07",
+        "E1C12"
+      ],
+      "pools": [
+        "extra"
+      ],
+      "source": "47 CFR 97.301, 97.303(g), 97.313(k)-(l) (src/data/rules/part97.json)",
+      "value": "medium"
+    },
+    {
+      "id": "power-and-bandwidth-limits",
+      "title": "Part 97 numeric limits: power, bandwidth, spurious",
+      "kind": "table",
+      "summary": "Collects the number-style limits scattered across the rules into one table.",
+      "outline": [
+        "Maximum power by band or use (general, 30 m, 60 m, LF/MF, telecommand of model craft)",
+        "Bandwidth limits (60 m, HF image/voice)",
+        "Angle modulation index below 29 MHz",
+        "Amplifier certification test power",
+        "Definition of spurious emission",
+        "Suppression required below 30 MHz",
+        "Suppression required 30-225 MHz",
+        "Good-practice IMD level for digital signals (not a rule)"
+      ],
+      "questions": [
+        "T1B11",
+        "T1B12",
+        "G1B10",
+        "G1C01",
+        "G1C02",
+        "G1C05",
+        "G1C06",
+        "G1C11",
+        "E1A07",
+        "E1A09",
+        "E1B01",
+        "E1B02",
+        "E1C01",
+        "E1C09",
+        "E1C10",
+        "E1D06",
+        "E1F11"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "47 CFR 97.307 and 97.313 (src/data/rules/part97.json); 47 CFR 97.3(a), 97.307(d)-(e) (src/data/rules/part97.json)",
+      "value": "high",
+      "notes": "E0A10 attaches because the exemption test is power-based; drop if the RF exposure card suffices. Verify where the 3 kHz digital voice/SSTV figure (E1B02) comes from in 97.307(f)."
+    },
+    {
+      "id": "station-location-limits",
+      "title": "Where you may operate and when you must give way",
+      "kind": "table",
+      "summary": "Site, craft and sharing restrictions in one place: monitoring stations, quiet zone, airports, zoning, Line A, ships and aircraft, secondary allocations.",
+      "outline": [
+        "Situation",
+        "Distance or trigger",
+        "What the operator must do",
+        "Rule section: FCC monitoring facility, NRQZ, antennas near airports (Part 17), PRB-1, broadcast interference quiet hours, Line A",
+        "70 cm vs radiolocation",
+        "420-430 MHz north of Line A",
+        "Unlicensed (Part 15) sharing on mesh frequencies",
+        "Broadcast reception interference"
+      ],
+      "questions": [
+        "T1C06",
+        "G1B01",
+        "G1B06",
+        "G1E04",
+        "E0A02",
+        "E1A05",
+        "E1A10",
+        "E1A11",
+        "E1B03",
+        "E1B04",
+        "E1B05",
+        "E1B06",
+        "E1B07",
+        "E1B08",
+        "E1B11",
+        "E1F04",
+        "E1F05",
+        "E2C04"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "47 CFR 97.13, 97.15, 97.121, 97.303 (src/data/rules/part97.json); 47 CFR 97.303, 97.121 (src/data/rules/part97.json)",
+      "value": "high"
+    },
+    {
+      "id": "remote-and-automatic-control",
+      "title": "Local, remote and automatic control",
+      "kind": "table",
+      "summary": "The three control types compared, with the rules that attach to each.",
+      "outline": [
+        "Control type",
+        "Who and where the control operator is",
+        "Special rules: 3 minute link failure, third party traffic, posting requirements, auxiliary station licence class, forwarding accountability",
+        "Latency and station ID notes"
+      ],
+      "questions": [
+        "T1E08",
+        "T1E09",
+        "T1E10",
+        "G1E03",
+        "G1E11",
+        "G1E12",
+        "E1A08",
+        "E1C05",
+        "E1C08",
+        "E1D05",
+        "E1F10",
+        "E2C01",
+        "E2C12"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "47 CFR 97.3, 97.105-97.115, 97.201, 97.213, 97.219 (src/data/rules/part97.json)",
+      "value": "medium"
+    },
+    {
+      "id": "international-operating",
+      "title": "Operating across borders",
+      "kind": "table",
+      "summary": "CEPT, IARP, Canadian reciprocity and third-party rules compared.",
+      "outline": [
+        "Arrangement",
+        "Where it applies",
+        "Paperwork and ID requirement",
+        "Privileges granted"
+      ],
+      "questions": [
+        "T1C03",
+        "T1F07",
+        "G1E01",
+        "G1E05",
+        "E1C02",
+        "E1C04",
+        "E1C06",
+        "E1C11",
+        "E1F02"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "47 CFR 97.107, 97.115, 97.117 (src/data/rules/part97.json) and FCC DA 16-1048",
+      "value": "medium"
+    },
+    {
+      "id": "space-station-rules",
+      "title": "Space, Earth and telecommand stations",
+      "kind": "table",
+      "summary": "Defines the three satellite-related station roles and lists the bands each may use.",
+      "outline": [
+        "Station type and definition",
+        "Who may be its control operator",
+        "HF, VHF, UHF and SHF bands with space station allocations",
+        "Encryption exception"
+      ],
+      "questions": [
+        "T1A07",
+        "T1B02",
+        "T1E02",
+        "E1D02",
+        "E1D03",
+        "E1D04",
+        "E1D05",
+        "E1D07",
+        "E1D08",
+        "E1D09",
+        "E1D10",
+        "E1D11"
+      ],
+      "pools": [
+        "extra",
+        "technician"
+      ],
+      "source": "47 CFR 97.3, 97.207, 97.209, 97.211 (src/data/rules/part97.json)",
+      "value": "high"
+    },
+    {
+      "id": "station-type-definitions",
+      "title": "Special station types and what they may send",
+      "kind": "table",
+      "summary": "One-way transmissions, encryption and prohibited content, station by station.",
+      "outline": [
+        "Telemetry, telecommand, beacon, space, repeater, auxiliary",
+        "May transmit one-way?",
+        "May obscure meaning?",
+        "Prohibited communications (hire, pecuniary interest, encrypted on mesh)"
+      ],
+      "questions": [
+        "T1A06",
+        "T1D02",
+        "T1D03",
+        "T1D04",
+        "T1D05",
+        "T1D06",
+        "T1D07",
+        "T1D08",
+        "T1D09",
+        "T1D10",
+        "T1F09",
+        "G1B02",
+        "G1B03",
+        "G1B05",
+        "G1B07",
+        "G1B09",
+        "G1B10",
+        "E1D01",
+        "E1D02",
+        "E1D04",
+        "E1D12",
+        "E1F08",
+        "E1F09"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "47 CFR 97.3, 97.111, 97.113, 97.217 (src/data/rules/part97.json)",
+      "value": "medium"
+    },
+    {
+      "id": "volunteer-exam-system",
+      "title": "The volunteer examiner system",
+      "kind": "list",
+      "summary": "Who does what from question pool to licence grant, as one flow plus the VE rules.",
+      "outline": [
+        "Roles: FCC, VEC, VE team, VE",
+        "Accreditation and conflicts (relatives)",
+        "Session flow: supervise, terminate, grade, certify, submit, return on fail",
+        "Reimbursable expenses",
+        "Penalties"
+      ],
+      "questions": [
+        "G1D01",
+        "G1D02",
+        "G1D03",
+        "G1D04",
+        "G1D06",
+        "G1D07",
+        "G1D08",
+        "G1D09",
+        "G1D10",
+        "G1D11",
+        "E1E01",
+        "E1E02",
+        "E1E03",
+        "E1E04",
+        "E1E05",
+        "E1E06",
+        "E1E07",
+        "E1E08",
+        "E1E09",
+        "E1E10",
+        "E1E11"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "47 CFR 97.501-97.527 (src/data/rules/part97.json)",
+      "value": "high",
+      "notes": "Covers all of E1E with one card."
+    },
+    {
+      "id": "special-authorisations",
+      "title": "Special permissions and RACES",
+      "kind": "list",
+      "summary": "The odd permissions: spread spectrum range, uncertified amplifiers, STAs and business messages.",
+      "outline": [
+        "Spread spectrum: frequencies",
+        "Amplifier sale exceptions",
+        "Special Temporary Authority purpose",
+        "Pecuniary interest rule",
+        "Registration requirement",
+        "Frequencies",
+        "Permitted communications"
+      ],
+      "questions": [
+        "T1A10",
+        "T2C04",
+        "T2C12",
+        "G1E08",
+        "G2B09",
+        "G2B11",
+        "E1B09",
+        "E1B10",
+        "E1F01",
+        "E1F03",
+        "E1F06",
+        "E1F07"
+      ],
+      "pools": [
+        "extra",
+        "technician",
+        "general"
+      ],
+      "source": "47 CFR 97.113, 97.305, 97.311, 97.315, 1.931 (src/data/rules/part97.json); 47 CFR 97.407 (src/data/rules/part97.json)",
+      "value": "low",
+      "notes": "A grab-bag; optional."
+    },
+    {
+      "id": "satellite-modes-transponders",
+      "title": "Satellites: orbits, mode letters and transponders",
+      "kind": "table",
+      "summary": "Band letter designators, mode pairs and how an inverting transponder flips a passband.",
+      "outline": [
+        "Letter to band (H, A, V, U, L, S...)",
+        "Common mode pairs (U/V, V/U, L/S)",
+        "Inverting transponder: LO difference mixing, sideband swap, Doppler",
+        "Operating courtesy: ERP limits, circular polarisation",
+        "LEO, MEO, HEO, geostationary",
+        "Ascending vs descending pass",
+        "Keplerian elements",
+        "Perigee and apogee"
+      ],
+      "questions": [
+        "T8B01",
+        "T8B02",
+        "T8B03",
+        "T8B04",
+        "T8B05",
+        "T8B06",
+        "T8B07",
+        "T8B08",
+        "T8B09",
+        "T8B10",
+        "T8B11",
+        "T8B12",
+        "E2A01",
+        "E2A02",
+        "E2A03",
+        "E2A04",
+        "E2A05",
+        "E2A06",
+        "E2A07",
+        "E2A08",
+        "E2A09",
+        "E2A10",
+        "E2A11"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "AMSAT mode designators; standard mixing theory; standard orbital mechanics / AMSAT",
+      "value": "high",
+      "notes": "Transponder diagram needs drawing. Needs a drawn diagram."
+    },
+    {
+      "id": "amateur-tv-standards",
+      "title": "Fast-scan and slow-scan TV",
+      "kind": "table",
+      "summary": "NTSC, DVB-T and SSTV side by side with their key numbers.",
+      "outline": [
+        "System",
+        "Bandwidth",
+        "Lines / frames / fields",
+        "Modulation",
+        "How picture, colour, sync and mode ID are carried"
+      ],
+      "questions": [
+        "T8A10",
+        "T8D04",
+        "E2B01",
+        "E2B02",
+        "E2B03",
+        "E2B04",
+        "E2B05",
+        "E2B06",
+        "E2B07",
+        "E2B08",
+        "E2B09",
+        "E2B10",
+        "E2B11",
+        "E2B12"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "NTSC and SSTV technical standards; ETSI DVB-T",
+      "value": "high",
+      "notes": "Covers all of E2B; also E1B02 (SSTV bandwidth) if wanted."
+    },
+    {
+      "id": "contest-dx-logging",
+      "title": "Contest, DX and confirmation vocabulary",
+      "kind": "list",
+      "summary": "The acronyms and etiquette of DXing and contesting in one glossary.",
+      "outline": [
+        "ADIF vs Cabrillo",
+        "LoTW",
+        "QSL manager",
+        "Split operation",
+        "Pileup identification",
+        "Bands excluded from contests",
+        "VHF weak-signal calling frequencies"
+      ],
+      "questions": [
+        "E2C02",
+        "E2C03",
+        "E2C05",
+        "E2C06",
+        "E2C07",
+        "E2C08",
+        "E2C10",
+        "E2C11"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "ARRL contest rules, ADIF and Cabrillo specifications, ARRL band plan",
+      "value": "medium",
+      "notes": "Band-plan conventions, not regulation."
+    },
+    {
+      "id": "digital-mode-comparison",
+      "title": "Digital modes compared",
+      "kind": "table",
+      "summary": "One table of WSJT-X, keyboard and data modes: use, timing, bandwidth, modulation and error handling.",
+      "outline": [
+        "Mode (FT8, FT4, FST4, WSPR, MSK144, Q65, JT65, RTTY, PSK31, MFSK16, PACTOR, MT63)",
+        "Typical use",
+        "T/R period",
+        "Bandwidth",
+        "Modulation",
+        "FEC or ARQ, binary files, keyboard-to-keyboard",
+        "WSJT-X clock sync and period lengths",
+        "EME alternate sequencing",
+        "ALE scan and selective call"
+      ],
+      "questions": [
+        "T8D02",
+        "T8D06",
+        "T8D10",
+        "G2E02",
+        "G2E03",
+        "G2E04",
+        "G2E06",
+        "G2E07",
+        "G2E09",
+        "G8A06",
+        "G8A09",
+        "G8C02",
+        "G8C07",
+        "G8C15",
+        "E2D01",
+        "E2D02",
+        "E2D03",
+        "E2D05",
+        "E2D06",
+        "E2D09",
+        "E2E01",
+        "E2E02",
+        "E2E03",
+        "E2E04",
+        "E2E05",
+        "E2E06",
+        "E2E07",
+        "E2E08",
+        "E2E09",
+        "E2E10",
+        "E2E11",
+        "E2E12",
+        "E2E13",
+        "E8C06"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "WSJT-X User Guide; mode specifications (PACTOR: SCS); WSJT-X User Guide; MIL-STD-188-141 (ALE)",
+      "value": "high",
+      "notes": "Highest reuse in E2. Highlight the row for the mode asked about."
+    },
+    {
+      "id": "packet-aprs",
+      "title": "Packet, APRS and mesh networking",
+      "kind": "list",
+      "summary": "How an APRS packet is built and relayed.",
+      "outline": [
+        "AX.25 frame types (UI)",
+        "Digipeaters",
+        "WIDEn-N path notation",
+        "Balloon and position tracking",
+        "Hardware and firmware",
+        "Shared frequency bands",
+        "IP addressing and discovery protocols",
+        "No encryption to obscure meaning"
+      ],
+      "questions": [
+        "T2C08",
+        "T8D03",
+        "T8D05",
+        "T8D08",
+        "T8D12",
+        "G2E02",
+        "G2E10",
+        "G2E11",
+        "G2E12",
+        "G2E13",
+        "G8C03",
+        "G8C09",
+        "E1F09",
+        "E2C04",
+        "E2C09",
+        "E2D04",
+        "E2D07",
+        "E2D08",
+        "E2D10",
+        "E2D11",
+        "E8C14",
+        "E8C15"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "AX.25 and APRS protocol specifications; AREDN documentation; 47 CFR 97.113",
+      "value": "medium"
+    },
+    {
+      "id": "direct-vs-audio-fsk",
+      "title": "Keying a digital signal: FSK, AFSK and levels",
+      "kind": "diagram",
+      "summary": "Signal chain for direct FSK versus sound-card AFSK and where overdrive creates distortion.",
+      "outline": [
+        "Direct FSK path",
+        "AFSK through SSB audio",
+        "Overmodulation symptoms and IMD target"
+      ],
+      "questions": [
+        "G2E01",
+        "G2E14",
+        "G4A11",
+        "G8A01",
+        "G8C11",
+        "G8C13",
+        "E2E01",
+        "E2E11",
+        "E8D07",
+        "E8D08",
+        "E8D09"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard practice; ARRL Handbook",
+      "value": "medium",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "propagation-modes",
+      "title": "Propagation modes by band, season and time",
+      "kind": "table",
+      "summary": "Each mode with its bands, best season and time, typical range and best emission.",
+      "outline": [
+        "Mode (sporadic E, TEP, meteor scatter, aurora, tropo duct, long path, grey line, ground wave, NVIS)",
+        "Bands",
+        "Season / time of day",
+        "Typical range",
+        "What makes it happen"
+      ],
+      "questions": [
+        "T3C03",
+        "T3C04",
+        "T3C06",
+        "T3C07",
+        "T3C08",
+        "T3C09",
+        "T3C10",
+        "G2D06",
+        "G3A09",
+        "G3B01",
+        "G3B10",
+        "G3C06",
+        "G3C07",
+        "G3C08",
+        "G3C09",
+        "G3C10",
+        "G9D01",
+        "E3A06",
+        "E3A07",
+        "E3A08",
+        "E3A09",
+        "E3A11",
+        "E3A12",
+        "E3A13",
+        "E3B01",
+        "E3B02",
+        "E3B03",
+        "E3B05",
+        "E3B06",
+        "E3B09",
+        "E3B11"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "ARRL Handbook / Antenna Book propagation chapters",
+      "value": "high",
+      "notes": "The best single card for E3."
+    },
+    {
+      "id": "ionosphere-layers-and-paths",
+      "title": "Ionosphere layers and ray paths",
+      "kind": "diagram",
+      "summary": "Cross-section showing D, E, F layers, hop geometry, chordal hop and takeoff angle.",
+      "outline": [
+        "Layers and heights",
+        "Multi-hop vs chordal hop",
+        "Low vs high takeoff angle",
+        "Where meteor trails form"
+      ],
+      "questions": [
+        "T3A11",
+        "G3B02",
+        "G3B03",
+        "G3B05",
+        "G3B06",
+        "G3B07",
+        "G3B08",
+        "G3B09",
+        "G3B10",
+        "G3B11",
+        "G3C01",
+        "G3C02",
+        "G3C03",
+        "G3C04",
+        "G3C05",
+        "G3C09",
+        "G3C11",
+        "E3A06",
+        "E3A08",
+        "E3B07",
+        "E3B10",
+        "E3B12"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "ARRL Handbook",
+      "value": "medium",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "eme",
+      "title": "Moonbounce essentials",
+      "kind": "list",
+      "summary": "Range, path loss, fading and operating method for EME.",
+      "outline": [
+        "Common-window distance",
+        "Perigee vs apogee",
+        "Libration fading",
+        "Modes and sequencing"
+      ],
+      "questions": [
+        "E2D03",
+        "E2D06",
+        "E3A01",
+        "E3A02",
+        "E3A03"
+      ],
+      "pools": [
+        "extra"
+      ],
+      "source": "ARRL Handbook; WSJT-X User Guide",
+      "value": "medium"
+    },
+    {
+      "id": "em-waves-polarization",
+      "title": "Electromagnetic waves and polarization",
+      "kind": "diagram",
+      "summary": "E, H and travel directions, linear versus circular polarization, and wave speed in a medium.",
+      "outline": [
+        "Orthogonal E, H, propagation",
+        "Linear / circular / elliptical",
+        "Ordinary and extraordinary waves",
+        "Ground wave is vertical",
+        "Index of refraction"
+      ],
+      "questions": [
+        "T3A04",
+        "T3A09",
+        "T3B01",
+        "T3B02",
+        "T3B03",
+        "T3B04",
+        "T3B11",
+        "T9A03",
+        "E2A11",
+        "E3A04",
+        "E3A05",
+        "E3A10",
+        "E3A14",
+        "E3B04",
+        "E3B08",
+        "E3B13",
+        "E9D02"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "standard physics",
+      "value": "medium",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "space-weather-indices",
+      "title": "Space weather and propagation prediction",
+      "kind": "scale",
+      "summary": "A, K, G, Bz, X-ray flare class and 304A on one set of scales showing which direction is bad.",
+      "outline": [
+        "K and A index ranges",
+        "G1-G5 storm scale",
+        "Flare classes A, B, C, M, X",
+        "Bz sign",
+        "Flux / 304A",
+        "Effects: polar absorption, blackout, noise burst",
+        "Radio vs geometric horizon (4/3 earth, distance formula)",
+        "VOACAP",
+        "PSKReporter / WSPRnet / RBN"
+      ],
+      "questions": [
+        "G3A01",
+        "G3A02",
+        "G3A03",
+        "G3A04",
+        "G3A05",
+        "G3A06",
+        "G3A07",
+        "G3A08",
+        "G3A10",
+        "G3A11",
+        "G3A12",
+        "G3A13",
+        "G3A14",
+        "G3B04",
+        "E3C01",
+        "E3C02",
+        "E3C03",
+        "E3C04",
+        "E3C05",
+        "E3C06",
+        "E3C07",
+        "E3C08",
+        "E3C09",
+        "E3C10",
+        "E3C11",
+        "E3C12"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "NOAA SWPC scales documentation; standard formula; VOACAP documentation",
+      "value": "high"
+    },
+    {
+      "id": "test-instruments",
+      "title": "Which instrument measures what",
+      "kind": "table",
+      "summary": "Instruments matched to quantities and axes.",
+      "outline": [
+        "Instrument (oscilloscope, spectrum analyzer, antenna analyzer, VNA, SWR bridge, directional wattmeter, frequency counter)",
+        "Displays / axes",
+        "Typical measurements",
+        "Limits"
+      ],
+      "questions": [
+        "T4A05",
+        "T7C02",
+        "T7C08",
+        "G4B01",
+        "G4B02",
+        "G4B03",
+        "G4B04",
+        "G4B07",
+        "G4B08",
+        "G4B10",
+        "G4B11",
+        "G4B13",
+        "E4A02",
+        "E4A03",
+        "E4A05",
+        "E4A07",
+        "E4A08",
+        "E4A11",
+        "E4B09",
+        "E4B10",
+        "E4B11"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "ARRL Handbook",
+      "value": "high"
+    },
+    {
+      "id": "oscilloscope-and-sampling-limits",
+      "title": "Measurement practice and accuracy",
+      "kind": "list",
+      "summary": "Probe handling, triggering, aliasing and the small calculations behind meter readings.",
+      "outline": [
+        "Sample rate and Nyquist limit",
+        "Aliasing appearance",
+        "Probe compensation square wave",
+        "Short ground lead",
+        "Line trigger for ripple",
+        "Ohms-per-volt x full scale = input impedance",
+        "P_load = P_forward - P_reflected",
+        "Q = f0 / bandwidth",
+        "Counter time base and prescaler"
+      ],
+      "questions": [
+        "E4A01",
+        "E4A04",
+        "E4A05",
+        "E4A06",
+        "E4A09",
+        "E4A10",
+        "E4B01",
+        "E4B02",
+        "E4B06",
+        "E4B08"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "ARRL Handbook; standard formulas",
+      "value": "medium"
+    },
+    {
+      "id": "s-parameters-and-vna",
+      "title": "S parameters and VNA calibration",
+      "kind": "diagram",
+      "summary": "Two-port diagram showing what S11, S21, S12, S22 mean plus SOL calibration.",
+      "outline": [
+        "Two-port block with incident and reflected waves",
+        "S11, S21, S12, S22 meanings",
+        "Subscript order",
+        "Short / open / load calibration"
+      ],
+      "questions": [
+        "E4B03",
+        "E4B04",
+        "E4B05",
+        "E4B07",
+        "E4B09",
+        "E4B11"
+      ],
+      "pools": [
+        "extra"
+      ],
+      "source": "standard S-parameter definitions",
+      "value": "high",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "receiver-noise-figures",
+      "title": "Noise floor, noise figure and MDS",
+      "kind": "formulas",
+      "summary": "The chain from -174 dBm/Hz through bandwidth and noise figure to MDS.",
+      "outline": [
+        "kTB: -174 dBm/Hz",
+        "+10 log(BW)",
+        "+ noise figure",
+        "= MDS",
+        "Bandwidth ratio table in dB",
+        "Why HF atmospheric noise dominates"
+      ],
+      "questions": [
+        "G7C08",
+        "E4C04",
+        "E4C05",
+        "E4C06",
+        "E4C07",
+        "E4C11",
+        "E4D14",
+        "E6E05"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard formula",
+      "value": "high"
+    },
+    {
+      "id": "receiver-dynamic-range-imd",
+      "title": "Dynamic range, IMD and intercept point",
+      "kind": "diagram",
+      "summary": "Level chart locating noise floor, blocking and third-order intercept, with IMD product frequencies.",
+      "outline": [
+        "Level diagram: noise floor, MDS, 1 dB compression, IP3",
+        "BDR and IMD3 range definitions",
+        "2f1-f2 and 2f2-f1",
+        "Desensitisation, cross modulation",
+        "Remedies"
+      ],
+      "questions": [
+        "G8B05",
+        "G8B12",
+        "G8B13",
+        "E4C12",
+        "E4D01",
+        "E4D02",
+        "E4D03",
+        "E4D06",
+        "E4D08",
+        "E4D10",
+        "E4D11"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "ARRL Handbook / QST lab test definitions",
+      "value": "high",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "receiver-interference-mechanisms",
+      "title": "Receiver problems and their cures",
+      "kind": "table",
+      "summary": "Symptom to cause to cure: images, phase noise, overload, capture, and the control that fixes each.",
+      "outline": [
+        "Problem (image, reciprocal mixing, overload, desense, capture, adjacent QRM)",
+        "Cause",
+        "Cure (preselector, roofing filter, high IF, attenuator, IF shift, bandwidth, circulator)"
+      ],
+      "questions": [
+        "T7B02",
+        "T7B05",
+        "T7B07",
+        "T8A12",
+        "G4A13",
+        "G8B02",
+        "G8B09",
+        "E4C01",
+        "E4C02",
+        "E4C03",
+        "E4C08",
+        "E4C09",
+        "E4C10",
+        "E4C13",
+        "E4C14",
+        "E4D04",
+        "E4D07",
+        "E4D09"
+      ],
+      "pools": [
+        "extra",
+        "technician",
+        "general"
+      ],
+      "source": "ARRL Handbook",
+      "value": "high",
+      "notes": "Split from the dynamic range card to keep each readable."
+    },
+    {
+      "id": "link-budget",
+      "title": "Link budget arithmetic",
+      "kind": "formulas",
+      "summary": "Add gains, subtract losses, compare with MDS plus SNR.",
+      "outline": [
+        "Received level = Ptx + Gtx - Lcable - Lpath + Grx",
+        "Link margin = received - (MDS + required SNR)",
+        "Worked example"
+      ],
+      "questions": [
+        "G8A13",
+        "G8A14",
+        "E4D12",
+        "E4D13",
+        "E4D14",
+        "E9A02",
+        "E9A06",
+        "E9A07"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard formula",
+      "value": "medium"
+    },
+    {
+      "id": "noise-sources-and-cures",
+      "title": "Noise sources and how to suppress them",
+      "kind": "table",
+      "summary": "Each interference type with its signature, source and remedy.",
+      "outline": [
+        "Noise type (impulse, broadband, carriers at intervals, buzz, mixing from corroded joints)",
+        "Likely source",
+        "Remedy (blanker, DSP NR, ANF, ferrite, AC line filter)",
+        "Side effect of the remedy",
+        "Common-mode vs differential-mode current"
+      ],
+      "questions": [
+        "G4A01",
+        "G4A03",
+        "G4C02",
+        "G4C08",
+        "G4E07",
+        "G6B10",
+        "E4E01",
+        "E4E02",
+        "E4E03",
+        "E4E04",
+        "E4E05",
+        "E4E06",
+        "E4E07",
+        "E4E08",
+        "E4E09",
+        "E4E10",
+        "E4E11",
+        "E4E12",
+        "E4E13"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "ARRL RFI Book / Handbook",
+      "value": "high",
+      "notes": "Covers nearly all of E4E."
+    },
+    {
+      "id": "grounding-and-surge",
+      "title": "Station grounding and tower safety",
+      "kind": "diagram",
+      "summary": "Single point ground and surge layout, plus the fall arrest rules.",
+      "outline": [
+        "Single point ground panel",
+        "Surge protector placement",
+        "Ground rod purpose",
+        "Common-mode vs differential-mode",
+        "100% tie-off",
+        "Attach to tower legs",
+        "Anchor above head"
+      ],
+      "questions": [
+        "T0A07",
+        "T0A09",
+        "T0B01",
+        "T0B02",
+        "T0B03",
+        "T0B04",
+        "T0B05",
+        "T0B06",
+        "T0B07",
+        "T0B08",
+        "T0B09",
+        "T0B10",
+        "T0B11",
+        "T4A08",
+        "G0B04",
+        "G0B07",
+        "G0B08",
+        "G0B11",
+        "G0B13",
+        "G4C07",
+        "G4C09",
+        "G4C11",
+        "E0A01",
+        "E0A07",
+        "E0A11",
+        "E0A12",
+        "E4E07",
+        "E4E13",
+        "E4E14"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "ARRL Grounding and Bonding book; NEC; OSHA / manufacturer fall-protection guidance",
+      "value": "medium",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "reactance-and-resonance",
+      "title": "Reactance and resonance formulas",
+      "kind": "formulas",
+      "summary": "XL, XC and resonant frequency with the series/parallel behaviour summary.",
+      "outline": [
+        "XL = 2 pi f L",
+        "XC = 1/(2 pi f C)",
+        "f0 = 1/(2 pi sqrt(LC))",
+        "Series vs parallel at resonance: impedance, current, phase",
+        "Unit prefixes worked"
+      ],
+      "questions": [
+        "T6D08",
+        "T6D11",
+        "G5A01",
+        "G5A02",
+        "G5A05",
+        "G5A06",
+        "G5A12",
+        "G7B09",
+        "E5A01",
+        "E5A02",
+        "E5A03",
+        "E5A04",
+        "E5A07",
+        "E5A08",
+        "E5A10",
+        "E5C10",
+        "E5C11",
+        "E5C12",
+        "E5D07",
+        "E9D09"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "standard formula",
+      "value": "high"
+    },
+    {
+      "id": "q-and-bandwidth",
+      "title": "Q and half-power bandwidth",
+      "kind": "formulas",
+      "summary": "Both Q formulas, BW = f/Q and what high Q does.",
+      "outline": [
+        "Series Q = X/R; parallel Q = R/X",
+        "BW = f0/Q",
+        "Half-power points (-3 dB)",
+        "High Q: narrow, high voltages and circulating currents"
+      ],
+      "questions": [
+        "E4B08",
+        "E5A01",
+        "E5A05",
+        "E5A06",
+        "E5A09",
+        "E5A11",
+        "E5A12",
+        "E5A13",
+        "E9D06",
+        "E9D08"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard formula",
+      "value": "high"
+    },
+    {
+      "id": "time-constants",
+      "title": "RC and RL time constants",
+      "kind": "scale",
+      "summary": "Charge and discharge curve with percentages at 1 to 5 tau and series/parallel combination rules.",
+      "outline": [
+        "tau = RC, tau = L/R",
+        "63.2% / 36.8% at 1 tau, through 5 tau",
+        "Combining R and C in series and parallel"
+      ],
+      "questions": [
+        "E5B01",
+        "E5B04"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard formula",
+      "value": "medium",
+      "notes": "Only 2 questions here but core knowledge for lower classes."
+    },
+    {
+      "id": "phase-eli-ice",
+      "title": "Voltage and current phase (ELI the ICE man)",
+      "kind": "diagram",
+      "summary": "Phasor sketch of who leads in L, C and R, and the phase angle formula for series RLC.",
+      "outline": [
+        "ELI / ICE",
+        "tan(phi) = (XL - XC)/R",
+        "Sign: positive means voltage leads",
+        "0, +90, -90 degree cases"
+      ],
+      "questions": [
+        "E5A08",
+        "E5B07",
+        "E5B08",
+        "E5B09",
+        "E5B10",
+        "E5B11",
+        "E5D03"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard formula",
+      "value": "high",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "impedance-coordinates",
+      "title": "Impedance and admittance: rectangular and polar",
+      "kind": "diagram",
+      "summary": "The impedance plane, polar conversion and the reciprocal admittance family.",
+      "outline": [
+        "Z = R + jX",
+        "|Z| and angle formulas",
+        "Inductive up, capacitive down",
+        "Pure R, L, C positions",
+        "Phasor / rectangular / polar terms",
+        "Z = R + jX (ohms)",
+        "Y = G + jB (siemens)",
+        "Y = 1/Z in polar: reciprocal magnitude, negated angle",
+        "Symbols R, X, Z, G, B, Y"
+      ],
+      "questions": [
+        "G5A07",
+        "G5A11",
+        "E5B02",
+        "E5B03",
+        "E5B05",
+        "E5B06",
+        "E5B12",
+        "E5C01",
+        "E5C02",
+        "E5C03",
+        "E5C05",
+        "E5C06",
+        "E5C07",
+        "E5C08",
+        "E5C09",
+        "E5C10",
+        "E5C11",
+        "E5C12"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard maths; standard definitions",
+      "value": "high",
+      "notes": "Needs a drawn diagram. Helps the Figure E5-1 point questions."
+    },
+    {
+      "id": "real-and-reactive-power",
+      "title": "Real, reactive and apparent power",
+      "kind": "diagram",
+      "summary": "Power triangle with power factor.",
+      "outline": [
+        "P = I^2 R",
+        "Q = I^2 X",
+        "S = V I",
+        "Power factor = cos(phi)",
+        "Reactive energy is stored, not dissipated"
+      ],
+      "questions": [
+        "E5D03",
+        "E5D09",
+        "E5D11",
+        "E5D12"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard formula",
+      "value": "medium"
+    },
+    {
+      "id": "parasitics-and-rf-effects",
+      "title": "Real components at RF",
+      "kind": "table",
+      "summary": "Each component with its hidden parasitic and what it causes.",
+      "outline": [
+        "Part (wire, lead, electrolytic, film cap, inductor, resistor)",
+        "Parasitic (L, C, loss)",
+        "Effect (self-resonance, skin effect, phase shift)",
+        "Mitigation: short leads, SMT"
+      ],
+      "questions": [
+        "T4A08",
+        "G6A11",
+        "E5D01",
+        "E5D02",
+        "E5D04",
+        "E5D05",
+        "E5D06",
+        "E5D07",
+        "E5D08",
+        "E5D10",
+        "E6E09",
+        "E6E10",
+        "E6E12",
+        "E9D04"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "ARRL Handbook",
+      "value": "high"
+    },
+    {
+      "id": "semiconductor-materials",
+      "title": "Semiconductor materials and doping",
+      "kind": "table",
+      "summary": "Si, GaAs, GaN and N/P doping with where each is used.",
+      "outline": [
+        "Donor / N-type, acceptor / P-type",
+        "PN junction reverse bias",
+        "Material vs use vs key property (electron mobility, top frequency)"
+      ],
+      "questions": [
+        "G6A03",
+        "E6A01",
+        "E6A02",
+        "E6A03",
+        "E6A04",
+        "E6E01",
+        "E6E03",
+        "E6F06",
+        "E6F10"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard semiconductor references",
+      "value": "medium"
+    },
+    {
+      "id": "transistor-families",
+      "title": "BJT and FET families and symbols",
+      "kind": "table",
+      "summary": "Bipolar and field-effect devices side by side with schematic symbols.",
+      "outline": [
+        "BJT: beta, alpha cutoff, 0.6-0.7 V bias",
+        "JFET / MOSFET, N and P channel, dual gate",
+        "Enhancement vs depletion",
+        "Input impedance",
+        "Gate protection",
+        "Symbol set"
+      ],
+      "questions": [
+        "T6B04",
+        "T6B05",
+        "T6B08",
+        "T6B12",
+        "T6C03",
+        "T6D10",
+        "G6A09",
+        "G7A09",
+        "G7A11",
+        "E6A05",
+        "E6A06",
+        "E6A07",
+        "E6A08",
+        "E6A09",
+        "E6A10",
+        "E6A11",
+        "E6A12"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "standard references",
+      "value": "high",
+      "notes": "Needs drawn schematic symbols."
+    },
+    {
+      "id": "diode-types",
+      "title": "Diode types and what each is for",
+      "kind": "table",
+      "summary": "Zener, Schottky, PIN, varactor, point contact and LED compared, with symbols.",
+      "outline": [
+        "Type",
+        "Key property",
+        "Typical use",
+        "Forward drop",
+        "Schematic symbol",
+        "Failure mode (junction heating)"
+      ],
+      "questions": [
+        "T6B01",
+        "T6B02",
+        "T6B06",
+        "T6B07",
+        "T6B09",
+        "T6C07",
+        "G6A05",
+        "G6B08",
+        "G7A10",
+        "E6B01",
+        "E6B02",
+        "E6B03",
+        "E6B04",
+        "E6B05",
+        "E6B06",
+        "E6B07",
+        "E6B08",
+        "E6B09",
+        "E6B10",
+        "E6B11",
+        "E7D03"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "standard references",
+      "value": "high",
+      "notes": "Needs drawn symbols. Covers all of E6B."
+    },
+    {
+      "id": "logic-gates",
+      "title": "Logic gates: symbols and truth tables",
+      "kind": "table",
+      "summary": "All basic gates with symbol, truth table and plain-words rule.",
+      "outline": [
+        "AND, OR, NOT, NAND, NOR, XOR, XNOR",
+        "Symbol",
+        "Truth table",
+        "Positive vs negative logic",
+        "Tri-state"
+      ],
+      "questions": [
+        "G7B03",
+        "E6C03",
+        "E6C08",
+        "E6C10",
+        "E6C11",
+        "E7A07",
+        "E7A08",
+        "E7A09",
+        "E7A10",
+        "E7A11"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "standard logic",
+      "value": "high",
+      "notes": "Needs drawn symbols. Highlight the gate asked about."
+    },
+    {
+      "id": "logic-families",
+      "title": "Logic families and IC concepts",
+      "kind": "table",
+      "summary": "CMOS, TTL, BiCMOS and related interfacing ideas.",
+      "outline": [
+        "Family: power, speed, input impedance, noise margin",
+        "Comparator threshold and hysteresis",
+        "Pull-up / pull-down",
+        "FPGA and HDL"
+      ],
+      "questions": [
+        "G6B03",
+        "E6C01",
+        "E6C02",
+        "E6C04",
+        "E6C05",
+        "E6C06",
+        "E6C07",
+        "E6C09"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard references",
+      "value": "medium"
+    },
+    {
+      "id": "magnetic-cores",
+      "title": "Inductor core materials",
+      "kind": "table",
+      "summary": "Ferrite, powdered iron, brass and others compared, with core shapes.",
+      "outline": [
+        "Material",
+        "Permeability",
+        "Temperature stability",
+        "Effect on inductance",
+        "Toroid vs solenoid",
+        "Laminations and eddy currents, saturation, beads"
+      ],
+      "questions": [
+        "G6B01",
+        "G6B05",
+        "E6D04",
+        "E6D05",
+        "E6D06",
+        "E6D08",
+        "E6D09",
+        "E6D10",
+        "E6D11",
+        "E6D12"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "ARRL Handbook",
+      "value": "high"
+    },
+    {
+      "id": "crystals-piezo",
+      "title": "Quartz crystals and piezoelectricity",
+      "kind": "diagram",
+      "summary": "Crystal equivalent circuit and where crystals appear.",
+      "outline": [
+        "Piezoelectric effect both directions",
+        "Series RLC with shunt C",
+        "Series vs parallel resonance, load capacitance",
+        "Uses: Pierce oscillator, lattice filter"
+      ],
+      "questions": [
+        "E6D01",
+        "E6D02",
+        "E6D03",
+        "E7C09",
+        "E7H05",
+        "E7H08",
+        "E7H12"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "ARRL Handbook",
+      "value": "medium",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "ic-packages-mmic",
+      "title": "MMICs and IC packages",
+      "kind": "table",
+      "summary": "Package styles and the MMIC essentials.",
+      "outline": [
+        "DIP, SOT, PLCC, BGA, TO-220: mount type and parasitics",
+        "MMIC: 50 ohm, gain, bias through resistor/choke on output, microstrip"
+      ],
+      "questions": [
+        "G6B02",
+        "E6E02",
+        "E6E04",
+        "E6E06",
+        "E6E07",
+        "E6E08",
+        "E6E09",
+        "E6E10",
+        "E6E11"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "manufacturer application notes",
+      "value": "medium"
+    },
+    {
+      "id": "optoelectronics",
+      "title": "Light-sensitive devices",
+      "kind": "table",
+      "summary": "Photovoltaic, photoconductive, optoisolator and related devices.",
+      "outline": [
+        "Device",
+        "What light does",
+        "Material",
+        "Use",
+        "Silicon cell voltage and efficiency definition"
+      ],
+      "questions": [
+        "G4E09",
+        "E6F01",
+        "E6F02",
+        "E6F03",
+        "E6F04",
+        "E6F05",
+        "E6F06",
+        "E6F07",
+        "E6F08",
+        "E6F09",
+        "E6F10",
+        "E6F11"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard references",
+      "value": "medium",
+      "notes": "Covers all of E6F."
+    },
+    {
+      "id": "flipflops-and-multivibrators",
+      "title": "Flip-flops, multivibrators and dividers",
+      "kind": "table",
+      "summary": "Bistable, monostable and astable behaviour and divide-by-2^n.",
+      "outline": [
+        "Type and stable states",
+        "Waveform sketch",
+        "n flip-flops divide by 2^n",
+        "Decade counter"
+      ],
+      "questions": [
+        "G7B05",
+        "E7A01",
+        "E7A02",
+        "E7A03",
+        "E7A04",
+        "E7A05",
+        "E7A06"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard logic",
+      "value": "medium"
+    },
+    {
+      "id": "amplifier-classes",
+      "title": "Amplifier classes",
+      "kind": "table",
+      "summary": "Conduction angle, efficiency, linearity and use for A, AB, B, C and D.",
+      "outline": [
+        "Class",
+        "Conduction angle drawing",
+        "Typical efficiency",
+        "Linear?",
+        "Suitable modes",
+        "Output filter requirement"
+      ],
+      "questions": [
+        "G7B02",
+        "G7B04",
+        "G7B08",
+        "G7B10",
+        "G7B11",
+        "E7B01",
+        "E7B02",
+        "E7B03",
+        "E7B04",
+        "E7B07",
+        "E7B08"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "ARRL Handbook",
+      "value": "high"
+    },
+    {
+      "id": "transistor-amplifier-configurations",
+      "title": "Amplifier configurations, bias and stability",
+      "kind": "diagram",
+      "summary": "Common emitter, base and collector (and grid) with gain, phase and impedance, plus what each bias part does.",
+      "outline": [
+        "CE / CB / CC comparison",
+        "Voltage divider bias, self bias, bypass",
+        "Q point midway",
+        "Neutralisation",
+        "Parasitic suppressors / ferrite beads",
+        "Grounded grid behaviour"
+      ],
+      "questions": [
+        "G7B01",
+        "E6D09",
+        "E7B05",
+        "E7B06",
+        "E7B09",
+        "E7B10",
+        "E7B11",
+        "E7B12"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard circuits; ARRL Handbook",
+      "value": "high",
+      "notes": "Needs schematics."
+    },
+    {
+      "id": "matching-networks",
+      "title": "Pi, T, L and Pi-L networks",
+      "kind": "diagram",
+      "summary": "Schematics of each network with its response and purpose.",
+      "outline": [
+        "Low-pass Pi, high-pass T",
+        "Pi-L for extra harmonic suppression",
+        "Cancel reactance then transform resistance"
+      ],
+      "questions": [
+        "G5A10",
+        "E7C01",
+        "E7C02",
+        "E7C03",
+        "E7C04",
+        "E7C07"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard circuits",
+      "value": "high",
+      "notes": "Needs schematics."
+    },
+    {
+      "id": "filter-types",
+      "title": "Filter families",
+      "kind": "table",
+      "summary": "Response shapes and where each filter technology is used.",
+      "outline": [
+        "Butterworth, Chebyshev, elliptic response sketches",
+        "Cavity, helical, crystal lattice, active, DSP",
+        "Shape factor definition"
+      ],
+      "questions": [
+        "G7C07",
+        "G7C12",
+        "G7C13",
+        "G7C14",
+        "E4C12",
+        "E7C05",
+        "E7C06",
+        "E7C08",
+        "E7C09",
+        "E7C10",
+        "E7C11",
+        "E7G05"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard filter theory",
+      "value": "high",
+      "notes": "Response curves need drawing."
+    },
+    {
+      "id": "voltage-regulators",
+      "title": "Power supplies and regulators",
+      "kind": "table",
+      "summary": "Linear series, shunt and switching regulators with the Figure E7-2 parts named.",
+      "outline": [
+        "Type",
+        "How it regulates",
+        "Pass element role",
+        "Dissipation and dropout formulas",
+        "Zener reference",
+        "Runtime = Ah / A",
+        "Equalising and bleeder resistors",
+        "Step-start",
+        "Inverter DC to AC"
+      ],
+      "questions": [
+        "G7A01",
+        "G7A08",
+        "E7D01",
+        "E7D02",
+        "E7D03",
+        "E7D04",
+        "E7D05",
+        "E7D06",
+        "E7D07",
+        "E7D08",
+        "E7D09",
+        "E7D10",
+        "E7D11",
+        "E7D12",
+        "E7D13",
+        "E7D14",
+        "E7D15"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "ARRL Handbook",
+      "value": "high"
+    },
+    {
+      "id": "modulators-and-detectors",
+      "title": "Making and recovering AM, SSB and FM",
+      "kind": "table",
+      "summary": "Which circuit generates and which demodulates each mode.",
+      "outline": [
+        "Mode",
+        "Generate (balanced modulator + filter, reactance modulator, DSP quadrature)",
+        "Detect (envelope, product, discriminator, PLL)",
+        "Pre-emphasis / de-emphasis",
+        "Baseband"
+      ],
+      "questions": [
+        "G7C01",
+        "G7C02",
+        "G7C04",
+        "G8A04",
+        "E7E01",
+        "E7E02",
+        "E7E03",
+        "E7E04",
+        "E7E05",
+        "E7E06",
+        "E7E07",
+        "E7E10",
+        "E7E11",
+        "E7F03",
+        "E7F04"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "ARRL Handbook",
+      "value": "high"
+    },
+    {
+      "id": "mixer-products",
+      "title": "Mixing and unwanted products",
+      "kind": "formulas",
+      "summary": "Sum and difference outputs and what overdrive or corrosion adds.",
+      "outline": [
+        "f1, f2, f1+f2, f1-f2",
+        "Overdrive spurs",
+        "Unintended mixers: corroded joints, phase noise"
+      ],
+      "questions": [
+        "T7A03",
+        "G8B01",
+        "G8B03",
+        "G8B04",
+        "G8B07",
+        "G8B11",
+        "E2A03",
+        "E4C13",
+        "E4E11",
+        "E7E08",
+        "E7E09"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "standard formula",
+      "value": "medium"
+    },
+    {
+      "id": "sdr-sampling-chain",
+      "title": "SDR sampling chain and Nyquist",
+      "kind": "diagram",
+      "summary": "Block diagram from antenna through anti-alias filter, ADC and DSP to DAC, marking what limits what.",
+      "outline": [
+        "Direct sampling",
+        "Nyquist rate and aliasing",
+        "Sample rate limits bandwidth; bits and reference set sensitivity and overload",
+        "Decimation and filters"
+      ],
+      "questions": [
+        "G7C09",
+        "G7C10",
+        "G7C11",
+        "E4A01",
+        "E4A06",
+        "E4C08",
+        "E7F01",
+        "E7F05",
+        "E7F08",
+        "E7F09",
+        "E7F10",
+        "E7F11",
+        "E8A08",
+        "E8A10"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard DSP theory",
+      "value": "high",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "adc-bits-dynamic-range",
+      "title": "ADC resolution",
+      "kind": "table",
+      "summary": "Bits versus levels, step size and dynamic range, plus converter types.",
+      "outline": [
+        "Bits, levels 2^n, about 6 dB per bit",
+        "Step on a 1 V range",
+        "Flash vs successive approximation",
+        "Dither, THD"
+      ],
+      "questions": [
+        "E7F06",
+        "E7F11",
+        "E8A02",
+        "E8A04",
+        "E8A09",
+        "E8A11"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard formula",
+      "value": "high"
+    },
+    {
+      "id": "dsp-filters",
+      "title": "DSP filtering terms",
+      "kind": "list",
+      "summary": "FIR, adaptive, Hilbert, taps and FFT in one glossary.",
+      "outline": [
+        "Adaptive",
+        "Hilbert transform",
+        "FIR linear phase",
+        "Taps",
+        "FFT time to frequency"
+      ],
+      "questions": [
+        "E7F02",
+        "E7F03",
+        "E7F07",
+        "E7F12",
+        "E7F13",
+        "E7F14"
+      ],
+      "pools": [
+        "extra"
+      ],
+      "source": "standard DSP theory",
+      "value": "medium"
+    },
+    {
+      "id": "op-amp-basics",
+      "title": "Op-amps and gain formulas",
+      "kind": "formulas",
+      "summary": "Ideal op-amp properties and the inverting gain calculation.",
+      "outline": [
+        "Ideal: infinite gain, high Zin, low Zout",
+        "Gain = -Rf/R1, Vout = gain x Vin",
+        "Offset voltage",
+        "Gain-bandwidth",
+        "Feedback capacitor gives low-pass"
+      ],
+      "questions": [
+        "G6B06",
+        "E7G01",
+        "E7G02",
+        "E7G03",
+        "E7G04",
+        "E7G06",
+        "E7G07",
+        "E7G08",
+        "E7G09",
+        "E7G10",
+        "E7G11",
+        "E7G12"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard circuits",
+      "value": "high",
+      "notes": "Include the inverting amplifier schematic."
+    },
+    {
+      "id": "oscillator-types",
+      "title": "Oscillators, synthesizers and stability",
+      "kind": "table",
+      "summary": "Colpitts, Hartley, Pierce, PLL and DDS compared with block diagrams.",
+      "outline": [
+        "Type",
+        "Feedback path or block diagram",
+        "Strengths",
+        "Spectral impurities",
+        "Microphonics and mechanical isolation",
+        "NP0 capacitors",
+        "Crystal load capacitance",
+        "GPSDO, rubidium, dielectric resonator"
+      ],
+      "questions": [
+        "G7C05",
+        "E7H01",
+        "E7H02",
+        "E7H03",
+        "E7H04",
+        "E7H05",
+        "E7H06",
+        "E7H07",
+        "E7H08",
+        "E7H09",
+        "E7H10",
+        "E7H11",
+        "E7H12",
+        "E7H13"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "ARRL Handbook",
+      "value": "high",
+      "notes": "Needs schematics / block diagrams."
+    },
+    {
+      "id": "waveforms-fourier-rms",
+      "title": "Waveforms, spectra, RMS and PEP",
+      "kind": "diagram",
+      "summary": "Time and frequency views of signals with RMS factors and PEP to average ratios.",
+      "outline": [
+        "Time domain vs frequency domain",
+        "Square wave odd harmonics",
+        "RMS and peak relations",
+        "True-RMS meters",
+        "Unprocessed SSB",
+        "Processed SSB, CW, FM",
+        "PEP formula from peak voltage"
+      ],
+      "questions": [
+        "G4D02",
+        "G5B06",
+        "G5B07",
+        "G5B08",
+        "G5B09",
+        "G5B11",
+        "G5B13",
+        "G5B14",
+        "E7F07",
+        "E8A01",
+        "E8A03",
+        "E8A05",
+        "E8A06",
+        "E8A07"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard maths; ARRL Handbook",
+      "value": "medium",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "modulation-index",
+      "title": "Modulation index and deviation ratio",
+      "kind": "formulas",
+      "summary": "The two ratios side by side with worked examples and the FM vs PM distinction.",
+      "outline": [
+        "m = deviation / modulating frequency",
+        "DR = max deviation / highest audio frequency",
+        "PM index independent of carrier",
+        "Typical values and limit below 29 MHz"
+      ],
+      "questions": [
+        "E1C09",
+        "E8B01",
+        "E8B02",
+        "E8B03",
+        "E8B04",
+        "E8B05",
+        "E8B06",
+        "E8B09"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "standard formula; 47 CFR 97.307(f)",
+      "value": "high"
+    },
+    {
+      "id": "multiplexing-and-spread-spectrum",
+      "title": "Sharing the channel: FDM, TDM, OFDM, spread spectrum",
+      "kind": "diagram",
+      "summary": "Time-frequency pictures of each scheme.",
+      "outline": [
+        "FDM",
+        "TDM",
+        "OFDM orthogonal subcarriers",
+        "Frequency hopping",
+        "Direct sequence",
+        "Interference rejection"
+      ],
+      "questions": [
+        "T8D07",
+        "E8B07",
+        "E8B08",
+        "E8B10",
+        "E8B11",
+        "E8D01",
+        "E8D02",
+        "E8D03"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "standard communications theory",
+      "value": "medium",
+      "notes": "Needs a drawn diagram. E1F01 could also link."
+    },
+    {
+      "id": "emission-bandwidths",
+      "title": "Signal bandwidths and bandwidth formulas",
+      "kind": "table",
+      "summary": "Occupied bandwidth of common modes from CW to FM, with the two formulas the exam uses.",
+      "outline": [
+        "Mode to typical bandwidth ladder",
+        "CW: WPM x factor",
+        "FSK/FM: K x shift + baud (Carson-style)",
+        "What shapes bandwidth: rise/fall time, pulse shape",
+        "Hard vs shaped envelope",
+        "Key clicks",
+        "Bandwidth vs speed"
+      ],
+      "questions": [
+        "T4B08",
+        "T4B10",
+        "T8A08",
+        "G2A06",
+        "G2B04",
+        "G2B05",
+        "G8A07",
+        "G8B06",
+        "E1B02",
+        "E2E10",
+        "E8C04",
+        "E8C05",
+        "E8C06",
+        "E8C07",
+        "E8C12",
+        "E8D04",
+        "E8D05"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "ARRL Handbook; mode specifications",
+      "value": "high",
+      "notes": "Not an emission designator table: the pool text barely uses designators."
+    },
+    {
+      "id": "symbol-rate-psk-qam",
+      "title": "Symbols, bits, codes and error control",
+      "kind": "diagram",
+      "summary": "Constellation diagrams for BPSK, QPSK and 16-QAM with symbol rate vs bit rate.",
+      "outline": [
+        "Baud = symbols per second",
+        "Bits per symbol",
+        "I/Q carriers 90 degrees apart",
+        "Gray code",
+        "Zero-crossing keying, sinusoidal shaping",
+        "Parity detects",
+        "ARQ retransmits",
+        "FEC corrects; coding rate",
+        "Baudot vs ASCII vs Varicode bits and shift"
+      ],
+      "questions": [
+        "T8D11",
+        "G8A12",
+        "G8B10",
+        "G8C04",
+        "G8C05",
+        "G8C06",
+        "G8C08",
+        "G8C10",
+        "G8C12",
+        "E2B01",
+        "E2B07",
+        "E2E09",
+        "E8C01",
+        "E8C02",
+        "E8C03",
+        "E8C04",
+        "E8C08",
+        "E8C09",
+        "E8C10",
+        "E8C11",
+        "E8C13",
+        "E8D06",
+        "E8D10",
+        "E8D11"
+      ],
+      "pools": [
+        "extra",
+        "technician",
+        "general"
+      ],
+      "source": "standard communications theory; standard references",
+      "value": "high",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "antenna-gain-references",
+      "title": "Gain references, ERP and EIRP",
+      "kind": "formulas",
+      "summary": "dBi vs dBd and the ERP/EIRP chain.",
+      "outline": [
+        "Isotropic radiator",
+        "dBi = dBd + 2.15",
+        "ERP = TPO - losses + dBd; EIRP with dBi",
+        "Antennas redistribute, not create, power"
+      ],
+      "questions": [
+        "T9A11",
+        "G9C04",
+        "E9A01",
+        "E9A02",
+        "E9A03",
+        "E9A06",
+        "E9A07",
+        "E9A12",
+        "E9B07"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "standard formula",
+      "value": "high"
+    },
+    {
+      "id": "decibel-table",
+      "title": "Decibels and power ratios",
+      "kind": "table",
+      "summary": "dB to ratio table and dBm anchors to do the exam arithmetic in your head.",
+      "outline": [
+        "dB: 1, 3, 6, 10, 20 to power and voltage ratio",
+        "dBm anchors: 0, 30, 40, -100",
+        "10 log vs 20 log"
+      ],
+      "questions": [
+        "T5B09",
+        "T5B10",
+        "T5B11",
+        "G4D05",
+        "G4D06",
+        "G4D07",
+        "G5B01",
+        "G5B10",
+        "E4C06",
+        "E4D12",
+        "E4D14",
+        "E9A02",
+        "E9A06",
+        "E9A07",
+        "E9A12",
+        "E9B02"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "standard formula",
+      "value": "high",
+      "notes": "Capped at 3 cards per question; the most portable card across licence levels."
+    },
+    {
+      "id": "antenna-efficiency-short-verticals",
+      "title": "Radiation resistance, loading and efficiency",
+      "kind": "diagram",
+      "summary": "Equivalent circuit of an antenna and how loading and radials change efficiency and bandwidth.",
+      "outline": [
+        "Efficiency = Rr / (Rr + Rloss)",
+        "Radials and soil",
+        "Loading coil position, top loading",
+        "Q and SWR bandwidth",
+        "Short antenna is capacitive"
+      ],
+      "questions": [
+        "T9A02",
+        "T9A04",
+        "G4E01",
+        "G4E05",
+        "G4E06",
+        "G9B06",
+        "G9D08",
+        "E9A04",
+        "E9A09",
+        "E9A10",
+        "E9A11",
+        "E9D03",
+        "E9D04",
+        "E9D06",
+        "E9D07",
+        "E9D09",
+        "E9D10"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "ARRL Antenna Book",
+      "value": "high",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "radiation-pattern-anatomy",
+      "title": "Reading a radiation pattern",
+      "kind": "diagram",
+      "summary": "Labelled polar plot: beamwidth, front-to-back, front-to-side, takeoff angle, azimuth vs elevation.",
+      "outline": [
+        "Main, side, back lobes",
+        "-3 dB beamwidth",
+        "F/B and F/S",
+        "Elevation vs azimuth",
+        "Near vs far field"
+      ],
+      "questions": [
+        "G9C07",
+        "G9C08",
+        "E9B01",
+        "E9B02",
+        "E9B03",
+        "E9B04",
+        "E9B05",
+        "E9B06",
+        "E9B08"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "ARRL Antenna Book",
+      "value": "high",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "phased-array-patterns",
+      "title": "Two-element vertical array patterns",
+      "kind": "diagram",
+      "summary": "Grid of spacing versus phase with the resulting pattern.",
+      "outline": [
+        "1/4 and 1/2 wave spacing",
+        "0, 90, 180 degrees",
+        "Broadside, end-fire, cardioid"
+      ],
+      "questions": [
+        "E9C01",
+        "E9C02",
+        "E9C03",
+        "E9E11"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "ARRL Antenna Book",
+      "value": "medium",
+      "notes": "Needs a drawn diagram; small card with strong visual payoff."
+    },
+    {
+      "id": "wire-antenna-gallery",
+      "title": "Wire antenna gallery",
+      "kind": "table",
+      "summary": "Thumbnail sketches of common wire antennas with feed impedance and behaviour.",
+      "outline": [
+        "Folded dipole, OCFD, G5RV, Zepp, extended double Zepp, long wire, rhombic",
+        "Length",
+        "Feed impedance",
+        "Pattern / bands"
+      ],
+      "questions": [
+        "T9A10",
+        "G9B04",
+        "E9C04",
+        "E9C05",
+        "E9C06",
+        "E9C07",
+        "E9C08",
+        "E9C09",
+        "E9C10",
+        "E9C12"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "ARRL Antenna Book",
+      "value": "high",
+      "notes": "Needs sketches."
+    },
+    {
+      "id": "ground-and-height-effects",
+      "title": "Height and ground effects",
+      "kind": "diagram",
+      "summary": "How height, seawater and slope move the elevation lobes.",
+      "outline": [
+        "Ground reflection gain",
+        "Higher means lower takeoff angle",
+        "Seawater and low angles",
+        "Downhill slope"
+      ],
+      "questions": [
+        "G9D01",
+        "E9A05",
+        "E9A11",
+        "E9C11",
+        "E9C13",
+        "E9C14"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "ARRL Antenna Book",
+      "value": "medium",
+      "notes": "Needs a drawn diagram."
+    },
+    {
+      "id": "yagi-and-dish",
+      "title": "Yagi and dish design facts",
+      "kind": "table",
+      "summary": "Element roles and lengths plus dish gain scaling.",
+      "outline": [
+        "Reflector, driven, director lengths",
+        "Parasitic element phase",
+        "Crossed Yagis for circular",
+        "Dish: +6 dB per doubling of frequency"
+      ],
+      "questions": [
+        "T9A06",
+        "G9C01",
+        "G9C02",
+        "G9C03",
+        "G9C05",
+        "G9C09",
+        "G9C10",
+        "G9D05",
+        "E9D01",
+        "E9D02",
+        "E9D05",
+        "E9D11",
+        "E9D12"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "ARRL Antenna Book",
+      "value": "medium"
+    },
+    {
+      "id": "matching-systems",
+      "title": "Antenna matching systems",
+      "kind": "table",
+      "summary": "Gamma, delta, T, hairpin, stub and Q-section sketched with their requirements.",
+      "outline": [
+        "System",
+        "Sketch",
+        "Driven element requirement (insulated, short)",
+        "Q-section formula Z = sqrt(Z1 Z2)",
+        "Typical use"
+      ],
+      "questions": [
+        "G9C11",
+        "G9C12",
+        "E9C07",
+        "E9E01",
+        "E9E02",
+        "E9E03",
+        "E9E04",
+        "E9E05",
+        "E9E06",
+        "E9E09"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "ARRL Antenna Book",
+      "value": "high",
+      "notes": "Needs sketches."
+    },
+    {
+      "id": "velocity-factor-and-cables",
+      "title": "Velocity factor and feed line types",
+      "kind": "table",
+      "summary": "Typical velocity factor and loss by line type, with the length formula.",
+      "outline": [
+        "Line type",
+        "Dielectric",
+        "Velocity factor",
+        "Relative loss and voltage rating",
+        "Physical length = VF x free-space length",
+        "Reflection coefficient"
+      ],
+      "questions": [
+        "T7C11",
+        "E6E07",
+        "E9E07",
+        "E9F01",
+        "E9F02",
+        "E9F03",
+        "E9F05",
+        "E9F06",
+        "E9F07",
+        "E9F08"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "manufacturer data; standard formula",
+      "value": "high"
+    },
+    {
+      "id": "stub-impedances",
+      "title": "What a stub looks like: 1/8, 1/4, 1/2 wave",
+      "kind": "table",
+      "summary": "Open and shorted line input impedance at each length, a compact grid.",
+      "outline": [
+        "Length vs termination (open / short)",
+        "Result: very high, very low, inductive, capacitive"
+      ],
+      "questions": [
+        "E9E03",
+        "E9F04",
+        "E9F09",
+        "E9F10",
+        "E9F11",
+        "E9F12",
+        "E9G05"
+      ],
+      "pools": [
+        "extra",
+        "general"
+      ],
+      "source": "transmission line theory",
+      "value": "high",
+      "notes": "Very high payoff for its size."
+    },
+    {
+      "id": "smith-chart-anatomy",
+      "title": "Anatomy of a Smith chart",
+      "kind": "diagram",
+      "summary": "A labelled Smith chart.",
+      "outline": [
+        "Resistance circles, reactance arcs, resistance axis, reactance axis, prime centre",
+        "Normalisation",
+        "SWR circles",
+        "Wavelength scales",
+        "Uses"
+      ],
+      "questions": [
+        "E9G01",
+        "E9G02",
+        "E9G03",
+        "E9G04",
+        "E9G05",
+        "E9G06",
+        "E9G07",
+        "E9G08",
+        "E9G09",
+        "E9G10",
+        "E9G11"
+      ],
+      "pools": [
+        "extra"
+      ],
+      "source": "standard Smith chart references",
+      "value": "high",
+      "notes": "Needs a drawn diagram. Covers all of E9G."
+    },
+    {
+      "id": "receiving-and-df-antennas",
+      "title": "Receiving and direction-finding antennas",
+      "kind": "table",
+      "summary": "Beverage, small loop, sense antenna and pennant with their patterns.",
+      "outline": [
+        "Antenna",
+        "Pattern sketch (nulls)",
+        "Key design point",
+        "Termination resistor role",
+        "RDF definition"
+      ],
+      "questions": [
+        "T8C01",
+        "T8C02",
+        "G9D09",
+        "G9D10",
+        "E9H01",
+        "E9H02",
+        "E9H03",
+        "E9H04",
+        "E9H05",
+        "E9H06",
+        "E9H07",
+        "E9H08",
+        "E9H09",
+        "E9H10",
+        "E9H11"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "ARRL Antenna Book; ON4UN Low-Band DXing",
+      "value": "high",
+      "notes": "Covers all of E9H."
+    },
+    {
+      "id": "rf-exposure-limits",
+      "title": "RF exposure limits and evaluation",
+      "kind": "table",
+      "summary": "MPE by frequency range, controlled vs uncontrolled, and when evaluation or mitigation is required.",
+      "outline": [
+        "Frequency range vs E, H, power density limits",
+        "Controlled vs uncontrolled and averaging time",
+        "Most restrictive range",
+        "5% multi-transmitter rule",
+        "Exemption criteria",
+        "SAR"
+      ],
+      "questions": [
+        "T0C01",
+        "T0C02",
+        "T0C03",
+        "T0C04",
+        "T0C05",
+        "T0C06",
+        "T0C07",
+        "T0C08",
+        "T0C09",
+        "T0C10",
+        "T0C11",
+        "T0C12",
+        "T0C13",
+        "G0A01",
+        "G0A02",
+        "G0A03",
+        "G0A04",
+        "G0A05",
+        "G0A06",
+        "G0A07",
+        "G0A08",
+        "G0A09",
+        "G0A10",
+        "G0A11",
+        "G0A12",
+        "E0A02",
+        "E0A03",
+        "E0A04",
+        "E0A05",
+        "E0A06",
+        "E0A08",
+        "E0A09",
+        "E0A10"
+      ],
+      "pools": [
+        "extra",
+        "general",
+        "technician"
+      ],
+      "source": "47 CFR 1.1307, 1.1310 and 97.13(c); FCC OET Bulletin 65",
+      "value": "high",
+      "notes": "Part 1 sections are not in the local rules data."
+    },
+    {
+      "id": "radio-building-blocks",
+      "title": "Inside the radio: basic terms",
+      "kind": "table",
+      "summary": "Names of radio circuits, station boxes and receiver qualities.",
+      "questions": [
+        "T7A01",
+        "T7A02",
+        "T7A03",
+        "T7A04",
+        "T7A05",
+        "T7A06",
+        "T7A07",
+        "T7A08",
+        "T7A09",
+        "T7A10",
+        "T7A11",
+        "G7B07",
+        "G8B01"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "rfi-and-station-bonding",
+      "title": "Interference, bad audio and stray RF",
+      "kind": "table",
+      "summary": "Which fix fits which symptom, on the air and in the shack.",
+      "questions": [
+        "T7B01",
+        "T7B02",
+        "T7B03",
+        "T7B05",
+        "T7B06",
+        "T7B07",
+        "T7B08",
+        "T7B09",
+        "T7B10",
+        "T7B11",
+        "G4C01",
+        "G4C03",
+        "G4C04",
+        "G4C05",
+        "G4C06",
+        "G4C08",
+        "G4C09",
+        "G4C10",
+        "G4C11",
+        "G4C12"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "coax-and-connectors",
+      "title": "Coax cable and RF connectors",
+      "kind": "table",
+      "summary": "Common connectors, and what adds loss or kills a cable.",
+      "questions": [
+        "T7C09",
+        "T7C10",
+        "T7C11",
+        "T9B01",
+        "T9B02",
+        "T9B03",
+        "T9B05",
+        "T9B06",
+        "T9B07",
+        "T9B08",
+        "T9B10",
+        "T9B11",
+        "G6B04",
+        "G6B07",
+        "G6B11",
+        "G6B12",
+        "G9A05",
+        "G9A06"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "voice-modes-and-sidebands",
+      "title": "Voice and CW modes, and sidebands",
+      "kind": "table",
+      "summary": "How wide each mode is, where it is used, and which sideband is customary.",
+      "questions": [
+        "T8A01",
+        "T8A02",
+        "T8A03",
+        "T8A04",
+        "T8A05",
+        "T8A06",
+        "T8A07",
+        "T8A08",
+        "T8A09",
+        "T8A10",
+        "T8A11",
+        "T8A12",
+        "G2A01",
+        "G2A02",
+        "G2A03",
+        "G2A04",
+        "G2A05",
+        "G2A06",
+        "G2A07",
+        "G2A09",
+        "G2E01",
+        "G2E05"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "digital-voice-and-linking",
+      "title": "Digital voice and internet linking",
+      "kind": "table",
+      "summary": "What to set up for digital voice, and ways radio links to the internet.",
+      "questions": [
+        "T2B07",
+        "T2B12",
+        "T2B14",
+        "T4A10",
+        "T4B07",
+        "T4B09",
+        "T4B11",
+        "T8C06",
+        "T8C07",
+        "T8C08",
+        "T8C09",
+        "T8C10",
+        "T8C11",
+        "T8D07",
+        "G8C16"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "dipole-and-vertical-basics",
+      "title": "Dipoles, verticals and other basic antennas",
+      "kind": "table",
+      "summary": "Cut lengths, patterns and feed point impedance.",
+      "questions": [
+        "T9A01",
+        "T9A05",
+        "T9A07",
+        "T9A08",
+        "T9A09",
+        "T9A10",
+        "G9B01",
+        "G9B02",
+        "G9B03",
+        "G9B04",
+        "G9B05",
+        "G9B06",
+        "G9B07",
+        "G9B08",
+        "G9B09",
+        "G9B10",
+        "G9B11",
+        "G9B12"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "transceiver-controls",
+      "title": "Transceiver controls",
+      "kind": "table",
+      "summary": "What each front-panel control does and the problem it fixes.",
+      "questions": [
+        "T2B13",
+        "T4A12",
+        "T4B01",
+        "T4B02",
+        "T4B03",
+        "T4B04",
+        "T4B05",
+        "T4B06",
+        "T4B08",
+        "T4B10",
+        "G2A10",
+        "G2A12",
+        "G4A01",
+        "G4A02",
+        "G4A03",
+        "G4A07",
+        "G4A10",
+        "G4A12",
+        "G4A13",
+        "G4D01",
+        "G4D02",
+        "G4D03",
+        "G4D04",
+        "G4D06",
+        "G4D07"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "schematic-symbols",
+      "title": "Schematic symbols",
+      "kind": "table",
+      "summary": "Common symbols, including those in the exam figures, and how to tell them apart.",
+      "questions": [
+        "T6A09",
+        "T6C01",
+        "T6C02",
+        "T6C03",
+        "T6C04",
+        "T6C05",
+        "T6C06",
+        "T6C07",
+        "T6C08",
+        "T6C09",
+        "T6C10",
+        "T6C11",
+        "T6C12",
+        "T6D10",
+        "G7A09",
+        "G7A10",
+        "G7A11",
+        "G7A12",
+        "G7A13"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "basic-components",
+      "title": "Basic components and what they do",
+      "kind": "table",
+      "summary": "Resistor to integrated circuit: the job of each part.",
+      "questions": [
+        "T6A01",
+        "T6A02",
+        "T6A03",
+        "T6A04",
+        "T6A05",
+        "T6A06",
+        "T6A07",
+        "T6A08",
+        "T6B03",
+        "T6B10",
+        "T6D01",
+        "T6D02",
+        "T6D04",
+        "T6D05",
+        "T6D06",
+        "T6D07",
+        "T6D09"
+      ],
+      "pools": [
+        "technician"
+      ]
+    },
+    {
+      "id": "rectifiers-and-power-supply-filters",
+      "title": "Rectifiers, filters and bleeders",
+      "kind": "table",
+      "summary": "From AC to smooth DC: rectifier types, ripple and filter parts.",
+      "questions": [
+        "T0A11",
+        "T6D01",
+        "G7A01",
+        "G7A02",
+        "G7A03",
+        "G7A04",
+        "G7A05",
+        "G7A06",
+        "G7A07"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "frequency-and-wavelength",
+      "title": "Frequency, wavelength and ranges",
+      "kind": "table",
+      "summary": "The 300 rule, the HF/VHF/UHF ranges and how bands get their names.",
+      "questions": [
+        "T1B03",
+        "T3B04",
+        "T3B05",
+        "T3B06",
+        "T3B07",
+        "T3B08",
+        "T3B09",
+        "T3B10",
+        "T3B11",
+        "T3B12"
+      ],
+      "pools": [
+        "technician"
+      ]
+    },
+    {
+      "id": "technician-privileges",
+      "title": "Technician privileges",
+      "kind": "table",
+      "summary": "Where a Technician may transmit, with which modes and how much power.",
+      "questions": [
+        "T1A06",
+        "T1B01",
+        "T1B05",
+        "T1B06",
+        "T1B07",
+        "T1B11",
+        "T1B12",
+        "T1E06"
+      ],
+      "pools": [
+        "technician"
+      ]
+    },
+    {
+      "id": "nets-and-emergency",
+      "title": "Nets and emergency service",
+      "kind": "table",
+      "summary": "Net practice, formal messages, ARES, RACES and emergency rules.",
+      "questions": [
+        "T2C01",
+        "T2C02",
+        "T2C04",
+        "T2C05",
+        "T2C06",
+        "T2C07",
+        "T2C08",
+        "T2C09",
+        "T2C10",
+        "T2C11",
+        "T2C12",
+        "G2B02",
+        "G2B10"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "vhf-uhf-path-effects",
+      "title": "VHF/UHF signals along the way",
+      "kind": "table",
+      "summary": "Multipath, obstructions, the radio horizon, weather and polarization.",
+      "questions": [
+        "T3A01",
+        "T3A02",
+        "T3A03",
+        "T3A04",
+        "T3A05",
+        "T3A06",
+        "T3A07",
+        "T3A10",
+        "T3A12",
+        "T3C01",
+        "T3C05",
+        "T3C11"
+      ],
+      "pools": [
+        "technician"
+      ]
+    },
+    {
+      "id": "general-hf-privileges",
+      "title": "General class HF privileges",
+      "kind": "table",
+      "summary": "Where a General may operate on each band from 160 m to 10 m, and what is held back.",
+      "questions": [
+        "G1A01",
+        "G1A02",
+        "G1A03",
+        "G1A05",
+        "G1A07",
+        "G1A08",
+        "G1A09",
+        "G1A10",
+        "G1A11"
+      ],
+      "pools": [
+        "general"
+      ]
+    },
+    {
+      "id": "hf-band-plan-spots",
+      "title": "Band plans and sharing frequencies",
+      "kind": "table",
+      "summary": "Voluntary band-plan spots, signal spacing and who gets a frequency.",
+      "questions": [
+        "T2A10",
+        "T2B08",
+        "G1E10",
+        "G2B01",
+        "G2B03",
+        "G2B04",
+        "G2B05",
+        "G2B07",
+        "G2B08",
+        "G2E08",
+        "G2E15"
+      ],
+      "pools": [
+        "general",
+        "technician"
+      ]
+    },
+    {
+      "id": "vacuum-tubes-amplifier-tuning",
+      "title": "Tubes and external amplifiers",
+      "kind": "table",
+      "summary": "What each tube element does and how an RF amplifier is adjusted.",
+      "questions": [
+        "G4A04",
+        "G4A05",
+        "G4A08",
+        "G4A09",
+        "G6A10",
+        "G6A12",
+        "G7B01"
+      ],
+      "pools": [
+        "general"
+      ]
+    },
+    {
+      "id": "phone-modulation-basics",
+      "title": "Modulation basics for phone",
+      "kind": "table",
+      "summary": "What AM, SSB, FM and PM change, and what overdriving and duty cycle do.",
+      "questions": [
+        "T2B05",
+        "T4B01",
+        "T7A08",
+        "T7B01",
+        "T8A01",
+        "G8A02",
+        "G8A03",
+        "G8A05",
+        "G8A07",
+        "G8A08",
+        "G8A10",
+        "G8A11",
+        "G8B08"
+      ],
+      "pools": [
+        "general",
+        "technician"
+      ]
+    },
+    {
+      "id": "special-purpose-antennas",
+      "title": "Special-purpose antennas",
+      "kind": "table",
+      "summary": "The one thing to remember about each.",
+      "questions": [
+        "G9D02",
+        "G9D03",
+        "G9D04",
+        "G9D05",
+        "G9D06",
+        "G9D07",
+        "G9D08",
+        "G9D11",
+        "G9D12"
+      ],
+      "pools": [
+        "general"
+      ]
+    },
+    {
+      "id": "computer-digital-interface",
+      "title": "Connecting a computer for digital modes",
+      "kind": "table",
+      "summary": "The three signals between radio and computer, and which jack goes where.",
+      "questions": [
+        "T4A04",
+        "T4A06",
+        "T4A07",
+        "G4A11"
+      ],
+      "pools": [
+        "general",
+        "technician"
+      ]
+    },
+    {
+      "id": "batteries-and-dc-power",
+      "title": "Batteries and DC power",
+      "kind": "table",
+      "summary": "Which batteries recharge, run time, station wiring and solar charging.",
+      "questions": [
+        "T0A01",
+        "T0A10",
+        "T4A01",
+        "T4A03",
+        "T4A09",
+        "T4A11",
+        "T6A10",
+        "T6A11",
+        "G4E03",
+        "G4E04",
+        "G4E08",
+        "G4E09",
+        "G4E10",
+        "G4E11",
+        "G6A01",
+        "G6A02"
+      ],
+      "pools": [
+        "general",
+        "technician"
+      ]
+    },
+    {
+      "id": "transformers",
+      "title": "Transformers",
+      "kind": "table",
+      "summary": "How the turns ratio sets voltage, current and impedance.",
+      "questions": [
+        "T6D06",
+        "G5A10",
+        "G5C01",
+        "G5C02",
+        "G5C05",
+        "G5C06",
+        "G5C07",
+        "G7C03"
+      ],
+      "pools": [
+        "general",
+        "technician"
+      ]
+    },
+    {
+      "id": "control-operator",
+      "title": "Control operator and responsibility",
+      "kind": "table",
+      "summary": "Who is in charge of a station and whose privileges apply.",
+      "questions": [
+        "T1E01",
+        "T1E03",
+        "T1E04",
+        "T1E05",
+        "T1E06",
+        "T1E07",
+        "T1E11",
+        "T1F01",
+        "T1F10",
+        "T2C09",
+        "G1D05",
+        "G1E02"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "licensing-and-call-signs",
+      "title": "Your license and call sign",
+      "kind": "table",
+      "summary": "From passing the exam to renewal, and what call sign formats mean.",
+      "questions": [
+        "T1A04",
+        "T1A05",
+        "T1C01",
+        "T1C02",
+        "T1C04",
+        "T1C05",
+        "T1C07",
+        "T1C08",
+        "T1C09",
+        "T1C10",
+        "T1C11",
+        "T1F11"
+      ],
+      "pools": [
+        "technician"
+      ]
+    },
+    {
+      "id": "station-identification",
+      "title": "Station identification",
+      "kind": "table",
+      "summary": "When to send your call sign, how, and what to add to it.",
+      "questions": [
+        "T1A03",
+        "T1D11",
+        "T1D12",
+        "T1F02",
+        "T1F03",
+        "T1F04",
+        "T1F05",
+        "T1F06",
+        "G1D06",
+        "G2D09"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "on-air-procedure",
+      "title": "Calling and answering",
+      "kind": "table",
+      "summary": "What to say to start, answer or join a contact, and the phonetic alphabet.",
+      "questions": [
+        "T1A03",
+        "T2A04",
+        "T2A05",
+        "T2A06",
+        "T2A08",
+        "T2A09",
+        "T2C03",
+        "G2A08",
+        "G2A11",
+        "G2B06",
+        "G2D05",
+        "G2D07",
+        "G2D11"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "repeaters-and-fm",
+      "title": "Repeaters and FM operating",
+      "kind": "table",
+      "summary": "Offsets, calling frequencies, access tones and FM habits.",
+      "questions": [
+        "T1A08",
+        "T1A09",
+        "T2A01",
+        "T2A02",
+        "T2A03",
+        "T2A07",
+        "T2A11",
+        "T2B01",
+        "T2B02",
+        "T2B03",
+        "T2B04",
+        "T2B05",
+        "T2B06",
+        "T2B09",
+        "T2B13",
+        "T4B03",
+        "T7B10"
+      ],
+      "pools": [
+        "technician"
+      ]
+    },
+    {
+      "id": "q-signals-and-cw-procedure",
+      "title": "Q signals, prosigns and CW habits",
+      "kind": "table",
+      "summary": "Common Q signals, Morse procedure signals and CW practice.",
+      "questions": [
+        "T2B10",
+        "T2B11",
+        "G2B06",
+        "G2C01",
+        "G2C02",
+        "G2C03",
+        "G2C04",
+        "G2C05",
+        "G2C06",
+        "G2C07",
+        "G2C08",
+        "G2C09",
+        "G2C10",
+        "G2C11",
+        "G2D10"
+      ],
+      "pools": [
+        "general",
+        "technician"
+      ]
+    },
+    {
+      "id": "ohms-law-and-power",
+      "title": "Ohm's law, power and simple circuits",
+      "kind": "table",
+      "summary": "Voltage, current, resistance and power formulas, plus series against parallel.",
+      "questions": [
+        "T4A01",
+        "T4A03",
+        "T5C08",
+        "T5C09",
+        "T5C10",
+        "T5C11",
+        "T5D01",
+        "T5D02",
+        "T5D03",
+        "T5D04",
+        "T5D05",
+        "T5D06",
+        "T5D07",
+        "T5D08",
+        "T5D09",
+        "T5D10",
+        "T5D11",
+        "T5D12",
+        "T5D13",
+        "T5D14",
+        "T7D05",
+        "G5B02",
+        "G5B03",
+        "G5B04",
+        "G5B05",
+        "G5B12"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "metric-prefixes",
+      "title": "Metric prefixes and unit conversion",
+      "kind": "table",
+      "summary": "pico to giga, with radio examples and correct capital letters.",
+      "questions": [
+        "T5B01",
+        "T5B02",
+        "T5B03",
+        "T5B04",
+        "T5B05",
+        "T5B06",
+        "T5B07",
+        "T5B08",
+        "T5B12",
+        "T5B13",
+        "T5C06",
+        "T5C07",
+        "G5B05"
+      ],
+      "pools": [
+        "general",
+        "technician"
+      ]
+    },
+    {
+      "id": "multimeter-and-bench",
+      "title": "Using a multimeter, and soldering",
+      "kind": "table",
+      "summary": "How to connect the meter, what damages it, and solder basics.",
+      "questions": [
+        "T0A12",
+        "T7D01",
+        "T7D02",
+        "T7D03",
+        "T7D04",
+        "T7D05",
+        "T7D06",
+        "T7D07",
+        "T7D08",
+        "T7D09",
+        "T7D10",
+        "T7D11",
+        "G0B10",
+        "G4B05",
+        "G4B06",
+        "G4B09"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "electrical-quantities",
+      "title": "Electrical quantities and units",
+      "kind": "table",
+      "summary": "Each quantity with its symbol, unit and plain meaning.",
+      "questions": [
+        "T5A01",
+        "T5A02",
+        "T5A03",
+        "T5A04",
+        "T5A05",
+        "T5A06",
+        "T5A07",
+        "T5A08",
+        "T5A09",
+        "T5A10",
+        "T5A11",
+        "T5C01",
+        "T5C02",
+        "T5C03",
+        "T5C04",
+        "T5C05",
+        "T5C12",
+        "T6A04",
+        "T6A06",
+        "G5A03",
+        "G5A04",
+        "G5A08",
+        "G5A09"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "series-parallel-components",
+      "title": "Series and parallel component values",
+      "kind": "table",
+      "summary": "How resistors, inductors and capacitors combine.",
+      "questions": [
+        "G5C03",
+        "G5C04",
+        "G5C08",
+        "G5C09",
+        "G5C10",
+        "G5C11",
+        "G5C12",
+        "G5C13",
+        "G5C14"
+      ],
+      "pools": [
+        "general"
+      ]
+    },
+    {
+      "id": "electrical-safety",
+      "title": "Electrical and shack safety",
+      "kind": "table",
+      "summary": "Mains wiring, fuses, batteries, stored charge and bench hazards.",
+      "questions": [
+        "T0A01",
+        "T0A02",
+        "T0A03",
+        "T0A04",
+        "T0A05",
+        "T0A06",
+        "T0A08",
+        "T0A10",
+        "T0A11",
+        "T0A12",
+        "G0B01",
+        "G0B02",
+        "G0B03",
+        "G0B05",
+        "G0B06",
+        "G0B09",
+        "G0B10",
+        "G0B12",
+        "G4C12"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    },
+    {
+      "id": "swr-and-feed-lines",
+      "title": "SWR, matching and dummy loads",
+      "kind": "table",
+      "summary": "What an SWR reading means, where it comes from and what to do about it.",
+      "questions": [
+        "T7B04",
+        "T7C01",
+        "T7C03",
+        "T7C04",
+        "T7C05",
+        "T7C06",
+        "T7C07",
+        "T9B04",
+        "T9B09",
+        "T9B12",
+        "G4A06",
+        "G9A01",
+        "G9A02",
+        "G9A03",
+        "G9A04",
+        "G9A07",
+        "G9A08",
+        "G9A09",
+        "G9A10",
+        "G9A11"
+      ],
+      "pools": [
+        "technician",
+        "general"
+      ]
+    }
+  ],
+  "uncovered": {
+    "E1": 0,
+    "E2": 1,
+    "E3": 0,
+    "E4": 0,
+    "E5": 1,
+    "E6": 0,
+    "E7": 0,
+    "E8": 0,
+    "E9": 5,
+    "E0": 0
+  },
+  "observations": [
+    "Uncovered ids: E2A12, E5C04, E9A08, E9B09, E9B10, E9B11, E9E08. These are one-off facts where a card would only restate the answer.",
+    "Highest reuse comes from comparison tables (bands, digital modes, diode types, logic gates, stub impedances, Smith chart, TV standards): highlighting the asked-about row in a shared table beats a per-question card.",
+    "Several subelement groups map almost one-to-one to a single card (E1E, E2B, E6B, E6F, E9G, E9H), so a group-level default attachment is a cheap first implementation.",
+    "Many cards need drawn diagrams or schematic symbols (see notes); the text/table cards can ship first. The pool's existing figures (E5-1, E6-x, E7-x, E9-x) should not be duplicated by cards that give away the answer before the learner answers: show cards only after answering.",
+    "Volatile facts: the local Part 97 data (as of 2026-12-28) shows the new 60 m arrangement (5351.5-5366.5 kHz segment plus four channels); generate 60 m and band cards from the rules data, not from memory, and re-check them on each rules update. The E2C04 distractor still refers to a 5373 kHz channel, which is still one of the four.",
+    "Sources outside the repo are needed for most non-rules cards (ARRL Handbook / Antenna Book, mode specifications, NOAA SWPC). RF exposure limits live in 47 CFR Part 1, which is not in src/data/rules.",
+    "Considered and rejected: emission designator table (the pool text barely uses designators); SI prefix/unit conversion card (would attach to most calculation questions and become noise; better as a global reference page); antenna modeling / Method of Moments card (only E9B09-E9B11; could be added as a small low-value card); colour-code, Q-signal and phonetic cards (no questions call for them).",
+    "Attachments are capped at 3 per question; 'pools' values for general/technician are judgement calls, not checked against those pools."
+  ]
 }

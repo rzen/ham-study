@@ -69,7 +69,7 @@
   },
   {
    "type": "text",
-   "text": "On HF, data is normally sent as **FSK** or a related method, direct or audio. Done properly, the two put equivalent signals on the air: neither is inherently narrower or faster."
+   "text": "On HF, data is normally sent as **FSK** or a related method, direct or audio. Done properly, the two put equivalent signals on the air: neither is inherently narrower or faster. The two FSK frequencies are called **mark** and **space**."
   }
  ],
  "sources": []

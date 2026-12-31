@@ -1,0 +1,124 @@
+{
+ "id": "batteries-and-dc-power",
+ "title": "Batteries and DC power",
+ "summary": "Which batteries recharge, run time, station wiring and solar charging.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Battery",
+    "Rechargeable?",
+    "Typical use"
+   ],
+   "rows": [
+    {
+     "key": "carbon-zinc",
+     "cells": [
+      "**Carbon-zinc**",
+      "**No**",
+      "Cheap throwaway dry cells"
+     ]
+    },
+    {
+     "key": "alkaline",
+     "cells": [
+      "Alkaline",
+      "Usually not",
+      "Common throwaway cells"
+     ]
+    },
+    {
+     "key": "nicd",
+     "cells": [
+      "Nickel-cadmium",
+      "Yes",
+      "Older handheld packs"
+     ]
+    },
+    {
+     "key": "nimh",
+     "cells": [
+      "Nickel-metal hydride",
+      "Yes",
+      "AA-size rechargeables"
+     ]
+    },
+    {
+     "key": "li-ion",
+     "cells": [
+      "Lithium-ion",
+      "Yes",
+      "Handheld radios, phones"
+     ]
+    },
+    {
+     "key": "lifepo4",
+     "cells": [
+      "Lithium iron phosphate",
+      "Yes, with a charge controller on solar",
+      "Portable station power"
+     ]
+    },
+    {
+     "key": "lead-acid",
+     "cells": [
+      "Lead-acid",
+      "Yes",
+      "Vehicles, backup power"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "formulas",
+   "items": [
+    {
+     "expr": "hours ≈ Ah / average A",
+     "label": "run time: 7 Ah at an average 1 A is about 7 hours"
+    },
+    {
+     "expr": "voltage drop = I × R",
+     "label": "why DC power leads are short and heavy"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "12 V lead-acid",
+     "text": "For long life, do not discharge below **10.5 V**"
+    },
+    {
+     "term": "Low internal resistance",
+     "text": "Allows a high discharge current"
+    },
+    {
+     "term": "Mobile radios",
+     "text": "Run on about **13.8 V**; a 50 W FM rig needs about 12 A"
+    },
+    {
+     "term": "100 W HF mobile",
+     "text": "Fused, heavy wire direct to the battery, never the accessory socket"
+    },
+    {
+     "term": "Negative lead",
+     "text": "Return it to the 12 V battery chassis ground"
+    },
+    {
+     "term": "Hazards",
+     "text": "Shorting can burn or explode; fast charge or discharge can overheat or vent gas"
+    },
+    {
+     "term": "Solar cell",
+     "text": "About **0.5 V** open circuit; panels wire cells in series-parallel"
+    },
+    {
+     "term": "Series diode",
+     "text": "Stops the battery discharging through a dark panel"
+    }
+   ]
+  }
+ ],
+ "sources": []
+}

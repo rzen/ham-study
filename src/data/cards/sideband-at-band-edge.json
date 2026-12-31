@@ -65,17 +65,33 @@
     {
      "key": "lsb-75",
      "cells": [
-      "LSB phone, 75 m (3 kHz)",
+      "LSB, 75 m Extra edge (3 kHz)",
       "3.600 MHz bottom",
       "Lowest 3.603"
      ]
     },
     {
+     "key": "lsb-75-general",
+     "cells": [
+      "LSB, 75 m General edge (3 kHz)",
+      "3.800 MHz bottom",
+      "Lowest 3.803"
+     ]
+    },
+    {
      "key": "lsb-40",
      "cells": [
-      "LSB phone, 40 m (3 kHz)",
+      "LSB, 40 m Extra edge (3 kHz)",
       "7.125 MHz bottom",
       "Lowest 7.128"
+     ]
+    },
+    {
+     "key": "lsb-40-general",
+     "cells": [
+      "LSB, 40 m General edge (3 kHz)",
+      "7.175 MHz bottom",
+      "Lowest 7.178"
      ]
     }
    ]

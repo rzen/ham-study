@@ -1,0 +1,111 @@
+{
+ "id": "hf-band-plan-spots",
+ "title": "Band plans and sharing frequencies",
+ "summary": "Voluntary band-plan spots, signal spacing and who gets a frequency.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Spot",
+    "Frequency",
+    "Use"
+   ],
+   "rows": [
+    {
+     "key": "digital20",
+     "cells": [
+      "20 m digital",
+      "14.070–14.100 MHz",
+      "Most digital modes"
+     ]
+    },
+    {
+     "key": "ft8",
+     "cells": [
+      "20 m FT8",
+      "14.074–14.077 MHz",
+      "Radio dial at 14.074, USB"
+     ]
+    },
+    {
+     "key": "beacons",
+     "cells": [
+      "Beacons",
+      "14.100, 18.110, 21.150, 24.930, 28.200 MHz",
+      "NCDXF/IARU: don't transmit here"
+     ]
+    },
+    {
+     "key": "dx6",
+     "cells": [
+      "6 m DX window",
+      "50.1–50.125 MHz",
+      "Lower 48: contact only stations outside it"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "columns": [
+    "Mode",
+    "Minimum spacing from others"
+   ],
+   "rows": [
+    {
+     "key": "cw",
+     "cells": [
+      "CW",
+      "150–500 Hz"
+     ]
+    },
+    {
+     "key": "ssb",
+     "cells": [
+      "SSB",
+      "2–3 kHz"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Band plan",
+     "text": "Voluntary guide to where modes and activities go; follow it"
+    },
+    {
+     "term": "Ownership",
+     "text": "No one owns a frequency: nets and contests get no priority"
+    },
+    {
+     "term": "Priority",
+     "text": "Only emergency communications have it"
+    },
+    {
+     "term": "Interference",
+     "text": "Work out a fix together, e.g. one contact moves"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "47 CFR 97.101(b)",
+   "cite": "97.101(b)"
+  },
+  {
+   "label": "47 CFR 97.101(c)",
+   "cite": "97.101(c)"
+  },
+  {
+   "label": "ARRL band plan",
+   "url": "https://www.arrl.org/band-plan"
+  },
+  {
+   "label": "NCDXF beacons",
+   "url": "https://www.ncdxf.org/beacon/"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "electrical-safety",
+ "title": "Electrical and shack safety",
+ "summary": "Mains wiring, fuses, batteries, stored charge and bench hazards.",
+ "blocks": [
+  {
+   "type": "table",
+   "columns": [
+    "Wiring item",
+    "Rule"
+   ],
+   "rows": [
+    {
+     "key": "colors",
+     "cells": [
+      "US 120 V colors",
+      "**Black** hot, **white** neutral, **green** (or bare) ground"
+     ]
+    },
+    {
+     "key": "fuse",
+     "cells": [
+      "Fuse or breaker, 120 V",
+      "In series with the **hot** wire only"
+     ]
+    },
+    {
+     "key": "240v",
+     "cells": [
+      "240 V, four wires",
+      "Fuse or breaker on the **hot** wires only"
+     ]
+    },
+    {
+     "key": "awg14",
+     "cells": [
+      "AWG 14 wire",
+      "15 A maximum"
+     ]
+    },
+    {
+     "key": "awg12",
+     "cells": [
+      "AWG 12 wire",
+      "Needed for 20 A"
+     ]
+    },
+    {
+     "key": "gfci",
+     "cells": [
+      "GFCI",
+      "Trips when current leaks from hot to ground"
+     ]
+    },
+    {
+     "key": "nec",
+     "cells": [
+      "National Electrical Code",
+      "Covers the electrical safety of the station"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "term": "Fuses",
+     "text": "Cut power on overload. A larger one than specified risks a fire."
+    },
+    {
+     "term": "Shock",
+     "text": "Current through the body heats tissue, disrupts cells and contracts muscles."
+    },
+    {
+     "term": "Guarding",
+     "text": "Three-wire cords, common safety ground, grounded metal cases, discharged capacitors."
+    },
+    {
+     "term": "Stored charge",
+     "text": "Filter capacitors stay charged after power off. An interlock removes high voltage when opened."
+    },
+    {
+     "term": "Batteries",
+     "text": "A shorted 12 V battery can burn or explode; fast charge or discharge can overheat or out-gas it."
+    },
+    {
+     "term": "Meters",
+     "text": "Meter and leads must be rated for the voltage measured."
+    },
+    {
+     "term": "Generator",
+     "text": "Run only where well ventilated (carbon monoxide)."
+    },
+    {
+     "term": "Solder",
+     "text": "Wash hands after handling lead solder, before touching food."
+    }
+   ]
+  }
+ ],
+ "sources": []
+}
