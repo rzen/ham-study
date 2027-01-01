@@ -3,7 +3,8 @@
 
 /* Warm paper by day, lit radio dial by night. One accent: amber.
    Each colour is light-dark(day, night): the system decides, unless data-theme
-   on <html> (the rail's Theme control) says otherwise. */
+   on <html> (the Theme switch,
+   in the footer and the rail) says otherwise. */
 :root {
   color-scheme: light dark;
   --paper: light-dark(#f7f3ea, #15130f);
@@ -580,14 +581,24 @@
   .site-footer a:hover { color: var(--accent); }
   .site-footer a[aria-current] { color: var(--ink); font-weight: 700; text-decoration: none; }
   .site-footer nav ul { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }
-  .site-footer div p { max-width: 34rem; }
+  .site-footer .disclaimer { display: flex; flex-direction: column; gap: 0.6rem; }
+  .site-footer .disclaimer p { max-width: 34rem; }
+  .theme-setting { display: flex; align-items: center; gap: 0.5rem; margin-top: auto; }
+  .theme-setting .segmented button { min-height: 1.75rem; padding: 0 0.6rem; }
+  @media (pointer: coarse) { .theme-setting .segmented button { min-height: 2.5rem; } }
+  /* The highlight follows the colour scheme itself, so it is right at first paint, before any script. */
+  .theme-setting .segmented button:first-child { background: light-dark(var(--accent), transparent); color: light-dark(var(--accent-ink), var(--muted)); }
+  .theme-setting .segmented button:last-child { background: light-dark(transparent, var(--accent)); color: light-dark(var(--muted), var(--accent-ink)); }
+  /* It cannot work without scripts, and means nothing on paper. */
+  @media print, (scripting: none) { .theme-setting { display: none; } }
   .site-footer .copyright { grid-column: 1 / -1; text-align: center; padding-top: 0.6rem; border-top: 1px solid var(--line); }
   @media (min-width: 640px) {
     .site-footer { grid-template-columns: auto minmax(0, 1fr); }
     /* The links run down two columns, filled top to bottom. */
     .site-footer nav ul { display: block; columns: 2; column-gap: 2.5rem; }
     .site-footer nav li { break-inside: avoid; }
-    .site-footer div { border-left: 1px solid var(--line); padding-left: 2.5rem; }
+    .site-footer .disclaimer { border-left: 1px solid var(--line); padding-left: 2.5rem; }
+    .theme-setting { justify-content: flex-end; }
   }
 
   .prose-page h2 { margin-top: 1.75rem; font-size: 1.125rem; font-weight: 600; }

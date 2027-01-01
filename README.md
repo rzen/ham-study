@@ -58,7 +58,7 @@ Reference cards (117) are attached to questions in all three pools: 393 Technici
 - **End-of-run summary** with one-tap restart or a follow-ups-only run.
 - **Figures** from the pool shown with their questions, tap to enlarge.
 - **Portable progress**: save your session to a JSON file and restore it later. Restoring says what will happen first, and where this browser and the file each have progress of their own, you can merge the two or replace yours.
-- **Keyboard shortcuts**, light and dark themes (follows the system until you choose in the rail), two panes on wide screens and one column on phones.
+- **Keyboard shortcuts**, light and dark themes (follows the system until you choose, in the rail or in the footer of any page), two panes on wide screens and one column on phones.
 
 ## Session files
 

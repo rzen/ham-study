@@ -1,6 +1,8 @@
 ---
 import { withBase } from '../lib/url';
 import { UTILITY_LINKS } from '../lib/links';
+// No client directive: drawn at build time, so it ships no script.
+import { Icon } from './Icons';
 ---
 
 <footer class="site-footer">
@@ -20,11 +22,30 @@ import { UTILITY_LINKS } from '../lib/links';
       ))}
     </ul>
   </nav>
-  <div>
+  <div class="disclaimer">
     <p>
       Not affiliated with the FCC, NCVEC or ARRL. Questions are from the public NCVEC question pools.
       Explanations are study aids and may contain errors; check the official rules.
     </p>
+    {/* A setting, so it sits apart from the links. Hidden by CSS in print and without scripts. */}
+    <div class="theme-setting">
+      <span id="footer-theme-label">Theme</span>
+      <div class="segmented" role="group" aria-labelledby="footer-theme-label">
+        <button type="button" data-theme-choice="light" aria-pressed="false"><Icon name="sun" /> Light</button>
+        <button type="button" data-theme-choice="dark" aria-pressed="false"><Icon name="moon" /> Dark</button>
+      </div>
+    </div>
   </div>
   <p class="copyright">&copy; 2026 Rouslan Zenetl</p>
 </footer>
+
+<script>
+  import { chooseTheme, currentTheme, watchTheme, type Theme } from '../lib/theme';
+
+  const buttons = document.querySelectorAll<HTMLButtonElement>('.site-footer [data-theme-choice]');
+  const show = (theme: Theme) =>
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.themeChoice === theme)));
+  buttons.forEach((b) => b.addEventListener('click', () => chooseTheme(b.dataset.themeChoice as Theme)));
+  show(currentTheme());
+  watchTheme(show);
+</script>

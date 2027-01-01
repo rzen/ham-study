@@ -1,3 +1,7 @@
+**January 2027**
+
+You can now switch between Light and Dark from the bottom of any page, not just the study screen.
+
 **December 2026**
 
 Replacing, merging or resetting your progress can now be undone, right away or later from the new History list.
