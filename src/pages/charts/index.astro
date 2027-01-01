@@ -1,6 +1,6 @@
 ---
 import { withBase } from '../../lib/url';
-import { CHARTS, CHART_GROUPS } from '../../lib/chartList';
+import { CHARTS, CHART_GROUPS, GLOSSARY_PDFS } from '../../lib/chartList';
 import Base from '../../layouts/Base.astro';
 ---
 
@@ -25,5 +25,14 @@ import Base from '../../layouts/Base.astro';
       </ul>
     </section>
   ))}
+  <section class="mt-6">
+    <h2 class="text-xl font-semibold">Glossary</h2>
+    <div class="panel mt-3">
+      <p class="text-muted">The abbreviations in the questions and what they mean, as several pages to read rather than to hang up. Also <a class="link" href={withBase('/glossary/')}>on the site</a>.</p>
+      <p class="mt-3 flex flex-wrap gap-2">
+        {GLOSSARY_PDFS.map(({ title, pdf }) => <a class="btn" href={withBase(`/charts/${pdf}`)} download>{title}<span class="sr-only"> of the glossary</span> (PDF)</a>)}
+      </p>
+    </div>
+  </section>
   <p class="mt-6 text-muted">The band table is also on the <a class="link" href={withBase('/reference/us-amateur-bands/')}>US amateur bands</a> reference card.</p>
 </Base>

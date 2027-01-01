@@ -1,0 +1,663 @@
+[
+  {
+    "id": "ack",
+    "term": "ACK",
+    "expansion": "Acknowledge",
+    "definition": "The reply of a receiving station that a packet of data arrived without errors. If a NAK or nothing comes back, the packet is sent again.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "nak",
+      "arq"
+    ]
+  },
+  {
+    "id": "afsk",
+    "term": "AFSK",
+    "expansion": "Audio frequency-shift keying",
+    "definition": "FSK made with audio tones that are fed into the transmitter like a voice signal, so a computer and an ordinary SSB or FM radio can send data.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "fsk"
+    ],
+    "card": "direct-vs-audio-fsk"
+  },
+  {
+    "id": "ale",
+    "term": "ALE",
+    "expansion": "Automatic link establishment",
+    "definition": "A system in which HF radios keep scanning a list of frequencies and stop when they receive their own call sign. Two stations can so find a channel that works without an operator searching for it.",
+    "tags": [
+      "digital-modes",
+      "operating"
+    ]
+  },
+  {
+    "id": "amtor",
+    "term": "AMTOR",
+    "expansion": "Amateur Teleprinting Over Radio",
+    "definition": "An older HF text mode, derived from a system used by ships. It adds error detection and repeat requests to radioteletype, but is limited to a small set of characters, so it cannot carry binary files.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "rtty",
+      "arq",
+      "pactor"
+    ]
+  },
+  {
+    "id": "aprs",
+    "term": "APRS",
+    "expansion": "Automatic Packet Reporting System",
+    "definition": "A packet radio network for sharing positions, weather data and short messages, usually on 144.39 MHz in North America.",
+    "tags": [
+      "digital-modes",
+      "operating"
+    ],
+    "see": [
+      "ax-25"
+    ],
+    "card": "packet-aprs"
+  },
+  {
+    "id": "arq",
+    "term": "ARQ",
+    "expansion": "Automatic repeat request",
+    "definition": "A way to correct errors: the receiving station checks each block of data and asks for a bad one to be sent again. It needs a two-way link, and drops the connection after too many failed attempts.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "ack",
+      "nak",
+      "fec"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "ax-25",
+    "term": "AX.25",
+    "expansion": "Amateur X.25",
+    "definition": "The data-link protocol of amateur packet radio, adapted from the X.25 networking standard. It puts call signs in every frame; APRS is built on it.",
+    "tags": [
+      "digital-modes",
+      "computing"
+    ],
+    "see": [
+      "aprs"
+    ],
+    "card": "packet-aprs"
+  },
+  {
+    "id": "bpsk31",
+    "term": "BPSK31",
+    "expansion": "Binary phase-shift keying, 31 baud",
+    "definition": "The ordinary form of PSK31, which switches the signal between two phases. QPSK31 uses four phases and takes about the same bandwidth, but spends the extra capacity on error correction.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "psk31",
+      "qpsk31"
+    ]
+  },
+  {
+    "id": "c4fm",
+    "term": "C4FM",
+    "expansion": "Compatible 4-level frequency modulation",
+    "definition": "A way to send digital voice and data by shifting the carrier between four frequencies, each standing for two bits. Hams know it from Yaesu's System Fusion radios and repeaters.",
+    "tags": [
+      "digital-modes",
+      "modulation"
+    ],
+    "see": [
+      "systemfusion",
+      "fsk",
+      "dmr"
+    ]
+  },
+  {
+    "id": "clover",
+    "term": "CLOVER",
+    "definition": "An HF data mode from the early 1990s that corrects errors and can adapt its speed to the conditions. Like G-TOR and PACTOR, its technical characteristics were published, as the FCC requires of a new digital mode.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "g-tor",
+      "pactor"
+    ]
+  },
+  {
+    "id": "codec",
+    "term": "codec",
+    "expansion": "Coder-decoder",
+    "definition": "The circuit or software that turns speech into digital data and back. Digital voice systems such as DMR and D-STAR have one built in.",
+    "tags": [
+      "digital-modes"
+    ],
+    "match": {
+      "caseInsensitive": true
+    },
+    "see": [
+      "dmr",
+      "d-star"
+    ]
+  },
+  {
+    "id": "d-star",
+    "term": "D-STAR",
+    "expansion": "Digital Smart Technologies for Amateur Radio",
+    "definition": "A digital voice and data system for VHF and UHF. Your own call sign must be programmed into the radio before you transmit.",
+    "tags": [
+      "digital-modes"
+    ],
+    "card": "digital-voice-and-linking"
+  },
+  {
+    "id": "dmr",
+    "term": "DMR",
+    "expansion": "Digital Mobile Radio",
+    "definition": "A digital voice system in which two conversations take turns on one 12.5 kHz repeater channel. You need the repeater's color code, and a talkgroup number to choose whom you hear.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "d-star",
+      "systemfusion",
+      "tdm"
+    ],
+    "card": "digital-voice-and-linking"
+  },
+  {
+    "id": "drm",
+    "term": "DRM",
+    "expansion": "Digital Radio Mondiale",
+    "definition": "A digital broadcasting system for shortwave and other bands. Hams use a form of it to send pictures as digital SSTV, which an ordinary SSB receiver and a computer can receive.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "sstv",
+      "easypal",
+      "ofdm"
+    ],
+    "card": "amateur-tv-standards"
+  },
+  {
+    "id": "dvb-t",
+    "term": "DVB-T",
+    "expansion": "Digital Video Broadcasting - Terrestrial",
+    "definition": "A standard for digital television from ground stations, also used for amateur television. It spreads the data over many carriers, each modulated with QPSK or QAM.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "ofdm",
+      "qpsk",
+      "qam"
+    ],
+    "card": "amateur-tv-standards"
+  },
+  {
+    "id": "easypal",
+    "term": "EasyPAL",
+    "definition": "A free Windows program for sending pictures as digital SSTV. It is not a voice mode, which is how the exam tries to pass it off.",
+    "tags": [
+      "digital-modes",
+      "computing"
+    ],
+    "see": [
+      "sstv",
+      "drm"
+    ]
+  },
+  {
+    "id": "fec",
+    "term": "FEC",
+    "expansion": "Forward error correction",
+    "definition": "Extra, redundant data sent with a message so that the receiver can repair errors by itself. ARQ, by contrast, asks the sender to repeat what was damaged.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "arq"
+    ],
+    "card": "symbol-rate-psk-qam"
+  },
+  {
+    "id": "fsk",
+    "term": "FSK",
+    "expansion": "Frequency-shift keying",
+    "definition": "Sending data by switching the carrier between two or more frequencies. RTTY uses two; FT8 uses eight.",
+    "tags": [
+      "digital-modes",
+      "modulation"
+    ],
+    "see": [
+      "afsk",
+      "psk"
+    ],
+    "card": "direct-vs-audio-fsk"
+  },
+  {
+    "id": "fst4",
+    "term": "FST4",
+    "definition": "A WSJT-X mode for weak signals on the LF and MF bands. It uses four-tone frequency-shift keying and has a choice of seven transmit and receive periods, from 15 seconds to 30 minutes.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "ft4",
+      "wsjt-x",
+      "lf"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "ft4",
+    "term": "FT4",
+    "expansion": "Franke-Taylor design, 4 tones",
+    "definition": "A faster relative of FT8, made for contests. Its turns last 7.5 seconds instead of 15, but it needs somewhat stronger signals. It is sent on upper sideband on every band.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "ft8",
+      "wsjt-x"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "ft8",
+    "term": "FT8",
+    "expansion": "Franke-Taylor design, 8 tones",
+    "definition": "A digital mode for short, fixed-format contacts in 15-second turns. It decodes signals too weak to hear, and needs an accurate computer clock.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "wsjt-x"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "g-tor",
+    "term": "G-TOR",
+    "expansion": "Golay Teleprinting Over Radio",
+    "definition": "An HF data mode from the 1990s, by Kantronics, that corrects errors with a Golay code and repeats damaged blocks. Its published description is what makes it legal on the amateur bands.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "pactor",
+      "amtor",
+      "clover"
+    ]
+  },
+  {
+    "id": "jt65",
+    "term": "JT65",
+    "expansion": "Joe Taylor, 65 tones",
+    "definition": "A slow digital mode for signals far too weak to hear, used above all for moonbounce. It sends one of 65 tones at a time, in turns of one minute, on upper sideband.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "jt9",
+      "q65",
+      "eme"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "jt9",
+    "term": "JT9",
+    "expansion": "Joe Taylor, 9 tones",
+    "definition": "A weak-signal digital mode like JT65, with one-minute turns, but made for HF and lower bands. It uses less than a tenth of JT65's bandwidth, and upper sideband on every band.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "jt65",
+      "ft8",
+      "wsjt-x"
+    ]
+  },
+  {
+    "id": "mfsk16",
+    "term": "MFSK16",
+    "expansion": "Multiple frequency-shift keying, 16 tones",
+    "definition": "A keyboard-to-keyboard HF mode that sends one of 16 closely spaced tones at a time, with error correction. It holds up well on long, unsteady paths and is about 300 Hz wide.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "mfsk32",
+      "fsk",
+      "psk31"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "mfsk32",
+    "term": "MFSK32",
+    "expansion": "Multiple frequency-shift keying, 31.25 baud",
+    "definition": "A faster and wider relative of MFSK16. It too has 16 tones but changes them twice as often, so it needs stronger signals; the 32 is not the number of tones.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "mfsk16",
+      "fsk"
+    ]
+  },
+  {
+    "id": "modem",
+    "term": "modem",
+    "expansion": "Modulator-demodulator",
+    "definition": "A device or program that turns data into tones or radio signals and back again. It may be a separate box, such as a packet controller, or software using the computer's sound card.",
+    "tags": [
+      "digital-modes",
+      "computing"
+    ],
+    "match": {
+      "caseInsensitive": true
+    },
+    "see": [
+      "afsk",
+      "vara"
+    ]
+  },
+  {
+    "id": "msk144",
+    "term": "MSK144",
+    "expansion": "Minimum-shift keying, 144-bit frames",
+    "definition": "A fast WSJT-X mode for meteor scatter. It repeats a frame of 72 milliseconds over and over, so that even a brief reflection from a meteor trail can carry a whole message.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "wsjt-x",
+      "q65"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "mt63",
+    "term": "MT63",
+    "definition": "A keyboard-to-keyboard mode that spreads each character over 64 tones and several seconds, so text survives fading and interference. The price is a wide signal, 500 Hz to 2 kHz.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "mfsk16",
+      "psk31"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "nak",
+    "term": "NAK",
+    "expansion": "Negative acknowledgment",
+    "definition": "The reply that says a block of data arrived damaged and should be sent again. ACK is the opposite; the two are the basis of ARQ modes such as PACTOR.",
+    "tags": [
+      "digital-modes",
+      "computing"
+    ],
+    "see": [
+      "ack",
+      "arq"
+    ]
+  },
+  {
+    "id": "ofdm",
+    "term": "OFDM",
+    "expansion": "Orthogonal frequency-division multiplexing",
+    "definition": "Sending data on many closely spaced subcarriers at once, each carrying a small share. The spacing is chosen so that they do not disturb one another. Wi-Fi and DVB-T television use it.",
+    "tags": [
+      "digital-modes",
+      "modulation"
+    ],
+    "see": [
+      "dvb-t",
+      "fdm",
+      "qam"
+    ],
+    "card": "multiplexing-and-spread-spectrum"
+  },
+  {
+    "id": "pactor",
+    "term": "PACTOR",
+    "definition": "An HF data mode that checks each block for errors and asks again for a damaged one, so it can carry email and binary files. It links only two stations, so a third cannot join. The fastest version is PACTOR IV.",
+    "tags": [
+      "digital-modes"
+    ],
+    "match": {
+      "forms": [
+        "PacTOR"
+      ]
+    },
+    "see": [
+      "arq",
+      "amtor",
+      "vara"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "psk",
+    "term": "PSK",
+    "expansion": "Phase-shift keying",
+    "definition": "Sending data by changing the phase of a carrier instead of its frequency or strength. It lets a data signal be very narrow.",
+    "tags": [
+      "digital-modes",
+      "modulation"
+    ],
+    "see": [
+      "psk31",
+      "fsk"
+    ],
+    "card": "symbol-rate-psk-qam"
+  },
+  {
+    "id": "psk31",
+    "term": "PSK31",
+    "expansion": "Phase-shift keying, 31 baud",
+    "definition": "A keyboard-to-keyboard digital mode that sends about 31 symbols a second. Its signal is narrower than most CW, so it gets through with little power.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "psk"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "q65",
+    "term": "Q65",
+    "definition": "A WSJT-X digital mode with 65 tones for very weak, fading signals, such as those bounced off the Moon or scattered by the ionosphere. It can average several transmissions until a message can be decoded.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "jt65",
+      "eme",
+      "wsjt-x"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "qam",
+    "term": "QAM",
+    "expansion": "Quadrature amplitude modulation",
+    "definition": "Sending data on two carriers of the same frequency, 90 degrees apart, each varied in strength. The sum changes in both amplitude and phase, so each symbol can carry several bits.",
+    "tags": [
+      "digital-modes",
+      "modulation"
+    ],
+    "see": [
+      "qpsk",
+      "psk",
+      "i-q"
+    ],
+    "card": "symbol-rate-psk-qam"
+  },
+  {
+    "id": "qpsk",
+    "term": "QPSK",
+    "expansion": "Quadrature phase-shift keying",
+    "definition": "PSK with four phases, 90 degrees apart, instead of two. Each symbol carries two bits, so it sends twice the data in the same bandwidth.",
+    "tags": [
+      "digital-modes",
+      "modulation"
+    ],
+    "see": [
+      "psk",
+      "qpsk31",
+      "qam"
+    ],
+    "card": "symbol-rate-psk-qam"
+  },
+  {
+    "id": "qpsk31",
+    "term": "QPSK31",
+    "expansion": "Quadrature phase-shift keying, 31 baud",
+    "definition": "A form of PSK31 with four phases instead of two. It uses the extra capacity to correct errors, in about the same bandwidth. Both stations must use the same sideband.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "psk31",
+      "bpsk31",
+      "qpsk"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "rtty",
+    "term": "RTTY",
+    "expansion": "Radioteletype",
+    "definition": "A typed-text digital mode, first used with mechanical teleprinters, that sends the 5-bit Baudot code by switching between two tones called mark and space. On HF they are usually 170 Hz apart.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "fsk",
+      "afsk"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "sstv",
+    "term": "SSTV",
+    "expansion": "Slow-scan television",
+    "definition": "Sending still pictures over an ordinary voice channel. In the analog kind the pitch of an audio tone gives the brightness, one line at a time. On HF it is allowed where voice is.",
+    "tags": [
+      "digital-modes",
+      "modulation"
+    ],
+    "see": [
+      "vis",
+      "drm"
+    ],
+    "card": "amateur-tv-standards"
+  },
+  {
+    "id": "systemfusion",
+    "term": "SystemFusion",
+    "definition": "Yaesu's digital voice and data system for VHF and UHF, usually written System Fusion. It uses C4FM modulation, and its repeaters can also handle ordinary FM.",
+    "tags": [
+      "digital-modes"
+    ],
+    "match": {
+      "forms": [
+        "System Fusion"
+      ]
+    },
+    "see": [
+      "c4fm",
+      "d-star",
+      "dmr"
+    ],
+    "card": "digital-voice-and-linking"
+  },
+  {
+    "id": "ui",
+    "term": "UI",
+    "expansion": "Unnumbered Information",
+    "definition": "A packet radio frame that is sent once to whoever hears it, with no connection, acknowledgment or retries. APRS beacons are sent in UI frames.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "aprs",
+      "ax-25",
+      "ack"
+    ],
+    "card": "packet-aprs"
+  },
+  {
+    "id": "vara",
+    "term": "VARA",
+    "definition": "A software modem that sends data as audio tones and has damaged blocks sent again. It is widely used for Winlink email over HF and VHF radio, with no special hardware modem as PACTOR usually needs.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "pactor",
+      "arq",
+      "ofdm"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "vis",
+    "term": "VIS",
+    "expansion": "Vertical interval signaling",
+    "definition": "A short code at the start of an SSTV picture that tells the receiving software which SSTV mode is being used, so that it can decode the picture correctly.",
+    "tags": [
+      "digital-modes"
+    ],
+    "see": [
+      "sstv"
+    ],
+    "card": "amateur-tv-standards"
+  },
+  {
+    "id": "wsjt-x",
+    "term": "WSJT-X",
+    "expansion": "Weak Signal communication by K1JT; the X marks an extended version",
+    "definition": "Free software for very weak signals, by Joe Taylor, K1JT, and others. It provides FT8, FT4, WSPR, MSK144 and other digital modes.",
+    "tags": [
+      "digital-modes",
+      "computing"
+    ],
+    "aliases": [
+      "WSJT"
+    ],
+    "see": [
+      "ft8"
+    ],
+    "card": "digital-mode-comparison"
+  },
+  {
+    "id": "wspr",
+    "term": "WSPR",
+    "expansion": "Weak Signal Propagation Reporter",
+    "definition": "A low-power beacon mode, said \"whisper\". Stations send their call sign, location and power in two-minute turns, and receivers report online what they hear. It cannot be used for conversations.",
+    "tags": [
+      "digital-modes",
+      "propagation"
+    ],
+    "see": [
+      "wsjt-x",
+      "ft8"
+    ],
+    "card": "digital-mode-comparison"
+  }
+]

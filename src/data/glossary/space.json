@@ -1,0 +1,78 @@
+[
+  {
+    "id": "amsat",
+    "term": "AMSAT",
+    "expansion": "Radio Amateur Satellite Corporation",
+    "definition": "An organization of radio amateurs that designs, builds and helps operate amateur satellites. It does not license or approve stations: using a satellite takes only a license that covers the uplink frequency.",
+    "tags": [
+      "space"
+    ],
+    "see": [
+      "leo"
+    ],
+    "card": "satellite-modes-transponders"
+  },
+  {
+    "id": "gps",
+    "term": "GPS",
+    "expansion": "Global Positioning System",
+    "definition": "US satellites whose signals give a receiver its position and very exact time. Hams use the position for APRS, and the time to set computer clocks and as a frequency reference.",
+    "tags": [
+      "space",
+      "measurement"
+    ],
+    "see": [
+      "aprs",
+      "nmea"
+    ]
+  },
+  {
+    "id": "heo",
+    "term": "HEO",
+    "expansion": "Highly elliptical orbit",
+    "definition": "A long, stretched orbit that is close to the Earth at one end and far away at the other. Near the far end the satellite moves slowly across the sky and can be used for hours.",
+    "tags": [
+      "space"
+    ],
+    "see": [
+      "leo"
+    ],
+    "card": "satellite-modes-transponders"
+  },
+  {
+    "id": "iss",
+    "term": "ISS",
+    "expansion": "International Space Station",
+    "definition": "A crewed laboratory in low Earth orbit that carries amateur radio equipment. Any Technician may contact it on 2 meters; no approval from NASA is needed.",
+    "tags": [
+      "space"
+    ],
+    "see": [
+      "leo",
+      "nasa"
+    ]
+  },
+  {
+    "id": "leo",
+    "term": "LEO",
+    "expansion": "Low Earth orbit",
+    "definition": "An orbit up to about 2,000 km high. Most amateur satellites are in one, so they cross the sky in minutes and their signals show Doppler shift.",
+    "tags": [
+      "space"
+    ],
+    "card": "satellite-modes-transponders"
+  },
+  {
+    "id": "nasa",
+    "term": "NASA",
+    "expansion": "National Aeronautics and Space Administration",
+    "definition": "The US space agency. Hams may retransmit its spacecraft communications with its approval, but need none to talk to the International Space Station.",
+    "tags": [
+      "space",
+      "rules"
+    ],
+    "see": [
+      "iss"
+    ]
+  }
+]

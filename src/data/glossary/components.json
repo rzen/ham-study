@@ -1,0 +1,619 @@
+[
+  {
+    "id": "ac",
+    "term": "AC",
+    "expansion": "Alternating current",
+    "definition": "Current that keeps reversing direction. US wall power does so 60 times a second; a radio signal is AC too, millions of times faster.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "dc",
+      "rf"
+    ],
+    "card": "electrical-quantities"
+  },
+  {
+    "id": "adc",
+    "term": "ADC",
+    "expansion": "Analog-to-digital converter",
+    "definition": "A circuit that measures a voltage many times a second and turns it into numbers. In an SDR its sample rate limits how much spectrum can be received, and its number of bits limits the weakest signal.",
+    "tags": [
+      "components",
+      "radios"
+    ],
+    "see": [
+      "dac",
+      "sdr",
+      "dsp"
+    ],
+    "card": "sdr-sampling-chain"
+  },
+  {
+    "id": "awg",
+    "term": "AWG",
+    "expansion": "American Wire Gauge",
+    "definition": "The US scale of wire sizes, in which a smaller number means a thicker wire. House wiring needs at least AWG 14 on a 15-ampere circuit and AWG 12 on a 20-ampere one.",
+    "tags": [
+      "components",
+      "safety"
+    ],
+    "card": "electrical-safety"
+  },
+  {
+    "id": "bga",
+    "term": "BGA",
+    "expansion": "Ball grid array",
+    "definition": "A surface-mount package for integrated circuits, with the connections as small balls of solder on its underside instead of pins along the edges.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "dip",
+      "plcc",
+      "sot"
+    ],
+    "card": "ic-packages-mmic"
+  },
+  {
+    "id": "bicmos",
+    "term": "BiCMOS",
+    "expansion": "Bipolar complementary metal-oxide semiconductor",
+    "definition": "A logic family with both transistor types on one chip. It combines the high input impedance of CMOS with the low output impedance of bipolar transistors, but is more complex to make.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "cmos",
+      "bjt",
+      "ttl"
+    ],
+    "card": "logic-families"
+  },
+  {
+    "id": "bjt",
+    "term": "BJT",
+    "expansion": "Bipolar junction transistor",
+    "definition": "A transistor whose three electrodes are the emitter, base and collector. A small base current controls a much larger collector current; in a FET, a voltage does the controlling.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "fet",
+      "npn",
+      "pnp"
+    ],
+    "card": "transistor-families"
+  },
+  {
+    "id": "c0g",
+    "term": "C0G",
+    "definition": "The industry code for a ceramic capacitor whose value hardly changes with temperature, also called NP0. Used with a quartz crystal, it keeps the oscillator from drifting. The middle character is a zero.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "np0"
+    ],
+    "card": "crystals-piezo"
+  },
+  {
+    "id": "cmos",
+    "term": "CMOS",
+    "expansion": "Complementary metal-oxide semiconductor",
+    "definition": "A logic family that draws almost no current except while switching, so it uses less power than TTL. Its inputs switch at about half the supply voltage, which makes it resistant to noise.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "ttl",
+      "bicmos",
+      "mosfet"
+    ],
+    "card": "logic-families"
+  },
+  {
+    "id": "dac",
+    "term": "DAC",
+    "expansion": "Digital-to-analog converter",
+    "definition": "A circuit that turns numbers into a voltage. In a direct digital synthesizer it makes the output waveform, and its errors cause some of the spurs.",
+    "tags": [
+      "components",
+      "radios"
+    ],
+    "see": [
+      "adc",
+      "dds",
+      "dsp"
+    ],
+    "card": "oscillator-types"
+  },
+  {
+    "id": "dc",
+    "term": "DC",
+    "expansion": "Direct current",
+    "definition": "Current that flows in one direction only, as from a battery. Most mobile radios run on about 12 to 14 volts DC and need thick supply wires to keep the voltage drop small.",
+    "tags": [
+      "components"
+    ],
+    "match": {
+      "forms": [
+        "dc"
+      ]
+    },
+    "see": [
+      "ac"
+    ],
+    "card": "electrical-quantities"
+  },
+  {
+    "id": "dip",
+    "term": "DIP",
+    "expansion": "Dual in-line package",
+    "definition": "An integrated circuit package with two parallel rows of pins that go through holes in the circuit board. The long leads make it unsuitable for UHF and above.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "ic",
+      "bga",
+      "plcc"
+    ],
+    "card": "ic-packages-mmic"
+  },
+  {
+    "id": "ecl",
+    "term": "ECL",
+    "expansion": "Emitter-coupled logic",
+    "definition": "A family of bipolar logic circuits whose transistors never saturate, which makes it very fast. The price is the highest power consumption of the common logic families.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "ttl",
+      "cmos",
+      "nmos"
+    ],
+    "card": "logic-families"
+  },
+  {
+    "id": "fet",
+    "term": "FET",
+    "expansion": "Field-effect transistor",
+    "definition": "A transistor in which the voltage on the gate controls the current between source and drain. The gate draws almost no current, so its input impedance is very high.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "jfet",
+      "mosfet",
+      "bjt"
+    ],
+    "card": "transistor-families"
+  },
+  {
+    "id": "fpga",
+    "term": "FPGA",
+    "expansion": "Field-programmable gate array",
+    "definition": "A chip full of logic blocks whose connections are set after it is made, so one part can become almost any digital circuit. Its design is written in an HDL. Many SDRs use one for fast signal processing.",
+    "tags": [
+      "components",
+      "computing"
+    ],
+    "see": [
+      "hdl",
+      "sdr"
+    ],
+    "card": "logic-families"
+  },
+  {
+    "id": "gaas",
+    "term": "GaAs",
+    "expansion": "Gallium arsenide",
+    "definition": "A semiconductor in which electrons move more easily than in silicon. Transistors and MMICs made of it work well at UHF and microwave frequencies.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "mmic"
+    ],
+    "card": "semiconductor-materials"
+  },
+  {
+    "id": "ic",
+    "term": "IC",
+    "expansion": "Integrated circuit",
+    "definition": "Many transistors, diodes and other parts made together on one piece of semiconductor, in one package. Voltage regulators, op-amps and logic gates are commonly sold this way.",
+    "tags": [
+      "components"
+    ],
+    "aliases": [
+      "chip"
+    ],
+    "see": [
+      "mmic",
+      "op-amp"
+    ],
+    "card": "ic-packages-mmic"
+  },
+  {
+    "id": "jfet",
+    "term": "JFET",
+    "expansion": "Junction field-effect transistor",
+    "definition": "A FET whose gate is a reverse-biased PN junction rather than an insulated electrode as in a MOSFET. With no gate voltage it conducts; the reverse voltage reduces the current.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "fet",
+      "mosfet"
+    ],
+    "card": "transistor-families"
+  },
+  {
+    "id": "lc",
+    "term": "LC",
+    "expansion": "Inductor and capacitor",
+    "definition": "A circuit made of an inductor (L) and a capacitor (C). It resonates at one frequency, set by their values, and so is used to tune oscillators, filters and antenna couplers.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "rlc",
+      "rc"
+    ],
+    "card": "reactance-and-resonance"
+  },
+  {
+    "id": "led",
+    "term": "LED",
+    "expansion": "Light-emitting diode",
+    "definition": "A diode that gives off light when current flows through it in the forward direction. Used for indicators, displays and lighting.",
+    "tags": [
+      "components"
+    ],
+    "card": "diode-types"
+  },
+  {
+    "id": "mmic",
+    "term": "MMIC",
+    "expansion": "Monolithic microwave integrated circuit",
+    "definition": "A complete small amplifier or other microwave circuit on one chip, often with 50 ohm input and output. It makes low-noise gain easy from VHF up through microwaves.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "ic",
+      "gaas"
+    ],
+    "card": "ic-packages-mmic"
+  },
+  {
+    "id": "mosfet",
+    "term": "MOSFET",
+    "expansion": "Metal-oxide-semiconductor field-effect transistor",
+    "definition": "A FET whose gate is insulated from the channel by a very thin oxide layer. Static electricity can punch through that layer, so many have protective Zener diodes at the gate.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "fet",
+      "jfet",
+      "cmos"
+    ],
+    "card": "transistor-families"
+  },
+  {
+    "id": "nand",
+    "term": "NAND",
+    "expansion": "NOT-AND",
+    "definition": "A logic gate whose output is 0 only when all its inputs are 1. Its symbol is the D shape of an AND gate with a small circle at the output.",
+    "tags": [
+      "components",
+      "computing"
+    ],
+    "see": [
+      "nor",
+      "xor"
+    ],
+    "card": "logic-gates"
+  },
+  {
+    "id": "nmos",
+    "term": "NMOS",
+    "expansion": "N-channel metal-oxide semiconductor",
+    "definition": "A family of logic chips made only with N-channel MOSFETs. Its gates draw current all the time in one of their two states, so it uses more power than CMOS.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "cmos",
+      "mosfet",
+      "ttl"
+    ],
+    "card": "logic-families"
+  },
+  {
+    "id": "nor",
+    "term": "NOR",
+    "expansion": "NOT OR",
+    "definition": "A logic gate whose output is 1 only when all its inputs are 0: an OR gate with its output inverted. Its symbol is the OR shape with a small circle on the output.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "nand",
+      "xnor",
+      "xor"
+    ],
+    "card": "logic-gates"
+  },
+  {
+    "id": "np0",
+    "term": "NP0",
+    "expansion": "Negative-positive-zero",
+    "definition": "A ceramic capacitor type, also called C0G, whose value hardly changes with temperature. Used in an oscillator, it reduces frequency drift as the circuit warms up. The last character is a zero.",
+    "tags": [
+      "components"
+    ],
+    "aliases": [
+      "NPO"
+    ],
+    "see": [
+      "c0g"
+    ],
+    "card": "crystals-piezo"
+  },
+  {
+    "id": "npn",
+    "term": "NPN",
+    "expansion": "Negative-positive-negative",
+    "definition": "A bipolar transistor with a thin P-type layer between two N-type regions. A silicon one turns on when its base is about 0.6 to 0.7 volts above its emitter. The arrow in its symbol points outward.",
+    "tags": [
+      "components"
+    ],
+    "match": {
+      "forms": [
+        "N-P-N"
+      ]
+    },
+    "see": [
+      "pnp",
+      "bjt",
+      "pn"
+    ],
+    "card": "transistor-families"
+  },
+  {
+    "id": "op-amp",
+    "term": "op-amp",
+    "expansion": "Operational amplifier",
+    "definition": "An amplifier chip with very high gain, very high input impedance and very low output impedance. A few outside resistors and capacitors set what it does, such as amplifying or filtering audio.",
+    "tags": [
+      "components"
+    ],
+    "aliases": [
+      "operational amplifier",
+      "op amp"
+    ],
+    "match": {
+      "caseInsensitive": true
+    },
+    "see": [
+      "ic"
+    ],
+    "card": "op-amp-basics"
+  },
+  {
+    "id": "pin",
+    "term": "PIN",
+    "expansion": "P-type, intrinsic, N-type",
+    "definition": "A diode with an undoped (intrinsic) layer between its P and N regions. Its low capacitance makes it a good RF switch, and the DC current through it sets how much it weakens an RF signal.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "pn"
+    ],
+    "card": "diode-types"
+  },
+  {
+    "id": "plcc",
+    "term": "PLCC",
+    "expansion": "Plastic leaded chip carrier",
+    "definition": "A square or rectangular chip package with leads on all four sides that curl under the body. It is made for surface mounting or a socket, not for holes through the board.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "dip",
+      "bga",
+      "sot"
+    ],
+    "card": "ic-packages-mmic"
+  },
+  {
+    "id": "pll",
+    "term": "PLL",
+    "expansion": "Phase-locked loop",
+    "definition": "A circuit that keeps an oscillator in step with a reference signal by comparing their phases. Radios use it to make many stable frequencies from one crystal, and to demodulate FM.",
+    "tags": [
+      "components",
+      "radios"
+    ],
+    "see": [
+      "vco",
+      "dds"
+    ],
+    "card": "oscillator-types"
+  },
+  {
+    "id": "pn",
+    "term": "PN",
+    "expansion": "Positive-negative",
+    "definition": "The junction between P-type semiconductor, which has spare holes, and N-type, which has spare electrons. Current flows easily across it in one direction only. Diodes, transistors and solar cells are based on it.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "npn",
+      "pnp",
+      "pin"
+    ],
+    "card": "diode-types"
+  },
+  {
+    "id": "pnp",
+    "term": "PNP",
+    "expansion": "Positive-negative-positive",
+    "definition": "A bipolar transistor with a thin N-type layer between two P-type regions. It turns on when its base is more negative than its emitter, the opposite of an NPN. The arrow in its symbol points inward.",
+    "tags": [
+      "components"
+    ],
+    "match": {
+      "forms": [
+        "P-N-P"
+      ]
+    },
+    "see": [
+      "npn",
+      "bjt",
+      "pn"
+    ],
+    "card": "transistor-families"
+  },
+  {
+    "id": "rc",
+    "term": "RC",
+    "expansion": "Resistor-capacitor",
+    "definition": "A circuit made of a resistor and a capacitor. Resistance times capacitance gives its time constant, the time the capacitor takes to charge to 63.2% of the applied voltage. Timers and simple filters use it.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "lc",
+      "rlc"
+    ],
+    "card": "time-constants"
+  },
+  {
+    "id": "rca",
+    "term": "RCA",
+    "expansion": "Radio Corporation of America",
+    "definition": "The company that gave its name to the RCA phono connector, the push-on plug of home audio. On transceivers it carries audio, DC and control signals, such as keying an amplifier.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "pl-259",
+      "bnc"
+    ],
+    "card": "coax-and-connectors"
+  },
+  {
+    "id": "rlc",
+    "term": "RLC",
+    "expansion": "Resistor, inductor and capacitor",
+    "definition": "A circuit with all three kinds of basic part. At resonance its inductive and capacitive reactances cancel; the resistor does not affect the resonant frequency, but it does affect the Q.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "lc",
+      "rc"
+    ],
+    "card": "reactance-and-resonance"
+  },
+  {
+    "id": "scr",
+    "term": "SCR",
+    "expansion": "Silicon-controlled rectifier",
+    "definition": "A semiconductor switch that stays off until a pulse on its gate turns it on, and then conducts until the current through it stops. It is used to control power, not as a voltage reference.",
+    "tags": [
+      "components"
+    ]
+  },
+  {
+    "id": "sot",
+    "term": "SOT",
+    "expansion": "Small-outline transistor",
+    "definition": "A family of small surface-mount packages with a few short leads, used for transistors and other small parts. It is soldered onto the board, not through holes as a DIP is.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "dip",
+      "plcc",
+      "bga"
+    ],
+    "card": "ic-packages-mmic"
+  },
+  {
+    "id": "spdt",
+    "term": "SPDT",
+    "expansion": "Single-pole, double-throw",
+    "definition": "A switch that connects one circuit to either of two others, such as one radio to either of two antennas.",
+    "tags": [
+      "components"
+    ],
+    "card": "basic-components"
+  },
+  {
+    "id": "ttl",
+    "term": "TTL",
+    "expansion": "Transistor-transistor logic",
+    "definition": "A family of digital chips made with bipolar transistors, normally run from 5 volts. It draws current even when nothing changes, so it uses more power than CMOS.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "cmos",
+      "ecl",
+      "bjt"
+    ],
+    "card": "logic-families"
+  },
+  {
+    "id": "vco",
+    "term": "VCO",
+    "expansion": "Voltage-controlled oscillator",
+    "definition": "An oscillator whose frequency is set by a voltage. In a phase-locked loop that voltage is adjusted constantly, so that the VCO becomes as stable as a reference crystal.",
+    "tags": [
+      "components",
+      "radios"
+    ],
+    "see": [
+      "pll",
+      "vfo"
+    ],
+    "card": "oscillator-types"
+  },
+  {
+    "id": "xnor",
+    "term": "XNOR",
+    "expansion": "Exclusive NOR",
+    "definition": "A logic gate whose output is 1 when its two inputs are the same and 0 when they differ. It is the opposite of XOR.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "xor",
+      "nor"
+    ],
+    "card": "logic-gates"
+  },
+  {
+    "id": "xor",
+    "term": "XOR",
+    "expansion": "Exclusive OR",
+    "definition": "A logic gate whose output is 1 when exactly one of its two inputs is 1. Unlike an ordinary OR gate, it gives 0 when both are 1.",
+    "tags": [
+      "components"
+    ],
+    "see": [
+      "xnor",
+      "nor"
+    ],
+    "card": "logic-gates"
+  }
+]

@@ -53,10 +53,17 @@ describe('question list', () => {
     expect(run({ sort: 'group', dir: 'desc' })).toEqual(['E0A01', 'E2A01', 'E1B01', 'E1A01', 'E1A02']);
   });
 
+  it('filters by glossary term, and ignores a malformed one', () => {
+    const withTerms = buildRows(questions, {}, { E1A02: ['fsk', 'rf'] });
+    expect(queryRows(withTerms, { ...defaultState(), term: 'rf' }, session).map((r) => r.id)).toEqual(['E1A02']);
+    expect(queryRows(withTerms, { ...defaultState(), term: 'r' }, session)).toEqual([]);
+    expect(parseListState(new URLSearchParams('term=<b>')).term).toBe('');
+  });
+
   it('round-trips the URL, omitting defaults and ignoring junk', () => {
     expect(serializeListState(defaultState())).toBe('');
     const state: ListState = {
-      q: 'a b', elements: ['E1'], statuses: ['known'], results: ['none'],
+      q: 'a b', term: 'wsjt-x', elements: ['E1'], statuses: ['known'], results: ['none'],
       figure: true, rule: true, noExplanation: true, sort: 'status', dir: 'desc',
     };
     expect(parseListState(new URLSearchParams(serializeListState(state)))).toEqual(state);

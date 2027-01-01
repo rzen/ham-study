@@ -1,0 +1,248 @@
+[
+  {
+    "id": "adif",
+    "term": "ADIF",
+    "expansion": "Amateur Data Interchange Format",
+    "definition": "The file format for moving a log of contacts between logging programs and online services such as LoTW. Contest entries use another format, Cabrillo.",
+    "tags": [
+      "computing",
+      "operating"
+    ],
+    "see": [
+      "lotw"
+    ],
+    "card": "contest-dx-logging"
+  },
+  {
+    "id": "aredn",
+    "term": "AREDN",
+    "expansion": "Amateur Radio Emergency Data Network",
+    "definition": "A project that puts new firmware on commercial Wi-Fi equipment, so that hams can build high-speed mesh networks on amateur microwave bands. They serve in emergencies and at community events.",
+    "tags": [
+      "computing"
+    ],
+    "see": [
+      "wi-fi",
+      "ip"
+    ],
+    "card": "packet-aprs"
+  },
+  {
+    "id": "ascii",
+    "term": "ASCII",
+    "expansion": "American Standard Code for Information Interchange",
+    "definition": "The code that gives each letter, digit and sign a number of 7 bits, often sent as 8. Unlike the 5-bit Baudot code of RTTY, it has both upper and lower case and needs no shift characters.",
+    "tags": [
+      "computing",
+      "digital-modes"
+    ],
+    "see": [
+      "rtty"
+    ]
+  },
+  {
+    "id": "db-25",
+    "term": "DB-25",
+    "definition": "A connector with 25 pins in two rows, once common on computer serial and printer ports. It carries data and control signals; it is not an RF connector.",
+    "tags": [
+      "computing",
+      "components"
+    ]
+  },
+  {
+    "id": "echolink",
+    "term": "EchoLink",
+    "definition": "A system that connects amateur stations over the internet. You can reach a distant repeater from a computer or phone without a radio, after you register your call sign and prove that you have a license.",
+    "tags": [
+      "computing",
+      "operating"
+    ],
+    "see": [
+      "irlp",
+      "voip"
+    ],
+    "card": "digital-voice-and-linking"
+  },
+  {
+    "id": "fft",
+    "term": "FFT",
+    "expansion": "Fast Fourier transform",
+    "definition": "An efficient calculation that turns samples of a signal over time into the strength of each frequency in it. It draws the spectrum and waterfall displays of an SDR.",
+    "tags": [
+      "computing",
+      "measurement"
+    ],
+    "see": [
+      "dsp",
+      "sdr"
+    ],
+    "card": "waveforms-fourier-rms"
+  },
+  {
+    "id": "fir",
+    "term": "FIR",
+    "expansion": "Finite impulse response",
+    "definition": "A digital filter whose output depends only on a limited number of recent input samples. It can delay all frequencies equally, which keeps the shape of data signals, but takes more computing than an IIR filter.",
+    "tags": [
+      "computing",
+      "radios"
+    ],
+    "see": [
+      "iir",
+      "dsp"
+    ],
+    "card": "dsp-filters"
+  },
+  {
+    "id": "hdl",
+    "term": "HDL",
+    "expansion": "Hardware description language",
+    "definition": "A language for describing a digital circuit in text, which software turns into the configuration of an FPGA or chip. VHDL and Verilog are the common ones.",
+    "tags": [
+      "computing",
+      "components"
+    ],
+    "see": [
+      "vhdl",
+      "fpga"
+    ],
+    "card": "logic-families"
+  },
+  {
+    "id": "iir",
+    "term": "IIR",
+    "expansion": "Infinite impulse response",
+    "definition": "A digital filter that feeds part of its output back into its input. It gets sharp edges with less computing than an FIR filter, but usually delays some frequencies more than others.",
+    "tags": [
+      "computing",
+      "radios"
+    ],
+    "see": [
+      "fir",
+      "dsp"
+    ],
+    "card": "dsp-filters"
+  },
+  {
+    "id": "ip",
+    "term": "IP",
+    "expansion": "Internet Protocol",
+    "definition": "The addressing and delivery rules of the internet and most other computer networks. Each node of an amateur mesh network has an IP address, so ordinary network software works over it.",
+    "tags": [
+      "computing"
+    ],
+    "see": [
+      "aredn",
+      "voip"
+    ]
+  },
+  {
+    "id": "irlp",
+    "term": "IRLP",
+    "expansion": "Internet Radio Linking Project",
+    "definition": "A system that connects amateur repeaters and stations over the internet using voice over IP. You reach a node by sending its DTMF tones from your radio.",
+    "tags": [
+      "computing",
+      "operating"
+    ],
+    "card": "digital-voice-and-linking"
+  },
+  {
+    "id": "nmea",
+    "term": "NMEA",
+    "expansion": "National Marine Electronics Association",
+    "definition": "The body whose data format most GPS receivers use to report position and time. A radio or computer reads it to send its location, for example over APRS.",
+    "tags": [
+      "computing",
+      "measurement"
+    ],
+    "see": [
+      "gps",
+      "aprs"
+    ]
+  },
+  {
+    "id": "rj-45",
+    "term": "RJ-45",
+    "expansion": "Registered jack 45",
+    "definition": "The common name for the eight-contact plug and socket of Ethernet network cables. Some radios use the same connector for a microphone or a detachable control panel.",
+    "tags": [
+      "computing",
+      "components"
+    ],
+    "see": [
+      "db-25",
+      "usb"
+    ]
+  },
+  {
+    "id": "ssid",
+    "term": "SSID",
+    "expansion": "Service set identifier",
+    "definition": "The name that a Wi-Fi network broadcasts. In packet radio and APRS it means secondary station identifier, a number after the call sign, as in -9, that tells apart several stations of one operator.",
+    "tags": [
+      "computing",
+      "digital-modes"
+    ],
+    "see": [
+      "wi-fi",
+      "ax-25",
+      "aprs"
+    ]
+  },
+  {
+    "id": "vhdl",
+    "term": "VHDL",
+    "expansion": "VHSIC Hardware Description Language",
+    "definition": "A language for describing digital circuits as text, which software turns into the configuration of a chip such as an FPGA. VHSIC stands for very high speed integrated circuit.",
+    "tags": [
+      "computing",
+      "components"
+    ],
+    "see": [
+      "hdl",
+      "fpga"
+    ],
+    "card": "logic-families"
+  },
+  {
+    "id": "voip",
+    "term": "VoIP",
+    "expansion": "Voice over Internet Protocol",
+    "definition": "Sending speech over the internet as digital data. EchoLink and IRLP use it to link repeaters and stations that are too far apart to hear each other.",
+    "tags": [
+      "computing"
+    ],
+    "see": [
+      "echolink",
+      "irlp",
+      "ip"
+    ],
+    "card": "digital-voice-and-linking"
+  },
+  {
+    "id": "wi-fi",
+    "term": "Wi-Fi",
+    "definition": "Wireless computer networking by the IEEE 802.11 standards. Hams reprogram its equipment for mesh networks on nearby amateur frequencies, but may not communicate with unlicensed Wi-Fi stations.",
+    "tags": [
+      "computing"
+    ],
+    "see": [
+      "aredn",
+      "ssid",
+      "ieee"
+    ],
+    "card": "packet-aprs"
+  },
+  {
+    "id": "x-25",
+    "term": "X.25",
+    "definition": "An early standard for sending data in packets over telephone and public data networks. The amateur packet protocol AX.25 was adapted from it.",
+    "tags": [
+      "computing"
+    ],
+    "see": [
+      "ax-25"
+    ]
+  }
+]

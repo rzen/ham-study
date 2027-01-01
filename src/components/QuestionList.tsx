@@ -12,6 +12,7 @@ import { cardsFor } from './ReferenceCards';
 import { FlagButtons } from './FlagButtons';
 import { Icon } from './Icons';
 import { QuestionCard } from './QuestionCard';
+import { termsFor } from './TermsUsed';
 import { usePoolSession } from './usePoolSession';
 
 const STATUS_TEXT: Record<Status, string> = { known: 'Know it', followup: 'Need follow-up', unflagged: 'Unflagged' };
@@ -91,7 +92,7 @@ export default function QuestionList({ poolId }: { poolId: PoolId }) {
     history.replaceState(null, '', query ? `?${query}` : location.pathname);
   }, [state]);
 
-  const rows = useMemo(() => (loaded ? buildRows(loaded.data.questions, loaded.data.explanations) : []), [loaded]);
+  const rows = useMemo(() => (loaded ? buildRows(loaded.data.questions, loaded.data.explanations, loaded.data.terms) : []), [loaded]);
   // Deliberately not recomputed when the user flags a row here, so that the row
   // being worked on does not jump or vanish under them.
   const shown = useMemo(() => (session ? queryRows(rows, state, session) : []), [rows, state, syncs, session !== null]);
@@ -184,6 +185,7 @@ export default function QuestionList({ poolId }: { poolId: PoolId }) {
                   revealed
                   refLinks={(q.refs ?? []).flatMap((cite) => data.refLinks[cite] ?? [])}
                   cards={cardsFor(data, q.id)}
+                  terms={termsFor(data, q.id)}
                 />
               </div>
             </td>
@@ -225,6 +227,13 @@ export default function QuestionList({ poolId }: { poolId: PoolId }) {
             change({ figure: on.includes('figure'), rule: on.includes('rule'), noExplanation: on.includes('noExplanation') })
           }
         />
+        {state.term && (
+          <p>
+            Questions that use{' '}
+            <a class="link" href={withBase(`/glossary/#${state.term}`)}>{data.glossary[state.term]?.term ?? state.term}</a>{' '}
+            <button type="button" class="chip" onClick={() => change({ term: '' })}>Show all</button>
+          </p>
+        )}
         <div class="list-count">
           <p role="status">
             <strong>{shown.length}</strong> of {rows.length}

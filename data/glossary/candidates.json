@@ -1,0 +1,5163 @@
+{
+ "about": "Made by npm run glossary:candidates; do not edit. Counts are of questions. \"entry\" is set once the glossary has the term.",
+ "terms": [
+  {
+   "term": "RF",
+   "questions": 141,
+   "pools": {
+    "technician": 33,
+    "general": 55,
+    "extra": 53
+   },
+   "examples": [
+    {
+     "id": "T2B13",
+     "text": "Eliminate parasitic oscillations in an RF amplifier"
+    },
+    {
+     "id": "T4A03",
+     "text": "To avoid RF interference"
+    },
+    {
+     "id": "T4A05",
+     "text": "Where should an RF power meter be installed?"
+    }
+   ],
+   "note": "In E7G02, E7G07 and E7G09–E7G11 it is the feedback resistor of figure E7-3; those are excluded.",
+   "entry": "rf"
+  },
+  {
+   "term": "FCC",
+   "questions": 108,
+   "pools": {
+    "technician": 43,
+    "general": 38,
+    "extra": 27
+   },
+   "examples": [
+    {
+     "id": "T1A01",
+     "text": "The FCC begins its amateur rules by saying what"
+    },
+    {
+     "id": "T1A02",
+     "text": "The FCC"
+    },
+    {
+     "id": "T1A03",
+     "text": "What do the FCC rules state regarding the use of a phon"
+    }
+   ],
+   "entry": "fcc"
+  },
+  {
+   "term": "HF",
+   "questions": 89,
+   "pools": {
+    "technician": 15,
+    "general": 45,
+    "extra": 29
+   },
+   "examples": [
+    {
+     "id": "T1A06",
+     "text": "On which of the following HF frequencies can automatically controlle"
+    },
+    {
+     "id": "T1B01",
+     "text": "ians have only one voice segment on the HF bands: 28.300 to 28.500 MHz, on 10 mete"
+    },
+    {
+     "id": "T1B06",
+     "text": "On which HF bands does a Technician class operator"
+    }
+   ],
+   "note": "High frequency. Safe in capitals.",
+   "entry": "hf"
+  },
+  {
+   "term": "FM",
+   "questions": 80,
+   "pools": {
+    "technician": 31,
+    "general": 17,
+    "extra": 32
+   },
+   "examples": [
+    {
+     "id": "T1B04",
+     "text": "t is the national calling frequency for FM simplex (radio to radio, no repeater) o"
+    },
+    {
+     "id": "T2A02",
+     "text": "t is the national calling frequency for FM simplex operations in the 2-meter band?"
+    },
+    {
+     "id": "T2B05",
+     "text": "Which of the following would cause your FM transmission audio to drop out on voice"
+    }
+   ],
+   "entry": "fm"
+  },
+  {
+   "term": "SSB",
+   "questions": 74,
+   "pools": {
+    "technician": 18,
+    "general": 30,
+    "extra": 26
+   },
+   "examples": [
+    {
+     "id": "T1B10",
+     "text": "Where may SSB phone be used in amateur bands above 50"
+    },
+    {
+     "id": "T3A03",
+     "text": "normally used for long-distance CW and SSB contacts on the VHF and UHF bands?"
+    },
+    {
+     "id": "T4B01",
+     "text": "effect of excessive microphone gain on SSB transmissions?"
+    }
+   ],
+   "entry": "ssb"
+  },
+  {
+   "term": "VHF",
+   "questions": 68,
+   "pools": {
+    "technician": 32,
+    "general": 12,
+    "extra": 24
+   },
+   "examples": [
+    {
+     "id": "T1A11",
+     "text": "International communications on VHF bands and higher frequencies"
+    },
+    {
+     "id": "T1B02",
+     "text": "he International Space Station (ISS) on VHF bands?"
+    },
+    {
+     "id": "T1B07",
+     "text": "Which of the following VHF/UHF band segments are limited to CW only?"
+    }
+   ],
+   "entry": "vhf"
+  },
+  {
+   "term": "CW",
+   "questions": 61,
+   "pools": {
+    "technician": 17,
+    "general": 27,
+    "extra": 17
+   },
+   "examples": [
+    {
+     "id": "T1B01",
+     "text": "ers. Below 28.300 MHz, 10 meters is for CW (Morse) and digital modes, so ranges st"
+    },
+    {
+     "id": "T1B06",
+     "text": "and 15 meters, but those are limited to CW (Morse code). They have no 30-meter pri"
+    },
+    {
+     "id": "T1B07",
+     "text": "ng VHF/UHF band segments are limited to CW only?"
+    }
+   ],
+   "entry": "cw"
+  },
+  {
+   "term": "dB",
+   "questions": 58,
+   "pools": {
+    "technician": 4,
+    "general": 16,
+    "extra": 38
+   },
+   "examples": [
+    {
+     "id": "T5B09",
+     "text": "2 dB"
+    },
+    {
+     "id": "T5B10",
+     "text": "-1 dB"
+    },
+    {
+     "id": "T5B11",
+     "text": "10 dB"
+    }
+   ],
+   "entry": "db"
+  },
+  {
+   "term": "DC",
+   "questions": 56,
+   "pools": {
+    "technician": 14,
+    "general": 20,
+    "extra": 22
+   },
+   "examples": [
+    {
+     "id": "T4A03",
+     "text": "vy-gauge wires used for a transceiver’s DC power connection?"
+    },
+    {
+     "id": "T4A05",
+     "text": "it. The power supply cable carries only DC, not the transmitted signal."
+    },
+    {
+     "id": "T4A06",
+     "text": "NMEA GPS location and DC power"
+    }
+   ],
+   "entry": "dc"
+  },
+  {
+   "term": "SWR",
+   "questions": 52,
+   "pools": {
+    "technician": 20,
+    "general": 17,
+    "extra": 15
+   },
+   "examples": [
+    {
+     "id": "T3A05",
+     "text": "Increase the antenna SWR"
+    },
+    {
+     "id": "T4A02",
+     "text": "considered when selecting an accessory SWR meter?"
+    },
+    {
+     "id": "T4B01",
+     "text": "Increased SWR"
+    }
+   ],
+   "entry": "swr"
+  },
+  {
+   "term": "AC",
+   "questions": 47,
+   "pools": {
+    "technician": 12,
+    "general": 19,
+    "extra": 16
+   },
+   "examples": [
+    {
+     "id": "T5A04",
+     "text": "Alternating current (AC) keeps reversing direction. One full ba"
+    },
+    {
+     "id": "T5A11",
+     "text": "io-frequency) current alike. RF is just AC that changes direction very fast."
+    },
+    {
+     "id": "T5C12",
+     "text": "The opposition to AC current flow"
+    }
+   ],
+   "entry": "ac"
+  },
+  {
+   "term": "UHF",
+   "questions": 40,
+   "pools": {
+    "technician": 20,
+    "general": 6,
+    "extra": 14
+   },
+   "examples": [
+    {
+     "id": "T1B07",
+     "text": "Which of the following VHF/UHF band segments are limited to CW only?"
+    },
+    {
+     "id": "T2B01",
+     "text": "he purpose of the reverse function on a VHF/UHF transceiver?"
+    },
+    {
+     "id": "T2B09",
+     "text": "are simplex channels designated in the VHF/UHF band plans?"
+    }
+   ],
+   "entry": "uhf"
+  },
+  {
+   "term": "AM",
+   "questions": 26,
+   "pools": {
+    "technician": 7,
+    "general": 10,
+    "extra": 9
+   },
+   "examples": [
+    {
+     "id": "T7A08",
+     "text": "e property of it, such as its strength (AM) or its frequency (FM). The receiver re"
+    },
+    {
+     "id": "T7B02",
+     "text": "What would cause a broadcast AM or FM radio to receive an amateur radio"
+    },
+    {
+     "id": "T8A01",
+     "text": "al's strength. Single sideband (SSB) is AM with parts removed: ordinary AM sends a"
+    }
+   ],
+   "note": "Matched only in capitals. No question has a time such as \"8 AM\"; if one comes, exclude it.",
+   "entry": "am"
+  },
+  {
+   "term": "RTTY",
+   "questions": 26,
+   "pools": {
+    "technician": 1,
+    "general": 13,
+    "extra": 12
+   },
+   "examples": [
+    {
+     "id": "T4A10",
+     "text": "RTTY encoding and decoding without a compute"
+    },
+    {
+     "id": "G1A02",
+     "text": "kHz wide, and the rules authorize just RTTY and data there, plus CW, which is allow"
+    },
+    {
+     "id": "G1A03",
+     "text": "arrow 30-meter band authorizes only CW, RTTY and data, so image transmission is proh"
+    }
+   ],
+   "entry": "rtty"
+  },
+  {
+   "term": "FT8",
+   "questions": 23,
+   "pools": {
+    "technician": 6,
+    "general": 9,
+    "extra": 8
+   },
+   "examples": [
+    {
+     "id": "T1B05",
+     "text": "authorized to use digital modes such as FT8?"
+    },
+    {
+     "id": "T2C08",
+     "text": "FT8"
+    },
+    {
+     "id": "T4A04",
+     "text": "n a station configured to operate using FT8?"
+    }
+   ],
+   "entry": "ft8"
+  },
+  {
+   "term": "PEP",
+   "questions": 20,
+   "pools": {
+    "technician": 3,
+    "general": 12,
+    "extra": 5
+   },
+   "examples": [
+    {
+     "id": "T1B11",
+     "text": "ters), Technicians are limited to 200 W PEP. PEP, peak envelope power, is the trans"
+    },
+    {
+     "id": "T1B12",
+     "text": "e same maximum as everyone else: 1500 W PEP, apart from certain bands and places wi"
+    },
+    {
+     "id": "T0C11",
+     "text": "The difference between the PEP and the average power output of a trans"
+    }
+   ],
+   "entry": "pep"
+  },
+  {
+   "term": "CQ",
+   "questions": 15,
+   "pools": {
+    "technician": 6,
+    "general": 8,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "T2A04",
+     "text": "Say \"CQ\" three times, then the other station's"
+    },
+    {
+     "id": "T2A05",
+     "text": "should you respond to a station calling CQ?"
+    },
+    {
+     "id": "T2A06",
+     "text": "Repeat “CQ” a few times, followed by “this is,” an"
+    }
+   ],
+   "note": "Always the call. Safe.",
+   "entry": "cq"
+  },
+  {
+   "term": "VE",
+   "questions": 15,
+   "pools": {
+    "general": 3,
+    "extra": 12
+   },
+   "examples": [
+    {
+     "id": "G1D02",
+     "text": "for their own license. A General class VE may administer the Technician exam only"
+    },
+    {
+     "id": "G1D04",
+     "text": "Three VEs, General or higher."
+    },
+    {
+     "id": "G1D08",
+     "text": ". A non-US citizen can be an accredited VE if they hold an FCC-granted amateur lic"
+    }
+   ],
+   "note": "Volunteer examiner, not the Canadian call sign prefix.",
+   "entry": "ve"
+  },
+  {
+   "term": "IF",
+   "questions": 14,
+   "pools": {
+    "general": 4,
+    "extra": 10
+   },
+   "examples": [
+    {
+     "id": "G4A01",
+     "text": "s one very narrow slice of the audio or IF passband. A carrier, such as someone tu"
+    },
+    {
+     "id": "G7C01",
+     "text": "IF amplifier"
+    },
+    {
+     "id": "G8B01",
+     "text": "equencies to an intermediate frequency (IF)?"
+    }
+   ],
+   "note": "Matched only in capitals, so \"if\" is safe.",
+   "entry": "if"
+  },
+  {
+   "term": "MUF",
+   "questions": 13,
+   "pools": {
+    "general": 7,
+    "extra": 6
+   },
+   "examples": [
+    {
+     "id": "G3B02",
+     "text": "What factors affect the MUF?"
+    },
+    {
+     "id": "G3B03",
+     "text": "Just below the MUF"
+    },
+    {
+     "id": "G3B05",
+     "text": "radio waves with frequencies below the MUF and above the LUF?"
+    }
+   ],
+   "entry": "muf"
+  },
+  {
+   "term": "PACTOR",
+   "questions": 13,
+   "pools": {
+    "technician": 1,
+    "general": 5,
+    "extra": 7
+   },
+   "examples": [
+    {
+     "id": "T8D05",
+     "text": "g the number of packets transmitted via PACTOR during a specific time interval"
+    },
+    {
+     "id": "G1C07",
+     "text": "as has been done for CLOVER, G-TOR and PacTOR. No FCC type approval, experimental lic"
+    },
+    {
+     "id": "G2E03",
+     "text": "t from other signals interfering with a PACTOR or VARA transmission?"
+    }
+   ],
+   "entry": "pactor"
+  },
+  {
+   "term": "USB",
+   "questions": 13,
+   "pools": {
+    "technician": 1,
+    "general": 8,
+    "extra": 4
+   },
+   "examples": [
+    {
+     "id": "T8A06",
+     "text": "ters, VHF and UHF, uses upper sideband (USB). Both stations must use the same sideb"
+    },
+    {
+     "id": "G1C03",
+     "text": "amateur radio stations transmitting on USB frequencies in the 60-meter band?"
+    },
+    {
+     "id": "G2A01",
+     "text": "the carrier frequency: upper sideband (USB) above it, lower sideband (LSB) below i"
+    }
+   ],
+   "entry": "usb"
+  },
+  {
+   "term": "ARRL",
+   "questions": 11,
+   "pools": {
+    "technician": 6,
+    "general": 2,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "T1A02",
+     "text": "ARRL"
+    },
+    {
+     "id": "T1A10",
+     "text": "A written recommendation by the local ARRL Emergency Coordinator"
+    },
+    {
+     "id": "T1C10",
+     "text": "or/station license grant appears on the ARRL website"
+    }
+   ],
+   "entry": "arrl"
+  },
+  {
+   "term": "DMR",
+   "questions": 11,
+   "pools": {
+    "technician": 7,
+    "general": 1,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "T2B12",
+     "text": "What is the digital color code used on DMR repeater systems?"
+    },
+    {
+     "id": "T2B14",
+     "text": "An identifier used by DMR to organize radio traffic so that those"
+    },
+    {
+     "id": "T4B07",
+     "text": "What is a DMR “code plug”?"
+    }
+   ],
+   "entry": "dmr"
+  },
+  {
+   "term": "DX",
+   "questions": 11,
+   "pools": {
+    "technician": 3,
+    "general": 5,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "T2B09",
+     "text": "For working DX only"
+    },
+    {
+     "id": "T8C07",
+     "text": "A technique employed to “spot” DX stations via the internet"
+    },
+    {
+     "id": "T8C08",
+     "text": "in real time of the frequency of active DX stations"
+    }
+   ],
+   "note": "Distance, or a distant station. \"DXpedition\" and \"DXers\" are words of their own and do not match.",
+   "entry": "dx"
+  },
+  {
+   "term": "PSK",
+   "questions": 11,
+   "pools": {
+    "technician": 4,
+    "general": 2,
+    "extra": 5
+   },
+   "examples": [
+    {
+     "id": "T8A01",
+     "text": "Phase shift keying (PSK)"
+    },
+    {
+     "id": "T8A02",
+     "text": "PSK"
+    },
+    {
+     "id": "T8A04",
+     "text": "PSK"
+    }
+   ],
+   "note": "Also the first part of PSK31 and QPSK, which are entries of their own: longer words never match a shorter term.",
+   "entry": "psk"
+  },
+  {
+   "term": "PSK31",
+   "questions": 11,
+   "pools": {
+    "technician": 2,
+    "general": 5,
+    "extra": 4
+   },
+   "examples": [
+    {
+     "id": "T2C08",
+     "text": "PSK31"
+    },
+    {
+     "id": "T8D06",
+     "text": "carry information, as with a Morse key. PSK31 is a well-known narrow ham mode that us"
+    },
+    {
+     "id": "G2E08",
+     "text": "rtion of the band. Narrow modes such as PSK31, RTTY and FT8 are found there. The freq"
+    }
+   ],
+   "entry": "psk31"
+  },
+  {
+   "term": "RLC",
+   "questions": 11,
+   "pools": {
+    "extra": 11
+   },
+   "examples": [
+    {
+     "id": "E5A01",
+     "text": "e voltage across reactances in a series RLC circuit to be higher than the voltage a"
+    },
+    {
+     "id": "E5A02",
+     "text": "What is the resonant frequency of an RLC circuit if R is 22 ohms, L is 50 microh"
+    },
+    {
+     "id": "E5A03",
+     "text": "magnitude of the impedance of a series RLC circuit at resonance?"
+    }
+   ],
+   "note": "Resistor-inductor-capacitor.",
+   "entry": "rlc"
+  },
+  {
+   "term": "op-amp",
+   "questions": 11,
+   "pools": {
+    "extra": 11
+   },
+   "examples": [
+    {
+     "id": "E6C07",
+     "text": "A resistor connected to an op-amp output that prevents signals from excee"
+    },
+    {
+     "id": "E6E06",
+     "text": "high input impedance describe an ideal op-amp."
+    },
+    {
+     "id": "E7A10",
+     "text": "inputs and corresponding outputs for an op-amp"
+    }
+   ],
+   "note": "Use caseInsensitive, and \"operational amplifier\" as the expansion, which is not matched.",
+   "entry": "op-amp"
+  },
+  {
+   "term": "FET",
+   "questions": 10,
+   "pools": {
+    "technician": 4,
+    "general": 1,
+    "extra": 5
+   },
+   "examples": [
+    {
+     "id": "T6B05",
+     "text": "The field-effect transistor (FET) names its three terminals gate, drain"
+    },
+    {
+     "id": "T6B08",
+     "text": "What does the abbreviation FET stand for?"
+    },
+    {
+     "id": "T6B09",
+     "text": "r way. Source, drain and gate belong to FETs; base belongs to bipolar transistors."
+    }
+   ],
+   "entry": "fet"
+  },
+  {
+   "term": "ITU",
+   "questions": 10,
+   "pools": {
+    "technician": 3,
+    "general": 5,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "T1D01",
+     "text": "International Telecommunication Union (ITU) that it objects to such communications"
+    },
+    {
+     "id": "T1D06",
+     "text": "International Telecommunications Union (ITU) maintains a list of words that are not"
+    },
+    {
+     "id": "T1F04",
+     "text": "Any language recognized by the ITU"
+    }
+   ],
+   "entry": "itu"
+  },
+  {
+   "term": "RACES",
+   "questions": 10,
+   "pools": {
+    "technician": 6,
+    "general": 2,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "T1A10",
+     "text": "Radio Amateur Civil Emergency Service (RACES) Station?"
+    },
+    {
+     "id": "T2C01",
+     "text": "When operating under RACES rules"
+    },
+    {
+     "id": "T2C04",
+     "text": "What is RACES?"
+    }
+   ],
+   "entry": "races"
+  },
+  {
+   "term": "RMS",
+   "questions": 10,
+   "pools": {
+    "general": 9,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "G1C11",
+     "text": "RMS output from the transmitter"
+    },
+    {
+     "id": "G2E13",
+     "text": "A Winlink Remote Message Server (RMS) is the station that passes messages be"
+    },
+    {
+     "id": "G5B06",
+     "text": "the crest of the signal, so it uses the RMS voltage of that cycle. Peak is half of"
+    }
+   ],
+   "entry": "rms"
+  },
+  {
+   "term": "BW",
+   "questions": 9,
+   "pools": {
+    "general": 1,
+    "extra": 8
+   },
+   "examples": [
+    {
+     "id": "G8B06",
+     "text": "requency). Carson's rule estimates it: BW ; deviation ; highest modulating freque"
+    },
+    {
+     "id": "E4B08",
+     "text": "be found from the frequency response: BW Here is the resonant frequency and"
+    },
+    {
+     "id": "E4C06",
+     "text": "loor is a power ratio expressed in dB. BW ; BW Hz ; Hz ; dB Use 10 log, not 20"
+    }
+   ],
+   "entry": "bw"
+  },
+  {
+   "term": "EME",
+   "questions": 9,
+   "pools": {
+    "technician": 1,
+    "general": 1,
+    "extra": 7
+   },
+   "examples": [
+    {
+     "id": "T1E10",
+     "text": "Earth-Moon-Earth (EME) communication"
+    },
+    {
+     "id": "G2E02",
+     "text": "w signal-to-noise digital mode used for EME (moonbounce)"
+    },
+    {
+     "id": "E2D03",
+     "text": "following digital modes is designed for EME communications?"
+    }
+   ],
+   "entry": "eme"
+  },
+  {
+   "term": "LED",
+   "questions": 9,
+   "pools": {
+    "technician": 4,
+    "general": 1,
+    "extra": 4
+   },
+   "examples": [
+    {
+     "id": "T6B01",
+     "text": "ttky and germanium diodes, and more for LEDs. It is normal, not a fault."
+    },
+    {
+     "id": "T6B07",
+     "text": "What causes a light-emitting diode (LED) to emit light?"
+    },
+    {
+     "id": "T6C07",
+     "text": "g out, so it is a light emitting diode (LED). Here it shows that the power supply i"
+    }
+   ],
+   "entry": "led"
+  },
+  {
+   "term": "PM",
+   "questions": 9,
+   "pools": {
+    "technician": 3,
+    "extra": 6
+   },
+   "examples": [
+    {
+     "id": "T8A02",
+     "text": "FM or PM"
+    },
+    {
+     "id": "T8A03",
+     "text": "PM"
+    },
+    {
+     "id": "T8A04",
+     "text": "FM or PM"
+    }
+   ],
+   "note": "Phase modulation everywhere; no times of day.",
+   "entry": "pm"
+  },
+  {
+   "term": "SDR",
+   "questions": 9,
+   "pools": {
+    "technician": 2,
+    "general": 3,
+    "extra": 4
+   },
+   "examples": [
+    {
+     "id": "T1E10",
+     "text": "A software defined radio (SDR)"
+    },
+    {
+     "id": "T8B12",
+     "text": "thers on the downlink using an internet SDR receiver"
+    },
+    {
+     "id": "G7C09",
+     "text": "RF signals that software-defined radio (SDR) equipment uses for modulation and demo"
+    }
+   ],
+   "entry": "sdr"
+  },
+  {
+   "term": "VEC",
+   "questions": 9,
+   "pools": {
+    "general": 1,
+    "extra": 8
+   },
+   "examples": [
+    {
+     "id": "G1D07",
+     "text": "ed by a Volunteer Examiner Coordinator (VEC), an organization that has an agreement"
+    },
+    {
+     "id": "E1E01",
+     "text": "do the Part 97 rules state that VEs and VECs may be reimbursed?"
+    },
+    {
+     "id": "E1E02",
+     "text": "The VECs"
+    }
+   ],
+   "entry": "vec"
+  },
+  {
+   "term": "AFSK",
+   "questions": 8,
+   "pools": {
+    "technician": 1,
+    "general": 4,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "T4A10",
+     "text": "FT8 digital communications via AFSK using a smartphone connected to the int"
+    },
+    {
+     "id": "G2E01",
+     "text": "ally used when sending RTTY signals via AFSK with an SSB transmitter?"
+    },
+    {
+     "id": "G2E05",
+     "text": ", FT4, or FT8 digital signal when using AFSK?"
+    }
+   ],
+   "entry": "afsk"
+  },
+  {
+   "term": "APRS",
+   "questions": 8,
+   "pools": {
+    "technician": 3,
+    "extra": 5
+   },
+   "examples": [
+    {
+     "id": "T2B03",
+     "text": "A system of repeaters linked by APRS"
+    },
+    {
+     "id": "T8D03",
+     "text": "What kind of data can be transmitted by APRS?"
+    },
+    {
+     "id": "T8D05",
+     "text": "h of the following is an application of APRS?"
+    }
+   ],
+   "entry": "aprs"
+  },
+  {
+   "term": "FSK",
+   "questions": 8,
+   "pools": {
+    "general": 4,
+    "extra": 4
+   },
+   "examples": [
+    {
+     "id": "G2E14",
+     "text": "g if you cannot decode an RTTY or other FSK signal even though it is apparently tun"
+    },
+    {
+     "id": "G8A01",
+     "text": "How is direct binary FSK modulation generated?"
+    },
+    {
+     "id": "G8A09",
+     "text": "That is 8-tone frequency shift keying (8-FSK). The tones are only 6.25 Hz apart, so"
+    }
+   ],
+   "entry": "fsk"
+  },
+  {
+   "term": "LSB",
+   "questions": 8,
+   "pools": {
+    "general": 5,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "G2A01",
+     "text": "ideband (USB) above it, lower sideband (LSB) below it. Both ends of a contact must"
+    },
+    {
+     "id": "G2E01",
+     "text": "LSB"
+    },
+    {
+     "id": "G2E05",
+     "text": "LSB"
+    }
+   ],
+   "entry": "lsb"
+  },
+  {
+   "term": "CTCSS",
+   "questions": 7,
+   "pools": {
+    "technician": 7
+   },
+   "examples": [
+    {
+     "id": "T2B02",
+     "text": "CTCSS"
+    },
+    {
+     "id": "T2B04",
+     "text": "You are using the wrong CTCSS tone"
+    },
+    {
+     "id": "T2B06",
+     "text": "CTCSS"
+    }
+   ],
+   "entry": "ctcss"
+  },
+  {
+   "term": "ERP",
+   "questions": 7,
+   "pools": {
+    "general": 1,
+    "extra": 6
+   },
+   "examples": [
+    {
+     "id": "G1C04",
+     "text": "is stated as effective radiated power (ERP), which counts the gain of your antenna"
+    },
+    {
+     "id": "E1B04",
+     "text": "ir Missions) with the repeater system's ERP, call sign, and six-character grid loca"
+    },
+    {
+     "id": "E2A08",
+     "text": "Why should effective radiated power (ERP) be limited to a satellite that uses a"
+    }
+   ],
+   "entry": "erp"
+  },
+  {
+   "term": "MMIC",
+   "questions": 7,
+   "pools": {
+    "general": 2,
+    "extra": 5
+   },
+   "examples": [
+    {
+     "id": "G6B02",
+     "text": "What is meant by the term MMIC?"
+    },
+    {
+     "id": "G6B06",
+     "text": "MMIC"
+    },
+    {
+     "id": "E6E03",
+     "text": "est frequency of operation when used in MMICs?"
+    }
+   ],
+   "entry": "mmic"
+  },
+  {
+   "term": "SSTV",
+   "questions": 7,
+   "pools": {
+    "general": 1,
+    "extra": 6
+   },
+   "examples": [
+    {
+     "id": "G2B08",
+     "text": "Only SSTV contacts"
+    },
+    {
+     "id": "E2A07",
+     "text": "SSB and SSTV"
+    },
+    {
+     "id": "E2B04",
+     "text": "How is color information sent in analog SSTV?"
+    }
+   ],
+   "entry": "sstv"
+  },
+  {
+   "term": "dBd",
+   "questions": 7,
+   "pools": {
+    "general": 3,
+    "extra": 4
+   },
+   "examples": [
+    {
+     "id": "G1C04",
+     "text": "ipole is assumed to have a gain of 1 (0 dBd), so it needs no paperwork. With any ot"
+    },
+    {
+     "id": "G9C04",
+     "text": "a gain in dBi compare to gain stated in dBd for the same antenna?"
+    },
+    {
+     "id": "G9C07",
+     "text": "mparing with a dipole describes gain in dBd instead."
+    }
+   ],
+   "entry": "dbd"
+  },
+  {
+   "term": "dBm",
+   "questions": 7,
+   "pools": {
+    "general": 1,
+    "extra": 6
+   },
+   "examples": [
+    {
+     "id": "G8A14",
+     "text": "s to work properly. For example, if −90 dBm arrives and the receiver needs at least"
+    },
+    {
+     "id": "E4C05",
+     "text": "hat does a receiver noise floor of -174 dBm represent?"
+    },
+    {
+     "id": "E4D10",
+     "text": "oes a third-order intercept level of 40 dBm mean with respect to receiver performan"
+    }
+   ],
+   "entry": "dbm"
+  },
+  {
+   "term": "DSP",
+   "questions": 6,
+   "pools": {
+    "general": 2,
+    "extra": 4
+   },
+   "examples": [
+    {
+     "id": "G7C06",
+     "text": "vantage of a digital signal processing (DSP) filter compared to an analog filter?"
+    },
+    {
+     "id": "G0A09",
+     "text": "eceiver with digital signal processing (DSP) noise reduction"
+    },
+    {
+     "id": "E4E01",
+     "text": "Any nearby signal passing through the DSP system will overwhelm the desired signa"
+    }
+   ],
+   "entry": "dsp"
+  },
+  {
+   "term": "DTMF",
+   "questions": 6,
+   "pools": {
+    "technician": 5,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "T2B02",
+     "text": "DTMF"
+    },
+    {
+     "id": "T2B06",
+     "text": "DTMF"
+    },
+    {
+     "id": "T2B07",
+     "text": "Program your radio with the DTMF tone used by the talkgroup"
+    }
+   ],
+   "entry": "dtmf"
+  },
+  {
+   "term": "FAA",
+   "questions": 6,
+   "pools": {
+    "technician": 1,
+    "general": 1,
+    "extra": 4
+   },
+   "examples": [
+    {
+     "id": "T0B11",
+     "text": "FAA tower lighting regulations"
+    },
+    {
+     "id": "G1B01",
+     "text": "t without requiring notification to the FAA and registration with the FCC?"
+    },
+    {
+     "id": "E1B04",
+     "text": "File an FAA NOTAM (Notice to Air Missions) with the"
+    }
+   ],
+   "entry": "faa"
+  },
+  {
+   "term": "GPS",
+   "questions": 6,
+   "pools": {
+    "technician": 2,
+    "general": 1,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "T4A06",
+     "text": "NMEA GPS location and DC power"
+    },
+    {
+     "id": "T8D03",
+     "text": "GPS position data"
+    },
+    {
+     "id": "G2E07",
+     "text": "ync the clock over the internet or from GPS. No special hardware modem is needed; a"
+    }
+   ],
+   "entry": "gps"
+  },
+  {
+   "term": "IC",
+   "questions": 6,
+   "pools": {
+    "technician": 3,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "T6C06",
+     "text": "Regulator IC"
+    },
+    {
+     "id": "T6C07",
+     "text": "Regulator IC"
+    },
+    {
+     "id": "T6D09",
+     "text": "An integrated circuit (IC, or chip) has many transistors, diodes,"
+    }
+   ],
+   "note": "Integrated circuit everywhere, not \"in charge\". Safe.",
+   "entry": "ic"
+  },
+  {
+   "term": "LC",
+   "questions": 6,
+   "pools": {
+    "general": 3,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "G5A01",
+     "text": "acitive reactance are equal in a series LC circuit?"
+    },
+    {
+     "id": "G5A12",
+     "text": "What occurs in an LC circuit at resonance?"
+    },
+    {
+     "id": "G7B09",
+     "text": "What determines the frequency of an LC oscillator?"
+    }
+   ],
+   "note": "Inductor-capacitor. Inside a formula it is L times C, and does not match.",
+   "entry": "lc"
+  },
+  {
+   "term": "LUF",
+   "questions": 6,
+   "pools": {
+    "general": 6
+   },
+   "examples": [
+    {
+     "id": "G3B03",
+     "text": "Just above the LUF"
+    },
+    {
+     "id": "G3B05",
+     "text": "frequencies below the MUF and above the LUF?"
+    },
+    {
+     "id": "G3B06",
+     "text": "radio waves with frequencies below the LUF?"
+    }
+   ],
+   "entry": "luf"
+  },
+  {
+   "term": "MF",
+   "questions": 6,
+   "pools": {
+    "general": 3,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "G1A01",
+     "text": "On which HF and/or MF amateur bands are there portions where"
+    },
+    {
+     "id": "G3C10",
+     "text": "Short distance MF or HF propagation at high elevation ang"
+    },
+    {
+     "id": "G9D09",
+     "text": "Directional receiving for MF and low HF bands"
+    }
+   ],
+   "note": "Medium frequency. The unit mF is different in case.",
+   "entry": "mf"
+  },
+  {
+   "term": "MPE",
+   "questions": 6,
+   "pools": {
+    "general": 2,
+    "extra": 4
+   },
+   "examples": [
+    {
+     "id": "G0A05",
+     "text": "ighbors to operate above the controlled MPE limits"
+    },
+    {
+     "id": "G0A11",
+     "text": "Make sure that MPE limits are not exceeded in occupied are"
+    },
+    {
+     "id": "E0A02",
+     "text": "ontrolled maximum permissible exposure (MPE) limits"
+    }
+   ],
+   "entry": "mpe"
+  },
+  {
+   "term": "WSPR",
+   "questions": 6,
+   "pools": {
+    "technician": 1,
+    "general": 2,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "T8D10",
+     "text": "off the Moon), propagation beacons (the WSPR mode, which shows where your signal is"
+    },
+    {
+     "id": "G8C02",
+     "text": "WSPR"
+    },
+    {
+     "id": "G8C16",
+     "text": "WSPR, MFSK16, and EasyPAL"
+    }
+   ],
+   "entry": "wspr"
+  },
+  {
+   "term": "Wi-Fi",
+   "questions": 6,
+   "pools": {
+    "technician": 2,
+    "general": 2,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "T8D01",
+     "text": "nds data in bundles, IEEE 802.11 is the Wi-Fi standard, and FT8 is a popular weak-sig"
+    },
+    {
+     "id": "T8D12",
+     "text": "eur-radio data network using commercial Wi-Fi equipment with modified firmware"
+    },
+    {
+     "id": "G1E07",
+     "text": "r station communicate with non-licensed Wi-Fi stations?"
+    }
+   ],
+   "entry": "wi-fi"
+  },
+  {
+   "term": "dBi",
+   "questions": 6,
+   "pools": {
+    "general": 1,
+    "extra": 5
+   },
+   "examples": [
+    {
+     "id": "G9C04",
+     "text": "How does antenna gain in dBi compare to gain stated in dBd for the s"
+    },
+    {
+     "id": "E4D12",
+     "text": "(+40 dBm), a system antenna gain of 10 dBi, a cable loss of 3 dB, a path loss of 1"
+    },
+    {
+     "id": "E4D13",
+     "text": "(+40 dBm), a transmit antenna gain of 6 dBi, a receive antenna gain of 3 dBi, and a"
+    }
+   ],
+   "entry": "dbi"
+  },
+  {
+   "term": "modem",
+   "questions": 6,
+   "pools": {
+    "general": 3,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "G2E02",
+     "text": "VARA is a software modem: a digital protocol that turns data int"
+    },
+    {
+     "id": "G2E07",
+     "text": "A special hardware modem"
+    },
+    {
+     "id": "G2E13",
+     "text": "eway. A Terminal Node Controller is the modem used for packet radio, not a server."
+    }
+   ],
+   "note": "Lower case. Use caseInsensitive.",
+   "entry": "modem"
+  },
+  {
+   "term": "ALC",
+   "questions": 5,
+   "pools": {
+    "general": 4,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "G2A12",
+     "text": "ontrol is typically adjusted for proper ALC setting on a single sideband transceive"
+    },
+    {
+     "id": "G4A05",
+     "text": "Why is automatic level control (ALC) used with an RF power amplifier?"
+    },
+    {
+     "id": "G4A11",
+     "text": "Why should the ALC system be inactive when transmitting AF"
+    }
+   ],
+   "entry": "alc"
+  },
+  {
+   "term": "ASCII",
+   "questions": 5,
+   "pools": {
+    "extra": 5
+   },
+   "examples": [
+    {
+     "id": "E8C07",
+     "text": "a 4,800-Hz frequency shift, 9,600-baud ASCII FM transmission?"
+    },
+    {
+     "id": "E8C09",
+     "text": "Extended ASCII"
+    },
+    {
+     "id": "E8D06",
+     "text": "e advantage of including parity bits in ASCII characters?"
+    }
+   ],
+   "entry": "ascii"
+  },
+  {
+   "term": "BNC",
+   "questions": 5,
+   "pools": {
+    "technician": 2,
+    "general": 3
+   },
+   "examples": [
+    {
+     "id": "T9B01",
+     "text": "BNC"
+    },
+    {
+     "id": "T9B07",
+     "text": "the twist-and-lock bayonet style is the BNC."
+    },
+    {
+     "id": "G6B04",
+     "text": "y limit for low SWR operation of 50-ohm BNC connectors?"
+    }
+   ],
+   "entry": "bnc"
+  },
+  {
+   "term": "CSCE",
+   "questions": 5,
+   "pools": {
+    "technician": 2,
+    "general": 2,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "T1A05",
+     "text": "he certificate you get at the exam (the CSCE) only shows that you passed. It is not"
+    },
+    {
+     "id": "T1C10",
+     "text": "f Successful Completion of Examination (CSCE)"
+    },
+    {
+     "id": "G1D03",
+     "text": "f Successful Completion of Examination (CSCE) for General class privileges?"
+    }
+   ],
+   "entry": "csce"
+  },
+  {
+   "term": "FT4",
+   "questions": 5,
+   "pools": {
+    "general": 2,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "G2E05",
+     "text": "is the standard sideband for JT65, JT9, FT4, or FT8 digital signal when using AFSK?"
+    },
+    {
+     "id": "G8C16",
+     "text": "FT8, FT4, and FST4"
+    },
+    {
+     "id": "E2D02",
+     "text": "al-to-noise ratio when using the FT8 or FT4 modes in a VHF contest?"
+    }
+   ],
+   "entry": "ft4"
+  },
+  {
+   "term": "MFSK16",
+   "questions": 5,
+   "pools": {
+    "general": 2,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "G8C02",
+     "text": "MFSK16"
+    },
+    {
+     "id": "G8C16",
+     "text": "WSPR, MFSK16, and EasyPAL"
+    },
+    {
+     "id": "E2E05",
+     "text": "MFSK16"
+    }
+   ],
+   "note": "MFSK, 16 tones. Make it and MFSK32 forms of one MFSK entry, or separate entries.",
+   "entry": "mfsk16"
+  },
+  {
+   "term": "MOSFET",
+   "questions": 5,
+   "pools": {
+    "general": 1,
+    "extra": 4
+   },
+   "examples": [
+    {
+     "id": "G6A09",
+     "text": "Which of the following describes MOSFET construction?"
+    },
+    {
+     "id": "E6A05",
+     "text": "ctrode insulated by a thin oxide layer (MOSFET). In both cases almost no DC gate curre"
+    },
+    {
+     "id": "E6A10",
+     "text": "matic symbol for an N-channel dual-gate MOSFET?"
+    }
+   ],
+   "entry": "mosfet"
+  },
+  {
+   "term": "PL-259",
+   "questions": 5,
+   "pools": {
+    "technician": 3,
+    "general": 2
+   },
+   "examples": [
+    {
+     "id": "T9B01",
+     "text": "PL259"
+    },
+    {
+     "id": "T9B06",
+     "text": "PL-259"
+    },
+    {
+     "id": "T9B07",
+     "text": "Which of the following is true of PL-259 type coax connectors?"
+    }
+   ],
+   "entry": "pl-259"
+  },
+  {
+   "term": "PN",
+   "questions": 5,
+   "pools": {
+    "extra": 5
+   },
+   "examples": [
+    {
+     "id": "E6A03",
+     "text": "Why does a PN-junction diode not conduct current when reverse"
+    },
+    {
+     "id": "E6A07",
+     "text": "e-emitter junction of a transistor is a PN diode. A silicon junction begins to con"
+    },
+    {
+     "id": "E6B04",
+     "text": "A reverse-biased PN junction behaves like a capacitor: the"
+    }
+   ],
+   "note": "The p-n junction, not pseudo-noise.",
+   "entry": "pn"
+  },
+  {
+   "term": "QAM",
+   "questions": 5,
+   "pools": {
+    "extra": 5
+   },
+   "examples": [
+    {
+     "id": "E2B07",
+     "text": "QAM and QPSK"
+    },
+    {
+     "id": "E2D07",
+     "text": "QAM"
+    },
+    {
+     "id": "E2D09",
+     "text": "QAM"
+    }
+   ],
+   "entry": "qam"
+  },
+  {
+   "term": "AGC",
+   "questions": 4,
+   "pools": {
+    "technician": 1,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "T4B06",
+     "text": "The AGC or limiter"
+    },
+    {
+     "id": "E4D06",
+     "text": "ing. It overloads a stage or drives the AGC to reduce gain, so weak signals fade or"
+    },
+    {
+     "id": "E4D07",
+     "text": "Switch from fast AGC to slow AGC"
+    }
+   ],
+   "entry": "agc"
+  },
+  {
+   "term": "AMSAT",
+   "questions": 4,
+   "pools": {
+    "technician": 2,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "T1E02",
+     "text": "eur Extra Class operator who is also an AMSAT member"
+    },
+    {
+     "id": "T8B11",
+     "text": "ho has received the encryption key from AMSAT"
+    },
+    {
+     "id": "E1D10",
+     "text": "Any amateur station approved by AMSAT"
+    }
+   ],
+   "entry": "amsat"
+  },
+  {
+   "term": "AMTOR",
+   "questions": 4,
+   "pools": {
+    "technician": 1,
+    "general": 1,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "T2C08",
+     "text": "AMTOR"
+    },
+    {
+     "id": "G8C07",
+     "text": "AMTOR"
+    },
+    {
+     "id": "E2D07",
+     "text": "AMTOR"
+    }
+   ],
+   "entry": "amtor"
+  },
+  {
+   "term": "AREDN",
+   "questions": 4,
+   "pools": {
+    "technician": 1,
+    "general": 1,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "T8D12",
+     "text": "quencies shared with the amateur bands. AREDN is one well-known project."
+    },
+    {
+     "id": "G2E11",
+     "text": "n Amateur Radio Emergency Data Network (AREDN) mesh network?"
+    },
+    {
+     "id": "E2B09",
+     "text": "AREDN"
+    }
+   ],
+   "entry": "aredn"
+  },
+  {
+   "term": "ARES",
+   "questions": 4,
+   "pools": {
+    "technician": 4
+   },
+   "examples": [
+    {
+     "id": "T1A10",
+     "text": "in the Amateur Radio Emergency Service (ARES)"
+    },
+    {
+     "id": "T2C01",
+     "text": "When operating under ARES rules"
+    },
+    {
+     "id": "T2C06",
+     "text": "is the Amateur Radio Emergency Service (ARES)?"
+    }
+   ],
+   "entry": "ares"
+  },
+  {
+   "term": "ARQ",
+   "questions": 4,
+   "pools": {
+    "technician": 1,
+    "general": 2,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "T8D11",
+     "text": "What is the role of ARQ in a transmission system?"
+    },
+    {
+     "id": "G8C05",
+     "text": "In an ARQ mode, what is meant by a NAK response t"
+    },
+    {
+     "id": "G8C06",
+     "text": "ive transmission attempts when using an ARQ mode?"
+    }
+   ],
+   "entry": "arq"
+  },
+  {
+   "term": "CMOS",
+   "questions": 4,
+   "pools": {
+    "general": 1,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "G6B03",
+     "text": "ich of the following is an advantage of CMOS integrated circuits compared to TTL int"
+    },
+    {
+     "id": "E6C04",
+     "text": "ch less expensive devices than standard CMOS"
+    },
+    {
+     "id": "E6C05",
+     "text": "CMOS"
+    }
+   ],
+   "entry": "cmos"
+  },
+  {
+   "term": "D-STAR",
+   "questions": 4,
+   "pools": {
+    "technician": 3,
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "T2B06",
+     "text": "D-STAR"
+    },
+    {
+     "id": "T4B11",
+     "text": "the following must be programmed into a D-STAR digital transceiver before transmitting"
+    },
+    {
+     "id": "T8C09",
+     "text": "D-STAR"
+    }
+   ],
+   "entry": "d-star"
+  },
+  {
+   "term": "DAC",
+   "questions": 4,
+   "pools": {
+    "extra": 4
+   },
+   "examples": [
+    {
+     "id": "E7F07",
+     "text": "alog and digital is the job of ADCs and DACs."
+    },
+    {
+     "id": "E7H09",
+     "text": "onverts that phase to an amplitude, the DAC turns it into a voltage, and the low-pa"
+    },
+    {
+     "id": "E7H10",
+     "text": "the amplitude for that instant, and the DAC converts it to a voltage. Stepping thro"
+    }
+   ],
+   "entry": "dac"
+  },
+  {
+   "term": "EchoLink",
+   "questions": 4,
+   "pools": {
+    "technician": 3,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "T8C07",
+     "text": "do ham linking systems such as IRLP and EchoLink."
+    },
+    {
+     "id": "T8C09",
+     "text": "EchoLink"
+    },
+    {
+     "id": "T8C10",
+     "text": "What is required before using the EchoLink system?"
+    }
+   ],
+   "entry": "echolink"
+  },
+  {
+   "term": "IRLP",
+   "questions": 4,
+   "pools": {
+    "technician": 4
+   },
+   "examples": [
+    {
+     "id": "T8C06",
+     "text": "cess to Internet Radio Linking Project (IRLP) nodes accomplished?"
+    },
+    {
+     "id": "T8C07",
+     "text": ", and so do ham linking systems such as IRLP and EchoLink."
+    },
+    {
+     "id": "T8C08",
+     "text": "is the Internet Radio Linking Project (IRLP)?"
+    }
+   ],
+   "entry": "irlp"
+  },
+  {
+   "term": "JT65",
+   "questions": 4,
+   "pools": {
+    "general": 1,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "G2E05",
+     "text": "What is the standard sideband for JT65, JT9, FT4, or FT8 digital signal when u"
+    },
+    {
+     "id": "E2D05",
+     "text": "What is the characteristic of the JT65 mode?"
+    },
+    {
+     "id": "E2D09",
+     "text": "What type of modulation is used by JT65?"
+    }
+   ],
+   "entry": "jt65"
+  },
+  {
+   "term": "LO",
+   "questions": 4,
+   "pools": {
+    "general": 2,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "G8B01",
+     "text": "ith a signal from the local oscillator (LO) and produces their sum and difference"
+    },
+    {
+     "id": "G8B11",
+     "text": "bination of a mixer’s Local Oscillator (LO) and RF input frequencies is found in t"
+    },
+    {
+     "id": "E2A03",
+     "text": "sponder that is the difference, down ; LO ; up . Because the uplink frequency is"
+    }
+   ],
+   "note": "Local oscillator. Safe in capitals.",
+   "entry": "lo"
+  },
+  {
+   "term": "NAND",
+   "questions": 4,
+   "pools": {
+    "general": 1,
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "G7B03",
+     "text": "ly when both inputs are high would be a NAND (NOT-AND) gate."
+    },
+    {
+     "id": "E6C08",
+     "text": "-3, which is the schematic symbol for a NAND gate?"
+    },
+    {
+     "id": "E6C10",
+     "text": "rcle (OR), and symbol 2 is the D-shaped NAND."
+    }
+   ],
+   "entry": "nand"
+  },
+  {
+   "term": "QSL",
+   "questions": 4,
+   "pools": {
+    "technician": 1,
+    "general": 2,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "T2B11",
+     "text": "QSL"
+    },
+    {
+     "id": "G2C09",
+     "text": "What does the Q signal “QSL” mean?"
+    },
+    {
+     "id": "G2D09",
+     "text": "Send a QSL card to the stations worked, or QSL via"
+    }
+   ],
+   "entry": "qsl"
+  },
+  {
+   "term": "QSO",
+   "questions": 4,
+   "pools": {
+    "technician": 1,
+    "general": 1,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "T2A08",
+     "text": "A shortened form of the term “Contest QSO”"
+    },
+    {
+     "id": "G2B01",
+     "text": "QSOs in progress have priority"
+    },
+    {
+     "id": "E2A08",
+     "text": "To avoid interfering with terrestrial QSOs"
+    }
+   ],
+   "entry": "qso"
+  },
+  {
+   "term": "S21",
+   "questions": 4,
+   "pools": {
+    "extra": 4
+   },
+   "examples": [
+    {
+     "id": "E4B03",
+     "text": "S21"
+    },
+    {
+     "id": "E4B04",
+     "text": "S21"
+    },
+    {
+     "id": "E4B07",
+     "text": "he port where the signal is applied. So S21 is measured at port 2 with port 1 drive"
+    }
+   ],
+   "entry": "s21"
+  },
+  {
+   "term": "VF",
+   "questions": 4,
+   "pools": {
+    "extra": 4
+   },
+   "examples": [
+    {
+     "id": "E9F01",
+     "text": "th how fast light travels in a vacuum: VF ; line It is a number below 1. For exa"
+    },
+    {
+     "id": "E9F02",
+     "text": "lls that space sets its speed. Ideally VF ; r , where r is the dielectric const"
+    },
+    {
+     "id": "E9F03",
+     "text": "physical length free-space length ; VF ."
+    }
+   ],
+   "entry": "vf"
+  },
+  {
+   "term": "VFO",
+   "questions": 4,
+   "pools": {
+    "technician": 2,
+    "general": 1,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "T4B02",
+     "text": "The keypad or VFO knob"
+    },
+    {
+     "id": "T7A11",
+     "text": "n of the Variable Frequency Oscillator (VFO) circuit in a transceiver?"
+    },
+    {
+     "id": "G4A12",
+     "text": "of the following is a common use of the dual-VFO feature on a transceiver?"
+    }
+   ],
+   "entry": "vfo"
+  },
+  {
+   "term": "ADC",
+   "questions": 3,
+   "pools": {
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "E7F07",
+     "text": "etween analog and digital is the job of ADCs and DACs."
+    },
+    {
+     "id": "E7F10",
+     "text": "An ADC can correctly represent only frequencie"
+    },
+    {
+     "id": "E7F11",
+     "text": "The ADC cannot register changes much smaller th"
+    }
+   ],
+   "entry": "adc"
+  },
+  {
+   "term": "CEPT",
+   "questions": 3,
+   "pools": {
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "E1C04",
+     "text": "IARP: the Americas. CEPT: mostly Europe."
+    },
+    {
+     "id": "E1C06",
+     "text": "in order to operate in accordance with CEPT rules in foreign countries where permit"
+    },
+    {
+     "id": "E1C11",
+     "text": "CEPT"
+    }
+   ],
+   "entry": "cept"
+  },
+  {
+   "term": "DDS",
+   "questions": 3,
+   "pools": {
+    "general": 1,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "G7C05",
+     "text": "ristic of a direct digital synthesizer (DDS)?"
+    },
+    {
+     "id": "E7H10",
+     "text": "table of a direct digital synthesizer (DDS)?"
+    },
+    {
+     "id": "E7H11",
+     "text": "A DDS works with a finite number of phase and"
+    }
+   ],
+   "entry": "dds"
+  },
+  {
+   "term": "DIP",
+   "questions": 3,
+   "pools": {
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "E6E02",
+     "text": "DIP"
+    },
+    {
+     "id": "E6E11",
+     "text": "What is a characteristic of DIP packaging used for integrated circuits?"
+    },
+    {
+     "id": "E6E12",
+     "text": "Why are DIP through-hole package ICs not typically"
+    }
+   ],
+   "entry": "dip"
+  },
+  {
+   "term": "DSB",
+   "questions": 3,
+   "pools": {
+    "general": 2,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "G2E01",
+     "text": "DSB"
+    },
+    {
+     "id": "G2E05",
+     "text": "DSB"
+    },
+    {
+     "id": "E7E04",
+     "text": "Use a product detector with a DSB signal"
+    }
+   ],
+   "entry": "dsb"
+  },
+  {
+   "term": "EIRP",
+   "questions": 3,
+   "pools": {
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "E1A07",
+     "text": "1 watt EIRP (equivalent isotropic radiated power)"
+    },
+    {
+     "id": "E1A09",
+     "text": "1 watt EIRP (equivalent isotropic radiated power)"
+    },
+    {
+     "id": "E9A07",
+     "text": "the effective isotropic radiated power (EIRP) of a repeater station with 200 watts t"
+    }
+   ],
+   "entry": "eirp"
+  },
+  {
+   "term": "IARU",
+   "questions": 3,
+   "pools": {
+    "technician": 1,
+    "general": 2
+   },
+   "examples": [
+    {
+     "id": "T1D01",
+     "text": "the International Amateur Radio Union (IARU)"
+    },
+    {
+     "id": "G1B08",
+     "text": "messages for non-licensed people. UN or IARU membership plays no part."
+    },
+    {
+     "id": "G1E10",
+     "text": ", 15, 12 and 10 meters, are used by the NCDXF/IARU International Beacon Project. Beacons a"
+    }
+   ],
+   "entry": "iaru"
+  },
+  {
+   "term": "IEEE",
+   "questions": 3,
+   "pools": {
+    "technician": 1,
+    "general": 1,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "T8D01",
+     "text": "IEEE 802.11"
+    },
+    {
+     "id": "G1B11",
+     "text": "The IEEE"
+    },
+    {
+     "id": "E1F11",
+     "text": "electrical safety as well as having met IEEE standard 14.101(B)"
+    }
+   ],
+   "entry": "ieee"
+  },
+  {
+   "term": "JFET",
+   "questions": 3,
+   "pools": {
+    "general": 1,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "G6A09",
+     "text": "m a reverse-biased junction describes a JFET instead. The thin layer is also why MOS"
+    },
+    {
+     "id": "E6A05",
+     "text": "te is either a reverse-biased junction (JFET) or a metal electrode insulated by a th"
+    },
+    {
+     "id": "E6A11",
+     "text": "the arrow pointing in, is the N-channel JFET. Symbols with a gap between gate and ch"
+    }
+   ],
+   "entry": "jfet"
+  },
+  {
+   "term": "MSK144",
+   "questions": 3,
+   "pools": {
+    "general": 1,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "G8C07",
+     "text": "MSK144"
+    },
+    {
+     "id": "E2D01",
+     "text": "MSK144"
+    },
+    {
+     "id": "E2D03",
+     "text": "MSK144"
+    }
+   ],
+   "entry": "msk144"
+  },
+  {
+   "term": "NAK",
+   "questions": 3,
+   "pools": {
+    "general": 2,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "G2E09",
+     "text": "Send a NAK code"
+    },
+    {
+     "id": "G8C05",
+     "text": "In an ARQ mode, what is meant by a NAK response to a transmitted packet?"
+    },
+    {
+     "id": "E2D11",
+     "text": "By packet ACK/NAK relay"
+    }
+   ],
+   "entry": "nak"
+  },
+  {
+   "term": "NPN",
+   "questions": 3,
+   "pools": {
+    "technician": 1,
+    "general": 1,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "T6B04",
+     "text": "f three semiconductor regions, arranged N-P-N or P-N-P. A semiconductor is a material"
+    },
+    {
+     "id": "G7A11",
+     "text": "ich symbol in figure G7-1 represents an NPN junction transistor?"
+    },
+    {
+     "id": "E6A07",
+     "text": "the following indicates that a silicon NPN junction transistor is biased on?"
+    }
+   ],
+   "entry": "npn"
+  },
+  {
+   "term": "NTSC",
+   "questions": 3,
+   "pools": {
+    "technician": 1,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "T8D04",
+     "text": "What is meant by the term \"NTSC?\""
+    },
+    {
+     "id": "E2B02",
+     "text": "y horizontal lines make up a fast-scan (NTSC) television frame?"
+    },
+    {
+     "id": "E2B03",
+     "text": "nning pattern generated in a fast-scan (NTSC) television system?"
+    }
+   ],
+   "entry": "ntsc"
+  },
+  {
+   "term": "NVIS",
+   "questions": 3,
+   "pools": {
+    "general": 2,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "G3C10",
+     "text": "hat is near vertical incidence skywave (NVIS) propagation?"
+    },
+    {
+     "id": "G9D01",
+     "text": "e as a near vertical incidence skywave (NVIS) antenna for short-skip communications"
+    },
+    {
+     "id": "E3C03",
+     "text": "NVIS"
+    }
+   ],
+   "entry": "nvis"
+  },
+  {
+   "term": "OET",
+   "questions": 3,
+   "pools": {
+    "technician": 1,
+    "general": 2
+   },
+   "examples": [
+    {
+     "id": "T0C06",
+     "text": "By calculation based on FCC OET Bulletin 65"
+    },
+    {
+     "id": "G0A03",
+     "text": "By calculation based on FCC OET Bulletin 65"
+    },
+    {
+     "id": "G0A06",
+     "text": "osure evaluation in accordance with FCC OET Bulletin 65"
+    }
+   ],
+   "entry": "oet"
+  },
+  {
+   "term": "OFDM",
+   "questions": 3,
+   "pools": {
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "E2B07",
+     "text": "data over many closely spaced carriers (OFDM), and each carrier is modulated with QP"
+    },
+    {
+     "id": "E8B07",
+     "text": "ogonal frequency-division multiplexing (OFDM) is a technique used for which types of"
+    },
+    {
+     "id": "E8B08",
+     "text": "ogonal frequency-division multiplexing (OFDM)?"
+    }
+   ],
+   "entry": "ofdm"
+  },
+  {
+   "term": "PIN",
+   "questions": 3,
+   "pools": {
+    "extra": 3
+   },
+   "examples": [
+    {
+     "id": "E6B05",
+     "text": "What characteristic of a PIN diode makes it useful as an RF switch?"
+    },
+    {
+     "id": "E6B08",
+     "text": "PIN junction"
+    },
+    {
+     "id": "E6B11",
+     "text": "trol the attenuation of RF signals by a PIN diode?"
+    }
+   ],
+   "note": "The diode, p-type/intrinsic/n-type; a \"pin\" of a chip is lower case.",
+   "entry": "pin"
+  },
+  {
+   "term": "PRB-1",
+   "questions": 3,
+   "pools": {
+    "general": 1,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "G1B06",
+     "text": "This is the FCC policy known as PRB-1. State and local governments may regula"
+    },
+    {
+     "id": "E1B07",
+     "text": "To what type of regulations does PRB-1 apply?"
+    },
+    {
+     "id": "E1B11",
+     "text": "What does PRB-1 require of state and local regulations"
+    }
+   ],
+   "entry": "prb-1"
+  },
+  {
+   "term": "QPSK",
+   "questions": 3,
+   "pools": {
+    "general": 1,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "G8A12",
+     "text": "What is QPSK modulation?"
+    },
+    {
+     "id": "E2B07",
+     "text": "QAM and QPSK"
+    },
+    {
+     "id": "E8C13",
+     "text": "y the constellation diagram of a QAM or QPSK signal?"
+    }
+   ],
+   "entry": "qpsk"
+  },
+  {
+   "term": "QRL",
+   "questions": 3,
+   "pools": {
+    "general": 3
+   },
+   "examples": [
+    {
+     "id": "G2B06",
+     "text": "Send “QRL?” on CW, followed by your call sign; or"
+    },
+    {
+     "id": "G2C04",
+     "text": "What does the Q signal “QRL?” mean?"
+    },
+    {
+     "id": "G2E10",
+     "text": "Send QRL in Morse code"
+    }
+   ],
+   "entry": "qrl"
+  },
+  {
+   "term": "QSY",
+   "questions": 3,
+   "pools": {
+    "technician": 2,
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "T2A09",
+     "text": "“QSY” followed by your call sign"
+    },
+    {
+     "id": "T2B11",
+     "text": "QSY"
+    },
+    {
+     "id": "G2B06",
+     "text": "Send “QSY” on CW or if using phone, announce “the"
+    }
+   ],
+   "entry": "qsy"
+  },
+  {
+   "term": "UV",
+   "questions": 3,
+   "pools": {
+    "technician": 1,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "T7C10",
+     "text": "Sunlight contains ultraviolet (UV) light, which over months and years mak"
+    },
+    {
+     "id": "E3C02",
+     "text": "Higher levels of solar UV radiation"
+    },
+    {
+     "id": "E3C10",
+     "text": "UV emissions at 304 angstroms, correlated"
+    }
+   ],
+   "entry": "uv"
+  },
+  {
+   "term": "VAC",
+   "questions": 3,
+   "pools": {
+    "general": 2,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "G5C06",
+     "text": "mary and a 1500-turn secondary when 120 VAC is applied to the primary?"
+    },
+    {
+     "id": "G0B01",
+     "text": "h wire or wires in a four-conductor 240 VAC circuit should be attached to fuses or"
+    },
+    {
+     "id": "E6F08",
+     "text": "h solid-state circuits that control 120 VAC circuits?"
+    }
+   ],
+   "entry": "vac"
+  },
+  {
+   "term": "VARA",
+   "questions": 3,
+   "pools": {
+    "general": 3
+   },
+   "examples": [
+    {
+     "id": "G2E02",
+     "text": "What is VARA?"
+    },
+    {
+     "id": "G2E03",
+     "text": "er signals interfering with a PACTOR or VARA transmission?"
+    },
+    {
+     "id": "G2E12",
+     "text": "dio as well as modes such as PACTOR and VARA. The exam counts all these descriptions"
+    }
+   ],
+   "entry": "vara"
+  },
+  {
+   "term": "VDC",
+   "questions": 3,
+   "pools": {
+    "general": 3
+   },
+   "examples": [
+    {
+     "id": "G4E09",
+     "text": "0.02 VDC"
+    },
+    {
+     "id": "G5B03",
+     "text": "of electrical power are consumed if 400 VDC is supplied to an 800-ohm load?"
+    },
+    {
+     "id": "G5B04",
+     "text": "f electrical power are consumed by a 12 VDC light bulb that draws 0.2 amperes?"
+    }
+   ],
+   "entry": "vdc"
+  },
+  {
+   "term": "VOX",
+   "questions": 3,
+   "pools": {
+    "general": 2,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "G2A10",
+     "text": "of the following statements is true of VOX operation versus PTT operation?"
+    },
+    {
+     "id": "G4A10",
+     "text": "different function, called break-in or VOX."
+    },
+    {
+     "id": "E2C12",
+     "text": "Anti-VOX"
+    }
+   ],
+   "entry": "vox"
+  },
+  {
+   "term": "WSJT-X",
+   "questions": 3,
+   "pools": {
+    "technician": 1,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "T8D10",
+     "text": "pported by digital mode software in the WSJT-X software suite?"
+    },
+    {
+     "id": "E2E02",
+     "text": "Which of the following synchronizes WSJT-X digital mode transmit/receive timing?"
+    },
+    {
+     "id": "E2E07",
+     "text": "as the difference, although in practice WSJT-X can also average JT65 transmissions. Ne"
+    }
+   ],
+   "entry": "wsjt-x"
+  },
+  {
+   "term": "balun",
+   "questions": 3,
+   "pools": {
+    "general": 1,
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "G4C02",
+     "text": "Not using a balun or line isolator to feed balanced anten"
+    },
+    {
+     "id": "E9C05",
+     "text": "so one feed arrangement, usually with a balun near 4:1, works on all of them. Feeding"
+    },
+    {
+     "id": "E9C09",
+     "text": "length of open-wire line connected to a balun and coaxial feed line"
+    }
+   ],
+   "note": "Lower case. Use caseInsensitive for the start of a sentence.",
+   "entry": "balun"
+  },
+  {
+   "term": "codec",
+   "questions": 3,
+   "pools": {
+    "technician": 3
+   },
+   "examples": [
+    {
+     "id": "T2B12",
+     "text": "A code which identifies the specific CODEC being used so that the repeater can pro"
+    },
+    {
+     "id": "T4B07",
+     "text": "A Coder-Decoder (CODEC) that converts analog voice data to DMR"
+    },
+    {
+     "id": "T4B11",
+     "text": "The codec type being used"
+    }
+   ],
+   "note": "Also written CODEC: use caseInsensitive.",
+   "entry": "codec"
+  },
+  {
+   "term": "ACK",
+   "questions": 2,
+   "pools": {
+    "general": 1,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "G8C05",
+     "text": "station checks each packet and replies. ACK (acknowledge) means it arrived intact."
+    },
+    {
+     "id": "E2D11",
+     "text": "By packet ACK/NAK relay"
+    }
+   ],
+   "entry": "ack"
+  },
+  {
+   "term": "AF",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E4B10",
+     "text": "Modulate the transmitter using two AF signals having non-harmonically related"
+    },
+    {
+     "id": "E7H06",
+     "text": "Wide-band AF and RF power amplification"
+    }
+   ],
+   "entry": "af"
+  },
+  {
+   "term": "AG",
+   "questions": 2,
+   "pools": {
+    "general": 2
+   },
+   "examples": [
+    {
+     "id": "G1D03",
+     "text": "60 meters included. You do have to add AG after your call sign until the upgrade"
+    },
+    {
+     "id": "G1D06",
+     "text": "st a Technician licensee identify with “AG” after their call sign?"
+    }
+   ],
+   "note": "Added to a call sign by new Generals. Not silver or \"antigravity\".",
+   "entry": "ag"
+  },
+  {
+   "term": "AWG",
+   "questions": 2,
+   "pools": {
+    "general": 2
+   },
+   "examples": [
+    {
+     "id": "G0B02",
+     "text": "AWG number 20"
+    },
+    {
+     "id": "G0B03",
+     "text": "opriate to use with a circuit that uses AWG number 14 wiring?"
+    }
+   ],
+   "entry": "awg"
+  },
+  {
+   "term": "AX.25",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E2D07",
+     "text": "AX.25"
+    },
+    {
+     "id": "E2D08",
+     "text": "no single recipient to acknowledge it. AX.25's Unnumbered Information (UI) frame does"
+    }
+   ],
+   "entry": "ax-25"
+  },
+  {
+   "term": "BJT",
+   "questions": 2,
+   "pools": {
+    "technician": 2
+   },
+   "examples": [
+    {
+     "id": "T6B05",
+     "text": "FET: gate, drain, source. BJT: base, collector, emitter."
+    },
+    {
+     "id": "T6B12",
+     "text": "BJT = EBC."
+    }
+   ],
+   "entry": "bjt"
+  },
+  {
+   "term": "BK",
+   "questions": 2,
+   "pools": {
+    "general": 2
+   },
+   "examples": [
+    {
+     "id": "G2C01",
+     "text": "g stations send the Morse code prosign “BK”"
+    },
+    {
+     "id": "G2C08",
+     "text": "BK"
+    }
+   ],
+   "note": "Prosign.",
+   "entry": "bk"
+  },
+  {
+   "term": "CME",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E3C01",
+     "text": "Flare = fast blackout; CME = delayed storm."
+    },
+    {
+     "id": "E3C12",
+     "text": "nd higher, not HF noise. In practice, a CME impact more typically shows up as a geo"
+    }
+   ],
+   "entry": "cme"
+  },
+  {
+   "term": "DRM",
+   "questions": 2,
+   "pools": {
+    "technician": 1,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "T8A03",
+     "text": "DRM"
+    },
+    {
+     "id": "E2B09",
+     "text": "SSTV using the Digital Radio Mondiale (DRM) protocol?"
+    }
+   ],
+   "entry": "drm"
+  },
+  {
+   "term": "FDM",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E8B10",
+     "text": "hat is frequency division multiplexing (FDM)?"
+    },
+    {
+     "id": "E8B11",
+     "text": "TDM shares time; FDM shares frequency."
+    }
+   ],
+   "entry": "fdm"
+  },
+  {
+   "term": "FEMA",
+   "questions": 2,
+   "pools": {
+    "technician": 2
+   },
+   "examples": [
+    {
+     "id": "T2C01",
+     "text": "When operating under FEMA rules"
+    },
+    {
+     "id": "T2C09",
+     "text": "Yes, but only when part of a FEMA emergency plan"
+    }
+   ],
+   "entry": "fema"
+  },
+  {
+   "term": "FST4",
+   "questions": 2,
+   "pools": {
+    "general": 1,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "G8C16",
+     "text": "FT8, FT4, and FST4"
+    },
+    {
+     "id": "E2E04",
+     "text": "the following is characteristic of the FST4 mode?"
+    }
+   ],
+   "entry": "fst4"
+  },
+  {
+   "term": "GaAs",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E6A01",
+     "text": "Gallium arsenide (GaAs) lets electrons move through it much fa"
+    },
+    {
+     "id": "E6E01",
+     "text": "Why is gallium arsenide (GaAs) useful for semiconductor devices opera"
+    }
+   ],
+   "entry": "gaas"
+  },
+  {
+   "term": "IARP",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E1C04",
+     "text": "What is an IARP?"
+    },
+    {
+     "id": "E1C11",
+     "text": "IARP"
+    }
+   ],
+   "entry": "iarp"
+  },
+  {
+   "term": "IMD",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E8D08",
+     "text": "Intermodulation Distortion (IMD)"
+    },
+    {
+     "id": "E8D09",
+     "text": "hat is considered an acceptable maximum IMD level for an idling PSK signal?"
+    }
+   ],
+   "entry": "imd"
+  },
+  {
+   "term": "KN",
+   "questions": 2,
+   "pools": {
+    "general": 2
+   },
+   "examples": [
+    {
+     "id": "G2C03",
+     "text": "does it mean when a CW operator sends “KN” at the end of a transmission?"
+    },
+    {
+     "id": "G2C08",
+     "text": "KN"
+    }
+   ],
+   "note": "Prosign.",
+   "entry": "kn"
+  },
+  {
+   "term": "LEO",
+   "questions": 2,
+   "pools": {
+    "technician": 1,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "T8B10",
+     "text": "What does the term LEO mean in reference to communication sate"
+    },
+    {
+     "id": "E2A10",
+     "text": "LEO"
+    }
+   ],
+   "entry": "leo"
+  },
+  {
+   "term": "MDS",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E4C07",
+     "text": "What does the MDS of a receiver represent?"
+    },
+    {
+     "id": "E4D12",
+     "text": "; dB ; dB ; dBm Minimum needed is the MDS plus the required SNR: dBm ; dB ; dBm"
+    }
+   ],
+   "entry": "mds"
+  },
+  {
+   "term": "NASA",
+   "questions": 2,
+   "pools": {
+    "technician": 2
+   },
+   "examples": [
+    {
+     "id": "T1B02",
+     "text": "a General class or higher license, and NASA approval"
+    },
+    {
+     "id": "T1D04",
+     "text": "pacecraft and its ground stations (with NASA's prior approval), any music that happens"
+    }
+   ],
+   "entry": "nasa"
+  },
+  {
+   "term": "NEC",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E2C02",
+     "text": "NEC"
+    },
+    {
+     "id": "E9B09",
+     "text": "odeling programs such as those based on NEC use the Method of Moments. It turns the"
+    }
+   ],
+   "note": "Two meanings: the National Electrical Code, and the Numerical Electromagnetics Code for modelling antennas (E2C02, E9B09). Give both.",
+   "entry": "nec"
+  },
+  {
+   "term": "NOR",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E6C10",
+     "text": "-3, which is the schematic symbol for a NOR gate?"
+    },
+    {
+     "id": "E7A09",
+     "text": "n is performed by a two-input exclusive NOR gate?"
+    }
+   ],
+   "entry": "nor"
+  },
+  {
+   "term": "NP0",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E7H07",
+     "text": "Use NP0 capacitors"
+    },
+    {
+     "id": "E7H08",
+     "text": "NP0 capacitors"
+    }
+   ],
+   "entry": "np0"
+  },
+  {
+   "term": "PLL",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E7H06",
+     "text": "A PLL can lock a VCO to multiples of a refere"
+    },
+    {
+     "id": "E7H09",
+     "text": "smooths the steps and removes images. A PLL synthesizer instead steers an oscillato"
+    }
+   ],
+   "entry": "pll"
+  },
+  {
+   "term": "PNP",
+   "questions": 2,
+   "pools": {
+    "technician": 1,
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "T6B04",
+     "text": "emiconductor regions, arranged N-P-N or P-N-P. A semiconductor is a material, such as"
+    },
+    {
+     "id": "G7A11",
+     "text": "away from the base, which means NPN. A PNP transistor's arrow points inward."
+    }
+   ],
+   "entry": "pnp"
+  },
+  {
+   "term": "PTT",
+   "questions": 2,
+   "pools": {
+    "technician": 1,
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "T7A07",
+     "text": "What is the function of a transceiver’s PTT input?"
+    },
+    {
+     "id": "G2A10",
+     "text": "tements is true of VOX operation versus PTT operation?"
+    }
+   ],
+   "entry": "ptt"
+  },
+  {
+   "term": "Q65",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E2D03",
+     "text": "Q65"
+    },
+    {
+     "id": "E2E07",
+     "text": "How does Q65 differ from JT65?"
+    }
+   ],
+   "entry": "q65"
+  },
+  {
+   "term": "QRM",
+   "questions": 2,
+   "pools": {
+    "technician": 1,
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "T2B10",
+     "text": "QRM"
+    },
+    {
+     "id": "G2C10",
+     "text": "such as lightning crashes. Its neighbor QRM means interference from other stations."
+    }
+   ],
+   "entry": "qrm"
+  },
+  {
+   "term": "QRN",
+   "questions": 2,
+   "pools": {
+    "technician": 1,
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "T2B10",
+     "text": "QRN"
+    },
+    {
+     "id": "G2C10",
+     "text": "What does the Q signal “QRN” mean?"
+    }
+   ],
+   "entry": "qrn"
+  },
+  {
+   "term": "QRZ",
+   "questions": 2,
+   "pools": {
+    "technician": 1,
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "T2B11",
+     "text": "QRZ"
+    },
+    {
+     "id": "G2A08",
+     "text": "Say “QRZ” several times, followed by your call s"
+    }
+   ],
+   "entry": "qrz"
+  },
+  {
+   "term": "QTC",
+   "questions": 2,
+   "pools": {
+    "technician": 1,
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "T2A06",
+     "text": "Say “QTC,” followed by “this is” and your call s"
+    },
+    {
+     "id": "G2D05",
+     "text": "Say “QTC” followed by “this is” and your call si"
+    }
+   ],
+   "entry": "qtc"
+  },
+  {
+   "term": "RC",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E5B01",
+     "text": "e time required for the capacitor in an RC circuit to be charged to 63.2% of the a"
+    },
+    {
+     "id": "E7A06",
+     "text": "te, it stays there for a time set by an RC network, and then returns by itself. Th"
+    }
+   ],
+   "note": "Resistor-capacitor, as in RC circuit; not remote control.",
+   "entry": "rc"
+  },
+  {
+   "term": "RIT",
+   "questions": 2,
+   "pools": {
+    "technician": 1,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "T4B06",
+     "text": "The RIT or Clarifier"
+    },
+    {
+     "id": "E4C14",
+     "text": "m your transmit frequency is the job of RIT or split operation."
+    }
+   ],
+   "entry": "rit"
+  },
+  {
+   "term": "RST",
+   "questions": 2,
+   "pools": {
+    "general": 1,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "G2C07",
+     "text": "what does a “C” mean when added to the RST report?"
+    },
+    {
+     "id": "E2D02",
+     "text": "RST report"
+    }
+   ],
+   "entry": "rst"
+  },
+  {
+   "term": "S11",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E4B03",
+     "text": "S11"
+    },
+    {
+     "id": "E4B04",
+     "text": "S11"
+    }
+   ],
+   "entry": "s11"
+  },
+  {
+   "term": "S12",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E4B03",
+     "text": "S12"
+    },
+    {
+     "id": "E4B04",
+     "text": "S12"
+    }
+   ],
+   "entry": "s12"
+  },
+  {
+   "term": "S22",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E4B03",
+     "text": "S22"
+    },
+    {
+     "id": "E4B04",
+     "text": "S22"
+    }
+   ],
+   "entry": "s22"
+  },
+  {
+   "term": "SNR",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E2D02",
+     "text": "even in ordinary contacts; they report SNR in dB."
+    },
+    {
+     "id": "E4D12",
+     "text": "mum needed is the MDS plus the required SNR: dBm ; dB ; dBm Margin ; dBm ; dBm ;"
+    }
+   ],
+   "entry": "snr"
+  },
+  {
+   "term": "TEP",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E3B01",
+     "text": "Where is transequatorial propagation (TEP) most likely to occur?"
+    },
+    {
+     "id": "E3B02",
+     "text": "TEP uses two successive F-region refraction"
+    }
+   ],
+   "entry": "tep"
+  },
+  {
+   "term": "TTL",
+   "questions": 2,
+   "pools": {
+    "general": 1,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "G6B03",
+     "text": "of CMOS integrated circuits compared to TTL integrated circuits?"
+    },
+    {
+     "id": "E6C05",
+     "text": "Schottky TTL"
+    }
+   ],
+   "entry": "ttl"
+  },
+  {
+   "term": "UL",
+   "questions": 2,
+   "pools": {
+    "technician": 1,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "T0B11",
+     "text": "UL recommended practices"
+    },
+    {
+     "id": "E1F11",
+     "text": "is no drive-level output requirement or UL/IEEE listing."
+    }
+   ],
+   "entry": "ul"
+  },
+  {
+   "term": "ULS",
+   "questions": 2,
+   "pools": {
+    "technician": 2
+   },
+   "examples": [
+    {
+     "id": "T1A05",
+     "text": "The license appears in the FCC ULS database"
+    },
+    {
+     "id": "T1C10",
+     "text": "appearing in the FCC license database (ULS). Once your call sign is there, you can"
+    }
+   ],
+   "entry": "uls"
+  },
+  {
+   "term": "USPS",
+   "questions": 2,
+   "pools": {
+    "technician": 1,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "T1A04",
+     "text": "USPS First-Class Mail from the FCC"
+    },
+    {
+     "id": "E2C01",
+     "text": "/ followed by the USPS two-letter abbreviation for the state i"
+    }
+   ],
+   "entry": "usps"
+  },
+  {
+   "term": "UTC",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E1C03",
+     "text": "with the Utilities Technology Council (UTC) before operating on the 2200-meter or"
+    },
+    {
+     "id": "E1C07",
+     "text": "nform the Utilities Technology Council (UTC) of their call sign and coordinates of"
+    }
+   ],
+   "note": "In E1C03 and E1C07 it is the Utilities Technology Council, NOT Coordinated Universal Time. Give both.",
+   "entry": "utc"
+  },
+  {
+   "term": "VCO",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E7H03",
+     "text": "mpares a voltage-controlled oscillator (VCO), often through a frequency divider, wi"
+    },
+    {
+     "id": "E7H06",
+     "text": "A PLL can lock a VCO to multiples of a reference frequency;"
+    }
+   ],
+   "entry": "vco"
+  },
+  {
+   "term": "WPM",
+   "questions": 2,
+   "pools": {
+    "general": 1,
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "G2C05",
+     "text": "At the standard calling speed of 10 wpm"
+    },
+    {
+     "id": "E8C05",
+     "text": "What is the approximate bandwidth of a 13-WPM International Morse Code transmission?"
+    }
+   ],
+   "note": "Also written \"wpm\": use forms, or caseInsensitive.",
+   "entry": "wpm"
+  },
+  {
+   "term": "XOR",
+   "questions": 2,
+   "pools": {
+    "extra": 2
+   },
+   "examples": [
+    {
+     "id": "E7A03",
+     "text": "An XOR gate"
+    },
+    {
+     "id": "E7A09",
+     "text": "1 for exactly one high input describes XOR, the usual trap."
+    }
+   ],
+   "entry": "xor"
+  },
+  {
+   "term": "ADIF",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2C02",
+     "text": "ADIF"
+    }
+   ],
+   "entry": "adif"
+  },
+  {
+   "term": "ALE",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2E12",
+     "text": "How do ALE stations establish contact?"
+    }
+   ],
+   "note": "Automatic link establishment. Only in capitals.",
+   "entry": "ale"
+  },
+  {
+   "term": "ANF",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E4E01",
+     "text": "r when using an automatic notch filter (ANF) to remove interfering carriers while r"
+    }
+   ],
+   "entry": "anf"
+  },
+  {
+   "term": "AR",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G2C08",
+     "text": "AR"
+    }
+   ],
+   "note": "Prosign, only in G2C08. Word it as \"end of message\".",
+   "entry": "ar"
+  },
+  {
+   "term": "ARLD",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2C02",
+     "text": "ARLD"
+    }
+   ],
+   "entry": "arld"
+  },
+  {
+   "term": "BGA",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E6E02",
+     "text": "BGA"
+    }
+   ],
+   "entry": "bga"
+  },
+  {
+   "term": "BPSK31",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G8A06",
+     "text": "bandwidth is approximately the same as BPSK31"
+    }
+   ],
+   "entry": "bpsk31"
+  },
+  {
+   "term": "BiCMOS",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E6C04",
+     "text": "ich of the following is an advantage of BiCMOS logic?"
+    }
+   ],
+   "entry": "bicmos"
+  },
+  {
+   "term": "C0G",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E7H08",
+     "text": "NP0 (also called C0G) capacitors have a temperature coeffici"
+    }
+   ],
+   "entry": "c0g"
+  },
+  {
+   "term": "C4FM",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2D11",
+     "text": "By C4FM repeaters"
+    }
+   ],
+   "entry": "c4fm"
+  },
+  {
+   "term": "CB",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G2A08",
+     "text": "ks who is calling you, and “Breaker” is CB slang."
+    }
+   ],
+   "entry": "cb"
+  },
+  {
+   "term": "CDMA",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2B09",
+     "text": "CDMA"
+    }
+   ],
+   "entry": "cdma"
+  },
+  {
+   "term": "CLOVER",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G1C07",
+     "text": "blicly documented, as has been done for CLOVER, G-TOR and PacTOR. No FCC type approval"
+    }
+   ],
+   "note": "A digital mode (G1C07), in capitals though it is a name, not an abbreviation.",
+   "entry": "clover"
+  },
+  {
+   "term": "DB-25",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T9B06",
+     "text": "DB-25"
+    }
+   ],
+   "entry": "db-25"
+  },
+  {
+   "term": "DCS",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T2B04",
+     "text": "You are using the wrong DCS code"
+    }
+   ],
+   "entry": "dcs"
+  },
+  {
+   "term": "DE",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G1B07",
+     "text": "veryday tools of ham radio, such as CQ, DE, 73 or Q signals. What the rules forbid"
+    }
+   ],
+   "note": "CW for \"from\" (G1B07). Only in capitals.",
+   "entry": "de"
+  },
+  {
+   "term": "DF",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E9H08",
+     "text": "It modifies the pattern of a DF antenna to provide a null in only one d"
+    }
+   ],
+   "note": "Direction finding.",
+   "entry": "df"
+  },
+  {
+   "term": "DVB-T",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2B07",
+     "text": "ulation are used for amateur television DVB-T signals?"
+    }
+   ],
+   "entry": "dvb-t"
+  },
+  {
+   "term": "ECL",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E6C05",
+     "text": "ECL"
+    }
+   ],
+   "entry": "ecl"
+  },
+  {
+   "term": "EPA",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E1B06",
+     "text": "Environmental Impact Statement with the EPA before construction begins"
+    }
+   ],
+   "entry": "epa"
+  },
+  {
+   "term": "EasyPAL",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G8C16",
+     "text": "WSPR, MFSK16, and EasyPAL"
+    }
+   ],
+   "entry": "easypal"
+  },
+  {
+   "term": "FEC",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G8C10",
+     "text": "How does forward error correction (FEC) allow the receiver to correct data err"
+    }
+   ],
+   "entry": "fec"
+  },
+  {
+   "term": "FFT",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E7F07",
+     "text": "to the frequencies that make it up. The FFT is an efficient algorithm that takes sa"
+    }
+   ],
+   "entry": "fft"
+  },
+  {
+   "term": "FIGS",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E8D10",
+     "text": "on, so two special characters, LTRS and FIGS, switch the meaning of the codes that f"
+    }
+   ]
+  },
+  {
+   "term": "FIR",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E7F12",
+     "text": "erally true of Finite Impulse Response (FIR) filters?"
+    }
+   ],
+   "entry": "fir"
+  },
+  {
+   "term": "FPGA",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E6C09",
+     "text": "ion of a field-programmable gate array (FPGA)?"
+    }
+   ],
+   "entry": "fpga"
+  },
+  {
+   "term": "G-TOR",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G1C07",
+     "text": "ocumented, as has been done for CLOVER, G-TOR and PacTOR. No FCC type approval, exper"
+    }
+   ],
+   "entry": "g-tor"
+  },
+  {
+   "term": "G5RV",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E9C09",
+     "text": "Which of the following describes a G5RV antenna?"
+    }
+   ],
+   "entry": "g5rv"
+  },
+  {
+   "term": "GFCI",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G0B05",
+     "text": "use a ground fault circuit interrupter (GFCI) to disconnect AC power?"
+    }
+   ],
+   "entry": "gfci"
+  },
+  {
+   "term": "GMRS",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T2B06",
+     "text": "GMRS"
+    }
+   ],
+   "entry": "gmrs"
+  },
+  {
+   "term": "HAAT",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E1B04",
+     "text": "Reduce the repeater antenna HAAT (Height Above Average Terrain)"
+    }
+   ],
+   "entry": "haat"
+  },
+  {
+   "term": "HDL",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E6C09",
+     "text": "Hardware description language (HDL)"
+    }
+   ],
+   "entry": "hdl"
+  },
+  {
+   "term": "HEO",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2A10",
+     "text": "HEO"
+    }
+   ],
+   "entry": "heo"
+  },
+  {
+   "term": "HOA",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E1B07",
+     "text": "PRB-1 binds governments, not HOAs."
+    }
+   ],
+   "entry": "hoa"
+  },
+  {
+   "term": "I/Q",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G7C10",
+     "text": "What is an advantage of using I-Q modulation with software-defined radios"
+    }
+   ],
+   "entry": "i-q"
+  },
+  {
+   "term": "IIR",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E7F12",
+     "text": "lly need more taps and computation than IIR (infinite impulse response) filters, an"
+    }
+   ],
+   "entry": "iir"
+  },
+  {
+   "term": "IMF",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E3C04",
+     "text": "d as the interplanetary magnetic field (IMF). Bz is its component along the north-s"
+    }
+   ],
+   "entry": "imf"
+  },
+  {
+   "term": "IP",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E8C14",
+     "text": "Internet Protocol (IP)"
+    }
+   ],
+   "entry": "ip"
+  },
+  {
+   "term": "ISS",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T1B02",
+     "text": "ontact the International Space Station (ISS) on VHF bands?"
+    }
+   ],
+   "entry": "iss"
+  },
+  {
+   "term": "JT9",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G2E05",
+     "text": "What is the standard sideband for JT65, JT9, FT4, or FT8 digital signal when using"
+    }
+   ],
+   "entry": "jt9"
+  },
+  {
+   "term": "LF",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2E04",
+     "text": "as designed for weak-signal work on the LF and MF bands. It uses four-tone Gaussia"
+    }
+   ],
+   "entry": "lf"
+  },
+  {
+   "term": "LORAN",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2D04",
+     "text": "Bandwidth compressed LORAN"
+    }
+   ],
+   "entry": "loran"
+  },
+  {
+   "term": "LTRS",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E8D10",
+     "text": "punctuation, so two special characters, LTRS and FIGS, switch the meaning of the cod"
+    }
+   ]
+  },
+  {
+   "term": "LoTW",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2C08",
+     "text": "irmed through the Logbook of The World (LoTW)?"
+    }
+   ],
+   "entry": "lotw"
+  },
+  {
+   "term": "MARS",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T2C12",
+     "text": "MARS"
+    }
+   ],
+   "entry": "mars"
+  },
+  {
+   "term": "MFSK32",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G8C07",
+     "text": "MFSK32"
+    }
+   ],
+   "entry": "mfsk32"
+  },
+  {
+   "term": "MT63",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2E09",
+     "text": "MT63"
+    }
+   ],
+   "entry": "mt63"
+  },
+  {
+   "term": "NATO",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G2D07",
+     "text": "ch of the following are examples of the NATO Phonetic Alphabet?"
+    }
+   ],
+   "entry": "nato"
+  },
+  {
+   "term": "NCDXF",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G1E10",
+     "text": ", 15, 12 and 10 meters, are used by the NCDXF/IARU International Beacon Project. Beacons a"
+    }
+   ],
+   "entry": "ncdxf"
+  },
+  {
+   "term": "NCS",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T2C02",
+     "text": "n-air meeting. The Net Control Station (NCS) is its chairperson: it opens the net,"
+    }
+   ],
+   "entry": "ncs"
+  },
+  {
+   "term": "NCVEC",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T1A05",
+     "text": "An email notification from the NCVEC granting the license"
+    }
+   ],
+   "entry": "ncvec"
+  },
+  {
+   "term": "NGO",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E1C02",
+     "text": "rnment and non-Government Organization (NGOs) involved in emergency relief activitie"
+    }
+   ],
+   "entry": "ngo"
+  },
+  {
+   "term": "NMEA",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T4A06",
+     "text": "NMEA GPS location and DC power"
+    }
+   ],
+   "entry": "nmea"
+  },
+  {
+   "term": "NMOS",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E6C05",
+     "text": "NMOS"
+    }
+   ],
+   "entry": "nmos"
+  },
+  {
+   "term": "NOAA",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E3C08",
+     "text": "NOAA rates geomagnetic storms on a G scale f"
+    }
+   ],
+   "entry": "noaa"
+  },
+  {
+   "term": "NOTAM",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E1B04",
+     "text": "File an FAA NOTAM (Notice to Air Missions) with the repea"
+    }
+   ],
+   "entry": "notam"
+  },
+  {
+   "term": "OCF",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2C02",
+     "text": "OCF"
+    }
+   ],
+   "entry": "ocf"
+  },
+  {
+   "term": "OCFD",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E9C05",
+     "text": "se of feeding an off-center-fed dipole (OCFD) between the center and one end instead"
+    }
+   ],
+   "entry": "ocfd"
+  },
+  {
+   "term": "OOK",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2B07",
+     "text": "AM and OOK"
+    }
+   ],
+   "entry": "ook"
+  },
+  {
+   "term": "PL",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T2B02",
+     "text": "unwanted signals. It is often called a “PL tone.” Carrier squelch needs only a sig"
+    }
+   ],
+   "note": "One use, \"PL tone\" (T2B02). PL-259 does not match it, nor any other part number.",
+   "entry": "pl"
+  },
+  {
+   "term": "PLC",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E1C03",
+     "text": "their station is within 1 kilometer of PLC systems using those frequencies"
+    }
+   ],
+   "entry": "plc"
+  },
+  {
+   "term": "PLCC",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E6E02",
+     "text": "PLCC"
+    }
+   ],
+   "entry": "plcc"
+  },
+  {
+   "term": "QPSK31",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G8A06",
+     "text": "h of the following is characteristic of QPSK31?"
+    }
+   ],
+   "entry": "qpsk31"
+  },
+  {
+   "term": "QRP",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G2D10",
+     "text": "What is QRP operation?"
+    }
+   ],
+   "entry": "qrp"
+  },
+  {
+   "term": "QRQ",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G2C02",
+     "text": "operator can copy you. The opposite is QRQ, send faster."
+    }
+   ],
+   "entry": "qrq"
+  },
+  {
+   "term": "QRS",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G2C02",
+     "text": "at should you do if a CW station sends “QRS?”"
+    }
+   ],
+   "entry": "qrs"
+  },
+  {
+   "term": "QRU",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T2B11",
+     "text": "QRU"
+    }
+   ],
+   "entry": "qru"
+  },
+  {
+   "term": "QRV",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G2C11",
+     "text": "What does the Q signal “QRV” mean?"
+    }
+   ],
+   "entry": "qrv"
+  },
+  {
+   "term": "QSB",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T2B10",
+     "text": "QSB"
+    }
+   ],
+   "entry": "qsb"
+  },
+  {
+   "term": "QSK",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G2C01",
+     "text": "g describes full break-in CW operation (QSK)?"
+    }
+   ],
+   "entry": "qsk"
+  },
+  {
+   "term": "QSR",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T2C03",
+     "text": "Use the Q-code “QSR” to ask the receiving station to repeat"
+    }
+   ],
+   "entry": "qsr"
+  },
+  {
+   "term": "QTH",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T2B10",
+     "text": "QTH"
+    }
+   ],
+   "entry": "qth"
+  },
+  {
+   "term": "RCA",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G6B12",
+     "text": "RCA Phono"
+    }
+   ],
+   "entry": "rca"
+  },
+  {
+   "term": "RDF",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E9H03",
+     "text": "What is receiving directivity factor (RDF)?"
+    }
+   ],
+   "entry": "rdf"
+  },
+  {
+   "term": "RFI",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G4C08",
+     "text": "ield of all cables to short circuit the RFI signal"
+    }
+   ],
+   "entry": "rfi"
+  },
+  {
+   "term": "RG-213",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T9B10",
+     "text": "electrical difference between RG-58 and RG-213 coaxial cable?"
+    }
+   ],
+   "entry": "rg-213"
+  },
+  {
+   "term": "RG-58",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T9B10",
+     "text": "at is the electrical difference between RG-58 and RG-213 coaxial cable?"
+    }
+   ],
+   "entry": "rg-58"
+  },
+  {
+   "term": "RJ-45",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G2E13",
+     "text": "RJ-45"
+    }
+   ],
+   "entry": "rj-45"
+  },
+  {
+   "term": "RRR",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E8D08",
+     "text": "Repeat Request Rate (RRR)"
+    }
+   ]
+  },
+  {
+   "term": "SAR",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E0A08",
+     "text": "What does SAR measure?"
+    }
+   ],
+   "note": "Specific absorption rate (E0A08); elsewhere search and rescue. The entry gives both.",
+   "entry": "sar"
+  },
+  {
+   "term": "SCR",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E7D03",
+     "text": "An SCR"
+    }
+   ],
+   "entry": "scr"
+  },
+  {
+   "term": "SELCAL",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G8C04",
+     "text": "A code using SELCAL and LISTEN"
+    }
+   ],
+   "entry": "selcal"
+  },
+  {
+   "term": "SK",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G2C08",
+     "text": "SK"
+    }
+   ],
+   "note": "Prosign, only in G2C08.",
+   "entry": "sk"
+  },
+  {
+   "term": "SKYWARN",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T2C12",
+     "text": "SKYWARN"
+    }
+   ],
+   "entry": "skywarn"
+  },
+  {
+   "term": "SMA",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G6B11",
+     "text": "What is an SMA connector?"
+    }
+   ],
+   "entry": "sma"
+  },
+  {
+   "term": "SOL",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E4B05",
+     "text": "SOL: short, open, load."
+    }
+   ],
+   "note": "Short, open, load: calibrating a network analyzer (E4B05).",
+   "entry": "sol"
+  },
+  {
+   "term": "SOT",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E6E02",
+     "text": "SOT"
+    }
+   ],
+   "entry": "sot"
+  },
+  {
+   "term": "SPDT",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T6A08",
+     "text": "What is the function of an SPDT switch?"
+    }
+   ],
+   "entry": "spdt"
+  },
+  {
+   "term": "SS",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E1F01",
+     "text": "ove 222 MHz. The band table first lists SS for the 222–225 MHz segment and then fo"
+    }
+   ],
+   "note": "Spread spectrum in the rules' table (E1F01).",
+   "entry": "ss"
+  },
+  {
+   "term": "SSB-SC",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G8C02",
+     "text": "SSB-SC"
+    }
+   ],
+   "entry": "ssb-sc"
+  },
+  {
+   "term": "SSID",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G2E10",
+     "text": "Respond when the station broadcasts its SSID"
+    }
+   ],
+   "entry": "ssid"
+  },
+  {
+   "term": "STA",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E1F06",
+     "text": "CC issue a Special Temporary Authority (STA) to an amateur station?"
+    }
+   ],
+   "entry": "sta"
+  },
+  {
+   "term": "SystemFusion",
+   "questions": 1,
+   "pools": {
+    "general": 1
+   },
+   "examples": [
+    {
+     "id": "G8C16",
+     "text": "DMR, D-STAR, and SystemFusion"
+    }
+   ],
+   "entry": "systemfusion"
+  },
+  {
+   "term": "TDM",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E8B11",
+     "text": "TDM shares time; FDM shares frequency."
+    }
+   ],
+   "entry": "tdm"
+  },
+  {
+   "term": "THD",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E8A11",
+     "text": "f the input. Total harmonic distortion (THD) compares the power in those unwanted h"
+    }
+   ],
+   "entry": "thd"
+  },
+  {
+   "term": "TO-220",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E6E09",
+     "text": "TO-220"
+    }
+   ]
+  },
+  {
+   "term": "UI",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2D08",
+     "text": "dge it. AX.25's Unnumbered Information (UI) frame does exactly that: it carries da"
+    }
+   ],
+   "entry": "ui"
+  },
+  {
+   "term": "VAR",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E5D12",
+     "text": "ess or nonproductive. It is measured in VARs rather than watts. Loss in an inductor'"
+    }
+   ],
+   "entry": "var"
+  },
+  {
+   "term": "VHDL",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E6C09",
+     "text": "a hardware description language such as VHDL or Verilog, and software tools turn tha"
+    }
+   ],
+   "entry": "vhdl"
+  },
+  {
+   "term": "VIS",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2B11",
+     "text": "ion of the vertical interval signaling (VIS) code sent as part of an SSTV transmiss"
+    }
+   ],
+   "entry": "vis"
+  },
+  {
+   "term": "VOACAP",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E3C11",
+     "text": "What does VOACAP software model?"
+    }
+   ],
+   "entry": "voacap"
+  },
+  {
+   "term": "VSWR",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E4B04",
+     "text": "r reflection coefficient (equivalent to VSWR)?"
+    }
+   ],
+   "entry": "swr"
+  },
+  {
+   "term": "VTVM",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T7C02",
+     "text": "A VTVM"
+    }
+   ],
+   "entry": "vtvm"
+  },
+  {
+   "term": "VoIP",
+   "questions": 1,
+   "pools": {
+    "technician": 1
+   },
+   "examples": [
+    {
+     "id": "T8C07",
+     "text": "What is Voice Over Internet Protocol (VoIP)?"
+    }
+   ],
+   "entry": "voip"
+  },
+  {
+   "term": "WARC",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2C03",
+     "text": "No contests on the WARC bands: 30, 17, 12."
+    }
+   ],
+   "entry": "warc"
+  },
+  {
+   "term": "X.25",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E2D07",
+     "text": "et radio protocol, an adaptation of the X.25 data networking standard. AX.25 frames"
+    }
+   ],
+   "entry": "x-25"
+  },
+  {
+   "term": "XNOR",
+   "questions": 1,
+   "pools": {
+    "extra": 1
+   },
+   "examples": [
+    {
+     "id": "E7A09",
+     "text": "XNOR = equality detector: same inputs give 1"
+    }
+   ],
+   "entry": "xnor"
+  }
+ ]
+}

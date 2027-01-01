@@ -2,6 +2,8 @@
 import { toRef, validateCard, type AttachFile, type PhotoItem } from '../lib/cards';
 import { parseCardTable, type CardTable } from '../lib/cardTable';
 import { sanitizeFigure } from '../lib/figure';
+import { glossaryMatcher, glossaryProblems, glossaryUsage, questionTexts, type GlossaryEntry } from '../lib/glossary';
+import { byTerm } from '../lib/glossaryPage';
 import { validateCredit } from '../lib/photos';
 import { renderMath, renderTex } from '../lib/math';
 import { mergeExplanations } from '../lib/pool';
@@ -148,17 +150,44 @@ export const cardUsers = (cardId: string) =>
     return ids.length ? [{ pool: pool.pool, title: pool.title, ids }] : [];
   });
 
+const glossaryFiles = import.meta.glob<GlossaryEntry[]>('./glossary/*.json', { eager: true, import: 'default' });
+const named = Object.fromEntries(Object.entries(glossaryFiles).map(([path, list]) => [path.replace(/^.*\/|\.json$/g, ''), list]));
+const wrong = glossaryProblems(named, cardIds);
+if (wrong.length) {
+  const error = new Error(`The glossary has problems:\n${wrong.join('\n')}`);
+  if (!import.meta.env.DEV) throw error;
+  console.warn(error.message);
+}
+
+const explanationFiles = (id: PoolId) =>
+  Object.fromEntries(Object.entries(explanations).filter(([path]) => path.startsWith(`./explanations/${id}/`)));
+
+const allTerms = Object.values(named).flat().sort(byTerm);
+const termsIn = glossaryMatcher(allTerms);
+/** For each pool, the glossary ids each question uses, in order of first appearance. */
+const questionTerms = Object.fromEntries(
+  availablePools.map((pool) => {
+    const explained = mergeExplanations(pool, explanationFiles(pool.pool));
+    return [
+      pool.pool,
+      Object.fromEntries(
+        pool.questions.map((q) => [q.id, termsIn(questionTexts(q, explained[q.id]), q.id)] as const).filter(([, ids]) => ids.length),
+      ),
+    ];
+  }),
+) as Record<PoolId, Record<string, string[]>>;
+const usage = glossaryUsage(questionTerms);
+
+/** Every glossary entry, by term, with the number of questions using it in each pool that does. */
+export const glossary = allTerms.map((entry) => ({ ...entry, pools: usage[entry.id] ?? {} }));
+
 const based = <T extends { href: string | null }>(link: T): T =>
   link.href === null ? link : { ...link, href: withBase(link.href) };
 
 export function poolData(id: PoolId): PoolData {
   const pool = availablePools.find((p) => p.pool === id);
   if (!pool) throw new Error(`No pool "${id}"`);
-  const files = Object.fromEntries(
-    Object.entries(explanations).filter(([path]) => path.startsWith(`./explanations/${id}/`)),
-  );
-
-  const resolved = Object.entries(mergeExplanations(pool, files)).map(([questionId, { refs, ...entry }]) => {
+  const resolved = Object.entries(mergeExplanations(pool, explanationFiles(id))).map(([questionId, { refs, ...entry }]) => {
     const explanation: Explanation = entry;
     try {
       if (refs?.length) explanation.rules = refs.map((r) => based(localRule(r)));
@@ -179,6 +208,10 @@ export function poolData(id: PoolId): PoolData {
     questions: pool.questions.map((q) => (q.figure ? { ...q, figure: { ...q.figure, src: withBase(q.figure.src) } } : q)),
     cards: Object.fromEntries(cards.filter((c) => used.has(c.id)).map((c) => [c.id, c])),
     attachments: attached,
+    glossary: Object.fromEntries(
+      glossary.filter((e) => e.pools[id]).map(({ id: key, term, expansion, definition }) => [key, { term, ...(expansion ? { expansion } : {}), definition }]),
+    ),
+    terms: questionTerms[id],
     explanations: Object.fromEntries(resolved),
     refLinks: Object.fromEntries([...cites].map((cite) => [cite, based(ruleLink(cite, allRules))])),
   };

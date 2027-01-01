@@ -1,0 +1,252 @@
+---
+import { withBase } from '../../lib/url';
+import { availablePools, cards, glossary } from '../../data';
+import { GLOSSARY_PDFS } from '../../lib/chartList';
+import { LIVE_URL } from '../../lib/contribute';
+import { GLOSSARY_TAGS, TAG_IDS } from '../../lib/glossaryTags';
+import { CLASS_NAMES, letterOf, pageFooter, printHeading } from '../../lib/glossaryPage';
+import { longDate } from '../../lib/pool';
+import Base from '../../layouts/Base.astro';
+
+const termOf = new Map(glossary.map((e) => [e.id, e.term]));
+const cardTitle = new Map(cards.map((c) => [c.id, c.title]));
+const letters = [...new Set(glossary.map((e) => letterOf(e.term)))];
+const pools = availablePools.map(({ pool }) => ({ id: pool, name: CLASS_NAMES[pool], count: glossary.filter((e) => e.pools[pool]).length }));
+const tags = TAG_IDS.map((id) => ({ id, name: GLOSSARY_TAGS[id], count: glossary.filter((e) => e.tags.includes(id)).length })).filter((t) => t.count);
+const questions = (n: number) => `${n} ${n === 1 ? 'question' : 'questions'}`;
+const everything = printHeading({ search: '', tags: [], pool: null }, glossary.length);
+const address = LIVE_URL.replace(/^https:\/\/|\/$/g, '');
+const built = longDate(new Date().toISOString().slice(0, 10));
+---
+
+<Base title="Glossary · Ham Study" wide>
+  <header class="screen">
+    <a class="callsign hover:underline" href={withBase('/')}>&larr; All licenses</a>
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <h1 class="mt-2 text-2xl font-semibold tracking-tight">Glossary</h1>
+      <button id="g-print" type="button" class="btn" hidden>Print</button>
+    </div>
+    <p class="mt-1 text-muted">The abbreviations and names used in the questions and explanations. <b class="g-mark">T</b>, <b class="g-mark">G</b> and <b class="g-mark">E</b> say how many Technician, General and Extra questions use a term; select one to see them.</p>
+    <p class="mt-1 text-sm text-muted">As PDF: {GLOSSARY_PDFS.map(({ title, pdf }, i) => <>{i > 0 && ', '}<a class="link" href={withBase(`/charts/${pdf}`)} download>{title}</a></>)}. To print only some terms, filter the list and use Print.</p>
+  </header>
+  <div class="paper">
+    <p id="g-heading">{everything}</p>
+    <p class="g-classes small">T, G, E: used in Technician, General, Extra exam questions</p>
+  </div>
+
+  {/* Shown by the script: without it there is nothing to search with. */}
+  <div id="g-controls" class="list-controls" hidden>
+    <label class="search">
+      <span class="callsign">Search the glossary</span>
+      <input type="search" placeholder="FSK, squelch, antenna gain…" autocomplete="off" />
+    </label>
+    <fieldset class="chips">
+      <legend class="callsign">License</legend>
+      <label class="chip"><input type="radio" class="sr-only" name="class" value="" checked />All</label>
+      {pools.map(({ id, name, count }) => (
+        <label class="chip"><input type="radio" class="sr-only" name="class" value={id} />{name}&nbsp;<span class="n">{count}</span></label>
+      ))}
+    </fieldset>
+    <fieldset class="chips">
+      <legend class="callsign">Topic</legend>
+      {tags.map(({ id, name, count }) => (
+        <label class="chip"><input type="checkbox" class="sr-only" name="tag" value={id} />{name}&nbsp;<span class="n">{count}</span></label>
+      ))}
+    </fieldset>
+    <div class="list-count">
+      <p id="g-count" role="status">{glossary.length} terms</p>
+      <button id="g-clear" type="button" class="btn" disabled>Clear filters</button>
+    </div>
+  </div>
+  <p id="g-empty" class="panel screen mt-3" hidden>No terms match. Try fewer words or clear the filters.</p>
+
+  {/* The printed pages' footer. The script puts in the day of printing. */}
+  <style is:inline id="g-footer" data-address={address} set:html={pageFooter(address, built)}></style>
+
+  <div id="g-list">
+    {letters.map((letter) => (
+      <section class="g-letter" aria-labelledby={`letter-${letter[0]}`}>
+        <h2 id={`letter-${letter[0]}`}>{letter}</h2>
+        <dl>
+          {glossary.filter((e) => letterOf(e.term) === letter).map((e) => (
+            <div class="g-entry" id={e.id} data-tags={e.tags.join(' ')} data-pools={Object.keys(e.pools).join(' ')} data-other={[...(e.aliases ?? []), ...(e.match?.forms ?? [])].join('\n')}>
+              <dt><span class="g-term">{e.term}</span>{e.expansion && <span class="g-expansion">{e.expansion}</span>}</dt>
+              <dd class="g-definition">{e.definition}</dd>
+              <dd class="g-classes" aria-hidden="true">{pools.filter(({ id }) => e.pools[id]).map(({ name }) => name[0]).join(' ')}</dd>
+              <dd class="g-more">
+                {e.tags.map((t) => <span class="g-tag">{GLOSSARY_TAGS[t]}</span>)}
+                {pools.map(({ id, name }) => e.pools[id] && (
+                  <a class="g-mark" href={withBase(`/${id}/questions/?term=${e.id}`)} title={`${questions(e.pools[id])} in the ${name} pool`}>
+                    <span aria-hidden="true">{name[0]} {e.pools[id]}</span><span class="sr-only">{e.term}: {questions(e.pools[id])} in the {name} pool</span>
+                  </a>
+                ))}
+                {e.see && <span class="g-see">See {e.see.map((id, i) => <>{i > 0 && ', '}<a class="link" href={`#${id}`}>{termOf.get(id)}</a></>)}</span>}
+                {e.card && <span class="g-card">Card: <a class="link" href={withBase(`/reference/${e.card}/`)}>{cardTitle.get(e.card)}</a></span>}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    ))}
+  </div>
+  {/* For browsers that cannot print a footer on every page: once, at the end. */}
+  <p id="g-from" hidden>{address}</p>
+</Base>
+
+<script>
+  import { applyView, isFiltered, matchesView, pageFooter, parseView, printHeading, type GlossaryItem, type GlossaryView } from '../../lib/glossaryPage';
+  import type { GlossaryTag } from '../../lib/glossaryTags';
+  import type { PoolId } from '../../lib/types';
+
+  const $ = <T extends HTMLElement = HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
+  const controls = $('#g-controls');
+  const input = $<HTMLInputElement>('#g-controls input[type=search]');
+  const boxes = [...controls.querySelectorAll<HTMLInputElement>('.chip input')];
+  const clear = $<HTMLButtonElement>('#g-clear');
+  const print = $<HTMLButtonElement>('#g-print');
+  const sections = [...document.querySelectorAll<HTMLElement>('.g-letter')];
+  const entries = [...document.querySelectorAll<HTMLElement>('.g-entry')].map((element) => {
+    const text = (part: string) => element.querySelector(part)?.textContent ?? '';
+    const item: GlossaryItem = {
+      names: [text('.g-term'), text('.g-expansion'), element.dataset.other].join('\n'),
+      definition: text('.g-definition'),
+      tags: element.dataset.tags!.split(' '),
+      pools: element.dataset.pools!.split(' '),
+    };
+    return { element, item };
+  });
+
+  const chosen = (name: string) => boxes.filter((b) => b.name === name && b.checked).map((b) => b.value);
+  const view = (): GlossaryView => ({ search: input.value, tags: chosen('tag') as GlossaryTag[], pool: (chosen('class')[0] || null) as PoolId | null });
+
+  function show(next: GlossaryView) {
+    input.value = next.search;
+    for (const box of boxes) box.checked = box.name === 'tag' ? next.tags.includes(box.value as GlossaryTag) : box.value === (next.pool ?? '');
+    filter();
+  }
+
+  function filter() {
+    const now = view();
+    let shown = 0;
+    for (const { element, item } of entries) {
+      element.hidden = !matchesView(item, now);
+      if (!element.hidden) shown++;
+    }
+    for (const section of sections) section.hidden = !section.querySelector('.g-entry:not([hidden])');
+    $('#g-count').textContent = shown === entries.length ? `${shown} terms` : `${shown} of ${entries.length} terms`;
+    $('#g-heading').textContent = printHeading(now, shown);
+    $('#g-empty').hidden = shown > 0;
+    // On paper a single class needs no class marks.
+    document.documentElement.toggleAttribute('data-one-class', now.pool !== null);
+    clear.disabled = !isFiltered(now);
+  }
+
+  /** After the reader changed the filter. An entry linked to by the address may be hidden now, so that part goes. */
+  function update() {
+    filter();
+    const url = new URL(location.href);
+    applyView(url, view());
+    url.hash = '';
+    history.replaceState(history.state, '', url);
+  }
+
+  /** The entry the address points at is always shown, whatever the filters say. */
+  function arrive(hash: string) {
+    const target = entries.find(({ element }) => element.id === decodeURIComponent(hash.slice(1)))?.element;
+    if (!target) return;
+    if (target.hidden) {
+      show({ search: '', tags: [], pool: null });
+      const url = new URL(location.href);
+      applyView(url, view());
+      history.replaceState(history.state, '', url);
+    }
+    target.scrollIntoView({ block: 'center' });
+  }
+
+  input.addEventListener('input', update);
+  input.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    e.preventDefault();
+    input.value = '';
+    update();
+  });
+  for (const box of boxes) box.addEventListener('change', update);
+  clear.addEventListener('click', () => {
+    show({ search: '', tags: [], pool: null });
+    update();
+    input.focus();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+    if ((e.target as Element).closest('input:not(.sr-only), textarea, select, [contenteditable]')) return;
+    e.preventDefault();
+    input.focus();
+  });
+  addEventListener('hashchange', () => arrive(location.hash));
+  // Following a link to the address already shown changes no hash.
+  $('#g-list').addEventListener('click', (e) => {
+    const link = (e.target as Element).closest('a');
+    if (link?.hash && link.hash === location.hash) arrive(link.hash);
+  });
+  const dateFooter = () => {
+    const footer = $('#g-footer');
+    footer.textContent = pageFooter(footer.dataset.address!, new Date().toLocaleDateString('en-US', { dateStyle: 'long' }));
+  };
+  addEventListener('beforeprint', dateFooter);
+  print.addEventListener('click', () => window.print());
+
+  $('#g-from').hidden = 'CSSMarginRule' in window;
+  dateFooter();
+  controls.hidden = false;
+  print.hidden = false;
+  show(parseView(new URLSearchParams(location.search)));
+  arrive(location.hash);
+</script>
+
+<style>
+  .n { font-family: var(--font-mono); font-size: 0.6875rem; opacity: 0.75; }
+  .paper, .g-classes, #g-from { display: none; }
+
+  #g-list { margin-top: 1.25rem; }
+  .g-letter { display: grid; gap: 0 1rem; padding-block: 0.6rem; border-top: 1px solid var(--line); }
+  .g-letter[hidden] { display: none; }
+  .g-letter h2 { font-family: var(--font-mono); font-size: 1.25rem; line-height: 1.4; color: var(--accent); }
+  dl { display: grid; gap: 0.25rem 1.5rem; align-items: start; min-width: 0; }
+  .g-entry { padding: 0.4rem 0.6rem; margin-inline: -0.6rem; border-radius: 0.5rem; font-size: 0.9375rem; line-height: 1.45; scroll-margin-top: 1rem; }
+  .g-entry:target { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+  .g-term { margin-right: 0.5rem; font-size: 1.0625rem; font-weight: 700; }
+  .g-expansion { font-weight: 500; color: var(--muted); }
+  .g-more { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 0.75rem; margin-top: 0.2rem; font-size: 0.8125rem; color: var(--muted); }
+  .g-tag { padding: 0 0.45rem; border: 1px solid var(--line); border-radius: 999px; font-size: 0.6875rem; white-space: nowrap; }
+  .g-mark { font-family: var(--font-mono); font-size: 0.75rem; font-weight: 400; color: var(--accent); white-space: nowrap; }
+  a.g-mark { padding-block: 0.15rem; }
+  a.g-mark:hover { text-decoration: underline; }
+  @media (min-width: 640px) { .g-letter { grid-template-columns: 2.25rem minmax(0, 1fr); } }
+  @media (min-width: 900px) { dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+  /* Paper: a heading, then columns of entries, whatever the filters left. No links to follow there. */
+  @media print {
+    .screen, #g-controls, .g-letter h2, .g-more { display: none; }
+    .paper { display: block; margin-bottom: 7pt; padding-bottom: 4pt; border-bottom: 1pt solid var(--ink); }
+    #g-heading { font-size: 15pt; font-weight: 700; line-height: 1.25; }
+    :global(:root:not([data-one-class])) .g-classes { display: inline; margin-left: 3pt; font-size: 6.5pt; white-space: nowrap; color: var(--muted); }
+    :global(:root:not([data-one-class])) .paper .g-classes { margin: 0; }
+    #g-list { margin: 0; columns: 2; column-gap: 0.3in; }
+    .g-letter, dl { display: block; padding: 0; border: 0; }
+    .g-entry { margin: 0 0 4pt; padding: 0; font-size: 8pt; line-height: 1.25; break-inside: avoid; }
+    #g-from:not([hidden]) { display: block; margin-top: 6pt; font-size: 7.5pt; color: var(--muted); }
+    .g-entry:target { background: none; box-shadow: none; }
+    .g-term { margin-right: 3pt; font-size: 8.5pt; }
+    .g-entry > :is(dt, .g-definition) { display: inline; }
+    .g-expansion { color: inherit; font-style: italic; }
+    .g-expansion::after { content: ': '; }
+  }
+</style>
+<style is:global>
+  @media print {
+    :root, :root[data-theme] { color-scheme: light; }
+    body { background: none; }
+    main.mx-auto { max-width: none; padding: 0; }
+    .site-footer { display: none; }
+  }
+</style>

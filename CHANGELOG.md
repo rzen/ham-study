@@ -1,5 +1,7 @@
 **January 2027**
 
+Questions now explain the abbreviations they use, such as FSK or WSJT-X, and a new Glossary page lists them all, with search, filters by topic and license, and a printable version.
+
 See how long your current run is taking, how much of that you were actively studying, and your average time per question.
 
 You can now switch between Light and Dark from the bottom of any page, not just the study screen.

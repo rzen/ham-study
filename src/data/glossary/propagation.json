@@ -1,0 +1,232 @@
+[
+  {
+    "id": "cme",
+    "term": "CME",
+    "expansion": "Coronal mass ejection",
+    "definition": "A huge cloud of charged matter thrown off by the Sun. It takes one to several days to reach Earth, where it can cause a geomagnetic storm and poor HF conditions. The fast radio blackouts come from solar flares instead.",
+    "tags": [
+      "propagation"
+    ],
+    "see": [
+      "imf",
+      "hf"
+    ],
+    "card": "space-weather-indices"
+  },
+  {
+    "id": "eme",
+    "term": "EME",
+    "expansion": "Earth-Moon-Earth",
+    "definition": "Contacts made by bouncing signals off the Moon, also called moonbounce. Any two stations that can both see the Moon may try, but the echoes are very weak, so modes such as Q65 are used.",
+    "tags": [
+      "propagation",
+      "operating"
+    ],
+    "aliases": [
+      "moonbounce"
+    ],
+    "see": [
+      "q65",
+      "jt65"
+    ],
+    "card": "eme"
+  },
+  {
+    "id": "hf",
+    "term": "HF",
+    "expansion": "High frequency",
+    "definition": "The frequencies from 3 to 30 MHz, which hold the amateur bands from 80 to 10 meters. The ionosphere can return them to Earth, so they are used for long-distance contacts.",
+    "tags": [
+      "propagation",
+      "operating"
+    ],
+    "see": [
+      "mf",
+      "vhf",
+      "muf"
+    ],
+    "card": "frequency-and-wavelength"
+  },
+  {
+    "id": "imf",
+    "term": "IMF",
+    "expansion": "Interplanetary magnetic field",
+    "definition": "The Sun's magnetic field, carried through space by the solar wind. Bz is its north-south strength; when it points south, geomagnetic storms that upset HF are more likely.",
+    "tags": [
+      "propagation",
+      "space"
+    ],
+    "see": [
+      "cme",
+      "hf"
+    ],
+    "card": "space-weather-indices"
+  },
+  {
+    "id": "lf",
+    "term": "LF",
+    "expansion": "Low frequency",
+    "definition": "The frequencies from 30 to 300 kHz. The one US amateur band there is 2200 meters, where antennas are tiny compared with the wavelength and the power limits are very low.",
+    "tags": [
+      "propagation",
+      "rules"
+    ],
+    "see": [
+      "mf",
+      "fst4"
+    ],
+    "card": "lf-mf-2200-630"
+  },
+  {
+    "id": "luf",
+    "term": "LUF",
+    "expansion": "Lowest usable frequency",
+    "definition": "The lowest frequency that gets through between two places by way of the ionosphere at a given time. Signals below it are absorbed in the D region; if it rises above the MUF, no sky-wave path is left.",
+    "tags": [
+      "propagation"
+    ],
+    "see": [
+      "muf",
+      "hf"
+    ],
+    "card": "ionosphere-layers-and-paths"
+  },
+  {
+    "id": "mf",
+    "term": "MF",
+    "expansion": "Medium frequency",
+    "definition": "The frequencies from 300 kHz to 3 MHz, which hold the AM broadcast band and the 630 and 160 meter amateur bands. By day signals travel mostly along the ground; at night they go much farther.",
+    "tags": [
+      "propagation"
+    ],
+    "see": [
+      "lf",
+      "hf"
+    ],
+    "card": "frequency-and-wavelength"
+  },
+  {
+    "id": "muf",
+    "term": "MUF",
+    "expansion": "Maximum usable frequency",
+    "definition": "The highest frequency that the ionosphere will return to Earth between two places at a given time. Signals just below it usually travel with the least loss.",
+    "tags": [
+      "propagation"
+    ],
+    "card": "ionosphere-layers-and-paths"
+  },
+  {
+    "id": "ncdxf",
+    "term": "NCDXF",
+    "expansion": "Northern California DX Foundation",
+    "definition": "A foundation that supports long-distance amateur radio. With the IARU it runs a worldwide chain of beacons on five HF frequencies, starting at 14.100 MHz, that show which paths are open.",
+    "tags": [
+      "propagation",
+      "operating"
+    ],
+    "see": [
+      "iaru",
+      "dx"
+    ],
+    "card": "hf-band-plan-spots"
+  },
+  {
+    "id": "noaa",
+    "term": "NOAA",
+    "expansion": "National Oceanic and Atmospheric Administration",
+    "definition": "The US agency for weather, oceans and space weather. Its G scale rates geomagnetic storms, which upset HF propagation, from G1 (minor) to G5 (extreme).",
+    "tags": [
+      "propagation",
+      "rules"
+    ],
+    "see": [
+      "skywarn"
+    ],
+    "card": "space-weather-indices"
+  },
+  {
+    "id": "nvis",
+    "term": "NVIS",
+    "expansion": "Near vertical incidence skywave",
+    "definition": "Sending a signal almost straight up so that the ionosphere returns it to the area around you, out to a few hundred miles. It fills the skip zone on the lower HF bands, using a low horizontal antenna.",
+    "tags": [
+      "propagation",
+      "antennas"
+    ],
+    "see": [
+      "muf",
+      "luf"
+    ],
+    "card": "propagation-modes"
+  },
+  {
+    "id": "tep",
+    "term": "TEP",
+    "expansion": "Transequatorial propagation",
+    "definition": "VHF and upper HF signals crossing the geomagnetic equator by way of the F region on both sides of it, without touching the ground between. It links stations up to about 5,000 miles apart, best in the afternoon and early evening.",
+    "tags": [
+      "propagation"
+    ],
+    "see": [
+      "vhf"
+    ],
+    "card": "propagation-modes"
+  },
+  {
+    "id": "uhf",
+    "term": "UHF",
+    "expansion": "Ultra high frequency",
+    "definition": "The range from 300 to 3,000 MHz, which includes the amateur 70 cm and 23 cm bands. Signals travel mostly by line of sight, and their short waves get into buildings better than VHF does.",
+    "tags": [
+      "propagation"
+    ],
+    "see": [
+      "vhf",
+      "hf"
+    ],
+    "card": "frequency-and-wavelength"
+  },
+  {
+    "id": "uv",
+    "term": "UV",
+    "expansion": "Ultraviolet",
+    "definition": "Light with waves too short to see. From the sun, it ionizes the upper atmosphere, which makes HF skywave possible, and it also cracks the plastic jacket of coaxial cable left outdoors.",
+    "tags": [
+      "propagation",
+      "antennas"
+    ],
+    "see": [
+      "hf"
+    ],
+    "card": "space-weather-indices"
+  },
+  {
+    "id": "vhf",
+    "term": "VHF",
+    "expansion": "Very high frequency",
+    "definition": "The range from 30 to 300 MHz, which includes the amateur 6-meter, 2-meter and 1.25-meter bands. Signals usually go little farther than the radio horizon, so repeaters are common.",
+    "tags": [
+      "propagation"
+    ],
+    "see": [
+      "uhf",
+      "hf"
+    ],
+    "card": "frequency-and-wavelength"
+  },
+  {
+    "id": "voacap",
+    "term": "VOACAP",
+    "expansion": "Voice of America Coverage Analysis Program",
+    "definition": "Free software that predicts HF propagation between two places for a given time, month and level of solar activity. Hams use it to choose a band and an hour.",
+    "tags": [
+      "propagation",
+      "computing"
+    ],
+    "see": [
+      "muf",
+      "luf"
+    ],
+    "card": "space-weather-indices"
+  }
+]

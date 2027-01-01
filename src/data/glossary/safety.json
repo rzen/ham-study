@@ -1,0 +1,54 @@
+[
+  {
+    "id": "gfci",
+    "term": "GFCI",
+    "expansion": "Ground fault circuit interrupter",
+    "definition": "A safety device that cuts off AC power when the currents in the hot and neutral wires differ, a sign that some is leaking to ground, perhaps through a person.",
+    "tags": [
+      "safety"
+    ],
+    "see": [
+      "ac"
+    ],
+    "card": "electrical-safety"
+  },
+  {
+    "id": "mpe",
+    "term": "MPE",
+    "expansion": "Maximum permissible exposure",
+    "definition": "The FCC's limits on how strong the RF fields may be where people are. They depend on the frequency and on whether the area is controlled.",
+    "tags": [
+      "safety"
+    ],
+    "see": [
+      "sar"
+    ],
+    "card": "rf-exposure-limits"
+  },
+  {
+    "id": "sar",
+    "term": "SAR",
+    "expansion": "Specific absorption rate",
+    "definition": "The rate at which the body takes in RF energy, in watts per kilogram. The MPE limits are based on it. Elsewhere, SAR also means search and rescue.",
+    "tags": [
+      "safety"
+    ],
+    "see": [
+      "mpe"
+    ],
+    "card": "rf-exposure-limits"
+  },
+  {
+    "id": "ul",
+    "term": "UL",
+    "expansion": "Underwriters Laboratories",
+    "definition": "A private US company that tests electrical products for safety and writes safety standards. Its mark is not an FCC approval, and its recommendations are not law; grounding is governed by local electrical codes.",
+    "tags": [
+      "safety",
+      "rules"
+    ],
+    "see": [
+      "ieee"
+    ]
+  }
+]

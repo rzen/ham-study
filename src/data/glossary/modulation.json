@@ -1,0 +1,230 @@
+[
+  {
+    "id": "am",
+    "term": "AM",
+    "expansion": "Amplitude modulation",
+    "definition": "Carrying a voice or other signal by varying the strength of the carrier. Ordinary AM sends a carrier and two sidebands, about 6 kHz wide for voice.",
+    "tags": [
+      "modulation"
+    ],
+    "see": [
+      "fm",
+      "ssb"
+    ],
+    "card": "phone-modulation-basics"
+  },
+  {
+    "id": "cdma",
+    "term": "CDMA",
+    "expansion": "Code-division multiple access",
+    "definition": "A way for many stations to share one frequency at the same time, each with its own spreading code. It is a spread spectrum technique known from mobile phones; on the exam it is only a wrong answer.",
+    "tags": [
+      "modulation"
+    ],
+    "see": [
+      "tdm",
+      "fdm"
+    ]
+  },
+  {
+    "id": "cw",
+    "term": "CW",
+    "expansion": "Continuous wave",
+    "definition": "Morse code sent by switching a carrier on and off. It is very narrow, and readable when voice is not.",
+    "tags": [
+      "modulation",
+      "operating"
+    ],
+    "card": "q-signals-and-cw-procedure"
+  },
+  {
+    "id": "dsb",
+    "term": "DSB",
+    "expansion": "Double sideband",
+    "definition": "A signal with both sidebands, usually with the carrier removed. A balanced modulator produces it; a filter that takes off one sideband then makes it SSB.",
+    "tags": [
+      "modulation"
+    ],
+    "see": [
+      "ssb",
+      "am"
+    ]
+  },
+  {
+    "id": "fdm",
+    "term": "FDM",
+    "expansion": "Frequency-division multiplexing",
+    "definition": "Sending several data streams at once by giving each its own slice of the spectrum. In TDM the streams take turns in time instead.",
+    "tags": [
+      "modulation",
+      "digital-modes"
+    ],
+    "see": [
+      "tdm",
+      "ofdm"
+    ],
+    "card": "multiplexing-and-spread-spectrum"
+  },
+  {
+    "id": "fm",
+    "term": "FM",
+    "expansion": "Frequency modulation",
+    "definition": "Carrying a voice or other signal by varying the frequency of the carrier. It is the usual mode for VHF and UHF repeaters and handheld radios.",
+    "tags": [
+      "modulation"
+    ],
+    "see": [
+      "am"
+    ],
+    "card": "repeaters-and-fm"
+  },
+  {
+    "id": "i-q",
+    "term": "I/Q",
+    "expansion": "In-phase and quadrature",
+    "definition": "Two copies of a signal a quarter cycle (90 degrees) apart. Together they describe its strength and phase at every moment, so software can create or decode any kind of modulation.",
+    "tags": [
+      "modulation",
+      "radios"
+    ],
+    "match": {
+      "forms": [
+        "I-Q"
+      ]
+    },
+    "see": [
+      "sdr",
+      "dsp"
+    ],
+    "card": "modulators-and-detectors"
+  },
+  {
+    "id": "lsb",
+    "term": "LSB",
+    "expansion": "Lower sideband",
+    "definition": "Single sideband in which the signal lies just below the carrier frequency. It is the custom for voice on 160, 75 and 40 meters, and the signal reaches about 3 kHz below the dial setting.",
+    "tags": [
+      "modulation"
+    ],
+    "see": [
+      "usb",
+      "ssb"
+    ],
+    "card": "sideband-at-band-edge"
+  },
+  {
+    "id": "ntsc",
+    "term": "NTSC",
+    "expansion": "National Television System Committee",
+    "definition": "The analog color TV standard once used for broadcasting in North America, named after the committee that wrote it. Amateurs use it for fast-scan television: 525 lines, about 30 frames a second.",
+    "tags": [
+      "modulation"
+    ],
+    "see": [
+      "sstv",
+      "dvb-t"
+    ],
+    "card": "amateur-tv-standards"
+  },
+  {
+    "id": "ook",
+    "term": "OOK",
+    "expansion": "On-off keying",
+    "definition": "Sending information by switching a carrier on and off. Morse code (CW) is the best-known example; some simple data links, such as remote controls, use it too.",
+    "tags": [
+      "modulation",
+      "digital-modes"
+    ],
+    "see": [
+      "cw",
+      "fsk"
+    ]
+  },
+  {
+    "id": "pm",
+    "term": "PM",
+    "expansion": "Phase modulation",
+    "definition": "Carrying a voice or data signal by varying the phase of the carrier. It is so close to FM that an FM receiver can receive it, and many VHF and UHF radios use it to produce their signal.",
+    "tags": [
+      "modulation"
+    ],
+    "see": [
+      "fm",
+      "am"
+    ],
+    "card": "phone-modulation-basics"
+  },
+  {
+    "id": "ss",
+    "term": "SS",
+    "expansion": "Spread spectrum",
+    "definition": "Spreading a signal over far more bandwidth than it needs, by frequency hopping or by mixing it with a fast code. Amateurs may use it only above 222 MHz. SS is its short name in the FCC rules.",
+    "tags": [
+      "modulation",
+      "rules"
+    ],
+    "see": [
+      "cdma",
+      "pn"
+    ],
+    "card": "multiplexing-and-spread-spectrum"
+  },
+  {
+    "id": "ssb",
+    "term": "SSB",
+    "expansion": "Single sideband",
+    "definition": "AM voice with the carrier and one of the two sidebands removed. It takes about 3 kHz and puts all the power into the voice, so it is the main voice mode on HF.",
+    "tags": [
+      "modulation"
+    ],
+    "see": [
+      "am",
+      "pep"
+    ],
+    "card": "voice-modes-and-sidebands"
+  },
+  {
+    "id": "ssb-sc",
+    "term": "SSB-SC",
+    "expansion": "Single sideband, suppressed carrier",
+    "definition": "The full name of ordinary SSB voice: one sideband is sent, and the carrier and the other sideband are removed. It is a way to send voice, not a digital mode or a beacon.",
+    "tags": [
+      "modulation"
+    ],
+    "see": [
+      "ssb",
+      "dsb"
+    ],
+    "card": "voice-modes-and-sidebands"
+  },
+  {
+    "id": "tdm",
+    "term": "TDM",
+    "expansion": "Time-division multiplexing",
+    "definition": "Letting several signals share one channel by giving each its own repeating time slot. DMR repeaters do this to carry two conversations on one frequency.",
+    "tags": [
+      "modulation",
+      "digital-modes"
+    ],
+    "see": [
+      "fdm",
+      "dmr"
+    ],
+    "card": "multiplexing-and-spread-spectrum"
+  },
+  {
+    "id": "usb",
+    "term": "USB",
+    "expansion": "Upper sideband",
+    "definition": "The half of a voice signal above the carrier frequency. By custom it is used for SSB voice at 14 MHz and higher, on 60 meters, and for most digital modes. On a computer, USB is the Universal Serial Bus, a common link to a radio.",
+    "tags": [
+      "modulation",
+      "operating"
+    ],
+    "see": [
+      "lsb",
+      "ssb"
+    ],
+    "card": "voice-modes-and-sidebands"
+  }
+]

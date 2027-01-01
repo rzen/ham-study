@@ -8,6 +8,8 @@ export type SortKey = 'id' | 'group' | 'status' | 'result';
 
 export interface ListState {
   q: string;
+  /** a glossary id: only questions that use the term */
+  term: string;
   elements: string[];
   statuses: Status[];
   results: Result[];
@@ -23,7 +25,7 @@ export const RESULTS: readonly Result[] = ['right', 'wrong', 'none'];
 const SORTS: readonly SortKey[] = ['id', 'group', 'status', 'result'];
 
 export const defaultState = (): ListState => ({
-  q: '', elements: [], statuses: [], results: [],
+  q: '', term: '', elements: [], statuses: [], results: [],
   figure: false, rule: false, noExplanation: false,
   sort: 'id', dir: 'asc',
 });
@@ -35,16 +37,19 @@ export interface Row {
   /** position in the pool, which is what "by id" means (E0 comes last) */
   order: number;
   explained: boolean;
+  /** glossary ids */
+  terms: readonly string[];
   /** lower-cased id, question, answers and citations */
   text: string;
 }
 
-export function buildRows(questions: readonly Question[], explanations: object): Row[] {
+export function buildRows(questions: readonly Question[], explanations: object, terms: Record<string, string[]> = {}): Row[] {
   return questions.map((question, order) => ({
     question,
     id: question.id,
     order,
     explained: Object.hasOwn(explanations, question.id),
+    terms: terms[question.id] ?? [],
     text: [question.id, question.question, ...question.answers, ...(question.refs ?? []), ...(question.otherRefs ?? [])].join('\n').toLowerCase(),
   }));
 }
@@ -69,6 +74,7 @@ export function queryRows(
     const { question } = row;
     return (
       words.every((w) => row.text.includes(w)) &&
+      (!state.term || row.terms.includes(state.term)) &&
       (!state.elements.length || state.elements.includes(question.group.slice(0, 2))) &&
       (!state.statuses.length || state.statuses.includes(statusOf(row.id, session))) &&
       (!state.results.length || state.results.includes(resultOf(row.id, session))) &&
@@ -102,6 +108,7 @@ export function parseListState(params: URLSearchParams): ListState {
   const sort = params.get('sort') as SortKey;
   return {
     q: params.get('q') ?? '',
+    term: /^[a-z0-9-]+$/.exec(params.get('term') ?? '')?.[0] ?? '',
     elements: list('el'),
     statuses: list('status', STATUSES),
     results: list('result', RESULTS),
@@ -117,6 +124,7 @@ export function parseListState(params: URLSearchParams): ListState {
 export function serializeListState(s: ListState): string {
   const p = new URLSearchParams();
   if (s.q) p.set('q', s.q);
+  if (s.term) p.set('term', s.term);
   if (s.elements.length) p.set('el', s.elements.join(','));
   if (s.statuses.length) p.set('status', s.statuses.join(','));
   if (s.results.length) p.set('result', s.results.join(','));

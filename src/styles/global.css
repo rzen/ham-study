@@ -577,6 +577,17 @@
   .explanation .tip { margin-top: 1rem; background: var(--accent-soft); border-radius: 0.5rem; padding: 0.75rem 0.9rem; }
   .explanation .tip p { margin-top: 0.25rem; }
 
+  /* What the abbreviations mean: an appendix to the explanation, so small and plain. */
+  .terms-used { container-type: inline-size; margin-top: 1.25rem; border-top: 1px solid var(--line); padding-top: 0.7rem; }
+  .terms-used dl { display: grid; gap: 0.3rem 1.5rem; margin-top: 0.3rem; font-size: 0.8125rem; line-height: 1.45; }
+  .terms-used :is(dt, dd) { display: inline; }
+  .terms-used dt { font-weight: 700; }
+  .terms-used dt a { text-decoration: underline dotted; text-decoration-color: var(--muted); text-underline-offset: 3px; }
+  .terms-used dt a:hover { color: var(--accent); text-decoration-style: solid; }
+  .terms-used dd { color: var(--muted); }
+  .terms-used .expansion { color: var(--ink); }
+  @container (min-width: 34rem) { .terms-used dl:has(> :nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } }
+
   .site-footer {
     display: grid;
     gap: 0.75rem 2.5rem;

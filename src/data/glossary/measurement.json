@@ -1,0 +1,230 @@
+[
+  {
+    "id": "bw",
+    "term": "BW",
+    "expansion": "Bandwidth",
+    "definition": "The short form of bandwidth in formulas: the width of a signal, or of the range of frequencies that a circuit or filter passes. For a tuned circuit it is the resonant frequency divided by Q.",
+    "tags": [
+      "measurement"
+    ],
+    "card": "q-and-bandwidth"
+  },
+  {
+    "id": "db",
+    "term": "dB",
+    "expansion": "Decibel",
+    "definition": "A way to express a ratio of two powers, on a logarithmic scale. 3 dB is twice the power and 10 dB ten times; a minus sign means a loss. Gains and losses in dB are simply added.",
+    "tags": [
+      "measurement"
+    ],
+    "see": [
+      "dbm",
+      "dbd",
+      "dbi"
+    ],
+    "card": "decibel-table"
+  },
+  {
+    "id": "dbm",
+    "term": "dBm",
+    "expansion": "Decibels relative to one milliwatt",
+    "definition": "A power level on the decibel scale: 0 dBm is 1 mW, 30 dBm is 1 W. Receiver sensitivity and noise are usually given this way, as large negative numbers.",
+    "tags": [
+      "measurement"
+    ],
+    "see": [
+      "dbi"
+    ],
+    "card": "decibel-table"
+  },
+  {
+    "id": "loran",
+    "term": "LORAN",
+    "expansion": "Long-range navigation",
+    "definition": "A former radio navigation system for ships and aircraft that worked on low and medium frequencies. It has nothing to do with tracking balloons, for which hams use APRS.",
+    "tags": [
+      "measurement"
+    ],
+    "see": [
+      "gps",
+      "aprs"
+    ]
+  },
+  {
+    "id": "mds",
+    "term": "MDS",
+    "expansion": "Minimum discernible signal",
+    "definition": "The weakest signal a receiver can pick out of its own noise, usually one equal in power to the noise floor. It depends on the bandwidth, so that should be stated with it.",
+    "tags": [
+      "measurement",
+      "radios"
+    ],
+    "see": [
+      "snr",
+      "dbm"
+    ],
+    "card": "receiver-noise-figures"
+  },
+  {
+    "id": "rms",
+    "term": "RMS",
+    "expansion": "Root mean square",
+    "definition": "The AC voltage that heats a resistor as much as a DC voltage of the same value. For a sine wave it is 0.707 times the peak. In Winlink, an RMS is instead a message server, the gateway between radio users and the system.",
+    "tags": [
+      "measurement"
+    ],
+    "see": [
+      "pep",
+      "vac"
+    ],
+    "card": "waveforms-fourier-rms"
+  },
+  {
+    "id": "s11",
+    "term": "S11",
+    "expansion": "Scattering parameter, port 1 from port 1",
+    "definition": "The part of a signal sent into port 1 of a device that is reflected back out of port 1. It shows how well the input is matched, and can be converted to return loss or SWR.",
+    "tags": [
+      "measurement"
+    ],
+    "see": [
+      "s22",
+      "s21",
+      "swr"
+    ],
+    "card": "s-parameters-and-vna"
+  },
+  {
+    "id": "s12",
+    "term": "S12",
+    "expansion": "Scattering parameter, port 1 from port 2",
+    "definition": "What comes out of port 1 of a device when a signal is sent into port 2. It is the reverse gain: how much leaks from the output back to the input.",
+    "tags": [
+      "measurement"
+    ],
+    "see": [
+      "s21",
+      "s11"
+    ],
+    "card": "s-parameters-and-vna"
+  },
+  {
+    "id": "s21",
+    "term": "S21",
+    "expansion": "Scattering parameter, port 2 from port 1",
+    "definition": "What comes out of port 2 of a device when a signal is sent into port 1. It is the forward gain of an amplifier, or the loss and frequency response of a filter.",
+    "tags": [
+      "measurement"
+    ],
+    "see": [
+      "s12",
+      "s11"
+    ],
+    "card": "s-parameters-and-vna"
+  },
+  {
+    "id": "s22",
+    "term": "S22",
+    "expansion": "Scattering parameter, port 2 from port 2",
+    "definition": "The part of a signal sent into port 2 of a device that is reflected back out of port 2. It shows how well the output is matched.",
+    "tags": [
+      "measurement"
+    ],
+    "see": [
+      "s11",
+      "s21"
+    ],
+    "card": "s-parameters-and-vna"
+  },
+  {
+    "id": "snr",
+    "term": "SNR",
+    "expansion": "Signal-to-noise ratio",
+    "definition": "How much stronger a signal is than the noise it is received with, in decibels. FT8 gives it as the signal report, and it can be negative because the noise is measured over a much wider band than the signal takes up.",
+    "tags": [
+      "measurement",
+      "digital-modes"
+    ],
+    "see": [
+      "mds",
+      "rst"
+    ],
+    "card": "link-budget"
+  },
+  {
+    "id": "sol",
+    "term": "SOL",
+    "expansion": "Short, open, load",
+    "definition": "The three known loads used to calibrate a vector network analyzer: a short circuit, an open circuit and 50 ohms. They let it correct for its own errors and those of its test leads.",
+    "tags": [
+      "measurement"
+    ],
+    "see": [
+      "s11"
+    ],
+    "card": "s-parameters-and-vna"
+  },
+  {
+    "id": "thd",
+    "term": "THD",
+    "expansion": "Total harmonic distortion",
+    "definition": "The strength of all the unwanted harmonics that a device adds, compared with the signal itself. Lower is better. On the exam it is a measure of the quality of an analog-to-digital converter.",
+    "tags": [
+      "measurement"
+    ],
+    "see": [
+      "adc",
+      "imd"
+    ]
+  },
+  {
+    "id": "vac",
+    "term": "VAC",
+    "expansion": "Volts, alternating current",
+    "definition": "A voltage whose direction keeps reversing, such as the 120 VAC of a US wall outlet. The figure is the RMS value unless stated otherwise; the peaks are higher.",
+    "tags": [
+      "measurement",
+      "safety"
+    ],
+    "see": [
+      "ac",
+      "vdc",
+      "rms"
+    ]
+  },
+  {
+    "id": "var",
+    "term": "VAR",
+    "expansion": "Volt-ampere reactive",
+    "definition": "The unit of reactive power, which flows back and forth between the source and the inductors and capacitors without being used up. Real power is measured in watts instead.",
+    "tags": [
+      "measurement"
+    ],
+    "see": [
+      "ac"
+    ],
+    "card": "real-and-reactive-power"
+  },
+  {
+    "id": "vdc",
+    "term": "VDC",
+    "expansion": "Volts, direct current",
+    "definition": "A voltage that always has the same direction, as from a battery or a power supply. Most mobile and many home radios run on about 13.8 VDC.",
+    "tags": [
+      "measurement"
+    ],
+    "see": [
+      "dc",
+      "vac"
+    ]
+  },
+  {
+    "id": "vtvm",
+    "term": "VTVM",
+    "expansion": "Vacuum-tube voltmeter",
+    "definition": "An older voltmeter with a tube amplifier at its input, so that it draws almost no current from the circuit being measured. It cannot show whether an antenna is resonant.",
+    "tags": [
+      "measurement"
+    ]
+  }
+]

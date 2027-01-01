@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ar",
+    "term": "AR",
+    "definition": "The Morse procedure signal for the end of a message, sent as one character without a gap between the letters. The end of the whole contact is SK.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "sk",
+      "kn",
+      "bk"
+    ],
+    "card": "q-signals-and-cw-procedure"
+  },
+  {
+    "id": "ares",
+    "term": "ARES",
+    "expansion": "Amateur Radio Emergency Service",
+    "definition": "Licensed amateurs who have registered their skills and equipment for public service communication. It is an ARRL program; unlike RACES, it needs no certification by a civil defense organization.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "races",
+      "arrl"
+    ],
+    "card": "nets-and-emergency"
+  },
+  {
+    "id": "arld",
+    "term": "ARLD",
+    "definition": "The label of the DX news bulletins that the ARRL issues through its station W1AW, as in ARLD001. On the exam it is a wrong answer about file formats for logs; the right one is ADIF.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "arrl",
+      "dx",
+      "adif"
+    ]
+  },
+  {
+    "id": "bk",
+    "term": "BK",
+    "expansion": "Break",
+    "definition": "A Morse procedure signal used to interrupt, or to hand over quickly to the other station without sending call signs.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "ar",
+      "kn",
+      "qsk"
+    ],
+    "card": "q-signals-and-cw-procedure"
+  },
+  {
+    "id": "cq",
+    "term": "CQ",
+    "definition": "The call to any station that hears it: \"I would like a contact\". Listen first, then send CQ and your call sign. To answer, give the other station's call sign and then your own.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "dx",
+      "de",
+      "qrz"
+    ],
+    "card": "on-air-procedure"
+  },
+  {
+    "id": "ctcss",
+    "term": "CTCSS",
+    "expansion": "Continuous Tone-Coded Squelch System",
+    "definition": "A low tone sent along with your voice that opens the squelch of a repeater or receiver. If the tone is missing or wrong, a repeater that needs one will not answer.",
+    "tags": [
+      "operating",
+      "radios"
+    ],
+    "aliases": [
+      "PL tone",
+      "sub-audible tone"
+    ],
+    "card": "repeaters-and-fm"
+  },
+  {
+    "id": "dcs",
+    "term": "DCS",
+    "expansion": "Digital-coded squelch",
+    "definition": "A digital code sent along with your voice on FM that opens the squelch of a repeater or receiver. It does the job of a CTCSS tone: with the wrong code you hear the repeater, but it does not answer you.",
+    "tags": [
+      "operating",
+      "radios"
+    ],
+    "see": [
+      "ctcss"
+    ]
+  },
+  {
+    "id": "de",
+    "term": "DE",
+    "definition": "Morse shorthand for \"from\", sent before your own call sign, as in \"CQ CQ DE\" and the call. It is the French word for \"from\".",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "cq",
+      "cw",
+      "kn"
+    ],
+    "card": "cw-codes-and-phonetics"
+  },
+  {
+    "id": "dtmf",
+    "term": "DTMF",
+    "expansion": "Dual-tone multi-frequency",
+    "definition": "The tones of a telephone keypad: each key sends two audio tones at once. Hams use them to control repeaters and to reach IRLP nodes.",
+    "tags": [
+      "operating",
+      "radios"
+    ],
+    "see": [
+      "irlp",
+      "ctcss"
+    ],
+    "card": "digital-voice-and-linking"
+  },
+  {
+    "id": "dx",
+    "term": "DX",
+    "definition": "Distance, or a distant station, usually one in another country. In the lower 48 states, \"CQ DX\" asks for answers from outside them only.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "cq",
+      "qsl"
+    ],
+    "card": "contest-dx-logging"
+  },
+  {
+    "id": "kn",
+    "term": "KN",
+    "definition": "A Morse procedure signal at the end of a transmission: go ahead, but only the station or stations I am in contact with. K alone invites anyone to answer.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "ar",
+      "sk",
+      "bk"
+    ],
+    "card": "q-signals-and-cw-procedure"
+  },
+  {
+    "id": "lotw",
+    "term": "LoTW",
+    "expansion": "Logbook of The World",
+    "definition": "The ARRL's online system for confirming contacts. When the signed logs of both stations match, the contact counts toward awards without a paper QSL card.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "qsl",
+      "arrl",
+      "adif"
+    ],
+    "card": "contest-dx-logging"
+  },
+  {
+    "id": "mars",
+    "term": "MARS",
+    "expansion": "Military Auxiliary Radio System",
+    "definition": "A program of the US Department of Defense in which volunteer amateurs support military communications. It works on military frequencies under military rules, outside the amateur service.",
+    "tags": [
+      "operating",
+      "rules"
+    ],
+    "see": [
+      "races",
+      "ares"
+    ]
+  },
+  {
+    "id": "nato",
+    "term": "NATO",
+    "expansion": "North Atlantic Treaty Organization",
+    "definition": "A military alliance of North American and European countries. On the exam it is the name of the standard phonetic alphabet, Alpha, Bravo, Charlie, used to spell call signs clearly.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "itu"
+    ],
+    "card": "cw-codes-and-phonetics"
+  },
+  {
+    "id": "ncs",
+    "term": "NCS",
+    "expansion": "Net control station",
+    "definition": "The station that runs an on-air net: it opens the net, takes check-ins and says who transmits next. Others transmit only when it directs them to, unless they have an emergency to report.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "ares",
+      "races"
+    ],
+    "card": "nets-and-emergency"
+  },
+  {
+    "id": "pl",
+    "term": "PL",
+    "expansion": "Private Line",
+    "definition": "Motorola's trade name for CTCSS, and what many amateurs call it. The PL tone is the low tone your radio must send to open many repeaters. Despite the name, it gives no privacy.",
+    "tags": [
+      "operating",
+      "radios"
+    ],
+    "see": [
+      "ctcss",
+      "dcs"
+    ],
+    "card": "repeaters-and-fm"
+  },
+  {
+    "id": "qrl",
+    "term": "QRL",
+    "definition": "Q signal: I am busy. QRL? asks: are you busy, or is this frequency in use? Send it in Morse before calling CQ on a frequency that sounds clear.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "cq",
+      "qsy"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qrm",
+    "term": "QRM",
+    "definition": "Q signal: you are being interfered with. QRM? asks: is my transmission being interfered with? In everyday use, QRM is interference from other stations.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "qrn",
+      "qsb"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qrn",
+    "term": "QRN",
+    "definition": "Q signal: I am troubled by static. QRN? asks: are you troubled by static? In everyday use, QRN is natural noise, such as that from lightning.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "qrm",
+      "qsb"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qrp",
+    "term": "QRP",
+    "definition": "Q signal: decrease power. QRP? asks: shall I decrease power? In everyday use, QRP is operating with low power for the challenge, commonly 5 watts or less on CW.",
+    "tags": [
+      "operating"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qrq",
+    "term": "QRQ",
+    "definition": "Q signal: send faster. QRQ? asks: shall I send faster? It is used in Morse code contacts.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "qrs",
+      "wpm"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qrs",
+    "term": "QRS",
+    "definition": "Q signal: send more slowly. QRS? asks: shall I send more slowly? If you hear it in a Morse contact, slow down so that the other operator can copy you.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "qrq",
+      "wpm"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qru",
+    "term": "QRU",
+    "definition": "Q signal: I have nothing for you. QRU? asks: have you anything for me? It is mostly heard when messages are being passed, as on a net.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "qtc"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qrv",
+    "term": "QRV",
+    "definition": "Q signal: I am ready. QRV? asks: are you ready? In everyday use, a station that is QRV is on the air or ready to receive.",
+    "tags": [
+      "operating"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qrz",
+    "term": "QRZ",
+    "definition": "Q signal: you are being called by the station named. QRZ? asks: who is calling me? The question is the usual form, sent when you heard a call but missed the call sign. It is not a way to call CQ.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "cq"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qsb",
+    "term": "QSB",
+    "definition": "Q signal: your signals are fading. QSB? asks: are my signals fading? In everyday use, QSB is the fading itself, common on HF.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "qrm",
+      "qrn"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qsk",
+    "term": "QSK",
+    "definition": "Q signal: I can hear between my signals, so you may break in. QSK? asks: can you hear me between your signals? It also names full break-in, where a radio receives between its own dots and dashes.",
+    "tags": [
+      "operating",
+      "radios"
+    ],
+    "see": [
+      "cw",
+      "bk"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qsl",
+    "term": "QSL",
+    "definition": "Q signal: I have received and understood. QSL? asks: can you confirm receipt? It also gives its name to QSL cards, which confirm that a contact took place.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "qso",
+      "lotw"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qso",
+    "term": "QSO",
+    "definition": "Q signal: I can communicate with the station named. QSO? asks: can you communicate with it? In everyday use, a QSO is simply a contact between stations.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "qsl",
+      "cq"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qsr",
+    "term": "QSR",
+    "definition": "Q signal: repeat your call on the calling frequency, as I did not hear you. QSR? asks: shall I repeat the call? It is rare in amateur use, and is not a way to have words read back, which is how the exam misuses it.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "qrz"
+    ]
+  },
+  {
+    "id": "qsy",
+    "term": "QSY",
+    "definition": "Q signal: change frequency. QSY? asks: shall I change frequency? In everyday use, to QSY is to move to another frequency.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "qrl"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qtc",
+    "term": "QTC",
+    "definition": "Q signal: I have messages for you. QTC? asks: how many messages have you to send? It is used on message-handling nets. The exam offers it as a wrong way to call CQ.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "qru",
+      "cq"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "qth",
+    "term": "QTH",
+    "definition": "Q signal: my location is the place named. QTH? asks: what is your location? In everyday use, a QTH is a station's location or an operator's home.",
+    "tags": [
+      "operating"
+    ],
+    "card": "q-signals-full"
+  },
+  {
+    "id": "rst",
+    "term": "RST",
+    "expansion": "Readability, strength and tone",
+    "definition": "A signal report in numbers: readability from 1 to 5, strength and tone from 1 to 9. A perfect CW signal is 599; voice reports leave out the tone, as in 59. A C added at the end means a chirpy signal.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "cw",
+      "snr"
+    ],
+    "card": "cw-codes-and-phonetics"
+  },
+  {
+    "id": "selcal",
+    "term": "SELCAL",
+    "expansion": "Selective calling",
+    "definition": "Calling one particular station by sending a code that only its receiver responds to. AMTOR and its maritime relative SITOR use it. On the exam it appears only in a wrong answer about Baudot code.",
+    "tags": [
+      "operating",
+      "digital-modes"
+    ],
+    "see": [
+      "amtor"
+    ]
+  },
+  {
+    "id": "sk",
+    "term": "SK",
+    "definition": "The Morse procedure signal, sent as one character, that ends a contact; AR only ends a message. Among hams, SK also means silent key, an amateur who has died.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "ar",
+      "kn",
+      "bk"
+    ],
+    "card": "q-signals-and-cw-procedure"
+  },
+  {
+    "id": "skywarn",
+    "term": "SKYWARN",
+    "definition": "The National Weather Service program of trained volunteers who report severe weather. Many are hams and report by radio, but unlike RACES it needs no civil defense certification.",
+    "tags": [
+      "operating"
+    ],
+    "see": [
+      "races",
+      "ares",
+      "noaa"
+    ]
+  },
+  {
+    "id": "wpm",
+    "term": "WPM",
+    "expansion": "Words per minute",
+    "definition": "The speed of Morse code, counting five letters to a word. Answer a CQ no faster than it was sent. Faster code takes more bandwidth: on the exam, about 4 Hz for each WPM.",
+    "tags": [
+      "operating",
+      "measurement"
+    ],
+    "match": {
+      "forms": [
+        "wpm"
+      ]
+    },
+    "see": [
+      "cw",
+      "cq"
+    ],
+    "card": "emission-bandwidths"
+  }
+]

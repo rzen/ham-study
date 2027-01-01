@@ -21,7 +21,8 @@
     "cards:overflow": "node scripts/card-overflow.mjs",
     "cards:photo": "node --disable-warning=ExperimentalWarning scripts/card-photo.mjs",
     "charts:candidates": "node scripts/chart-candidates.mjs",
-    "charts:pdf": "node --disable-warning=ExperimentalWarning scripts/charts-pdf.mjs"
+    "charts:pdf": "node --disable-warning=ExperimentalWarning scripts/charts-pdf.mjs",
+    "glossary:candidates": "node --disable-warning=ExperimentalWarning scripts/glossary-candidates.mjs"
   },
   "dependencies": {
     "@astrojs/preact": "^6.1.7",

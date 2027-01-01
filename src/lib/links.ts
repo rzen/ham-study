@@ -9,6 +9,7 @@ export interface UtilityLink {
 export const UTILITY_LINKS: readonly UtilityLink[] = [
   { label: 'Licensing basics', href: '/licensing/' },
   { label: 'Reference cards', href: '/reference/' },
+  { label: 'Glossary', href: '/glossary/' },
   { label: 'Wall charts', href: '/charts/' },
   { label: 'FCC Part 97', href: '/rules/' },
   { label: 'Resources', href: '/resources/' },

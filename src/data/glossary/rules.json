@@ -1,0 +1,396 @@
+[
+  {
+    "id": "ag",
+    "term": "AG",
+    "definition": "Added after the call sign by a Novice or Technician who has passed the General exam and uses General privileges before the FCC database shows the upgrade. For an upgrade to Extra the letters are AE.",
+    "tags": [
+      "rules",
+      "operating"
+    ],
+    "see": [
+      "csce"
+    ],
+    "card": "station-identification"
+  },
+  {
+    "id": "arrl",
+    "term": "ARRL",
+    "expansion": "American Radio Relay League",
+    "definition": "The national association of amateur radio operators in the US. It sponsors ARES, runs Logbook of The World and has one of the VECs, but it is a private body: the FCC makes the rules and grants licenses.",
+    "tags": [
+      "rules",
+      "operating"
+    ],
+    "see": [
+      "fcc",
+      "ares",
+      "lotw"
+    ]
+  },
+  {
+    "id": "cb",
+    "term": "CB",
+    "expansion": "Citizens Band",
+    "definition": "A public two-way radio service near 27 MHz that needs no individual license. It is not amateur radio, and its slang, such as \"Breaker\", is out of place on the ham bands.",
+    "tags": [
+      "rules",
+      "operating"
+    ],
+    "see": [
+      "gmrs"
+    ]
+  },
+  {
+    "id": "cept",
+    "term": "CEPT",
+    "expansion": "European Conference of Postal and Telecommunications Administrations",
+    "definition": "Its license agreement lets US citizens with a suitable FCC license operate in many European countries without a separate permit. You must carry a copy of an FCC public notice, DA 16-1048.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "iarp",
+      "itu"
+    ],
+    "card": "international-operating"
+  },
+  {
+    "id": "csce",
+    "term": "CSCE",
+    "expansion": "Certificate of Successful Completion of Examination",
+    "definition": "The paper you get when you pass an exam element, good for 365 days of credit. It does not let a new licensee transmit, but someone upgrading may use the new privileges at once, with a suffix such as AG.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "ag",
+      "ve",
+      "uls"
+    ]
+  },
+  {
+    "id": "epa",
+    "term": "EPA",
+    "expansion": "Environmental Protection Agency",
+    "definition": "The US agency for protecting the environment. On the exam it is a wrong answer: an antenna structure near an airport may concern the FAA and the FCC, not the EPA.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "faa",
+      "fcc"
+    ]
+  },
+  {
+    "id": "faa",
+    "term": "FAA",
+    "expansion": "Federal Aviation Administration",
+    "definition": "The US agency that regulates aviation. Antenna structures more than 200 feet high, and lower ones near some airports, need notice to it, and it sets how towers are marked and lit.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "fcc",
+      "notam"
+    ],
+    "card": "station-location-limits"
+  },
+  {
+    "id": "fcc",
+    "term": "FCC",
+    "expansion": "Federal Communications Commission",
+    "definition": "The US government agency that regulates radio, and so issues amateur licenses and call signs. Its amateur rules are Part 97.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "itu",
+      "vec"
+    ]
+  },
+  {
+    "id": "fema",
+    "term": "FEMA",
+    "expansion": "Federal Emergency Management Agency",
+    "definition": "The US agency that coordinates the federal response to disasters. Hams may work alongside it, but it cannot suspend the FCC's rules or widen anyone's frequency privileges.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "races",
+      "ares",
+      "fcc"
+    ]
+  },
+  {
+    "id": "gmrs",
+    "term": "GMRS",
+    "expansion": "General Mobile Radio Service",
+    "definition": "A licensed UHF two-way radio service for personal and family use, with no exam. It is separate from amateur radio; on the exam it is only a wrong answer.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "cb",
+      "fcc"
+    ]
+  },
+  {
+    "id": "hoa",
+    "term": "HOA",
+    "expansion": "Homeowners association",
+    "definition": "A private body that sets rules for the houses in a development, often including limits on antennas. PRB-1 binds state and local governments, not these private agreements.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "prb-1"
+    ]
+  },
+  {
+    "id": "iarp",
+    "term": "IARP",
+    "expansion": "International Amateur Radio Permit",
+    "definition": "A permit that lets US amateurs operate in certain countries of the Americas without a separate license from each. CEPT is the similar arrangement for much of Europe.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "cept"
+    ],
+    "card": "international-operating"
+  },
+  {
+    "id": "iaru",
+    "term": "IARU",
+    "expansion": "International Amateur Radio Union",
+    "definition": "The worldwide federation of national amateur radio societies, such as the ARRL. It speaks for amateurs at the ITU, but it is not a government body and cannot forbid contacts.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "itu",
+      "arrl",
+      "ncdxf"
+    ]
+  },
+  {
+    "id": "ieee",
+    "term": "IEEE",
+    "expansion": "Institute of Electrical and Electronics Engineers",
+    "definition": "A professional society that publishes technical standards, among them 802.11, which is the basis of Wi-Fi. It does not make or interpret the FCC's rules.",
+    "tags": [
+      "rules",
+      "computing"
+    ],
+    "see": [
+      "wi-fi",
+      "fcc"
+    ]
+  },
+  {
+    "id": "itu",
+    "term": "ITU",
+    "expansion": "International Telecommunication Union",
+    "definition": "The United Nations agency that coordinates radio use between countries. It divides the world into three regions; the US mainland is in Region 2.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "fcc"
+    ],
+    "card": "international-operating"
+  },
+  {
+    "id": "ncvec",
+    "term": "NCVEC",
+    "expansion": "National Conference of Volunteer Examiner Coordinators",
+    "definition": "The body through which the VECs work together. Its Question Pool Committee writes the questions for all US amateur exams. It does not issue licenses; the FCC does.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "vec",
+      "ve",
+      "fcc"
+    ],
+    "card": "volunteer-exam-system"
+  },
+  {
+    "id": "ngo",
+    "term": "NGO",
+    "expansion": "Non-governmental organization",
+    "definition": "A group that is not part of any government, such as the Red Cross or another relief charity. Amateurs often pass messages for such groups after a disaster.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "races",
+      "ares"
+    ]
+  },
+  {
+    "id": "notam",
+    "term": "NOTAM",
+    "expansion": "Notice to Airmen",
+    "definition": "An FAA notice that warns pilots of a temporary hazard or change, such as a tower whose lights are out. From 2021 to 2025 the FAA called it Notice to Air Missions, the wording in the question pool.",
+    "tags": [
+      "rules",
+      "safety"
+    ],
+    "see": [
+      "faa"
+    ]
+  },
+  {
+    "id": "oet",
+    "term": "OET",
+    "expansion": "Office of Engineering and Technology",
+    "definition": "The FCC's engineering office. Its Bulletin 65 explains how to work out whether a station's RF fields are within the exposure limits, by calculation, modeling or measurement.",
+    "tags": [
+      "rules",
+      "safety"
+    ],
+    "see": [
+      "fcc",
+      "mpe"
+    ],
+    "card": "rf-exposure-limits"
+  },
+  {
+    "id": "plc",
+    "term": "PLC",
+    "expansion": "Power line carrier",
+    "definition": "Signals that electric utilities send over their own power lines for control and protection. They share the 2200 and 630 meter bands, so amateurs must give notice first and keep more than 1 kilometer from such lines in use there.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "utc"
+    ],
+    "card": "lf-mf-2200-630"
+  },
+  {
+    "id": "prb-1",
+    "term": "PRB-1",
+    "definition": "The FCC's 1985 ruling on antenna zoning. State and local rules must reasonably accommodate amateur radio and be no stricter than their purpose needs. It does not bind homeowners associations.",
+    "tags": [
+      "rules",
+      "antennas"
+    ],
+    "see": [
+      "fcc",
+      "hoa"
+    ],
+    "card": "station-location-limits"
+  },
+  {
+    "id": "races",
+    "term": "RACES",
+    "expansion": "Radio Amateur Civil Emergency Service",
+    "definition": "A service in the FCC's Part 97 rules that uses amateur stations for civil defense communications. Stations and operators must be certified by a civil defense organization, and the FCC's amateur rules still apply.",
+    "tags": [
+      "rules",
+      "operating"
+    ],
+    "see": [
+      "ares",
+      "fema"
+    ],
+    "card": "nets-and-emergency"
+  },
+  {
+    "id": "sta",
+    "term": "STA",
+    "expansion": "Special Temporary Authority",
+    "definition": "Permission from the FCC to operate for a limited time in a way that the rules or a license do not otherwise allow. For amateurs the exam gives experimental communications as the reason for one.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "fcc"
+    ],
+    "card": "special-authorisations"
+  },
+  {
+    "id": "uls",
+    "term": "ULS",
+    "expansion": "Universal Licensing System",
+    "definition": "The FCC's online license database, open to anyone. You may transmit as soon as your first license appears in it, without waiting for paper.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "fcc",
+      "csce"
+    ],
+    "card": "licensing-and-call-signs"
+  },
+  {
+    "id": "usps",
+    "term": "USPS",
+    "expansion": "United States Postal Service",
+    "definition": "The US mail. The FCC sends licenses by email, not by post. The two-letter state abbreviations often used in contest exchanges are the ones the USPS defined.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "fcc"
+    ]
+  },
+  {
+    "id": "utc",
+    "term": "UTC",
+    "expansion": "Coordinated Universal Time; Utilities Technology Council (named Utilities Telecom Council in the rules)",
+    "definition": "As a time, the world standard used in logs and schedules, the same in every time zone. As an organization, the body you must notify, and then wait 30 days, before using the 630-meter or 2200-meter band.",
+    "tags": [
+      "rules",
+      "operating"
+    ],
+    "see": [
+      "plc"
+    ],
+    "card": "lf-mf-2200-630"
+  },
+  {
+    "id": "ve",
+    "term": "VE",
+    "expansion": "Volunteer Examiner",
+    "definition": "A licensed amateur accredited by a VEC to give license exams. Each exam session needs at least three.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "vec"
+    ],
+    "card": "volunteer-exam-system"
+  },
+  {
+    "id": "vec",
+    "term": "VEC",
+    "expansion": "Volunteer Examiner Coordinator",
+    "definition": "An organization that has an agreement with the FCC to accredit volunteer examiners, coordinate exam sessions and pass the results on to the FCC.",
+    "tags": [
+      "rules"
+    ],
+    "see": [
+      "ve",
+      "fcc"
+    ],
+    "card": "volunteer-exam-system"
+  },
+  {
+    "id": "warc",
+    "term": "WARC",
+    "expansion": "World Administrative Radio Conference",
+    "definition": "A former series of ITU conferences on the use of radio. The one in 1979 gave amateurs the 30-, 17- and 12-meter bands, still called the WARC bands. By agreement, they are kept free of contests.",
+    "tags": [
+      "rules",
+      "operating"
+    ],
+    "see": [
+      "itu"
+    ],
+    "card": "contest-dx-logging"
+  }
+]

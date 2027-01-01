@@ -1,7 +1,8 @@
 import { label } from '../lib/pool';
-import type { Explanation, Group, Question, RuleLink, RuleQuote } from '../lib/types';
+import type { Explanation, GlossaryTerm, Group, Question, RuleLink, RuleQuote } from '../lib/types';
 import { ReferenceSection, type ShownCard } from './ReferenceCards';
 import { RichText } from './RichText';
+import { TermsUsed } from './TermsUsed';
 
 interface Props {
   question: Question;
@@ -12,6 +13,7 @@ interface Props {
   revealed: boolean;
   refLinks: RuleLink[];
   cards: ShownCard[];
+  terms: GlossaryTerm[];
 }
 
 function Regulation({ rule }: { rule: RuleQuote }) {
@@ -31,7 +33,7 @@ function Regulation({ rule }: { rule: RuleQuote }) {
   );
 }
 
-export function ExplanationPane({ question: q, group, entry, revealed, refLinks, cards }: Props) {
+export function ExplanationPane({ question: q, group, entry, revealed, refLinks, cards, terms }: Props) {
   return (
     <aside class="pane panel" aria-label="Explanation">
       <h2 class="callsign">Explanation</h2>
@@ -54,6 +56,7 @@ export function ExplanationPane({ question: q, group, entry, revealed, refLinks,
             <p class="text-muted italic">No explanation written yet.</p>
           )}
           {entry?.rules?.map((rule) => <Regulation key={rule.cite} rule={rule} />)}
+          <TermsUsed terms={terms} />
           <ReferenceSection cards={cards} />
           {(group || refLinks.length > 0 || q.otherRefs) && (
             <p class="mt-5 border-t border-line pt-3 text-sm text-muted">

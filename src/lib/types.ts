@@ -77,6 +77,9 @@ export interface Explanation {
   math?: MathHtml;
 }
 
+/** A glossary entry as a question shows it. */
+export interface GlossaryTerm { id: string; term: string; expansion?: string; definition: string }
+
 /** Shape served at /data/<pool>.json */
 export interface PoolData extends Pool {
   explanations: Record<string, Explanation>;
@@ -86,6 +89,10 @@ export interface PoolData extends Pool {
   cards: Record<string, CardData>;
   /** question id -> cards to show, written ones only */
   attachments: Record<string, CardRef[]>;
+  /** only the glossary entries that some question here uses */
+  glossary: Record<string, Omit<GlossaryTerm, 'id'>>;
+  /** question id -> glossary ids, in order of first appearance; questions without any are left out */
+  terms: Record<string, string[]>;
 }
 
 export type Mode = 'study' | 'practice';

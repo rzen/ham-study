@@ -1,0 +1,277 @@
+[
+  {
+    "id": "balun",
+    "term": "balun",
+    "expansion": "Balanced to unbalanced",
+    "definition": "A device that joins a balanced antenna, such as a dipole, to unbalanced coaxial cable. It helps keep RF current off the outside of the cable, and many types also change the impedance, for example 4:1.",
+    "tags": [
+      "antennas"
+    ],
+    "match": {
+      "caseInsensitive": true
+    },
+    "see": [
+      "ocfd",
+      "g5rv"
+    ]
+  },
+  {
+    "id": "bnc",
+    "term": "BNC",
+    "expansion": "Bayonet Neill-Concelman",
+    "definition": "A small coaxial connector that locks with a twist, common on test equipment and handheld radios. The 50-ohm type keeps SWR low up to about 4 GHz. It is not weatherproof outdoors without tape.",
+    "tags": [
+      "antennas",
+      "components"
+    ],
+    "see": [
+      "pl-259",
+      "sma"
+    ],
+    "card": "coax-and-connectors"
+  },
+  {
+    "id": "dbd",
+    "term": "dBd",
+    "expansion": "Decibels relative to a dipole",
+    "definition": "Antenna gain compared with a half-wave dipole. Add 2.15 to get the same gain in dBi. ERP is worked out with gain in dBd.",
+    "tags": [
+      "antennas",
+      "measurement"
+    ],
+    "see": [
+      "dbi",
+      "erp",
+      "db"
+    ],
+    "card": "antenna-gain-references"
+  },
+  {
+    "id": "dbi",
+    "term": "dBi",
+    "expansion": "Decibels relative to an isotropic antenna",
+    "definition": "Antenna gain compared with an imaginary antenna that radiates equally in all directions. The same gain is 2.15 lower when given in dBd, which compares with a dipole.",
+    "tags": [
+      "antennas",
+      "measurement"
+    ],
+    "see": [
+      "dbm"
+    ],
+    "card": "antenna-gain-references"
+  },
+  {
+    "id": "df",
+    "term": "DF",
+    "expansion": "Direction finding",
+    "definition": "Finding where a signal comes from, usually by turning an antenna with a sharp null. A plain loop has two nulls; a sense antenna leaves only one and so shows which of two directions is right.",
+    "tags": [
+      "antennas",
+      "operating"
+    ],
+    "see": [
+      "rdf"
+    ],
+    "card": "receiving-and-df-antennas"
+  },
+  {
+    "id": "eirp",
+    "term": "EIRP",
+    "expansion": "Equivalent isotropically radiated power",
+    "definition": "The power fed to the antenna multiplied by its gain over an isotropic antenna (dBi). The FCC limits the 2200-meter band to 1 watt EIRP and, outside parts of Alaska, the 630-meter band to 5 watts.",
+    "tags": [
+      "antennas",
+      "rules"
+    ],
+    "see": [
+      "erp",
+      "dbi"
+    ],
+    "card": "antenna-gain-references"
+  },
+  {
+    "id": "erp",
+    "term": "ERP",
+    "expansion": "Effective radiated power",
+    "definition": "Transmitter power after feed line losses and antenna gain are counted, with the gain measured against a half-wave dipole (dBd). The 60 meter power limit is given this way.",
+    "tags": [
+      "antennas",
+      "rules"
+    ],
+    "see": [
+      "eirp",
+      "dbd",
+      "pep"
+    ],
+    "card": "link-budget"
+  },
+  {
+    "id": "g5rv",
+    "term": "G5RV",
+    "definition": "A multiband wire antenna, about 102 feet long, fed at the center through a set length of open-wire line that then joins coax. It is named for the call sign of its designer, Louis Varney.",
+    "tags": [
+      "antennas"
+    ],
+    "see": [
+      "balun",
+      "ocfd"
+    ],
+    "card": "wire-antenna-gallery"
+  },
+  {
+    "id": "haat",
+    "term": "HAAT",
+    "expansion": "Height above average terrain",
+    "definition": "How high an antenna is above the average level of the land around it, rather than above the ground at its base. It says more about a repeater's coverage than tower height does.",
+    "tags": [
+      "antennas"
+    ],
+    "see": [
+      "erp"
+    ]
+  },
+  {
+    "id": "nec",
+    "term": "NEC",
+    "expansion": "Numerical Electromagnetics Code; also National Electrical Code",
+    "definition": "In antenna work, a program that calculates an antenna's pattern, gain and impedance by the Method of Moments; many modeling programs are built on it. In station wiring, NEC is the US code for safe electrical installation.",
+    "tags": [
+      "antennas",
+      "safety"
+    ]
+  },
+  {
+    "id": "ocf",
+    "term": "OCF",
+    "expansion": "Off-center-fed",
+    "definition": "Describes an antenna, usually a half-wave dipole, whose feed line connects away from the middle. The feed point impedance is then similar on several bands, so one antenna can serve them all.",
+    "tags": [
+      "antennas"
+    ],
+    "see": [
+      "ocfd",
+      "g5rv"
+    ],
+    "card": "wire-antenna-gallery"
+  },
+  {
+    "id": "ocfd",
+    "term": "OCFD",
+    "expansion": "Off-center-fed dipole",
+    "definition": "A dipole fed between its center and one end, often about a third of the way along. Its impedance there is similar on several bands. It usually needs a balun, and a choke to keep current off the outside of the feed line.",
+    "tags": [
+      "antennas"
+    ],
+    "see": [
+      "ocf",
+      "balun",
+      "g5rv"
+    ],
+    "card": "wire-antenna-gallery"
+  },
+  {
+    "id": "pl-259",
+    "term": "PL-259",
+    "definition": "The common screw-on plug for coaxial cable, also called a UHF connector; it fits an SO-239 socket. It suits HF and VHF but not microwaves, and must be sealed against rain.",
+    "tags": [
+      "antennas",
+      "components"
+    ],
+    "aliases": [
+      "UHF connector"
+    ],
+    "match": {
+      "forms": [
+        "PL259"
+      ]
+    },
+    "see": [
+      "bnc",
+      "sma"
+    ],
+    "card": "coax-and-connectors"
+  },
+  {
+    "id": "rdf",
+    "term": "RDF",
+    "expansion": "Receiving directivity factor",
+    "definition": "An antenna's peak gain compared with its average gain over the whole sky above and around it. A higher figure means less noise from other directions. Elsewhere, RDF also means radio direction finding.",
+    "tags": [
+      "antennas",
+      "measurement"
+    ],
+    "see": [
+      "df",
+      "snr"
+    ],
+    "card": "receiving-and-df-antennas"
+  },
+  {
+    "id": "rg-213",
+    "term": "RG-213",
+    "definition": "A 50-ohm coaxial cable about 0.4 inches thick. It loses less signal and handles more power than the thinner RG-58, which makes it the better choice for long runs and higher frequencies.",
+    "tags": [
+      "antennas"
+    ],
+    "see": [
+      "rg-58"
+    ],
+    "card": "coax-and-connectors"
+  },
+  {
+    "id": "rg-58",
+    "term": "RG-58",
+    "definition": "A thin 50-ohm coaxial cable, about 0.2 inches thick. It is light and flexible, but loses more signal and handles less power than RG-213, so it is best for short runs.",
+    "tags": [
+      "antennas"
+    ],
+    "see": [
+      "rg-213"
+    ],
+    "card": "coax-and-connectors"
+  },
+  {
+    "id": "sma",
+    "term": "SMA",
+    "expansion": "Subminiature version A",
+    "definition": "A small threaded connector for coaxial cable, good to several gigahertz and beyond. Many handheld radios use one for the antenna.",
+    "tags": [
+      "antennas",
+      "components"
+    ],
+    "see": [
+      "bnc",
+      "pl-259"
+    ],
+    "card": "coax-and-connectors"
+  },
+  {
+    "id": "swr",
+    "term": "SWR",
+    "expansion": "Standing wave ratio",
+    "definition": "How well an antenna system is matched to its feed line. 1:1 is a perfect match; a high SWR means power reflected back, more loss in the line and possible harm to the transmitter.",
+    "tags": [
+      "antennas",
+      "measurement"
+    ],
+    "match": {
+      "forms": [
+        "VSWR"
+      ]
+    },
+    "card": "swr-and-feed-lines"
+  },
+  {
+    "id": "vf",
+    "term": "VF",
+    "expansion": "Velocity factor",
+    "definition": "The speed of a wave in a feed line divided by the speed of light in a vacuum. It is about 0.66 for coax with solid polyethylene, so a quarter-wave piece must be cut shorter than in free space.",
+    "tags": [
+      "antennas"
+    ],
+    "see": [
+      "swr"
+    ],
+    "card": "velocity-factor-and-cables"
+  }
+]

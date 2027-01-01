@@ -22,3 +22,13 @@ export const CHARTS: readonly ChartInfo[] = [
   { group: 'Codes and signals', slug: 'codes', title: 'Prosigns, abbreviations, RST and phonetics', pages: 1, pdf: 'cw-codes-and-phonetics.pdf', summary: 'CW shorthand, signal reports and the phonetic alphabet.' },
   { group: 'Everything', slug: 'all', title: 'All nine wall charts', pages: 9, pdf: 'ham-study-wall-charts.pdf', summary: 'Every chart above in one file.' },
 ];
+
+export interface GlossaryPdf { /** the query that filters /glossary/ */ query: string; title: string; pdf: string }
+
+/** The glossary as PDFs, printed from its page. As long as they need to be, so nothing checks them for fit. */
+export const GLOSSARY_PDFS: readonly GlossaryPdf[] = [
+  { query: '', title: 'All terms', pdf: 'glossary.pdf' },
+  { query: '?class=technician', title: 'Technician terms', pdf: 'glossary-technician.pdf' },
+  { query: '?class=general', title: 'General terms', pdf: 'glossary-general.pdf' },
+  { query: '?class=extra', title: 'Extra terms', pdf: 'glossary-extra.pdf' },
+];

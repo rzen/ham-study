@@ -1,0 +1,250 @@
+[
+  {
+    "id": "af",
+    "term": "AF",
+    "expansion": "Audio frequency",
+    "definition": "Signals at frequencies that can be heard, roughly 20 Hz to 20 kHz, such as those from a microphone or to a speaker. In the two-tone test of an SSB transmitter, two AF tones are fed in and the RF output is examined.",
+    "tags": [
+      "radios"
+    ],
+    "see": [
+      "rf",
+      "imd"
+    ]
+  },
+  {
+    "id": "agc",
+    "term": "AGC",
+    "expansion": "Automatic gain control",
+    "definition": "A receiver circuit that turns the gain down on strong signals and up on weak ones, so that the volume stays steady.",
+    "tags": [
+      "radios"
+    ],
+    "see": [
+      "alc"
+    ],
+    "card": "transceiver-controls"
+  },
+  {
+    "id": "alc",
+    "term": "ALC",
+    "expansion": "Automatic level control",
+    "definition": "A circuit that holds back a transmitter's drive so that speech peaks do not overload the final amplifier. Too much audio drives it hard and distorts the signal.",
+    "tags": [
+      "radios"
+    ],
+    "see": [
+      "agc"
+    ],
+    "card": "transceiver-controls"
+  },
+  {
+    "id": "anf",
+    "term": "ANF",
+    "expansion": "Automatic notch filter",
+    "definition": "A receiver function that finds steady tones and removes them, such as a carrier whistling over a voice. Turn it off for CW, because it may remove the signal you want.",
+    "tags": [
+      "radios"
+    ],
+    "see": [
+      "dsp",
+      "cw"
+    ]
+  },
+  {
+    "id": "dds",
+    "term": "DDS",
+    "expansion": "Direct digital synthesizer",
+    "definition": "An oscillator that builds its signal step by step from a table of values. The frequency is set by a number and is as stable as the crystal that clocks it; the weak point is spurs at certain frequencies.",
+    "tags": [
+      "radios",
+      "components"
+    ],
+    "see": [
+      "dac",
+      "pll",
+      "vfo"
+    ],
+    "card": "oscillator-types"
+  },
+  {
+    "id": "dsp",
+    "term": "DSP",
+    "expansion": "Digital signal processing",
+    "definition": "Filtering, noise reduction and modulation done by calculation on a digitized signal. One radio can so offer many filter widths and shapes without more hardware.",
+    "tags": [
+      "radios",
+      "computing"
+    ],
+    "see": [
+      "sdr",
+      "adc",
+      "fir"
+    ],
+    "card": "dsp-filters"
+  },
+  {
+    "id": "if",
+    "term": "IF",
+    "expansion": "Intermediate frequency",
+    "definition": "The fixed frequency that a superheterodyne receiver converts every incoming signal to, so that most of its gain and filtering can be done in one place.",
+    "tags": [
+      "radios"
+    ],
+    "see": [
+      "rf"
+    ],
+    "card": "radio-building-blocks"
+  },
+  {
+    "id": "imd",
+    "term": "IMD",
+    "expansion": "Intermodulation distortion",
+    "definition": "Unwanted signals created when two or more frequencies mix in a circuit that is not perfectly linear. An overdriven transmitter makes it and splatters; for an idling PSK signal, -30 dB or lower is considered clean.",
+    "tags": [
+      "radios",
+      "measurement"
+    ],
+    "see": [
+      "psk",
+      "alc"
+    ],
+    "card": "receiver-dynamic-range-imd"
+  },
+  {
+    "id": "lo",
+    "term": "LO",
+    "expansion": "Local oscillator",
+    "definition": "The oscillator inside a receiver or converter whose signal is mixed with the incoming one to move it to another frequency, such as the IF. Noise on it ends up on every signal received.",
+    "tags": [
+      "radios"
+    ],
+    "see": [
+      "if",
+      "vfo"
+    ],
+    "card": "mixer-products"
+  },
+  {
+    "id": "pep",
+    "term": "PEP",
+    "expansion": "Peak envelope power",
+    "definition": "The average power during one RF cycle at the highest peak of the signal. The FCC's transmitter power limits for amateurs are given in PEP.",
+    "tags": [
+      "radios",
+      "rules"
+    ],
+    "see": [
+      "ssb"
+    ],
+    "card": "power-and-bandwidth-limits"
+  },
+  {
+    "id": "ptt",
+    "term": "PTT",
+    "expansion": "Push to talk",
+    "definition": "The button or input that switches a radio from receive to transmit, usually by connecting a line to ground. Foot switches and computer interfaces use the same input.",
+    "tags": [
+      "radios",
+      "operating"
+    ],
+    "see": [
+      "vox"
+    ],
+    "card": "radio-building-blocks"
+  },
+  {
+    "id": "rf",
+    "term": "RF",
+    "expansion": "Radio frequency",
+    "definition": "Alternating current or waves at the frequencies used for radio, from a few kilohertz to hundreds of gigahertz. An RF amplifier handles the signal before it is turned into audio.",
+    "tags": [
+      "radios"
+    ],
+    "see": [
+      "if"
+    ],
+    "match": {
+      "exclude": [
+        "E7G02",
+        "E7G07",
+        "E7G09",
+        "E7G10",
+        "E7G11"
+      ]
+    },
+    "card": "radio-building-blocks"
+  },
+  {
+    "id": "rfi",
+    "term": "RFI",
+    "expansion": "Radio-frequency interference",
+    "definition": "Unwanted RF energy that disturbs a receiver or other electronics, such as your signal heard in a neighbor's speakers. Ferrite chokes, filters and good bonding are the usual cures.",
+    "tags": [
+      "radios"
+    ],
+    "see": [
+      "rf",
+      "qrm"
+    ],
+    "card": "rfi-and-station-bonding"
+  },
+  {
+    "id": "rit",
+    "term": "RIT",
+    "expansion": "Receiver incremental tuning",
+    "definition": "A control that shifts the receive frequency slightly without moving the transmit frequency, for a station that is a little off yours. Also called the clarifier.",
+    "tags": [
+      "radios"
+    ],
+    "aliases": [
+      "clarifier"
+    ],
+    "see": [
+      "vfo"
+    ],
+    "card": "transceiver-controls"
+  },
+  {
+    "id": "sdr",
+    "term": "SDR",
+    "expansion": "Software-defined radio",
+    "definition": "A radio that turns signals into numbers and does the filtering, modulation and detection in software instead of in dedicated circuits. Its analog-to-digital converter sets its limits.",
+    "tags": [
+      "radios",
+      "computing"
+    ],
+    "see": [
+      "adc",
+      "dsp",
+      "i-q"
+    ],
+    "card": "sdr-sampling-chain"
+  },
+  {
+    "id": "vfo",
+    "term": "VFO",
+    "expansion": "Variable-frequency oscillator",
+    "definition": "The circuit that sets the operating frequency of a radio, and by extension its main tuning knob. Two VFOs let you receive and transmit on different frequencies.",
+    "tags": [
+      "radios"
+    ],
+    "see": [
+      "rit"
+    ],
+    "card": "transceiver-controls"
+  },
+  {
+    "id": "vox",
+    "term": "VOX",
+    "expansion": "Voice-operated transmit",
+    "definition": "A circuit that switches the radio to transmit when you speak and back to receive when you stop, leaving your hands free. Anti-VOX keeps sound from the speaker from triggering it.",
+    "tags": [
+      "radios",
+      "operating"
+    ],
+    "see": [
+      "ptt"
+    ]
+  }
+]

@@ -1,7 +1,8 @@
-// Print the wall charts to PDF.
+// Print the wall charts and the glossary to PDF.
 //
 //   npm run charts:pdf                  build the site, then print every chart
 //   npm run charts:pdf -- --dist <dir>  print from an existing build (made without BASE_PATH)
+//   npm run charts:pdf -- --only glossary   only the glossary's PDFs (or --only charts)
 //
 // Writes public/charts/*.pdf, which are committed: the deploy workflow has no
 // Chrome. Fails, and leaves the old files alone, if anything does not fit its
@@ -13,10 +14,15 @@ import { createServer } from 'node:http';
 import { tmpdir } from 'node:os';
 import { extname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CHARTS, MAY_SPILL } from '../src/lib/chartList.ts';
+import { CHARTS, GLOSSARY_PDFS, MAY_SPILL } from '../src/lib/chartList.ts';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const flag = process.argv.indexOf('--dist');
+const only = process.argv.includes('--only') ? process.argv[process.argv.indexOf('--only') + 1] : '';
+if (!['', 'charts', 'glossary'].includes(only)) {
+  console.error('--only takes "charts" or "glossary"');
+  process.exit(2);
+}
 const chromePath = [
   process.env.CHROME,
   '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
@@ -133,7 +139,7 @@ try {
   await send('Page.enable');
   await send('Emulation.setEmulatedMedia', { media: 'print' });
 
-  for (const { slug, pdf, pages } of CHARTS) {
+  for (const { slug, pdf, pages } of only === 'glossary' ? [] : CHARTS) {
     const load = new Promise((r) => (loaded = r));
     await send('Page.navigate', { url: `${origin}/charts/${slug}/` });
     await load;
@@ -148,6 +154,21 @@ try {
     if (over.value.length) (MAY_SPILL.has(slug) ? spills : problems).push(...over.value.map((o) => `${pdf}: ${o}`));
     const { result: room } = await send('Runtime.evaluate', { expression: `(${spare})()`, returnByValue: true });
     console.log(`${pdf}: ${count} ${count === 1 ? 'page' : 'pages'}, ${(file.length / 1024).toFixed(0)} KB, ${room.value.toFixed(1)}pt to spare`);
+    done.push([pdf, file]);
+  }
+
+  for (const { query, pdf } of only === 'charts' ? [] : GLOSSARY_PDFS) {
+    const load = new Promise((r) => (loaded = r));
+    await send('Page.navigate', { url: `${origin}/glossary/${query}` });
+    await load;
+    // The title goes into the file, where a test compares it with the glossary.
+    const expression = `document.fonts.ready.then(() => (document.title = document.querySelector('#g-heading').textContent))`;
+    const { result: heading } = await send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true });
+    if (!heading.value || (query !== '' && !heading.value.includes(' class '))) problems.push(`${pdf}: the glossary page did not filter`);
+    const { data } = await send('Page.printToPDF', { preferCSSPageSize: true, printBackground: true, displayHeaderFooter: false, generateTaggedPDF: true });
+    const file = Buffer.from(data, 'base64');
+    const count = file.toString('latin1').match(/\/Type\s*\/Page\b/g)?.length ?? 0;
+    console.log(`${pdf}: ${heading.value}, ${count} ${count === 1 ? 'page' : 'pages'}, ${(file.length / 1024).toFixed(0)} KB`);
     done.push([pdf, file]);
   }
 } finally {

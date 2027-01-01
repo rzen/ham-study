@@ -17,6 +17,7 @@ import { QuestionCard } from './QuestionCard';
 import { Rail } from './Rail';
 import type { SessionProps } from './SessionTools';
 import { Summary } from './Summary';
+import { termsFor } from './TermsUsed';
 import { usePoolSession } from './usePoolSession';
 import { useReveal } from './useReveal';
 import { useRunTimer } from './useRunTimer';
@@ -346,6 +347,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
                 revealed={revealed}
                 refLinks={(peeked.refs ?? []).flatMap((cite) => data.refLinks[cite] ?? [])}
                 cards={paneCards}
+                terms={termsFor(data, peeked.id)}
               />
             </div>
             {cardsBelow}
@@ -372,6 +374,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
               revealed={revealed}
               refLinks={(question.refs ?? []).flatMap((cite) => data.refLinks[cite] ?? [])}
               cards={paneCards}
+              terms={termsFor(data, question.id)}
             />
           </div>
           {cardsBelow}
