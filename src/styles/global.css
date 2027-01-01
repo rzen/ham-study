@@ -112,7 +112,7 @@
     font-weight: 500;
   }
   .btn:hover:not(:disabled) { border-color: var(--accent); }
-  .btn:disabled { opacity: 0.5; }
+  .btn:is(:disabled, [aria-disabled='true']) { opacity: 0.5; }
   .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
   .btn.got { color: var(--good); }
   .btn.followup { color: var(--accent); }
@@ -453,7 +453,7 @@
     [role='alert'] ~ .rail-layout .rail { margin-top: 0.75rem; }
     .rail > * { flex: none; }
     .rail-title { display: none; }
-    /* Short button labels keep the three session actions on fewer rows. */
+    /* Short button labels keep the four session actions on fewer rows. */
     .rail .long-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
     .rail-col { gap: 0.65rem; }
     .rail .check { padding: 0.1rem 0; gap: 0.4rem; }
@@ -889,6 +889,18 @@
   .restore-pool summary { padding: 0.45rem 0; color: var(--accent); font-weight: 600; }
   .restore-list { max-height: 14rem; overflow-y: auto; }
   .restore-list thead th { position: sticky; top: 0; background: var(--surface); }
+  .history-usage { font-size: 0.75rem; line-height: 1.45; color: var(--muted); }
+  .history-usage dl { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }
+  .history-usage dl div { display: flex; flex-wrap: wrap; column-gap: 0.4rem; }
+  .history-usage dt::after { content: ':'; }
+  .history-usage .meter { margin: 0.25rem 0 0.3rem; }
+  .history-list > li { padding: 0.6rem 0; border-top: 1px solid var(--line); }
+  .history-label { font-weight: 600; overflow-wrap: anywhere; }
+  .history-list dl { margin: 0.25rem 0 0.5rem; font-size: 0.8125rem; }
+  .history-list dl div { display: flex; gap: 0.5rem; }
+  .history-list dt { flex: none; width: 5.5rem; color: var(--muted); }
+  .history-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .session-result { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.6rem; }
   .restore-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0.75rem 1rem; border-top: 1px solid var(--line); }
 
   /* The buttons sit above the question so they stay put under the pointer. */

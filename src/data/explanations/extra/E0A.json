@@ -12,7 +12,7 @@
   "E0A03": {
     "why": "The body absorbs RF most efficiently when the wavelength is comparable to body size, a kind of **resonance**. That happens in the VHF range, so the FCC sets its lowest limits from **30 to 300 MHz**: for the general public, `0.2 mW/cm²`.\n\nLimits are higher both below and above that range. This is why 6 meters, 2 meters and 1.25 meters deserve particular care.",
     "refs": [
-      "1.1310"
+      "1.1310(e)(1)"
     ]
   },
   "E0A04": {
@@ -28,7 +28,7 @@
   "E0A06": {
     "why": "Far from an antenna, E and H keep a fixed ratio, so measuring one tells you the other. Below 300 MHz wavelengths are long, and people are often in the **near field**, where that ratio does not hold.\n\nReflections from the ground and nearby objects also make the field strength vary, the E and H peaks can fall in **different places**, and the body responds to both fields. Each must therefore be checked, so all the statements are correct.",
     "refs": [
-      "1.1310"
+      "1.1310(e)(1)"
     ]
   },
   "E0A07": {
@@ -38,7 +38,7 @@
   "E0A08": {
     "why": "**SAR** stands for **Specific Absorption Rate**: the rate at which the body's tissue absorbs RF energy, expressed in watts per kilogram (`W/kg`).\n\nIt is used to judge exposure from transmitters close to the body, such as hand-held radios, and the MPE field limits are derived from SAR limits.",
     "refs": [
-      "1.1310"
+      "1.1310(a)"
     ]
   },
   "E0A09": {

@@ -1,5 +1,11 @@
 **December 2026**
 
+Replacing, merging or resetting your progress can now be undone, right away or later from the new History list.
+
+Replace now asks first and tells you exactly how many flags and practice runs you would lose.
+
+Explanations that cite FCC rules outside Part 97, such as the RF exposure limits, now quote the rule and open a local copy of it.
+
 New to ham radio? A Licensing basics page now explains the three license classes, how to get your first call sign, what it costs and how the question pools work.
 
 A new Resources page gathers useful sites for studying and getting on the air, sorted by topic, from the FCC and exam finders to forums, tools, blogs and YouTube channels.

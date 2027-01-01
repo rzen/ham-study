@@ -191,6 +191,8 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
   };
 
   const sessionProps: SessionProps = {
+    poolId,
+    storage: loaded.storage,
     getStore: currentStore,
     tidy: (store) => {
       const incoming = store.pools[poolId];
@@ -202,11 +204,15 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
       if (incoming) store.pools[poolId] = next;
       setUnsaved(!writeStore(loaded.storage, store));
       setPeek(null);
-      moved.current = true;
       setSelection(null);
       setSession(next);
     },
-    onReset: () => update({ ...S.newSession(data.questions), mode: session.mode }, true),
+    // Neither moves focus to the question: the Undo button is back in the rail.
+    onReset: () => {
+      setPeek(null);
+      setSelection(null);
+      save({ ...S.newSession(data.questions), mode: session.mode });
+    },
   };
   const changeMode = (mode: PoolSession['mode']) => update(S.setMode(session, mode));
 

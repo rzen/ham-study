@@ -1,6 +1,6 @@
 ---
 import RuleRef from '../components/RuleRef.astro';
-import { availablePools, rules } from '../data';
+import { availablePools, partialRules, rules } from '../data';
 import Base from '../layouts/Base.astro';
 import { writtenExams } from '../lib/licensing';
 import { longDate } from '../lib/pool';
@@ -10,6 +10,7 @@ import { withBase } from '../lib/url';
 /** The day the facts from outside Part 97 (fees, exam sessions) were last looked up. */
 const CHECKED = '2026-12-31';
 
+const part1 = partialRules.find((p) => p.part === '1')!;
 const exams = writtenExams(rules).map((exam) => {
   const pool = availablePools.find((p) => p.pool === exam.pool);
   if (!pool) throw new Error(`No pool "${exam.pool}"`);
@@ -95,7 +96,7 @@ const external = { class: 'link', target: '_blank', rel: 'noopener noreferrer' }
     <h2>After you pass</h2>
     <ul>
       <li><strong>Term.</strong> A license normally lasts 10 years (<RuleRef cite="97.25" />).</li>
-      <li><strong>Renewal.</strong> You can renew from 90 days before it expires (<a {...external} href="https://www.ecfr.gov/current/title-47/section-1.949">47 CFR 1.949</a>), with no new exam. The FCC application fee applies again.</li>
+      <li><strong>Renewal.</strong> You can renew from 90 days before it expires (<RuleRef cite="1.949(a)" />), with no new exam. The FCC application fee applies again.</li>
       <li><strong>If it expires.</strong> You have a two-year grace period to renew, but you may not transmit until the renewal is granted (<RuleRef cite="97.21(b)" />).</li>
       <li><strong>Your address.</strong> Keep your name, mailing address and email address correct with the FCC. If its mail to you bounces because the email address is wrong, you can lose the license (<RuleRef cite="97.21(a)(1)" />, <RuleRef cite="97.23" />).</li>
       <li><strong>Call signs.</strong> Your first call sign is the next one in sequence (<RuleRef cite="97.17(d)" />). Once licensed you may apply, for a fee, for a &ldquo;vanity&rdquo; call sign you choose; your class limits the formats (<RuleRef cite="97.19" />). See the <a class="link" href={withBase('/reference/licensing-and-call-signs/')}>license and call sign card</a>.</li>
@@ -107,7 +108,7 @@ const external = { class: 'link', target: '_blank', rel: 'noopener noreferrer' }
     <p>A pool is <a {...external} href="https://www.arrl.org/question-pools">normally valid for four years</a>, then replaced. <strong>Study the pool that will be in force on the day of your exam</strong>, not the day you start. On this site, the {nextToExpire.name} pool is the next to expire, on {longDate(nextToExpire.data.validThrough)}; the table above has the dates for all three.</p>
 
     <h2>Check the official sources</h2>
-    <p>This page is a study aid, not legal advice, and this site is not affiliated with the FCC. The rules cited are our copy of Part 97 as of {longDate(rules.asOf)}; fees and exam arrangements were checked on {longDate(CHECKED)}. For anything that matters, go by the <a {...external} href="https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service">FCC&rsquo;s amateur radio pages</a> and the <a {...external} href="https://www.ecfr.gov/current/title-47/part-97">current rules</a>.</p>
+    <p>This page is a study aid, not legal advice, and this site is not affiliated with the FCC. The rules cited are our copies of Part 97 as of {longDate(rules.asOf)} and of &sect;&nbsp;1.949 as of {longDate(part1.asOf)}; fees and exam arrangements were checked on {longDate(CHECKED)}. For anything that matters, go by the <a {...external} href="https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service">FCC&rsquo;s amateur radio pages</a> and the <a {...external} href="https://www.ecfr.gov/current/title-47/part-97">current rules</a>.</p>
   </div>
 </Base>
 

@@ -1,41 +1,47 @@
 ---
 import { withBase } from '../../lib/url';
 import type { GetStaticPaths } from 'astro';
-import { rules } from '../../data';
+import { allRules } from '../../data';
 import Base from '../../layouts/Base.astro';
 import { officialUrl, sectionHref } from '../../lib/cite';
+import RuleRuns from '../../components/RuleRuns.astro';
 
 export const getStaticPaths = (() =>
-  rules.sections.map((s, i) => ({
-    params: { section: s.id },
-    props: { section: s, previous: rules.sections[i - 1], next: rules.sections[i + 1] },
-  }))) satisfies GetStaticPaths;
+  allRules.flatMap((rules) =>
+    rules.sections.map((s, i) => ({
+      params: { section: s.id },
+      props: { rules, section: s, previous: rules.sections[i - 1], next: rules.sections[i + 1] },
+    })),
+  )) satisfies GetStaticPaths;
 
-const { section, previous, next } = Astro.props;
+const { rules, section, previous, next } = Astro.props;
 const appendix = !section.subpart;
 const heading = appendix ? section.title : `§ ${section.id} ${section.title}`;
 const official = appendix ? 'https://www.ecfr.gov/current/title-47/part-97' : officialUrl(section.id);
+const contents = rules.partial ? `Part ${rules.part} (selected sections)` : `Part ${rules.part} contents`;
 ---
 
 <Base title={`${heading} · Ham Study`}>
   <nav class="flex flex-wrap gap-x-4">
-    <a class="callsign hover:underline" href={withBase('/rules/')}>&larr; Part 97 contents</a>
+    <a class="callsign hover:underline" href={withBase(`/rules/${rules.partial ? `#part-${rules.part}` : ''}`)}>&larr; {contents}</a>
     <a class="callsign hover:underline" href={withBase('/extra/')}>Back to studying</a>
   </nav>
   <h1 class="mt-3 text-2xl font-semibold tracking-tight">{heading}</h1>
   <p class="mt-1 text-sm text-muted">As of {rules.asOf}. <a class="link" href={official}>Official text on eCFR</a></p>
+  {rules.partial && <p class="mt-1 text-sm text-muted">From 47 CFR Part {rules.part}, {rules.title}. This site does not have the whole part, {rules.partial}.</p>}
 
   <div class="mt-4">
     {
       section.blocks.map((block) => {
         if (block.type === 'p')
           return (
-            <p class="rule-p" id={block.anchor} style={`margin-left:${Math.max(block.level - 1, 0) * 1.1}rem`}>{block.runs.map((r) => (typeof r === 'string' ? r : <em>{r.i}</em>))}</p>
+            <p class="rule-p" id={block.anchor} style={`margin-left:${Math.max(block.level - 1, 0) * 1.1}rem`}><RuleRuns runs={block.runs} /></p>
           );
         if (block.type === 'table')
           return (
             <div class="rule-table" tabindex="0" role="region" aria-label="Table">
               <table>
+                {block.caption && <caption>{block.caption}</caption>}
                 <thead>
                   {block.head.map((row) => (
                     <tr>{row.map((c) => (<th colspan={c.colspan} rowspan={c.rowspan}>{c.text}</th>))}</tr>
@@ -46,8 +52,16 @@ const official = appendix ? 'https://www.ecfr.gov/current/title-47/part-97' : of
                     <tr>{row.map((c) => (<td colspan={c.colspan} rowspan={c.rowspan}>{c.text}</td>))}</tr>
                   ))}
                 </tbody>
+                {block.foot && <tfoot>{block.foot.map((text) => (<tr><td colspan="100">{text}</td></tr>))}</tfoot>}
               </table>
             </div>
+          );
+        if (block.type === 'formula')
+          return (
+            <figure class="rule-formula">
+              {block.lines.map((line) => (<p><RuleRuns runs={line} /></p>))}
+              <figcaption class="text-sm text-muted">Typed out from the <a class="link" href={`https://img.federalregister.gov/${block.graphic}/${block.graphic}_original_size.png`}>printed formula</a>, which is a picture in the official text.</figcaption>
+            </figure>
           );
         if (block.type === 'note')
           return (
@@ -66,3 +80,18 @@ const official = appendix ? 'https://www.ecfr.gov/current/title-47/part-97' : of
     <span>{next && <a class="link" href={withBase(sectionHref(next.id))}>{next.id} &rarr;</a>}</span>
   </nav>
 </Base>
+
+<style>
+  /* Only the parts outside Part 97 have captions, table notes and formulas. */
+  caption { padding-bottom: 0.4rem; text-align: left; font-weight: 600; }
+  tfoot td { color: var(--muted); }
+  .rule-formula { margin: 1rem 0 0; border-left: 3px solid var(--line); padding-left: 0.9rem; }
+  .rule-formula p { margin-top: 0.4rem; line-height: 1.7; }
+  .rule-formula figcaption { margin-top: 0.6rem; }
+  /* five columns fit a phone */
+  @media (max-width: 30rem) {
+    table:has(caption) { font-size: 0.8rem; }
+    table:has(caption) :is(th, td) { padding: 0.3rem 0.25rem; }
+    table:has(caption) th { font-size: 0.72rem; }
+  }
+</style>

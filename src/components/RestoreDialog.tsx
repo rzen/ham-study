@@ -1,14 +1,11 @@
-import { useEffect, useRef } from 'preact/hooks';
-import { createPortal } from 'preact/compat';
 import type { ComponentChildren } from 'preact';
-import { dayLabel } from '../lib/history';
+import { POOL_NAMES, dayLabel } from '../lib/history';
 import type { Losses, PoolComparison, RestoreKind, Sides, Tallies } from '../lib/merge';
-import type { Flag, PoolId } from '../lib/types';
+import type { Flag } from '../lib/types';
 import { withBase } from '../lib/url';
 
 export type Choice = 'merge' | 'replace' | 'cancel';
 
-const TITLES: Record<PoolId, string> = { technician: 'Technician', general: 'General', extra: 'Extra' };
 const flagText = (flag: Flag | undefined) => (flag === 'got' ? 'Know it' : flag === 'followup' ? 'Need follow-up' : '—');
 const day = (iso: string | undefined) => (iso === undefined ? '—' : dayLabel(iso, new Date(), true));
 
@@ -26,7 +23,7 @@ interface View {
   /** mark what Replace would discard */
   showLosses: boolean;
   /** [choice, label, button style]; the first is focused */
-  buttons: [Choice, string, string][];
+  buttons: [Choice, string, 'primary' | 'danger' | ''][];
 }
 
 const CLEARED = 'because a cleared flag leaves nothing to compare.';
@@ -143,7 +140,7 @@ const sides = <T,>(of: (side: keyof Sides<unknown>) => T): Sides<T> => ({
 });
 
 function Pool({ kind, pool, totals, lost, differences }: PoolComparison & { kind: RestoreKind }) {
-  const title = TITLES[pool];
+  const title = POOL_NAMES[pool];
   return (
     <section class="restore-pool">
       <h3 class="callsign">{title}</h3>
@@ -193,52 +190,33 @@ interface Props {
   fileName: string;
   savedAt: string | undefined;
   pools: PoolComparison[];
-  onChoose: (choice: Choice) => void;
 }
 
-/** Says what restoring a session file would do, and asks before doing it. */
-export function RestoreDialog({ kind, fileName, savedAt, pools, onChoose }: Props) {
-  const dialog = useRef<HTMLDialogElement>(null);
-  useEffect(() => {
-    dialog.current?.showModal();
-    dialog.current?.querySelector<HTMLButtonElement>('.restore-actions button')?.focus();
-  }, []);
+/** The choices for a file, the first being the one to focus. */
+export const restoreButtons = (kind: RestoreKind) => VIEWS[kind].buttons;
 
-  // Closing the dialog itself (not just removing it) hands focus back.
-  const close = (choice: Choice) => dialog.current?.close(choice);
+/** Whether Replace would discard progress, and so asks once more. */
+export const replaceDiscards = (kind: RestoreKind) => VIEWS[kind].showLosses;
+
+/** Says what restoring a session file would do. */
+export function RestoreComparison({ kind, fileName, savedAt, pools }: Props) {
   const view = VIEWS[kind];
-
-  // In <body>, out of reach of the rail's styles and click handling.
-  return createPortal(
-    <dialog
-      ref={dialog}
-      class="restore-dialog"
-      aria-labelledby="restore-title"
-      onClose={() => onChoose((dialog.current?.returnValue || 'cancel') as Choice)}
-    >
-      <div class="restore-body">
-        <h2 id="restore-title" class="text-lg font-semibold">Restore session</h2>
-        <p class="restore-file">
-          <span class="break-all">{fileName}</span>
-          {savedAt !== undefined && <> · saved {day(savedAt)}</>}
+  return (
+    <>
+      <p class="restore-file">
+        <span class="break-all">{fileName}</span>
+        {savedAt !== undefined && <> · saved {day(savedAt)}</>}
+      </p>
+      {view.explanation}
+      {view.showLosses && pools.some((p) => Object.values(p.lost).some(Boolean)) && (
+        <p class="text-muted">
+          <span class="swatch lost" aria-hidden="true" />
+          Shaded in the File column: Replace would discard something this browser has, even where the number is no smaller.
         </p>
-        {view.explanation}
-        {view.showLosses && pools.some((p) => Object.values(p.lost).some(Boolean)) && (
-          <p class="text-muted">
-            <span class="swatch lost" aria-hidden="true" />
-            Shaded in the File column: Replace would discard something this browser has, even where the number is no smaller.
-          </p>
-        )}
-        {pools.map((p) => (
-          <Pool key={p.pool} kind={kind} {...p} />
-        ))}
-      </div>
-      <div class="restore-actions">
-        {view.buttons.map(([choice, label, style]) => (
-          <button key={label} type="button" class={`btn ${style}`} onClick={() => close(choice)}>{label}</button>
-        ))}
-      </div>
-    </dialog>,
-    document.body,
+      )}
+      {pools.map((p) => (
+        <Pool key={p.pool} kind={kind} {...p} />
+      ))}
+    </>
   );
 }

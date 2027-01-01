@@ -40,8 +40,9 @@ const time = (v: unknown, name: string): string => {
 const MAX_COUNT = 1_000_000;
 
 function practice(v: unknown, name: string): PracticeRecord[] {
-  if (!Array.isArray(v) || v.length > MAX_PRACTICE_RECORDS) fail(`${name} must be a list of at most ${MAX_PRACTICE_RECORDS}`);
-  return (v as unknown[]).map((entry, i) => {
+  if (!Array.isArray(v)) fail(`${name} must be a list`);
+  // The first versions could save one more than the limit. The newest are last.
+  return (v as unknown[]).slice(-MAX_PRACTICE_RECORDS).map((entry, i) => {
     const at = `${name}[${i}]`;
     const r = obj(entry, at);
     const total = int(r.total, 1, MAX_COUNT, `${at}.total`);
@@ -88,7 +89,10 @@ function session(v: unknown, name: string): PoolSession {
   };
 }
 
-/** Strictly validate a parsed store. Only known fields are copied out. */
+/**
+ * Strictly validate a parsed store. Only known fields are copied out. Everything any
+ * version of the site has saved must pass: see tests/fixtures/sessions.
+ */
 export function validateStore(value: unknown): Result<Store> {
   try {
     const root = obj(value, 'The file');
@@ -113,8 +117,11 @@ export function parseImport(text: string): Result<Store> {
   } catch {
     return { ok: false, error: 'File is not valid JSON' };
   }
-  if ((value as Obj | null)?.app !== APP_ID) return { ok: false, error: 'This is not a ham-study session file' };
-  return validateStore(value);
+  const app = (value as Obj | null)?.app;
+  const result = validateStore(value);
+  // Without a name on it, it is a session file if it holds a session.
+  if (app !== APP_ID && !(app === undefined && result.ok)) return { ok: false, error: 'This is not a ham-study session file' };
+  return result;
 }
 
 /** When a session file says it was saved, if it does. */

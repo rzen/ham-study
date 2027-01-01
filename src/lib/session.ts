@@ -158,18 +158,18 @@ export function peekAnswer(s: PoolSession, q: Question, choice: number, now = ne
   };
 }
 
-export function clearFlag(s: PoolSession, id: string, now = new Date()): PoolSession {
+export function clearFlag(s: PoolSession, id: string): PoolSession {
   if (!s.flags[id]) return s;
   const flags = { ...s.flags };
   delete flags[id];
-  return { ...s, flags, updatedAt: iso(now) };
+  return { ...s, flags };
 }
 
-/** Set or clear a flag in place, without moving through the run. */
+/** Set or clear a flag in place. The run, and `updatedAt` with it, stays as it is. */
 export function setFlag(s: PoolSession, id: string, flag: Flag | null, now = new Date()): PoolSession {
-  if (flag === null) return clearFlag(s, id, now);
+  if (flag === null) return clearFlag(s, id);
   const at = iso(now);
-  return { ...s, flags: { ...s.flags, [id]: { flag, at } }, startedAt: s.startedAt ?? at, updatedAt: at };
+  return { ...s, flags: { ...s.flags, [id]: { flag, at } }, startedAt: s.startedAt ?? at };
 }
 
 /** Move the run to a question. Unchanged if it is not in the queue. */

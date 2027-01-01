@@ -17,7 +17,7 @@ export interface ResolvedCite {
   /** site-relative href (without base), or null when there is no local text */
   href: string | null;
   officialUrl: string;
-  /** false when the cited section or paragraph is not in the local copy */
+  /** false when the paragraph is not in the local section, or the section not in Part 97 (the one complete part) */
   exact: boolean;
 }
 
@@ -39,12 +39,19 @@ export const officialUrl = (section: string) => `https://www.ecfr.gov/current/ti
 
 export const sectionHref = (section: string) => `/rules/${section}/`;
 
+/**
+ * The block a cited paragraph starts at. A paragraph without text of its own
+ * opens together with its first sub-paragraph: "(b)(1) Requirements. (i) …" is
+ * where (b), (b)(1) and (b)(1)(i) all start.
+ */
+export const openingBlock = <T extends RuleBlockRef>(blocks: readonly T[], path: string): T | undefined =>
+  blocks.find((b) => b.path === path) ?? blocks.find((b) => b.path?.startsWith(path));
+
 export function resolveCitation(c: Citation, sections: ReadonlyMap<string, SectionRef>): ResolvedCite {
   const out = { cite: formatCitation(c), officialUrl: officialUrl(c.section) };
-  const section = c.part === '97' ? sections.get(c.section) : undefined;
+  const section = sections.get(c.section);
   if (!section) return { ...out, href: null, exact: c.part !== '97' };
   if (!c.paragraphs.length) return { ...out, href: sectionHref(c.section), exact: true };
-  const anchor = `p-${c.paragraphs.join('-')}`;
-  const found = section.blocks.some((b) => b.anchor === anchor);
-  return { ...out, href: sectionHref(c.section) + (found ? `#${anchor}` : ''), exact: found };
+  const anchor = openingBlock(section.blocks, c.paragraphs.map((p) => `(${p})`).join(''))?.anchor;
+  return { ...out, href: sectionHref(c.section) + (anchor ? `#${anchor}` : ''), exact: anchor !== undefined };
 }

@@ -100,7 +100,6 @@ describe('saved files', () => {
       { practice: {} },
       { practice: [{ ...record, correct: 2 }] },
       { practice: [{ ...record, lastAt: 5 }] },
-      { practice: Array(101).fill(record) },
     ])
       expect(parseImport(file({ ...s, ...bad })).ok, JSON.stringify(bad).slice(0, 80)).toBe(false);
   });

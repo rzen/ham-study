@@ -9,11 +9,25 @@ import { formatCitation, parseCitation } from '../../src/lib/cite.ts';
 // PR Docket orders and the ITU Radio Regulations. Kept as plain text.
 const OTHER_AUTHORITY = [/^\d+ FCC(?: 2d| Rcd)? \d+(?: \(\d{4}\))?$/, /^PRB-\d+$/, /^ITU Radio Regulations$/];
 
+/**
+ * Paragraphs that do not exist, as the source has them, and the ones meant:
+ * designators out of order or run together. Read against the rule's text.
+ */
+const MISPRINTS = {
+  '1.1307(1)(b)(3)(i)': ['1.1307(b)(3)(i)'],
+  '1.1307(1)(b)(3)(i)(A)': ['1.1307(b)(3)(i)(A)'],
+  '97.21(a)(b)': ['97.21(b)'], // the grace period
+  '97.111(5)(b)': ['97.111(b)(5)'],
+  '97.113(5)(b)': ['97.113(b)'], // news gathering; (b) has no sub-paragraphs
+  '97.509(3)(i)(c)': ['97.509(b)(3)(i)', '97.509(c)'],
+};
+
 /** The sources' habits, undone before parsing. Returns one or more citation strings. */
 function normalize(entry, previous) {
   let text = entry
     .replace(/\({2,}/g, '(') // "97.111((5)(b)"
     .replace(/^(\d+\.\d+)([a-z])$/i, '$1($2)'); // "97.5a"
+  if (MISPRINTS[text]) return MISPRINTS[text];
   // "97.305(a), (c)": a bare paragraph belongs to the section before it
   if (text.startsWith('(') && previous) text = previous + text;
   // "97.301(a-e)": every paragraph in the range

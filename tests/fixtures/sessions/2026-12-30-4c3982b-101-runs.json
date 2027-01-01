@@ -1,0 +1,1118 @@
+{
+  "app": "ham-study",
+  "exportedAt": "2026-12-30T20:57:32.439Z",
+  "version": 1,
+  "pools": {
+    "general": {
+      "mode": "practice",
+      "order": "sequential",
+      "scope": [
+        "G5A",
+        "G5B"
+      ],
+      "filter": "exclude-got",
+      "queue": [
+        "G5A01",
+        "G5A02",
+        "G5A03",
+        "G5A04",
+        "G5A05",
+        "G5A06",
+        "G5A07",
+        "G5A08",
+        "G5A09",
+        "G5A10",
+        "G5A11",
+        "G5A12",
+        "G5B01",
+        "G5B02",
+        "G5B03",
+        "G5B04",
+        "G5B05",
+        "G5B06",
+        "G5B07",
+        "G5B08",
+        "G5B09",
+        "G5B10",
+        "G5B11",
+        "G5B12",
+        "G5B13",
+        "G5B14"
+      ],
+      "index": 2,
+      "runAnswered": [
+        "G5A01",
+        "G5A02"
+      ],
+      "flags": {
+        "G1A01": {
+          "flag": "got",
+          "at": "2026-12-30T20:44:32.856Z"
+        },
+        "G1A02": {
+          "flag": "got",
+          "at": "2026-12-30T20:45:09.979Z"
+        },
+        "G1A03": {
+          "flag": "followup",
+          "at": "2026-12-30T20:45:47.102Z"
+        },
+        "G1A05": {
+          "flag": "got",
+          "at": "2026-12-30T20:46:24.225Z"
+        },
+        "G1A09": {
+          "flag": "followup",
+          "at": "2026-12-30T20:53:12.578Z"
+        }
+      },
+      "answers": {
+        "G1A10": {
+          "choice": 3,
+          "correct": true,
+          "at": "2026-12-30T20:48:15.594Z"
+        },
+        "G1A08": {
+          "choice": 2,
+          "correct": false,
+          "at": "2026-12-30T20:49:29.840Z"
+        },
+        "G1A07": {
+          "choice": 3,
+          "correct": true,
+          "at": "2026-12-30T20:50:44.086Z"
+        },
+        "G5A01": {
+          "choice": 3,
+          "correct": false,
+          "at": "2026-12-30T20:54:26.824Z"
+        },
+        "G5A02": {
+          "choice": 1,
+          "correct": true,
+          "at": "2026-12-30T20:55:41.070Z"
+        },
+        "G1D02": {
+          "choice": 2,
+          "correct": true,
+          "at": "2026-12-30T20:56:55.316Z"
+        }
+      },
+      "runId": 2,
+      "practice": [
+        {
+          "runId": 100,
+          "startedAt": "2026-12-01T00:00:00.000Z",
+          "lastAt": "2026-12-01T00:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 101,
+          "startedAt": "2026-12-01T00:10:00.000Z",
+          "lastAt": "2026-12-01T00:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 102,
+          "startedAt": "2026-12-01T00:20:00.000Z",
+          "lastAt": "2026-12-01T00:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 103,
+          "startedAt": "2026-12-01T00:30:00.000Z",
+          "lastAt": "2026-12-01T00:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 104,
+          "startedAt": "2026-12-01T00:40:00.000Z",
+          "lastAt": "2026-12-01T00:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 105,
+          "startedAt": "2026-12-01T00:50:00.000Z",
+          "lastAt": "2026-12-01T00:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 106,
+          "startedAt": "2026-12-01T01:00:00.000Z",
+          "lastAt": "2026-12-01T01:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 107,
+          "startedAt": "2026-12-01T01:10:00.000Z",
+          "lastAt": "2026-12-01T01:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 108,
+          "startedAt": "2026-12-01T01:20:00.000Z",
+          "lastAt": "2026-12-01T01:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 109,
+          "startedAt": "2026-12-01T01:30:00.000Z",
+          "lastAt": "2026-12-01T01:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 110,
+          "startedAt": "2026-12-01T01:40:00.000Z",
+          "lastAt": "2026-12-01T01:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 111,
+          "startedAt": "2026-12-01T01:50:00.000Z",
+          "lastAt": "2026-12-01T01:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 112,
+          "startedAt": "2026-12-01T02:00:00.000Z",
+          "lastAt": "2026-12-01T02:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 113,
+          "startedAt": "2026-12-01T02:10:00.000Z",
+          "lastAt": "2026-12-01T02:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 114,
+          "startedAt": "2026-12-01T02:20:00.000Z",
+          "lastAt": "2026-12-01T02:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 115,
+          "startedAt": "2026-12-01T02:30:00.000Z",
+          "lastAt": "2026-12-01T02:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 116,
+          "startedAt": "2026-12-01T02:40:00.000Z",
+          "lastAt": "2026-12-01T02:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 117,
+          "startedAt": "2026-12-01T02:50:00.000Z",
+          "lastAt": "2026-12-01T02:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 118,
+          "startedAt": "2026-12-01T03:00:00.000Z",
+          "lastAt": "2026-12-01T03:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 119,
+          "startedAt": "2026-12-01T03:10:00.000Z",
+          "lastAt": "2026-12-01T03:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 120,
+          "startedAt": "2026-12-01T03:20:00.000Z",
+          "lastAt": "2026-12-01T03:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 121,
+          "startedAt": "2026-12-01T03:30:00.000Z",
+          "lastAt": "2026-12-01T03:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 122,
+          "startedAt": "2026-12-01T03:40:00.000Z",
+          "lastAt": "2026-12-01T03:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 123,
+          "startedAt": "2026-12-01T03:50:00.000Z",
+          "lastAt": "2026-12-01T03:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 124,
+          "startedAt": "2026-12-01T04:00:00.000Z",
+          "lastAt": "2026-12-01T04:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 125,
+          "startedAt": "2026-12-01T04:10:00.000Z",
+          "lastAt": "2026-12-01T04:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 126,
+          "startedAt": "2026-12-01T04:20:00.000Z",
+          "lastAt": "2026-12-01T04:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 127,
+          "startedAt": "2026-12-01T04:30:00.000Z",
+          "lastAt": "2026-12-01T04:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 128,
+          "startedAt": "2026-12-01T04:40:00.000Z",
+          "lastAt": "2026-12-01T04:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 129,
+          "startedAt": "2026-12-01T04:50:00.000Z",
+          "lastAt": "2026-12-01T04:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 130,
+          "startedAt": "2026-12-01T05:00:00.000Z",
+          "lastAt": "2026-12-01T05:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 131,
+          "startedAt": "2026-12-01T05:10:00.000Z",
+          "lastAt": "2026-12-01T05:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 132,
+          "startedAt": "2026-12-01T05:20:00.000Z",
+          "lastAt": "2026-12-01T05:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 133,
+          "startedAt": "2026-12-01T05:30:00.000Z",
+          "lastAt": "2026-12-01T05:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 134,
+          "startedAt": "2026-12-01T05:40:00.000Z",
+          "lastAt": "2026-12-01T05:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 135,
+          "startedAt": "2026-12-01T05:50:00.000Z",
+          "lastAt": "2026-12-01T05:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 136,
+          "startedAt": "2026-12-01T06:00:00.000Z",
+          "lastAt": "2026-12-01T06:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 137,
+          "startedAt": "2026-12-01T06:10:00.000Z",
+          "lastAt": "2026-12-01T06:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 138,
+          "startedAt": "2026-12-01T06:20:00.000Z",
+          "lastAt": "2026-12-01T06:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 139,
+          "startedAt": "2026-12-01T06:30:00.000Z",
+          "lastAt": "2026-12-01T06:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 140,
+          "startedAt": "2026-12-01T06:40:00.000Z",
+          "lastAt": "2026-12-01T06:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 141,
+          "startedAt": "2026-12-01T06:50:00.000Z",
+          "lastAt": "2026-12-01T06:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 142,
+          "startedAt": "2026-12-01T07:00:00.000Z",
+          "lastAt": "2026-12-01T07:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 143,
+          "startedAt": "2026-12-01T07:10:00.000Z",
+          "lastAt": "2026-12-01T07:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 144,
+          "startedAt": "2026-12-01T07:20:00.000Z",
+          "lastAt": "2026-12-01T07:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 145,
+          "startedAt": "2026-12-01T07:30:00.000Z",
+          "lastAt": "2026-12-01T07:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 146,
+          "startedAt": "2026-12-01T07:40:00.000Z",
+          "lastAt": "2026-12-01T07:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 147,
+          "startedAt": "2026-12-01T07:50:00.000Z",
+          "lastAt": "2026-12-01T07:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 148,
+          "startedAt": "2026-12-01T08:00:00.000Z",
+          "lastAt": "2026-12-01T08:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 149,
+          "startedAt": "2026-12-01T08:10:00.000Z",
+          "lastAt": "2026-12-01T08:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 150,
+          "startedAt": "2026-12-01T08:20:00.000Z",
+          "lastAt": "2026-12-01T08:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 151,
+          "startedAt": "2026-12-01T08:30:00.000Z",
+          "lastAt": "2026-12-01T08:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 152,
+          "startedAt": "2026-12-01T08:40:00.000Z",
+          "lastAt": "2026-12-01T08:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 153,
+          "startedAt": "2026-12-01T08:50:00.000Z",
+          "lastAt": "2026-12-01T08:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 154,
+          "startedAt": "2026-12-01T09:00:00.000Z",
+          "lastAt": "2026-12-01T09:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 155,
+          "startedAt": "2026-12-01T09:10:00.000Z",
+          "lastAt": "2026-12-01T09:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 156,
+          "startedAt": "2026-12-01T09:20:00.000Z",
+          "lastAt": "2026-12-01T09:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 157,
+          "startedAt": "2026-12-01T09:30:00.000Z",
+          "lastAt": "2026-12-01T09:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 158,
+          "startedAt": "2026-12-01T09:40:00.000Z",
+          "lastAt": "2026-12-01T09:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 159,
+          "startedAt": "2026-12-01T09:50:00.000Z",
+          "lastAt": "2026-12-01T09:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 160,
+          "startedAt": "2026-12-01T10:00:00.000Z",
+          "lastAt": "2026-12-01T10:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 161,
+          "startedAt": "2026-12-01T10:10:00.000Z",
+          "lastAt": "2026-12-01T10:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 162,
+          "startedAt": "2026-12-01T10:20:00.000Z",
+          "lastAt": "2026-12-01T10:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 163,
+          "startedAt": "2026-12-01T10:30:00.000Z",
+          "lastAt": "2026-12-01T10:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 164,
+          "startedAt": "2026-12-01T10:40:00.000Z",
+          "lastAt": "2026-12-01T10:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 165,
+          "startedAt": "2026-12-01T10:50:00.000Z",
+          "lastAt": "2026-12-01T10:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 166,
+          "startedAt": "2026-12-01T11:00:00.000Z",
+          "lastAt": "2026-12-01T11:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 167,
+          "startedAt": "2026-12-01T11:10:00.000Z",
+          "lastAt": "2026-12-01T11:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 168,
+          "startedAt": "2026-12-01T11:20:00.000Z",
+          "lastAt": "2026-12-01T11:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 169,
+          "startedAt": "2026-12-01T11:30:00.000Z",
+          "lastAt": "2026-12-01T11:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 170,
+          "startedAt": "2026-12-01T11:40:00.000Z",
+          "lastAt": "2026-12-01T11:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 171,
+          "startedAt": "2026-12-01T11:50:00.000Z",
+          "lastAt": "2026-12-01T11:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 172,
+          "startedAt": "2026-12-01T12:00:00.000Z",
+          "lastAt": "2026-12-01T12:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 173,
+          "startedAt": "2026-12-01T12:10:00.000Z",
+          "lastAt": "2026-12-01T12:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 174,
+          "startedAt": "2026-12-01T12:20:00.000Z",
+          "lastAt": "2026-12-01T12:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 175,
+          "startedAt": "2026-12-01T12:30:00.000Z",
+          "lastAt": "2026-12-01T12:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 176,
+          "startedAt": "2026-12-01T12:40:00.000Z",
+          "lastAt": "2026-12-01T12:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 177,
+          "startedAt": "2026-12-01T12:50:00.000Z",
+          "lastAt": "2026-12-01T12:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 178,
+          "startedAt": "2026-12-01T13:00:00.000Z",
+          "lastAt": "2026-12-01T13:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 179,
+          "startedAt": "2026-12-01T13:10:00.000Z",
+          "lastAt": "2026-12-01T13:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 180,
+          "startedAt": "2026-12-01T13:20:00.000Z",
+          "lastAt": "2026-12-01T13:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 181,
+          "startedAt": "2026-12-01T13:30:00.000Z",
+          "lastAt": "2026-12-01T13:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 182,
+          "startedAt": "2026-12-01T13:40:00.000Z",
+          "lastAt": "2026-12-01T13:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 183,
+          "startedAt": "2026-12-01T13:50:00.000Z",
+          "lastAt": "2026-12-01T13:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 184,
+          "startedAt": "2026-12-01T14:00:00.000Z",
+          "lastAt": "2026-12-01T14:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 185,
+          "startedAt": "2026-12-01T14:10:00.000Z",
+          "lastAt": "2026-12-01T14:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 186,
+          "startedAt": "2026-12-01T14:20:00.000Z",
+          "lastAt": "2026-12-01T14:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 187,
+          "startedAt": "2026-12-01T14:30:00.000Z",
+          "lastAt": "2026-12-01T14:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 188,
+          "startedAt": "2026-12-01T14:40:00.000Z",
+          "lastAt": "2026-12-01T14:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 189,
+          "startedAt": "2026-12-01T14:50:00.000Z",
+          "lastAt": "2026-12-01T14:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 190,
+          "startedAt": "2026-12-01T15:00:00.000Z",
+          "lastAt": "2026-12-01T15:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 191,
+          "startedAt": "2026-12-01T15:10:00.000Z",
+          "lastAt": "2026-12-01T15:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 192,
+          "startedAt": "2026-12-01T15:20:00.000Z",
+          "lastAt": "2026-12-01T15:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 193,
+          "startedAt": "2026-12-01T15:30:00.000Z",
+          "lastAt": "2026-12-01T15:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 194,
+          "startedAt": "2026-12-01T15:40:00.000Z",
+          "lastAt": "2026-12-01T15:45:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 195,
+          "startedAt": "2026-12-01T15:50:00.000Z",
+          "lastAt": "2026-12-01T15:55:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 196,
+          "startedAt": "2026-12-01T16:00:00.000Z",
+          "lastAt": "2026-12-01T16:05:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 197,
+          "startedAt": "2026-12-01T16:10:00.000Z",
+          "lastAt": "2026-12-01T16:15:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 198,
+          "startedAt": "2026-12-01T16:20:00.000Z",
+          "lastAt": "2026-12-01T16:25:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 199,
+          "startedAt": "2026-12-01T16:30:00.000Z",
+          "lastAt": "2026-12-01T16:35:00.000Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 10,
+          "order": "shuffled",
+          "scope": "G1A"
+        },
+        {
+          "runId": 2,
+          "startedAt": "2026-12-30T20:54:26.824Z",
+          "lastAt": "2026-12-30T20:55:41.070Z",
+          "answered": 2,
+          "correct": 1,
+          "total": 26,
+          "order": "sequential",
+          "scope": "G5A, G5B"
+        }
+      ],
+      "updatedAt": "2026-12-30T20:56:55.316Z",
+      "startedAt": "2026-12-30T20:44:32.856Z"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { upgrade } from '../lib/session';
 import { elementStats, runStats } from '../lib/stats';
-import { browserStorage, loadStore } from '../lib/storage';
+import { browserStorage, loadSession, watchSession } from '../lib/storage';
 import type { PoolId, PoolSession, Question, Subelement } from '../lib/types';
 import { ProgressChart } from './options';
 import { StudyHistory } from './StudyHistory';
@@ -20,17 +20,17 @@ export default function HomeProgress({ poolId, href, subelements, ids }: Props) 
 
   useEffect(() => {
     const read = () => {
-      const saved = loadStore(browserStorage()).pools[poolId];
+      const saved = loadSession(browserStorage(), poolId);
       // Only ids and groups are needed to fill in what old sessions lack.
       setSession(saved && upgrade(saved, ids.map((id) => ({ id, group: id.slice(0, 3) }) as Question)));
     };
     read();
     // Also after coming back with the Back button, or progress in another tab.
     window.addEventListener('pageshow', read);
-    window.addEventListener('storage', read);
+    const unwatch = watchSession(poolId, read);
     return () => {
       window.removeEventListener('pageshow', read);
-      window.removeEventListener('storage', read);
+      unwatch();
     };
   }, [poolId]);
 

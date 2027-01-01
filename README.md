@@ -38,7 +38,8 @@ Reference cards (117) are attached to questions in all three pools: 393 Technici
 - **Study mode**: question and answers beside an explanation pane; the highlight on the correct answer fades in a second after the question opens, to draw the eye to it. The question's subelement and group are named above it, in practice mode too.
 - **Practice mode**: choose, then commit; answers lock, are marked right or wrong, and the score is tracked on screen. The explanation appears after committing. Answer options are shown in a scrambled order that stays put for the run; "All these choices are correct" keeps its place.
 - **Explanations** with memory aids, and the exact FCC rule paragraph quoted where a rule is the answer. Formulas in explanations and on reference cards are typeset (fractions, roots, superscripts) with KaTeX at build time; no maths script runs in the browser. Authoring rules are in [docs/explanation-math.md](docs/explanation-math.md), and `npm run check:math` compares converted formulas with their originals.
-- **Local copy of FCC Part 97**, linked from questions and explanations, with a link to the official eCFR text.
+- **Local copy of FCC Part 97**, plus the sections of Parts 1 and 15 that the site cites, linked from questions and explanations, with a link to the official eCFR text.
+- **Undo and history**: replacing, merging or resetting progress first saves a restore point in this browser, so it can be undone on the spot or later from **History** in the rail (up to 20 restore points, each can be restored or downloaded, with storage usage shown). Replace and Reset ask first, and Replace says exactly what would be lost. How progress is stored is described in [docs/storage.md](docs/storage.md).
 - **Options always in view**: a right-hand rail (below the content on smaller screens) holds mode, progress, order, filter, scope, session tools, theme and shortcuts.
 - **Progress chart**: a slim column per subelement showing how much you know and how much needs follow-up, in the study screen and on each license card on the home page, with when you started and how your last practice run went.
 - **Reference cards** (`/reference/`): band plan, formulas, decibels and other background shown under an explanation, with the row the question is about highlighted. Some carry openly licensed photographs, credited under each one. Hidden in practice mode until you commit an answer. The list of cards can be searched by any word on a card and filtered by illustration (drawings, photos, or still wanted), and both are kept in the URL.
@@ -70,6 +71,8 @@ Reference cards (117) are attached to questions in all three pools: 393 Technici
 | The file has all of this browser's progress and more | Restore (loads the file as is, including your place in the run) |
 | This browser has all of the file's progress and more | Keep current, or Replace |
 | Each has something the other lacks | Merge, or Replace |
+
+Replace asks again before discarding anything, stating how many flags and practice runs would be lost. Replace, Merge and Reset each save a restore point first, so they can be undone right away or later from **History**. Session files written by earlier versions of the site still restore.
 
 Progress means flags, practice history and start dates, not your place in a run or answers. Merging works per license:
 
@@ -103,7 +106,7 @@ npm run charts:pdf    # print the wall charts to public/charts/ (needs Chrome)
 |---|---|
 | `data/source/russolsen/` | Vendored question source (Apache-2.0), verbatim |
 | `data/source/syllabus/` | Subelement and group titles from the NCVEC syllabus |
-| `data/source/ecfr/` | Vendored 47 CFR Part 97 XML (public domain) |
+| `data/source/ecfr/` | Vendored 47 CFR XML: Part 97, and the cited sections of Parts 1 and 15 (public domain) |
 | `scripts/` | Importers; source-specific pool adapters in `scripts/sources/` |
 | `src/data/pools/`, `src/data/rules/` | Generated, committed data. Do not edit by hand |
 | `src/data/explanations/<pool>/` | Explanations, one file per question group |
@@ -155,7 +158,7 @@ Create `src/data/explanations/<pool>/<GROUP>.json`, for example `extra/E1B.json`
 ```
 
 - `why` is plain text: blank lines separate paragraphs; only `**bold**` and `` `code` `` are formatted, and HTML shows as literal text.
-- `refs` (optional) lists the provisions that justify the answer. Each cited Part 97 paragraph is quoted in the explanation pane. A Part 97 citation that does not resolve fails the build and the tests. Other parts (such as `1.931`) link to eCFR only.
+- `refs` (optional) lists the provisions that justify the answer. Each cited paragraph is quoted in the explanation pane. Every cited section must be in the local rules, whichever part it is in, or the build and the tests fail; to add one, see `data/source/ecfr/README.md`.
 
 `npm test` also checks that each id exists and is in the right file. Questions
 without an explanation say so in the app.
@@ -220,7 +223,7 @@ The site's own code and original content (explanations, reference cards) are und
 |---|---|---|
 | Question pool data and figure images, from [russolsen/ham_radio_question_pool](https://github.com/russolsen/ham_radio_question_pool); originally NCVEC's | `data/source/russolsen/`, `src/data/pools/`, `public/figures/` | Apache-2.0 (`LICENSE.txt` in each vendored directory). The NCVEC pools are released for public use |
 | Syllabus headings, transcribed from the NCVEC pool documents | `data/source/syllabus/` | NCVEC |
-| 47 CFR Part 97, from eCFR | `data/source/ecfr/`, `src/data/rules/` | US government work, public domain |
+| 47 CFR Part 97 and cited sections of Parts 1 and 15, from eCFR | `data/source/ecfr/`, `src/data/rules/` | US government work, public domain |
 
 [NOTICE](NOTICE) records the same.
 

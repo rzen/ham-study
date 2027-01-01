@@ -1,30 +1,33 @@
 ---
 import { withBase } from '../../lib/url';
-import { rules } from '../../data';
+import { partialRules, rules } from '../../data';
 import Base from '../../layouts/Base.astro';
 import { sectionHref } from '../../lib/cite';
+import type { Rules } from '../../lib/rules';
 
 const appendices = rules.sections.filter((s) => !s.subpart);
+const inSubpart = (part: Rules, id: string) => part.sections.filter((s) => s.subpart === id);
 ---
 
-<Base title="FCC Part 97 · Ham Study">
+<Base title="FCC rules · Ham Study">
   <a class="callsign hover:underline" href={withBase('/')}>&larr; Ham Study</a>
-  <h1 class="mt-3 text-2xl font-semibold tracking-tight">47 CFR Part 97: Amateur Radio Service</h1>
-  <p class="mt-2 text-muted">Local copy, current as of {rules.asOf}. The official, up-to-date text is at <a class="link" href="https://www.ecfr.gov/current/title-47/part-97">eCFR</a>.</p>
+  <h1 class="mt-3 text-2xl font-semibold tracking-tight">FCC rules</h1>
+  <p class="mt-2 text-muted">Local copies from Title 47 of the Code of Federal Regulations (CFR): all of Part 97, the amateur radio rules, and the few sections of <a class="link" href="#part-1">Part 1</a> and <a class="link" href="#part-15">Part 15</a> that this site cites.</p>
+
+  <h2 id="part-97" class="mt-6 text-xl font-semibold tracking-tight">47 CFR Part 97: Amateur Radio Service</h2>
+  <p class="mt-2 text-muted">Complete, current as of {rules.asOf}. The official, up-to-date text is at <a class="link" href="https://www.ecfr.gov/current/title-47/part-97">eCFR</a>.</p>
   {
     rules.subparts.map((subpart) => (
       <section class="mt-6">
-        <h2 class="callsign">
+        <h3 class="callsign">
           Subpart {subpart.id}: {subpart.title}
-        </h2>
+        </h3>
         <ul class="mt-2 space-y-1">
-          {rules.sections
-            .filter((s) => s.subpart === subpart.id)
-            .map((s) => (
-              <li>
-                <a class="link font-mono" href={withBase(sectionHref(s.id))}>§ {s.id}</a> {s.title}
-              </li>
-            ))}
+          {inSubpart(rules, subpart.id).map((s) => (
+            <li>
+              <a class="link font-mono" href={withBase(sectionHref(s.id))}>§ {s.id}</a> {s.title}
+            </li>
+          ))}
         </ul>
       </section>
     ))
@@ -32,4 +35,27 @@ const appendices = rules.sections.filter((s) => !s.subpart);
   <ul class="mt-6 space-y-1">
     {appendices.map((s) => (<li><a class="link" href={withBase(sectionHref(s.id))}>{s.title}</a></li>))}
   </ul>
+
+  {
+    partialRules.map((part) => (
+      <section class="mt-10 border-t border-line pt-6">
+        <h2 id={`part-${part.part}`} class="text-xl font-semibold tracking-tight">47 CFR Part {part.part} (selected sections): {part.title}</h2>
+        <p class="mt-2 text-muted">Not the whole part: {part.partial}, current as of {part.asOf}. The complete part is at <a class="link" href={`https://www.ecfr.gov/current/title-47/part-${part.part}`}>eCFR</a>.</p>
+        {part.subparts.map((subpart) => (
+          <div class="mt-4">
+            <h3 class="callsign">
+              From Subpart {subpart.id}: {subpart.title}
+            </h3>
+            <ul class="mt-2 space-y-1">
+              {inSubpart(part, subpart.id).map((s) => (
+                <li>
+                  <a class="link font-mono" href={withBase(sectionHref(s.id))}>§ {s.id}</a> {s.title}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </section>
+    ))
+  }
 </Base>

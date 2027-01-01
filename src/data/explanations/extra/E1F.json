@@ -37,7 +37,7 @@
     "why": "A Special Temporary Authority is a short-term permission from the FCC to operate in a way that existing authorizations do not cover. For amateurs, the expected answer is **to provide for experimental amateur communications**.\n\nThe other situations are handled without an STA: special event call signs come from a call sign database, a VE team always needs three VEs, and a person who has passed an upgrade exam may already use the new privileges with a CSCE while the license is processed.",
     "tip": "STA = experiment.",
     "refs": [
-      "1.931",
+      "1.931(b)(2)",
       "97.119(d)",
       "97.509(a)",
       "97.9(b)"

@@ -8,10 +8,24 @@ import { mergeExplanations } from '../lib/pool';
 import { withBase } from '../lib/url';
 import { ruleLink, ruleQuote, type Rules } from '../lib/rules';
 import { POOL_IDS, type CardData, type Explanation, type Pool, type PoolData, type PoolId, type ServedPhoto } from '../lib/types';
+import part1 from './rules/part1.json';
+import part15 from './rules/part15.json';
 import part97 from './rules/part97.json';
 import photoCredits from './cards/photos/credits.json';
 
+/** Part 97, complete. */
 export const rules = part97 as Rules;
+/** Other parts, of which only the sections this site cites are included. */
+export const partialRules = [part1, part15] as Rules[];
+/** Everything a citation can resolve to. */
+export const allRules: readonly Rules[] = [rules, ...partialRules];
+
+/** A citation with its text; one that is not in the local rules fails the build. */
+export function localRule(cite: string) {
+  const rule = ruleQuote(cite, allRules);
+  if (!rule.href) throw new Error(`"${rule.cite}" is not in the local rules: add the section in scripts/import-rules.mjs`);
+  return { ...rule, href: rule.href };
+}
 
 const pools = import.meta.glob<Pool>('./pools/*.json', { eager: true, import: 'default' });
 const explanations = import.meta.glob<unknown>('./explanations/*/*.json', { eager: true, import: 'default' });
@@ -91,7 +105,7 @@ export const cards: CardData[] = Object.entries(cardFiles)
     if (!path.endsWith(`/${card.id}.json`)) throw new Error(`${path}: file name must match id "${card.id}"`);
     const sources = card.sources.map(({ label, cite, url }) => {
       if (url !== undefined) return { label, href: url, external: true };
-      const { href } = ruleLink(cite!, rules);
+      const { href } = ruleLink(cite!, allRules);
       if (!href) throw new Error(`${path}: cite "${cite}" is not in the local rules`);
       return { label, href: withBase(href), external: false };
     });
@@ -147,7 +161,7 @@ export function poolData(id: PoolId): PoolData {
   const resolved = Object.entries(mergeExplanations(pool, files)).map(([questionId, { refs, ...entry }]) => {
     const explanation: Explanation = entry;
     try {
-      if (refs?.length) explanation.rules = refs.map((r) => based(ruleQuote(r, rules)));
+      if (refs?.length) explanation.rules = refs.map((r) => based(localRule(r)));
     } catch (e) {
       throw new Error(`Explanation ${questionId}: ${(e as Error).message}`);
     }
@@ -166,6 +180,6 @@ export function poolData(id: PoolId): PoolData {
     cards: Object.fromEntries(cards.filter((c) => used.has(c.id)).map((c) => [c.id, c])),
     attachments: attached,
     explanations: Object.fromEntries(resolved),
-    refLinks: Object.fromEntries([...cites].map((cite) => [cite, based(ruleLink(cite, rules))])),
+    refLinks: Object.fromEntries([...cites].map((cite) => [cite, based(ruleLink(cite, allRules))])),
   };
 }

@@ -2,7 +2,8 @@
 import { withBase } from '../lib/url';
 import Base from '../layouts/Base.astro';
 import { longDate } from '../lib/pool';
-import { availablePools, cards, rules } from '../data';
+import { availablePools, cards, partialRules, rules } from '../data';
+import { sectionHref } from '../lib/cite';
 import photoCredits from '../data/cards/photos/credits.json';
 import { validateCredit } from '../lib/photos';
 
@@ -49,6 +50,15 @@ const photos = Object.entries(photoCredits).map(([name, entry]) => ({
 
     <h2>Regulations</h2>
     <p>47 CFR Part {rules.part} is from the Electronic Code of Federal Regulations (ecfr.gov). It is a work of the US government and in the public domain. The <a class="link" href={withBase('/rules/')}>local copy</a> is a snapshot as of {longDate(rules.asOf)}; the official current text is on <a class="link" href={`https://www.ecfr.gov/current/title-47/part-${rules.part}`} target="_blank" rel="noopener noreferrer">eCFR</a>.</p>
+    <p>From the same source, this site has single sections of other parts that its explanations cite:</p>
+    <ul>
+      {partialRules.map((p) => (
+        <li>
+          47 CFR Part {p.part} (selected sections), as of {longDate(p.asOf)}:{' '}
+          {p.sections.map((s, i) => (<>{i > 0 && ', '}<a class="link whitespace-nowrap" href={withBase(sectionHref(s.id))}>§ {s.id}</a></>))}
+        </li>
+      ))}
+    </ul>
 
     <h2>Explanations and reference cards</h2>
     <p>The explanations and reference cards were written for this site with AI assistance (Claude). Rule citations were checked against the regulation text and numeric answers were recomputed, but the explanations have not been independently reviewed by a licensed examiner or subject expert and may contain errors.</p>

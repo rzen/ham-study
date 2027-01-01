@@ -1,0 +1,2007 @@
+{
+ "part": "1",
+ "title": "Practice and Procedure",
+ "partial": "only the sections cited by this site",
+ "asOf": "2026-12-30",
+ "subparts": [
+  {
+   "id": "F",
+   "title": "Wireless Radio Services Applications and Proceedings"
+  },
+  {
+   "id": "I",
+   "title": "Procedures Implementing the National Environmental Policy Act of 1969"
+  }
+ ],
+ "sections": [
+  {
+   "id": "1.931",
+   "title": "Application for special temporary authority",
+   "subpart": "F",
+   "blocks": [
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(a)(1)",
+     "anchor": "p-a-1",
+     "runs": [
+      "(a) ",
+      {
+       "i": "Wireless Telecommunications Services."
+      },
+      " (1) In circumstances requiring immediate or temporary use of station in the Wireless Telecommunications Services, carriers may request special temporary authority (STA) to operate new or modified equipment. Such requests must be filed electronically using FCC Form 601 and must contain complete details about the proposed operation and the circumstances that fully justify and necessitate the grant of STA. Such requests should be filed in time to be received by the Commission at least 10 days prior to the date of proposed operation or, where an extension is sought, 10 days prior to the expiration date of the existing STA. Requests received less than 10 days prior to the desired date of operation may be given expedited consideration only if compelling reasons are given for the delay in submitting the request. Otherwise, such late-filed requests are considered in turn, but action might not be taken prior to the desired date of operation. Requests for STA for operation of a station used in a Contraband Interdiction System, as defined in § 1.9003, will be afforded expedited consideration if filed at least one day prior to the desired date of operation. Requests for STA must be accompanied by the proper filing fee."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(a)(2)",
+     "anchor": "p-a-2",
+     "runs": [
+      "(2) Grant without Public Notice. STA may be granted without being listed in a Public Notice, or prior to 30 days after such listing, if:"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(a)(2)(i)",
+     "anchor": "p-a-2-i",
+     "runs": [
+      "(i) The STA is to be valid for 30 days or less and the applicant does not plan to file an application for regular authorization of the subject operation;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(a)(2)(ii)",
+     "anchor": "p-a-2-ii",
+     "runs": [
+      "(ii) The STA is to be valid for 60 days or less, pending the filing of an application for regular authorization of the subject operation;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(a)(2)(iii)",
+     "anchor": "p-a-2-iii",
+     "runs": [
+      "(iii) The STA is to allow interim operation to facilitate completion of authorized construction or to provide substantially the same service as previously authorized;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(a)(2)(iv)",
+     "anchor": "p-a-2-iv",
+     "runs": [
+      "(iv) The STA is made upon a finding that there are extraordinary circumstances requiring operation in the public interest and that delay in the institution of such service would seriously prejudice the public interest; or"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(a)(2)(v)",
+     "anchor": "p-a-2-v",
+     "runs": [
+      "(v) The STA is for operation of a station used in a Contraband Interdiction System, as defined in § 1.9003."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(a)(3)",
+     "anchor": "p-a-3",
+     "runs": [
+      "(3) Limit on STA term. The Commission may grant STA for a period not to exceed 180 days under the provisions of section 309(f) of the Communications Act of 1934, as amended, (47 U.S.C. 309(f)) if extraordinary circumstances so require, and pending the filing of an application for regular operation. The Commission may grant extensions of STA for a period of 180 days, but the applicant must show that extraordinary circumstances warrant such an extension."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(b)(1)",
+     "anchor": "p-b-1",
+     "runs": [
+      "(b) ",
+      {
+       "i": "Private Wireless Services."
+      },
+      " (1) A licensee of, or an applicant for, a station in the Private Wireless Services may request STA not to exceed 180 days for operation of a new station or operation of a licensed station in a manner which is beyond the scope of that authorized by the existing license. ",
+      {
+       "i": "See"
+      },
+      " §§ 1.933(d)(6) and 1.939. Where the applicant, seeking a waiver of the 180 day limit, requests STA to operate as a private mobile radio service provider for a period exceeding 180 days, evidence of frequency coordination is required. Requests for shorter periods do not require coordination and, if granted, will be authorized on a secondary, non-interference basis."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(b)(2)",
+     "anchor": "p-b-2",
+     "runs": [
+      "(2) STA may be granted in the following circumstances:"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(2)(i)",
+     "anchor": "p-b-2-i",
+     "runs": [
+      "(i) In emergency situations;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(2)(ii)",
+     "anchor": "p-b-2-ii",
+     "runs": [
+      "(ii) To permit restoration or relocation of existing facilities to continue communication service;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(2)(iii)",
+     "anchor": "p-b-2-iii",
+     "runs": [
+      "(iii) To conduct tests to determine necessary data for the preparation of an application for regular authorization;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(2)(iv)",
+     "anchor": "p-b-2-iv",
+     "runs": [
+      "(iv) For a temporary, non-recurring service where a regular authorization is not appropriate;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(2)(v)",
+     "anchor": "p-b-2-v",
+     "runs": [
+      "(v) In other situations involving circumstances which are of such extraordinary nature that delay in the institution of temporary operation would seriously prejudice the public interest."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(b)(3)",
+     "anchor": "p-b-3",
+     "runs": [
+      "(3) The nature of the circumstance which, in the opinion of the applicant justifies issuance of STA, must be fully described in the request. Applications for STA must be filed at least 10 days prior to the proposed operation. Applications filed less than 10 days prior to the proposed operation date will be accepted only upon a showing of good cause."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(b)(4)",
+     "anchor": "p-b-4",
+     "runs": [
+      "(4) The Commission may grant extensions of STA for a period of 180 days, but the applicant must show that extraordinary circumstances warrant such an extension."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(b)(5)",
+     "anchor": "p-b-5",
+     "runs": [
+      "(5) In special situations defined in § 1.915(b)(1), a request for STA may be made by telephone or telegraph provided a properly signed application is filed within 10 days of such request."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(b)(6)",
+     "anchor": "p-b-6",
+     "runs": [
+      "(6) An applicant for an Aircraft Radio Station License may operate the radio station pending issuance of an Aircraft Radio Station License by the Commission for a period of 90 days under temporary operating authority, evidenced by a properly executed certification made on FCC Form 605."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(b)(7)",
+     "anchor": "p-b-7",
+     "runs": [
+      "(7) Unless the Commission otherwise prescribes, a person who has been granted an operator license of Novice, Technician, Technician Plus, General, or Advanced class and who has properly submitted to the administering VEs an application document for an operator license of a higher class, and who holds a CSCE indicating that he/she has completed the necessary examinations within the previous 365 days, is authorized to exercise the rights and privileges of the higher operator class until final disposition of the application or until 365 days following the passing of the examination, whichever comes first."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(b)(8)",
+     "anchor": "p-b-8",
+     "runs": [
+      "(8) An applicant for a Ship Radio station license may operate the radio station pending issuance of the ship station authorization by the Commission for a period of 90 days, under a temporary operating authority, evidenced by a properly executed certification made on FCC Form 605."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(b)(9)",
+     "anchor": "p-b-9",
+     "runs": [
+      "(9) An applicant for a station license in the Industrial/Business pool (other than an applicant who seeks to provide commercial mobile radio service as defined in Part 20 of this chapter) utilizing an already authorized facility may operate the station for a period of 180 days, under a temporary permit, evidenced by a properly executed certification made on FCC Form 601, after filing an application for a station license together with evidence of frequency coordination, if required, with the Commission. The temporary operation of stations, other than mobile stations, within the Canadian coordination zone will be limited to stations with a maximum of 5 watts effective radiated power and a maximum antenna height of 20 feet (6.1 meters) above average terrain."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(b)(10)",
+     "anchor": "p-b-10",
+     "runs": [
+      "(10) An applicant for a radio station license under Part 90, Subpart S, of this chapter (other than an applicant who seeks to provide commercial mobile radio service as defined in part 20 of this chapter) to utilize an already existing Specialized Mobile Radio System (SMR) facility or to utilize an already licensed transmitter may operate the radio station for a period of up to 180 days, under a temporary permit. Such request must be evidenced by a properly executed certification of FCC Form 601 after the filing of an application for station license, provided that the antenna employed by the control station is a maximum of 20 feet (6.1 meters) above a man-made structure (other than an antenna tower) to which it is affixed."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(b)(11)",
+     "anchor": "p-b-11",
+     "runs": [
+      "(11) An applicant for an itinerant station license, an applicant for a new private land mobile radio station license in the frequency bands below 470 MHz or in the 769-775/799-805 MHz, the 806-824/851-866 MHz band, or the one-way paging 929-930 MHz band (other than a commercial mobile radio service applicant or licensee on these bands) or an applicant seeking to modify or acquire through assignment or transfer an existing station below 470 MHz or in the 769-775/799-805 MHz, the 806-824/851-866 MHz band, or the one-way paging 929-930 MHz band may operate the proposed station during the pendency of its application for a period of up to 180 days under a conditional permit. Conditional operations may commence upon the filing of a properly completed application that complies with § 90.127 if the application, when frequency coordination is required, is accompanied by evidence of frequency coordination in accordance with § 90.175 of this chapter. Operation under such a permit is evidenced by the properly executed Form 601 with certifications that satisfy the requirements of § 90.159(b)."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(b)(12)",
+     "anchor": "p-b-12",
+     "runs": [
+      "(12) An applicant for a General Mobile Radio Service system license, sharing a multiple-licensed or cooperative shared base station used as a mobile relay station, may operate the system for a period of 180 days, under a Temporary Permit, evidenced by a properly executed certification made on FCC Form 605."
+     ]
+    },
+    {
+     "type": "cite",
+     "text": "[63 FR 68928, Dec. 14, 1998, as amended at 76 FR 70909, Nov. 16, 2011; 82 FR 22759, May 18, 2017; 83 FR 61089, Nov. 27, 2018]"
+    }
+   ]
+  },
+  {
+   "id": "1.949",
+   "title": "Application for renewal of authorization",
+   "subpart": "F",
+   "blocks": [
+    {
+     "type": "note",
+     "title": "",
+     "paragraphs": [
+      "Link to an amendment published at 91 FR 87484, Dec. 29, 2026."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(a)",
+     "anchor": "p-a",
+     "runs": [
+      "(a) ",
+      {
+       "i": "Filing requirements."
+      },
+      " Applications for renewal of authorizations in the Wireless Radio Services must be filed no later than the expiration date of the authorization, and no sooner than 90 days prior to the expiration date. Renewal applications must be filed on the same form as applications for initial authorization in the same service, ",
+      {
+       "i": "i.e.,"
+      },
+      " FCC Form 601 or 605."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(b)",
+     "anchor": "p-b",
+     "runs": [
+      "(b) ",
+      {
+       "i": "Common expiration date."
+      },
+      " Licensees with multiple authorizations in the same service may request a common date on which such authorizations expire for renewal purposes. License terms may be shortened by up to one year but will not be extended."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(c)",
+     "anchor": "p-c",
+     "runs": [
+      "(c) ",
+      {
+       "i": "Implementation."
+      },
+      " Covered Site-based Licenses, except Common Carrier Fixed Point-to-Point Microwave Service (part 101, subpart I, of this chapter), and Covered Geographic Licenses in the 600 MHz Service (part 27, subpart N, of this chapter); 700 MHz Commercial Services (part 27, subpart F); Advanced Wireless Services (part 27, subpart L) (AWS-3 (1695-1710 MHz, 1755-1780 MHz, and 2155-2180 MHz) and AWS-4 (2000-2020 MHz and 2180-2200 MHz) only); Citizens Broadband Radio Service (part 96, subpart C, of this chapter); and H Block Service (part 27, subpart K) must comply with paragraphs (d) through (h) of this section. All other Covered Geographic Licenses must comply with paragraphs (d) through (h) of this section beginning on January 1, 2023. Common Carrier Fixed Point-to-Point Microwave Service (part 101, subpart I) must comply with paragraphs (d) through (h) of this section beginning on October 1, 2018."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(d)",
+     "anchor": "p-d",
+     "runs": [
+      "(d) ",
+      {
+       "i": "Renewal Standard."
+      },
+      " An applicant for renewal of an authorization of a Covered Site-based License or a Covered Geographic License must demonstrate that over the course of the license term, the licensee(s) provided and continue to provide service to the public, or operated and continue to operate the license to meet the licensee(s)' private, internal communications needs."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(e)",
+     "anchor": "p-e",
+     "runs": [
+      "(e) ",
+      {
+       "i": "Safe harbors."
+      },
+      " An applicant for renewal will meet the Renewal Standard if it can certify that it has satisfied the requirements of one of the following safe harbors:"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(e)(1)(i)",
+     "anchor": "p-e-1-i",
+     "runs": [
+      "(1) ",
+      {
+       "i": "Covered Site-based Licenses."
+      },
+      " (i) The applicant must certify that it is continuing to operate consistent with its most recently filed construction notification (or most recent authorization, when no construction notification is required)."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(e)(1)(ii)",
+     "anchor": "p-e-1-ii",
+     "runs": [
+      "(ii) The applicant must certify that no permanent discontinuance of service occurred during the license term. This safe harbor may be used by any Covered Site-based License."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(e)(2)(i)",
+     "anchor": "p-e-2-i",
+     "runs": [
+      "(2) ",
+      {
+       "i": "Geographic licenses—commercial service."
+      },
+      " (i) For an applicant in its initial license term with an interim performance requirement, the applicant must certify that it has met its interim performance requirement and that over the portion of the license term following the interim performance requirement, the applicant continues to use its facilities to provide at least the level of service required by its interim performance requirement; and the licensee has met its final performance requirement and continues to use its facilities to provide at least the level of service required by its final performance requirement through the end of the license term. For an applicant in its initial license term with no interim performance requirement, the applicant must certify that it has met its final performance requirement and continues to use its facilities to provide at least the level of service required by its final performance requirement through the end of the license term. For an applicant in any subsequent license term, the applicant must certify that it continues to use its facilities to provide at least the level of service required by its final performance requirement through the end of any subsequent license terms."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(e)(2)(ii)",
+     "anchor": "p-e-2-ii",
+     "runs": [
+      "(ii) The applicant must certify that no permanent discontinuance of service occurred during the license term. This safe harbor may be used by any Covered Geographic License."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(e)(3)(i)",
+     "anchor": "p-e-3-i",
+     "runs": [
+      "(3) ",
+      {
+       "i": "Geographic licenses—private systems."
+      },
+      " (i) For an applicant in its initial license term with an interim performance requirement, the applicant must certify that it has met its interim performance requirement and that over the portion of the license term following the interim performance requirement, the applicant continues to use its facilities to further the applicant's private business or public interest/public safety needs at or above the level required to meet its interim performance requirement; and the applicant has met its final performance requirement and continues to use its facilities to provide at least the level of operation required by its final performance requirement through the end of the license term. For an applicant in its initial license term with no interim performance requirement, the applicant must certify that it has met its final performance requirement and continues to use its facilities to provide at least the level of operation required by its final performance requirement through the end of the license term. For an applicant in any subsequent license term, the applicant must certify that it continues to use its facilities to further the applicant's private business or public interest/public safety needs at or above the level required to meet its final performance requirement."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(e)(3)(ii)",
+     "anchor": "p-e-3-ii",
+     "runs": [
+      "(ii) The applicant must certify that no permanent discontinuance of operation occurred during the license term. This safe harbor may be used by any Covered Geographic License."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(e)(4)(i)",
+     "anchor": "p-e-4-i",
+     "runs": [
+      "(4) ",
+      {
+       "i": "Partitioned or disaggregated license without a performance requirement."
+      },
+      " (i) The applicant must certify that it continues to use its facilities to provide service or to further the applicant's private business or public interest/public safety needs."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(e)(4)(ii)",
+     "anchor": "p-e-4-ii",
+     "runs": [
+      "(ii) The applicant must certify that no permanent discontinuance of service occurred during the license term. This safe harbor may be used by any Covered Geographic License."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(f)",
+     "anchor": "p-f",
+     "runs": [
+      "(f) ",
+      {
+       "i": "Renewal Showing."
+      },
+      " If an applicant for renewal cannot meet the Renewal Standard in paragraph (d) of this section by satisfying the requirements of one of the safe harbors in paragraph (e) of this section, it must make a Renewal Showing, independent of its performance requirements, as a condition of renewal. The Renewal Showing must specifically address the Renewal Standard by including a detailed description of the applicant's provision of service (or, when allowed under the relevant service rules or pursuant to waiver, use of the spectrum for private, internal communication) during the entire license period and address, as applicable:"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(f)(1)",
+     "anchor": "p-f-1",
+     "runs": [
+      "(1) The level and quality of service provided by the applicant (",
+      {
+       "i": "e.g.,"
+      },
+      " the population served, the area served, the number of subscribers, the services offered);"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(f)(2)",
+     "anchor": "p-f-2",
+     "runs": [
+      "(2) The date service commenced, whether service was ever interrupted, and the duration of any interruption or outage;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(f)(3)",
+     "anchor": "p-f-3",
+     "runs": [
+      "(3) The extent to which service is provided to rural areas;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(f)(4)",
+     "anchor": "p-f-4",
+     "runs": [
+      "(4) The extent to which service is provided to qualifying tribal land as defined in § 1.2110(e)(3)(i) of this chapter; and"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(f)(5)",
+     "anchor": "p-f-5",
+     "runs": [
+      "(5) Any other factors associated with the level of service to the public."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(g)",
+     "anchor": "p-g",
+     "runs": [
+      "(g) ",
+      {
+       "i": "Regulatory Compliance Certification."
+      },
+      " An applicant for renewal of an authorization in the Wireless Radio Services identified in paragraph (d) of this section must make a Regulatory Compliance Certification certifying that it has substantially complied with all applicable FCC rules, policies, and the Communications Act of 1934, as amended."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(h)",
+     "anchor": "p-h",
+     "runs": [
+      "(h) ",
+      {
+       "i": "Consequences of denial."
+      },
+      " If the Commission, or the Wireless Telecommunications Bureau acting under delegated authority, finds that a licensee has not met the Renewal Standard under paragraph (d) of this section, or that its Regulatory Compliance Certification under paragraph (g) of this section is insufficient, its renewal application will be denied, and its licensed spectrum will return automatically to the Commission for reassignment (by auction or other mechanism). In the case of certain services licensed site-by-site, the spectrum will revert automatically to the holder of the related overlay geographic-area license. To the extent that an AWS-4 licensee also holds the 2 GHz Mobile Satellite Service (MSS) rights for the affected license area, the MSS protection rule in § 27.1136 of this chapter will no longer apply in that license area."
+     ]
+    },
+    {
+     "type": "cite",
+     "text": "[82 FR 41545, Sept. 1, 2017, as amended at 83 FR 63095, Dec. 7, 2018]"
+    }
+   ]
+  },
+  {
+   "id": "1.1307",
+   "title": "Actions that may have a significant environmental effect, for which Environmental Assessments (EAs) must be prepared",
+   "subpart": "I",
+   "blocks": [
+    {
+     "type": "note",
+     "title": "",
+     "paragraphs": [
+      "Link to an amendment published at 91 FR 74057, Nov. 17, 2026."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(a)",
+     "anchor": "p-a",
+     "runs": [
+      "(a) Commission actions with respect to the following types of facilities may significantly affect the environment and thus require the preparation of EAs by the applicant (see §§ 1.1308 and 1.1311) and may require further Commission environmental processing (",
+      {
+       "i": "see"
+      },
+      " §§ 1.1314, 1.1315 and 1.1317):"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(a)(1)",
+     "anchor": "p-a-1",
+     "runs": [
+      "(1) Facilities that are to be located in an officially designated wilderness area."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(a)(2)",
+     "anchor": "p-a-2",
+     "runs": [
+      "(2) Facilities that are to be located in an officially designated wildlife preserve."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(a)(3)",
+     "anchor": "p-a-3",
+     "runs": [
+      "(3) Facilities that: (i) May affect listed threatened or endangered species or designated critical habitats; or (ii) are likely to jeopardize the continued existence of any proposed endangered or threatened species or likely to result in the destruction or adverse modification of proposed critical habitats, as determined by the Secretary of the Interior pursuant to the Endangered Species Act of 1973."
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Note:",
+     "paragraphs": [
+      "The list of endangered and threatened species is contained in 50 CFR 17.11, 17.22, 222.23(a) and 227.4. The list of designated critical habitats is contained in 50 CFR 17.95, 17.96 and part 226. To ascertain the status of proposed species and habitats, inquiries may be directed to the Regional Director of the Fish and Wildlife Service, Department of the Interior."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(a)(4)",
+     "anchor": "p-a-4",
+     "runs": [
+      "(4) Facilities that may affect districts, sites, buildings, structures or objects, significant in American history, architecture, archeology, engineering or culture, that are listed, or are eligible for listing, in the National Register of Historic Places (",
+      {
+       "i": "see"
+      },
+      " 54 U.S.C. 300308; 36 CFR parts 60 and 800), and that are subject to review pursuant to section 1.1320 and have been determined through that review process to have adverse effects on identified historic properties."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(a)(5)",
+     "anchor": "p-a-5",
+     "runs": [
+      "(5) Facilities that may affect Indian religious sites."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(a)(6)",
+     "anchor": "p-a-6",
+     "runs": [
+      "(6) Facilities to be located in floodplains, if the facilities will not be placed at least one foot above the base flood elevation of the floodplain."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(a)(7)",
+     "anchor": "p-a-7",
+     "runs": [
+      "(7) Facilities whose construction will involve significant change in surface features (e.g., wetland fill, deforestation or water diversion). (In the case of wetlands on Federal property, ",
+      {
+       "i": "see"
+      },
+      " Executive Order 11990.)"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(a)(8)",
+     "anchor": "p-a-8",
+     "runs": [
+      "(8) Antenna towers and/or supporting structures that are to be equipped with high intensity white lights which are to be located in residential neighborhoods, as defined by the applicable zoning law."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(1)(i)",
+     "anchor": "p-b-1-i",
+     "runs": [
+      "(b)(1) ",
+      {
+       "i": "Requirements."
+      },
+      " (i) With respect to the limits on human exposure to RF provided in § 1.1310 of this chapter, applicants to the Commission for the grant or modification of construction permits, licenses or renewals thereof, temporary authorities, equipment authorizations, or any other authorizations for radiofrequency sources must either:"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 4,
+     "path": "(b)(1)(i)(A)",
+     "anchor": "p-b-1-i-A",
+     "runs": [
+      "(A) Determine that they qualify for an exemption pursuant to § 1.1307(b)(3);"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 4,
+     "path": "(b)(1)(i)(B)",
+     "anchor": "p-b-1-i-B",
+     "runs": [
+      "(B) Prepare an evaluation of the human exposure to RF radiation pursuant to § 1.1310 and include in the application a statement confirming compliance with the limits in § 1.1310; or"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 4,
+     "path": "(b)(1)(i)(C)",
+     "anchor": "p-b-1-i-C",
+     "runs": [
+      "(C) Prepare an Environmental Assessment if those RF sources would cause human exposure to levels of RF radiation in excess of the limits in § 1.1310."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(1)(ii)",
+     "anchor": "p-b-1-ii",
+     "runs": [
+      "(ii) Compliance with these limits for fixed RF source(s) may be accomplished by use of mitigation actions, as provided in § 1.1307(b)(4). Upon request by the Commission, the party seeking or holding such authorization must electronically submit technical information showing the basis for such compliance, either by exemption or evaluation. Notwithstanding the preceding requirements, in the event that RF sources cause human exposure to levels of RF radiation in excess of the limits in § 1.1310 of this chapter, such RF exposure exemptions and evaluations are not deemed sufficient to show that there is no significant effect on the quality of the human environment or that the RF sources are categorically excluded from environmental processing."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(b)(2)",
+     "anchor": "p-b-2",
+     "runs": [
+      "(2) ",
+      {
+       "i": "Definitions."
+      },
+      " For the purposes of this section, the following definitions shall apply."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Available maximum time-averaged power"
+      },
+      " for an RF source is the maximum available RF power (into a matched load) as averaged over a ",
+      {
+       "i": "time-averaging period;"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Category One"
+      },
+      " is any spatial region that is compliant with the general population exposure limit with ",
+      {
+       "i": "continuous exposure"
+      },
+      " or ",
+      {
+       "i": "source-based time-averaged exposure;"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Category Two"
+      },
+      " is any spatial region where the general population exposure limit is exceeded but that is compliant with the occupational exposure limit with ",
+      {
+       "i": "continuous exposure;"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Category Three"
+      },
+      " is any spatial region where the occupational exposure limit is exceeded but by no more than ten times the limit;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Category Four"
+      },
+      " is any spatial region where the exposure is more than ten times the occupational exposure limit or where there is a possibility for serious injury on contact."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Continuous exposure"
+      },
+      " refers to the maximum time-averaged exposure at a given location for an ",
+      {
+       "i": "RF source"
+      },
+      " and assumes that exposure may take place indefinitely. The exposure limits in § 1.1310 of this chapter are used to establish the spatial regions where mitigation measures are necessary assuming continuous exposure as prescribed in § 1.1307(b)(4) of this chapter."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Effective Radiated Power"
+      },
+      " (",
+      {
+       "i": "ERP"
+      },
+      ") is the product of the ",
+      {
+       "i": "maximum antenna gain"
+      },
+      " which is the largest far-field power gain relative to a dipole in any direction for each transverse polarization component, and the ",
+      {
+       "i": "maximum delivered time-averaged power"
+      },
+      " which is the largest net power delivered or supplied to an antenna as averaged over a ",
+      {
+       "i": "time-averaging period; ERP"
+      },
+      " is summed over two polarizations when present;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Exemption"
+      },
+      " for (an) ",
+      {
+       "i": "RF source"
+      },
+      "(",
+      {
+       "i": "s"
+      },
+      ") is solely from the obligation to perform a routine environmental evaluation to demonstrate compliance with the RF exposure limits in § 1.1310 of this chapter; it is not exemption from the equipment authorization procedures described in part 2 of this chapter, not exemption from general obligations of compliance with the RF exposure limits in § 1.1310 of this chapter, and not exemption from determination of whether there is no significant effect on the quality of the human environment under § 1.1306 of this chapter."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Fixed RF source"
+      },
+      " is one that is physically secured at one location, even temporarily, and is not able to be easily moved to another location while radiating;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Mobile device"
+      },
+      " is as defined in § 2.1091(b) of this chapter;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Plane-wave equivalent power density"
+      },
+      " is the square of the root-mean-square (rms) electric field strength divided by the impedance of free space (377 ohms)."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Portable device"
+      },
+      " is as defined in § 2.1093(b) of this chapter;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Positive access control"
+      },
+      " is mitigation by proactive preclusion of unauthorized access to the region surrounding an RF source where the continuous exposure limit for the general population is exceeded. Examples of such controls include locked doors, ladder cages, or effective fences, as well as enforced prohibition of public access to external surfaces of buildings. However, it does not include natural barriers or other access restrictions that did not require any action on the part of the licensee or property management."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Radiating structure"
+      },
+      " is an unshielded RF current-carrying conductor that generates an RF reactive near electric or magnetic field and/or radiates an RF electromagnetic wave. It is the component of an ",
+      {
+       "i": "RF source"
+      },
+      " that transmits, generates, or reradiates an RF fields, such as an antenna, aperture, coil, or plate."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "RF source"
+      },
+      " is Commission-regulated equipment that transmits or generates RF fields or waves, whether intentionally or unintentionally, via one or more ",
+      {
+       "i": "radiating structure"
+      },
+      "(",
+      {
+       "i": "s"
+      },
+      "). Multiple ",
+      {
+       "i": "RF sources"
+      },
+      " may exist in a single ",
+      {
+       "i": "device."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Separation distance"
+      },
+      " (variable R in Table 1) is the minimum distance in any direction from any part of a ",
+      {
+       "i": "radiating structure"
+      },
+      " and any part of the body of a nearby person;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Source-based time averaging"
+      },
+      " is an average of instantaneous exposure over a ",
+      {
+       "i": "time-averaging period"
+      },
+      " that is based on an inherent property or duty-cycle of a device to ensure compliance with the ",
+      {
+       "i": "continuous exposure"
+      },
+      " limits;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Time-averaging period"
+      },
+      " is a time period not to exceed 30 minutes for fixed RF sources or a time period inherent from device transmission characteristics not to exceed 30 minutes for mobile and portable RF sources;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "runs": [
+      {
+       "i": "Transient individual"
+      },
+      " is an untrained person in a location where occupational/controlled limits apply, and he or she must be made aware of the potential for exposure and be supervised by trained personnel pursuant to § 1.1307(b)(4) of this chapter where use of time averaging is required to ensure compliance with the general population exposure limits in § 1.1310 of this chapter."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(3)(i)",
+     "anchor": "p-b-3-i",
+     "runs": [
+      "(3) ",
+      {
+       "i": "Determination of exemption."
+      },
+      " (i) For single RF sources (",
+      {
+       "i": "i.e.,"
+      },
+      " any single fixed RF source, mobile device, or portable device, as defined in paragraph (b)(2) of this section): A single RF source is exempt if:"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 4,
+     "path": "(b)(3)(i)(A)",
+     "anchor": "p-b-3-i-A",
+     "runs": [
+      "(A) The available maximum time-averaged power is no more than 1 mW, regardless of separation distance. This exemption may not be used in conjunction with other exemption criteria other than those in paragraph (b)(3)(ii)(A) of this section. Medical implant devices may only use this exemption and that in paragraph (b)(3)(ii)(A);"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 4,
+     "path": "(b)(3)(i)(B)",
+     "anchor": "p-b-3-i-B",
+     "runs": [
+      "(B) Or the available maximum time-averaged power or effective radiated power (ERP), whichever is greater, is less than or equal to the threshold ",
+      {
+       "i": "P"
+      },
+      {
+       "i": "th",
+       "sub": true
+      },
+      " (mW) described in the following formula. This method shall only be used at separation distances (cm) from 0.5 centimeters to 40 centimeters and at frequencies from 0.3 GHz to 6 GHz (inclusive). ",
+      {
+       "i": "P"
+      },
+      {
+       "i": "th",
+       "sub": true
+      },
+      " is given by:"
+     ]
+    },
+    {
+     "type": "formula",
+     "graphic": "ER01AP20.004",
+     "lines": [
+      [
+       "P",
+       {
+        "i": "th",
+        "sub": true
+       },
+       " (mW) = ERP",
+       {
+        "i": "20 cm",
+        "sub": true
+       },
+       " (d/20 cm)",
+       {
+        "i": "x",
+        "sup": true
+       },
+       ",   d ≤ 20 cm"
+      ],
+      [
+       "P",
+       {
+        "i": "th",
+        "sub": true
+       },
+       " (mW) = ERP",
+       {
+        "i": "20 cm",
+        "sub": true
+       },
+       ",   20 cm < d ≤ 40 cm"
+      ],
+      [
+       "Where"
+      ],
+      [
+       "x = −log",
+       {
+        "i": "10",
+        "sub": true
+       },
+       "(60 / (ERP",
+       {
+        "i": "20 cm",
+        "sub": true
+       },
+       " √f)) and f is in GHz;"
+      ],
+      [
+       "and"
+      ],
+      [
+       "ERP",
+       {
+        "i": "20 cm",
+        "sub": true
+       },
+       " (mW) = 2040f,   0.3 GHz ≤ f < 1.5 GHz"
+      ],
+      [
+       "ERP",
+       {
+        "i": "20 cm",
+        "sub": true
+       },
+       " (mW) = 3060,   1.5 GHz ≤ f ≤ 6 GHz"
+      ],
+      [
+       "d = the separation distance (cm);"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "level": 4,
+     "path": "(b)(3)(i)(C)",
+     "anchor": "p-b-3-i-C",
+     "runs": [
+      "(C) Or using Table 1 and the minimum separation distance (R in meters) from the body of a nearby person for the frequency (f in MHz) at which the source operates, the ERP (watts) is no more than the calculated value prescribed for that frequency. For the exemption in Table 1 to apply, R must be at least λ/2π, where λ is the free-space operating wavelength in meters. If the ERP of a single RF source is not easily obtained, then the available maximum time-averaged power may be used in lieu of ERP if the physical dimensions of the radiating structure(s) do not exceed the electrical length of λ/4 or if the antenna gain is less than that of a half-wave dipole (1.64 linear value)."
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Table 1 to § 1.1307(b)(3)(i)(C)—Single RF Sources Subject to Routine Environmental Evaluation",
+     "head": [
+      [
+       {
+        "text": "RF Source frequency (MHz)",
+        "header": true
+       },
+       {
+        "text": "Threshold ERP (watts)",
+        "header": true
+       }
+      ]
+     ],
+     "body": [
+      [
+       {
+        "text": "0.3-1.34"
+       },
+       {
+        "text": "1,920 R²."
+       }
+      ],
+      [
+       {
+        "text": "1.34-30"
+       },
+       {
+        "text": "3,450 R²/f²."
+       }
+      ],
+      [
+       {
+        "text": "30-300"
+       },
+       {
+        "text": "3.83 R²."
+       }
+      ],
+      [
+       {
+        "text": "300-1,500"
+       },
+       {
+        "text": "0.0128 R² f."
+       }
+      ],
+      [
+       {
+        "text": "1,500-100,000"
+       },
+       {
+        "text": "19.2R²."
+       }
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(3)(ii)",
+     "anchor": "p-b-3-ii",
+     "runs": [
+      "(ii) For multiple RF sources: Multiple RF sources are exempt if:"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 4,
+     "path": "(b)(3)(ii)(A)",
+     "anchor": "p-b-3-ii-A",
+     "runs": [
+      "(A) The available maximum time-averaged power of each source is no more than 1 mW and there is a separation distance of two centimeters between any portion of a radiating structure operating and the nearest portion of any other radiating structure in the same device, except if the sum of multiple sources is less than 1 mW during the time-averaging period, in which case they may be treated as a single source (separation is not required). This exemption may not be used in conjunction with other exemption criteria other than those is paragraph (b)(3)(i)(A) of this section. Medical implant devices may only use this exemption and that in paragraph (b)(3)(i)(A)."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 4,
+     "path": "(b)(3)(ii)(B)",
+     "anchor": "p-b-3-ii-B",
+     "runs": [
+      "(B) in the case of fixed RF sources operating in the same time-averaging period, or of multiple mobile or portable RF sources within a device operating in the same time averaging period, if the sum of the fractional contributions to the applicable thresholds is less than or equal to 1 as indicated in the following equation."
+     ]
+    },
+    {
+     "type": "formula",
+     "graphic": "ER01AP20.005",
+     "lines": [
+      [
+       "Σ",
+       {
+        "i": "i=1 to a",
+        "sub": true
+       },
+       " (P",
+       {
+        "i": "i",
+        "sub": true
+       },
+       " / P",
+       {
+        "i": "th,i",
+        "sub": true
+       },
+       ") + Σ",
+       {
+        "i": "j=1 to b",
+        "sub": true
+       },
+       " (ERP",
+       {
+        "i": "j",
+        "sub": true
+       },
+       " / ERP",
+       {
+        "i": "th,j",
+        "sub": true
+       },
+       ") + Σ",
+       {
+        "i": "k=1 to c",
+        "sub": true
+       },
+       " (Evaluated",
+       {
+        "i": "k",
+        "sub": true
+       },
+       " / Exposure Limit",
+       {
+        "i": "k",
+        "sub": true
+       },
+       ") ≤ 1"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "level": 5,
+     "runs": [
+      "Where:"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 5,
+     "runs": [
+      {
+       "i": "a"
+      },
+      " = number of fixed, mobile, or portable RF sources claiming exemption using paragraph (b)(3)(i)(B) of this section for ",
+      {
+       "i": "P"
+      },
+      {
+       "i": "th",
+       "sub": true
+      },
+      ", including existing exempt transmitters and those being added."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 5,
+     "runs": [
+      {
+       "i": "b"
+      },
+      " = number of fixed, mobile, or portable RF sources claiming exemption using paragraph (b)(3)(i)(C) of this section for Threshold ERP, including existing exempt transmitters and those being added."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 5,
+     "runs": [
+      {
+       "i": "c"
+      },
+      " = number of existing fixed, mobile, or portable RF sources with known evaluation for the specified minimum distance including existing evaluated transmitters."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 5,
+     "runs": [
+      {
+       "i": "P"
+      },
+      {
+       "i": "i",
+       "sub": true
+      },
+      " = the available maximum time-averaged power or the ERP, whichever is greater, for fixed, mobile, or portable RF source ",
+      {
+       "i": "i"
+      },
+      " at a distance between 0.5 cm and 40 cm (inclusive)."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 5,
+     "runs": [
+      {
+       "i": "P"
+      },
+      {
+       "i": "th,i",
+       "sub": true
+      },
+      " = the exemption threshold power (",
+      {
+       "i": "P"
+      },
+      {
+       "i": "th",
+       "sub": true
+      },
+      ") according to paragraph (b)(3)(i)(B) of this section for fixed, mobile, or portable RF source ",
+      {
+       "i": "i."
+      },
+      ""
+     ]
+    },
+    {
+     "type": "p",
+     "level": 5,
+     "runs": [
+      {
+       "i": "ERP"
+      },
+      {
+       "i": "j",
+       "sub": true
+      },
+      " = the ERP of fixed, mobile, or portable RF source ",
+      {
+       "i": "j."
+      },
+      ""
+     ]
+    },
+    {
+     "type": "p",
+     "level": 5,
+     "runs": [
+      {
+       "i": "ERP"
+      },
+      {
+       "i": "th,j",
+       "sub": true
+      },
+      " = exemption threshold ERP for fixed, mobile, or portable RF source ",
+      {
+       "i": "j,"
+      },
+      " at a distance of at least λ/2π according to the applicable formula of paragraph (b)(3)(i)(C) of this section."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 5,
+     "runs": [
+      {
+       "i": "Evaluated"
+      },
+      {
+       "i": "k",
+       "sub": true
+      },
+      " = the maximum reported SAR or MPE of fixed, mobile, or portable RF source ",
+      {
+       "i": "k"
+      },
+      " either in the device or at the transmitter site from an existing evaluation at the location of exposure."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 5,
+     "runs": [
+      {
+       "i": "Exposure Limit"
+      },
+      {
+       "i": "k",
+       "sub": true
+      },
+      " = either the general population/uncontrolled maximum permissible exposure (MPE) or specific absorption rate (SAR) limit for each fixed, mobile, or portable RF source ",
+      {
+       "i": "k,"
+      },
+      " as applicable from § 1.1310 of this chapter."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(4)(i)",
+     "anchor": "p-b-4-i",
+     "runs": [
+      "(4) ",
+      {
+       "i": "Mitigation."
+      },
+      " (i) As provided in paragraphs (b)(4)(ii) through (vi) of this section, specific mitigation actions are required for fixed RF sources to the extent necessary to ensure compliance with our exposure limits, including the implementation of an RF safety plan, restriction of access to those RF sources, and disclosure of spatial regions where exposure limits are exceeded."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(4)(ii)",
+     "anchor": "p-b-4-ii",
+     "runs": [
+      "(ii) Category One—INFORMATION: No mitigation actions are required when the RF source does not cause continuous or source-based time-averaged exposure in excess of the general population limit in s§ 1.1310 of this part. Optionally a green “INFORMATION” sign may offer information to those persons who might be approaching RF sources. This optional sign, when used, must include at least the following information: Appropriate signal word “INFORMATION” and associated color (green), an explanation of the safety precautions to be observed when closer to the antenna than the information sign, a reminder to obey all postings and boundaries (if higher categories are nearby), up-to-date licensee (or operator) contact information (if higher categories are nearby), and a place to get additional information (such as a website, if no higher categories are nearby)."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(4)(iii)",
+     "anchor": "p-b-4-iii",
+     "runs": [
+      "(iii) Category Two—NOTICE: Mitigation actions are required in the form of signs and positive access control surrounding the boundary where the continuous exposure limit is exceeded for the general population, with the appropriate signal word “NOTICE” and associated color (blue) on the signs. Signs must contain the components discussed in paragraph (b)(4)(vi) of this section. Under certain controlled conditions, such as on a rooftop with limited access, a sign attached directly to the surface of an antenna will be considered sufficient if the sign specifies a minimum approach distance and is readable at this separation distance and at locations required for compliance with the general population exposure limit in § 1.1310 of this part. Appropriate training is required for any occupational personnel with access to controlled areas within restrictive barriers where the general population exposure limit is exceeded, and transient individuals must be supervised by trained occupational personnel upon entering any of these areas. Use of time averaging is required for transient individuals to ensure compliance with the general population exposure limit."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(4)(iv)",
+     "anchor": "p-b-4-iv",
+     "runs": [
+      "(iv) Category Three—CAUTION: Signs (with the appropriate signal word “CAUTION” and associated color (yellow) on the signs), controls, or indicators (",
+      {
+       "i": "e.g.,"
+      },
+      " chains, railings, contrasting paint, diagrams) are required (in addition to the positive access control established for Category Two) surrounding the area in which the exposure limit for occupational personnel in a controlled environment is exceeded by no more than a factor of ten. Signs must contain the components discussed in paragraph (b)(4)(vi) of this section. If the boundaries between Category Two and Three are such that placement of both Category Two and Three signs would be in the same location, then the Category Two sign is optional. Under certain controlled conditions, such as on a rooftop with limited access, a sign may be attached directly to the surface of an antenna within a controlled environment if it specifies the minimum approach distance and is readable at this distance and at locations required for compliance with the occupational exposure limit in § 1.1310 of this part. If signs are not used at the occupational exposure limit boundary, controls or indicators (",
+      {
+       "i": "e.g.,"
+      },
+      " chains, railings, contrasting paint, diagrams, ",
+      {
+       "i": "etc."
+      },
+      ") must designate the boundary where the occupational exposure limit is exceeded. Additionally, appropriate training is required for any occupational personnel with access to the controlled area where the general population exposure limit is exceeded, and transient individuals must be supervised by trained personnel upon entering any of these areas. Use of time averaging is required for transient individuals to ensure compliance with the general population exposure limit. Further mitigation by reducing exposure time in accord with six-minute time averaging is required for occupational personnel in the area in which the occupational exposure limit is exceeded. However, proper use of RF personal protective equipment may be considered sufficient in lieu of time averaging for occupational personnel in the areas in which the occupational exposure limit is exceeded. If such procedures or power reduction, and therefore Category reduction, are not feasible, then lockout/tagout procedures in 29 CFR 1910.147 must be followed."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(4)(v)",
+     "anchor": "p-b-4-v",
+     "runs": [
+      "(v) Category Four—WARNING/DANGER: Where the occupational limit could be exceeded by a factor of more than ten, “WARNING” signs with the associated color (orange), controls, or indicators (",
+      {
+       "i": "e.g.,"
+      },
+      " chains, railings, contrasting paint, diagrams) are required (in addition to the positive access control established for Category Two) surrounding the area in which the occupational exposure limit in a controlled environment is exceeded by more than a factor of ten Signs must contain the components discussed in paragraph (b)(4)(vi) of this section. “DANGER” signs with the associated color (red) are required where immediate and serious injury will occur on contact, in addition to positive access control, regardless of mitigation actions taken in Categories Two or Three. If the boundaries between Category Three and Four are such that placement of both Category Three and Four signs would be in the same location, then the Category Three sign is optional. No access is permitted without Category reduction. If power reduction, and therefore Category reduction, is not feasible, then lockout/tagout procedures in 29 CFR 1910.147 must be followed."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(4)(vi)",
+     "anchor": "p-b-4-vi",
+     "runs": [
+      "(vi) RF exposure advisory signs must be viewable and readable from the boundary where the applicable exposure limits are exceeded, pursuant to 29 CFR 1910.145, and include at least the following five components:"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 4,
+     "path": "(b)(4)(vi)(A)",
+     "anchor": "p-b-4-vi-A",
+     "runs": [
+      "(A) Appropriate signal word, associated color {",
+      {
+       "i": "i.e.,"
+      },
+      " {DANGER” (red), “WARNING” (orange), “CAUTION,” (yellow) “NOTICE” (blue)};"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 4,
+     "path": "(b)(4)(vi)(B)",
+     "anchor": "p-b-4-vi-B",
+     "runs": [
+      "(B) RF energy advisory symbol;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 4,
+     "path": "(b)(4)(vi)(C)",
+     "anchor": "p-b-4-vi-C",
+     "runs": [
+      "(C) An explanation of the RF source;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 4,
+     "path": "(b)(4)(vi)(D)",
+     "anchor": "p-b-4-vi-D",
+     "runs": [
+      "(D) Behavior necessary to comply with the exposure limits; and"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 4,
+     "path": "(b)(4)(vi)(E)",
+     "anchor": "p-b-4-vi-E",
+     "runs": [
+      "(E) Up-to-date contact information."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(5)(i)",
+     "anchor": "p-b-5-i",
+     "runs": [
+      "(5) ",
+      {
+       "i": "Responsibility for compliance."
+      },
+      " (i) In general, when the exposure limits specified in § 1.1310 of this part are exceeded in an accessible area due to the emissions from multiple fixed RF sources, actions necessary to bring the area into compliance or preparation of an Environmental Assessment (EA) as specified in § 1.1311 of this part are the shared responsibility of all licensees whose RF sources produce, at the area in question, levels that exceed 5% of the applicable exposure limit proportional to power. However, a licensee demonstrating that its facility was not the most recently modified or newly-constructed facility at the site establishes a rebuttable presumption that such licensee should not be liable in an enforcement proceeding relating to the period of non-compliance. Field strengths must be squared to be proportional to SAR or power density. Specifically, these compliance requirements apply if the square of the electric or magnetic field strength exposure level applicable to a particular RF source exceeds 5% of the square of the electric or magnetic field strength limit at the area in question where the levels due to multiple fixed RF sources exceed the exposure limit. Site owners and managers are expected to allow applicants and licensees to take reasonable steps to comply with the requirements contained in paragraph (b)(1) of this section and, where feasible, should encourage co-location of RF sources and common solutions for controlling access to areas where the RF exposure limits contained in § 1.1310 of this part might be exceeded. Applicants and licensees are required to share technical information necessary to ensure joint compliance with the exposure limits, including informing other licensees at a site in question of evaluations indicating possible non-compliance with the exposure limits."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(5)(ii)",
+     "anchor": "p-b-5-ii",
+     "runs": [
+      "(ii) Applicants for proposed RF sources that would cause non-compliance with the limits specified in § 1.1310 at an accessible area previously in compliance must submit an EA if emissions from the applicant's RF source would produce, at the area in question, levels that exceed 5% of the applicable exposure limit. Field strengths must be squared if necessary to be proportional to SAR or power density."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 3,
+     "path": "(b)(5)(iii)",
+     "anchor": "p-b-5-iii",
+     "runs": [
+      "(iii) Renewal applicants whose RF sources would cause non-compliance with the limits specified in § 1.1310 at an accessible area previously in compliance must submit an EA if emissions from the applicant's RF source would produce, at the area in question, levels that exceed 5% of the applicable exposure limit. Field strengths must be squared if necessary to be proportional to SAR or power density."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(c)",
+     "anchor": "p-c",
+     "runs": [
+      "(c) If an interested person alleges that a particular action, otherwise categorically excluded, will have a significant environmental effect, the person shall electronically submit to the Bureau responsible for processing that action a written petition setting forth in detail the reasons justifying or circumstances necessitating environmental consideration in the decision-making process. If an interested person is unable to submit electronically or if filing electronically would be unreasonably burdensome, such person may submit the petition by mail, with a request for waiver under § 1.1304(b). (See § 1.1313). The Bureau shall review the petition and consider the environmental concerns that have been raised. If the Bureau determines that the action may have a significant environmental impact, the Bureau will require the applicant to prepare an EA (",
+      {
+       "i": "see"
+      },
+      " §§ 1.1308 and 1.1311), which will serve as the basis for the determination to proceed with or terminate environmental processing."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(d)",
+     "anchor": "p-d",
+     "runs": [
+      "(d) If the Bureau responsible for processing a particular action, otherwise categorically excluded, determines that the proposal may have a significant environmental impact, the Bureau, on its own motion, shall require the applicant to electronically submit an EA. The Bureau will review and consider the EA as in paragraph (c) of this section."
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Note to paragraph (d):",
+     "paragraphs": [
+      "Pending a final determination as to what, if any, permanent measures should be adopted specifically for the protection of migratory birds, the Bureau shall require an Environmental Assessment for an otherwise categorically excluded action involving a new or existing antenna structure, for which an antenna structure registration application (FCC Form 854) is required under part 17 of this chapter, if the proposed antenna structure will be over 450 feet in height above ground level (AGL) and involves either:",
+      "1. Construction of a new antenna structure;",
+      "2. Modification or replacement of an existing antenna structure involving a substantial increase in size as defined in paragraph I(C)(1)(3) of Appendix B to part 1 of this chapter; or",
+      "3. Addition of lighting or adoption of a less preferred lighting style as defined in § 17.4(c)(1)(iii) of this chapter. The Bureau shall consider whether to require an EA for other antenna structures subject to § 17.4(c) of this chapter in accordance with § 17.4(c)(8) of this chapter. An Environmental Assessment required pursuant to this note will be subject to the same procedures that apply to any Environmental Assessment required for a proposed tower or modification of an existing tower for which an antenna structure registration application (FCC Form 854) is required, as set forth in § 17.4(c) of this chapter."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(e)",
+     "anchor": "p-e",
+     "runs": [
+      "(e) No State or local government or instrumentality thereof may regulate the placement, construction, and modification of personal wireless service facilities on the basis of the environmental effects of radio frequency emissions to the extent that such facilities comply with the regulations contained in this chapter concerning the environmental effects of such emissions. For purposes of this paragraph:"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(e)(1)",
+     "anchor": "p-e-1",
+     "runs": [
+      "(1) The term ",
+      {
+       "i": "personal wireless service"
+      },
+      " means commercial mobile services, unlicensed wireless services, and common carrier wireless exchange access services;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(e)(2)",
+     "anchor": "p-e-2",
+     "runs": [
+      "(2) The term ",
+      {
+       "i": "personal wireless service facilities"
+      },
+      " means facilities for the provision of personal wireless services;"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(e)(3)",
+     "anchor": "p-e-3",
+     "runs": [
+      "(3) The term ",
+      {
+       "i": "unlicensed wireless services"
+      },
+      " means the offering of telecommunications services using duly authorized devices which do not require individual licenses, but does not mean the provision of direct-to-home satellite services; and"
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(e)(4)",
+     "anchor": "p-e-4",
+     "runs": [
+      "(4) The term ",
+      {
+       "i": "direct-to-home satellite services"
+      },
+      " means the distribution or broadcasting of programming or services by satellite directly to the subscriber's premises without the use of ground receiving or distribution equipment, except at the subscriber's premises or in the uplink process to the satellite."
+     ]
+    },
+    {
+     "type": "cite",
+     "text": "[51 FR 15000, Apr. 22, 1986]"
+    },
+    {
+     "type": "note",
+     "title": "Editorial Note:",
+     "paragraphs": [
+      "For Federal Register citations affecting § 1.1307, see the List of CFR Sections Affected, which appears in the Finding Aids section of the printed volume and at www.govinfo.gov."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1.1310",
+   "title": "Radiofrequency radiation exposure limits",
+   "subpart": "I",
+   "blocks": [
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(a)",
+     "anchor": "p-a",
+     "runs": [
+      "(a) Specific absorption rate (SAR) shall be used to evaluate the environmental impact of human exposure to radiofrequency (RF) radiation as specified in § 1.1307(b) of this part within the frequency range of 100 kHz to 6 GHz (inclusive)."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(b)",
+     "anchor": "p-b",
+     "runs": [
+      "(b) The SAR limits for occupational/controlled exposure are 0.4 W/kg, as averaged over the whole body, and a peak spatial-average SAR of 8 W/kg, averaged over any 1 gram of tissue (defined as a tissue volume in the shape of a cube). Exceptions are the parts of the human body treated as extremities, such as hands, wrists, feet, ankles, and pinnae, where the peak spatial-average SAR limit for occupational/controlled exposure is 20 W/kg, averaged over any 10 grams of tissue (defined as a tissue volume in the shape of a cube). Exposure may be averaged over a time period not to exceed 6 minutes to determine compliance with occupational/controlled SAR limits."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 1,
+     "path": "(c)",
+     "anchor": "p-c",
+     "runs": [
+      "(c) The SAR limits for general population/uncontrolled exposure are 0.08 W/kg, as averaged over the whole body, and a peak spatial-average SAR of 1.6 W/kg, averaged over any 1 gram of tissue (defined as a tissue volume in the shape of a cube). Exceptions are the parts of the human body treated as extremities, such as hands, wrists, feet, ankles, and pinnae, where the peak spatial-average SAR limit is 4 W/kg, averaged over any 10 grams of tissue (defined as a tissue volume in the shape of a cube). Exposure may be averaged over a time period not to exceed 30 minutes to determine compliance with general population/uncontrolled SAR limits."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(d)(1)",
+     "anchor": "p-d-1",
+     "runs": [
+      "(d)(1) Evaluation with respect to the SAR limits in this section must demonstrate compliance with both the whole-body and peak spatial-average limits using technically supported measurement or computational methods and exposure conditions in advance of authorization (licensing or equipment certification) and in a manner that facilitates independent assessment and, if appropriate, enforcement. Numerical computation of SAR must be supported by adequate documentation showing that the numerical method as implemented in the computational software has been fully validated; in addition, the equipment under test and exposure conditions must be modeled according to protocols established by FCC-accepted numerical computation standards or available FCC procedures for the specific computational method."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(d)(2)",
+     "anchor": "p-d-2",
+     "runs": [
+      "(2) For operations within the frequency range of 300 kHz and 6 GHz (inclusive), the limits for maximum permissible exposure (MPE), derived from whole-body SAR limits and listed in Table 1 in paragraph (e)(1) of this section, may be used instead of whole-body SAR limits as set forth in paragraphs (a) through (c) of this section to evaluate the environmental impact of human exposure to RF radiation as specified in § 1.1307(b) of this part, except for portable devices as defined in § 2.1093 of this chapter as these evaluations shall be performed according to the SAR provisions in § 2.1093."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(d)(3)",
+     "anchor": "p-d-3",
+     "runs": [
+      "(3) At operating frequencies above 6 GHz, the MPE limits listed in Table 1 in paragraph (e)(1) of this section shall be used in all cases to evaluate the environmental impact of human exposure to RF radiation as specified in § 1.1307(b) of this part."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(d)(4)",
+     "anchor": "p-d-4",
+     "runs": [
+      "(4) Both the MPE limits listed in Table 1 in paragraph (e)(1) of this section and the SAR limits as set forth in paragraphs (a) through (c) of this section are for continuous exposure, that is, for indefinite time periods. Exposure levels higher than the limits are permitted for shorter exposure times, as long as the average exposure over a period not more than the specified averaging time in Table 1 in paragraph (e)(1) is less than (or equal to) the exposure limits. Detailed information on our policies regarding procedures for evaluating compliance with all of these exposure limits can be found in the most recent edition of FCC's ",
+      {
+       "i": "OET Bulletin 65,"
+      },
+      " “Evaluating Compliance with FCC Guidelines for Human Exposure to Radiofrequency Electromagnetic Fields,” and its supplements, all available at the FCC's internet website: ",
+      {
+       "i": "https://www.fcc.gov/general/oet-bulletins-line,"
+      },
+      " and in the Office of Engineering and Technology (OET) Laboratory Division Knowledge Database (KDB) (",
+      {
+       "i": "https://www.fcc.gov/kdb"
+      },
+      ")."
+     ]
+    },
+    {
+     "type": "note",
+     "title": "Note to paragraphs (a) through (d):",
+     "paragraphs": [
+      "SAR is a measure of the rate of energy absorption due to exposure to RF electromagnetic energy. These SAR limits to be used for evaluation are based generally on criteria published by the American National Standards Institute (ANSI) for localized SAR in Section 4.2 of “IEEE Standard for Safety Levels with Respect to Human Exposure to Radio Frequency Electromagnetic Fields, 3 kHz to 300 GHz,” ANSI/IEEE Std C95.1-1992, copyright 1992 by the Institute of Electrical and Electronics Engineers, Inc., New York, New York 10017. These criteria for SAR evaluation are similar to those recommended by the National Council on Radiation Protection and Measurements (NCRP) in “Biological Effects and Exposure Criteria for Radiofrequency Electromagnetic Fields,” NCRP Report No. 86, Section 17.4.5, copyright 1986 by NCRP, Bethesda, Maryland 20814. Limits for whole body SAR and peak spatial-average SAR are based on recommendations made in both of these documents. The MPE limits in Table 1 are based generally on criteria published by the NCRP in “Biological Effects and Exposure Criteria for Radiofrequency Electromagnetic Fields,” NCRP Report No. 86, Sections 17.4.1, 17.4.1.1, 17.4.2 and 17.4.3, copyright 1986 by NCRP, Bethesda, Maryland 20814. In the frequency range from 100 MHz to 1500 MHz, these MPE exposure limits for field strength and power density are also generally based on criteria recommended by the ANSI in Section 4.1 of “IEEE Standard for Safety Levels with Respect to Human Exposure to Radio Frequency Electromagnetic Fields, 3 kHz to 300 GHz,” ANSI/IEEE Std C95.1-1992, copyright 1992 by the Institute of Electrical and Electronics Engineers, Inc., New York, New York 10017."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(e)(1)",
+     "anchor": "p-e-1",
+     "runs": [
+      "(e)(1) Table 1 to § 1.1310(e)(1) sets forth limits for Maximum Permissible Exposure (MPE) to radiofrequency electromagnetic fields."
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Table 1 to § 1.1310(e)(1)—Limits for Maximum Permissible Exposure (MPE)",
+     "head": [
+      [
+       {
+        "text": "Frequency range (MHz)",
+        "header": true
+       },
+       {
+        "text": "Electric field strength (V/m)",
+        "header": true
+       },
+       {
+        "text": "Magnetic field strength (A/m)",
+        "header": true
+       },
+       {
+        "text": "Power density (mW/cm²)",
+        "header": true
+       },
+       {
+        "text": "Averaging time (minutes)",
+        "header": true
+       }
+      ]
+     ],
+     "body": [
+      [
+       {
+        "text": "(i) Limits for Occupational/Controlled Exposure",
+        "colspan": 5
+       }
+      ],
+      [
+       {
+        "text": "0.3-3.0"
+       },
+       {
+        "text": "614"
+       },
+       {
+        "text": "1.63"
+       },
+       {
+        "text": "*(100)"
+       },
+       {
+        "text": "≤6"
+       }
+      ],
+      [
+       {
+        "text": "3.0-30"
+       },
+       {
+        "text": "1842/f"
+       },
+       {
+        "text": "4.89/f"
+       },
+       {
+        "text": "*(900/f²)"
+       },
+       {
+        "text": "<6"
+       }
+      ],
+      [
+       {
+        "text": "30-300"
+       },
+       {
+        "text": "61.4"
+       },
+       {
+        "text": "0.163"
+       },
+       {
+        "text": "1.0"
+       },
+       {
+        "text": "<6"
+       }
+      ],
+      [
+       {
+        "text": "300-1,500"
+       },
+       {
+        "text": ""
+       },
+       {
+        "text": ""
+       },
+       {
+        "text": "f/300"
+       },
+       {
+        "text": "<6"
+       }
+      ],
+      [
+       {
+        "text": "1,500-100,000"
+       },
+       {
+        "text": ""
+       },
+       {
+        "text": ""
+       },
+       {
+        "text": "5"
+       },
+       {
+        "text": "<6"
+       }
+      ],
+      [
+       {
+        "text": "(ii) Limits for General Population/Uncontrolled Exposure",
+        "colspan": 5
+       }
+      ],
+      [
+       {
+        "text": "0.3-1.34"
+       },
+       {
+        "text": "614"
+       },
+       {
+        "text": "1.63"
+       },
+       {
+        "text": "*(100)"
+       },
+       {
+        "text": "<30"
+       }
+      ],
+      [
+       {
+        "text": "1.34-30"
+       },
+       {
+        "text": "824/f"
+       },
+       {
+        "text": "2.19/f"
+       },
+       {
+        "text": "*(180/f²)"
+       },
+       {
+        "text": "<30"
+       }
+      ],
+      [
+       {
+        "text": "30-300"
+       },
+       {
+        "text": "27.5"
+       },
+       {
+        "text": "0.073"
+       },
+       {
+        "text": "0.2"
+       },
+       {
+        "text": "<30"
+       }
+      ],
+      [
+       {
+        "text": "300-1,500"
+       },
+       {
+        "text": ""
+       },
+       {
+        "text": ""
+       },
+       {
+        "text": "f/1500"
+       },
+       {
+        "text": "<30"
+       }
+      ],
+      [
+       {
+        "text": "1,500-100,000"
+       },
+       {
+        "text": ""
+       },
+       {
+        "text": ""
+       },
+       {
+        "text": "1.0"
+       },
+       {
+        "text": "<30"
+       }
+      ]
+     ],
+     "foot": [
+      "f = frequency in MHz. * = Plane-wave equivalent power density."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(e)(2)",
+     "anchor": "p-e-2",
+     "runs": [
+      "(2) Occupational/controlled exposure limits apply in situations in which persons are exposed as a consequence of their employment provided those persons are fully aware of the potential for exposure and can exercise control over their exposure. The phrase ",
+      {
+       "i": "fully aware"
+      },
+      " in the context of applying these exposure limits means that an exposed person has received written and/or verbal information fully explaining the potential for RF exposure resulting from his or her employment. With the exception of ",
+      {
+       "i": "transient"
+      },
+      " persons, this phrase also means that an exposed person has received appropriate training regarding work practices relating to controlling or mitigating his or her exposure. In situations when an untrained person is transient through a location where occupational/controlled limits apply, he or she must be made aware of the potential for exposure and be supervised by trained personnel pursuant to § 1.1307(b)(2) of this part where use of time averaging is required to ensure compliance with the general population exposure limit. The phrase ",
+      {
+       "i": "exercise control"
+      },
+      " means that an exposed person is allowed and also knows how to reduce or avoid exposure by administrative or engineering work practices, such as use of personal protective equipment or time averaging of exposure."
+     ]
+    },
+    {
+     "type": "p",
+     "level": 2,
+     "path": "(e)(3)",
+     "anchor": "p-e-3",
+     "runs": [
+      "(3) General population/uncontrolled exposure limits apply in situations in which the general public may be exposed, or in which persons who are exposed as a consequence of their employment may not be fully aware of the potential for exposure or cannot exercise control over their exposure. For example, RF sources intended for consumer use shall be subject to the limits for general population/uncontrolled exposure in this section."
+     ]
+    },
+    {
+     "type": "cite",
+     "text": "[85 FR 18145, Apr. 1, 2020]"
+    }
+   ]
+  }
+ ]
+}

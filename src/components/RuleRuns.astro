@@ -1,0 +1,7 @@
+---
+import type { Run } from '../lib/rules';
+
+interface Props { runs: Run[] }
+---
+
+{Astro.props.runs.map((r) => (typeof r === 'string' ? r : r.sub ? <sub><em>{r.i}</em></sub> : r.sup ? <sup><em>{r.i}</em></sup> : <em>{r.i}</em>))}

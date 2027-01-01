@@ -94,9 +94,11 @@ describe('source refs', () => {
   });
 
   it('undoes the sources’ shorthand', () => {
+    expect(refs('[1.1307(1)(b)(3)(i)(A)]')).toEqual(['1.1307(b)(3)(i)(A)']);
+    expect(refs('[97.509(3)(i)(c)]')).toEqual(['97.509(b)(3)(i)', '97.509(c)']);
     expect(refs('[97.305(a), (c)]')).toEqual(['97.305(a)', '97.305(c)']);
     expect(refs('[97.301(a-c)]')).toEqual(['97.301(a)', '97.301(b)', '97.301(c)']);
-    expect(refs('[97.111((5)(b)]')).toEqual(['97.111(5)(b)']);
+    expect(refs('[97.111((5)(b)]')).toEqual(['97.111(b)(5)']);
     expect(refs('[97.5a]')).toEqual(['97.5(a)']);
   });
 

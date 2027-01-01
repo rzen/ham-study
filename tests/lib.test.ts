@@ -5,9 +5,10 @@ import { parseRichText } from '../src/lib/richtext';
 import { buildQueue, sameSettings, shuffle, toggleScope } from '../src/lib/run';
 import * as S from '../src/lib/session';
 import { elementStats, runStats } from '../src/lib/stats';
-import { STORAGE_KEY, loadStore, openSession, saveSession, type StorageLike } from '../src/lib/storage';
+import { loadStore, openSession, saveSession } from '../src/lib/storage';
+import { memory, readOnly } from './memory';
 import { exportFilename, parseImport, serializeExport } from '../src/lib/transfer';
-import type { Pool, Question, Store } from '../src/lib/types';
+import type { PoolSession, Pool, Question, Store } from '../src/lib/types';
 
 const q = (id: string, correct = 1): Question => ({
   id, group: id.slice(0, 3), question: id, answers: ['a', 'b', 'c', 'd'], correct,
@@ -23,9 +24,10 @@ const rng = () => {
   return () => values[i++ % values.length]!;
 };
 
-const memory = (initial?: string): StorageLike => {
-  const data = new Map(initial === undefined ? [] : [[STORAGE_KEY, initial]]);
-  return { getItem: (k) => data.get(k) ?? null, setItem: (k, v) => void data.set(k, v) };
+const holding = (s: PoolSession) => {
+  const m = memory();
+  saveSession(m, 'extra', s);
+  return m;
 };
 
 /** Flag the current question, then Next. */
@@ -76,7 +78,7 @@ describe('session', () => {
     s = S.advance(S.toggleFlag(S.advance(s, now), 'E1A02', 'followup', now), now);
     expect(s.index).toBe(2);
     expect(Object.keys(s.flags)).toEqual(['E1A01', 'E1A02']);
-    expect(S.clearFlag(s, 'E1A01', now).flags.E1A01).toBeUndefined();
+    expect(S.clearFlag(s, 'E1A01').flags.E1A01).toBeUndefined();
     s = S.advance(S.advance(s));
     expect(s.index).toBe(4);
     expect(S.advance(s)).toBe(s);
@@ -235,15 +237,15 @@ describe('export, import and storage', () => {
     const empty = { version: 1, pools: {} };
     expect(loadStore(null)).toEqual(empty);
     expect(loadStore(memory())).toEqual(empty);
-    expect(loadStore(memory('{bad'))).toEqual(empty);
-    expect(loadStore({ getItem: () => { throw new Error('denied'); }, setItem() {} })).toEqual(empty);
+    expect(loadStore(memory({ 'ham-study:work:extra:run': '{bad' }))).toEqual(empty);
+    expect(loadStore({ ...memory(), getItem: () => { throw new Error('denied'); } })).toEqual(empty);
     expect(saveSession(null, 'extra', fresh())).toBe(false);
-    expect(saveSession({ getItem: () => null, setItem: () => { throw new Error('full'); } }, 'extra', fresh())).toBe(false);
+    expect(saveSession(readOnly(), 'extra', fresh())).toBe(false);
   });
 
   it('seeds a stored session without a seed at load, and keeps that seed', () => {
     const { seed, ...old } = flagNext(fresh(), 'got', now);
-    const m = memory(JSON.stringify({ version: 1, pools: { extra: old } }));
+    const m = holding(old);
     const first = openSession(m, 'extra', questions)!;
     expect(first.unsaved).toBe(false);
     expect(first.session).toEqual({ ...old, seed: expect.any(Number) });
@@ -253,17 +255,15 @@ describe('export, import and storage', () => {
 
   it('writes nothing for a seeded or absent session, and says when a seed could not be saved', () => {
     const { seed, ...old } = fresh();
-    const readOnly = (s: object) => ({
-      getItem: () => JSON.stringify({ version: 1, pools: { extra: s } }),
-      setItem: () => { throw new Error('full'); },
-    });
-    expect(openSession(readOnly(fresh()), 'extra', questions)!.unsaved).toBe(false);
-    expect(openSession(readOnly(old), 'extra', questions)!.unsaved).toBe(true);
+    const sealed = (s: PoolSession) => readOnly(Object.fromEntries(holding(s).data));
+    expect(openSession(sealed(fresh()), 'extra', questions)!.unsaved).toBe(false);
+    expect(openSession(sealed(old), 'extra', questions)!.unsaved).toBe(true);
     expect(openSession(memory(), 'extra', questions)).toBeUndefined();
   });
 
   it('saving one pool keeps the others', () => {
-    const m = memory(JSON.stringify({ version: 1, pools: { general: fresh() } }));
+    const m = memory();
+    saveSession(m, 'general', fresh());
     expect(saveSession(m, 'extra', fresh())).toBe(true);
     expect(Object.keys(loadStore(m).pools).sort()).toEqual(['extra', 'general']);
   });

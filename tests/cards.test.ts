@@ -1,5 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import part1 from '../src/data/rules/part1.json';
+import part15 from '../src/data/rules/part15.json';
 import part97 from '../src/data/rules/part97.json';
 import { buildAttach, rowKeys, toRef, validateCard, type AttachFile } from '../src/lib/cards';
 import { parseCitation, resolveCitation } from '../src/lib/cite';
@@ -7,6 +9,7 @@ import { readTable, tableRows } from './cardTables';
 import { indexSections, type Rules } from '../src/lib/rules';
 
 const rules = part97 as Rules;
+const allRules = [part97, part1, part15] as Rules[];
 const dir = new URL('../src/data/cards/', import.meta.url);
 const read = (path: string) => JSON.parse(readFileSync(new URL(path, dir), 'utf8'));
 const json = (sub: string) => readdirSync(new URL(sub, dir)).filter((f) => f.endsWith('.json'));
@@ -18,7 +21,7 @@ describe('reference card files', () => {
       expect(card.id).toBe(name);
       for (const { cite } of card.sources) {
         if (cite === undefined) continue;
-        const resolved = resolveCitation(parseCitation(cite)!, indexSections(rules));
+        const resolved = resolveCitation(parseCitation(cite)!, indexSections(allRules));
         expect(resolved.exact && resolved.href, `${name}: ${cite}`).toBeTruthy();
       }
     }

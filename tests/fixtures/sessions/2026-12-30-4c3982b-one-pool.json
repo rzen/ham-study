@@ -1,0 +1,112 @@
+{
+  "app": "ham-study",
+  "exportedAt": "2026-12-30T20:43:18.610Z",
+  "version": 1,
+  "pools": {
+    "technician": {
+      "mode": "practice",
+      "order": "sequential",
+      "scope": [
+        "T5A"
+      ],
+      "filter": "exclude-got",
+      "queue": [
+        "T5A01",
+        "T5A02",
+        "T5A03",
+        "T5A04",
+        "T5A05",
+        "T5A06",
+        "T5A07",
+        "T5A08",
+        "T5A09",
+        "T5A10",
+        "T5A11"
+      ],
+      "index": 2,
+      "runAnswered": [
+        "T5A01",
+        "T5A02"
+      ],
+      "flags": {
+        "T1A01": {
+          "flag": "got",
+          "at": "2026-12-30T20:30:19.027Z"
+        },
+        "T1A02": {
+          "flag": "got",
+          "at": "2026-12-30T20:30:56.150Z"
+        },
+        "T1A03": {
+          "flag": "followup",
+          "at": "2026-12-30T20:31:33.273Z"
+        },
+        "T1A04": {
+          "flag": "got",
+          "at": "2026-12-30T20:32:10.396Z"
+        },
+        "T1A10": {
+          "flag": "followup",
+          "at": "2026-12-30T20:38:58.749Z"
+        }
+      },
+      "answers": {
+        "T1A08": {
+          "choice": 1,
+          "correct": true,
+          "at": "2026-12-30T20:34:01.765Z"
+        },
+        "T1A05": {
+          "choice": 3,
+          "correct": false,
+          "at": "2026-12-30T20:35:16.011Z"
+        },
+        "T1A11": {
+          "choice": 1,
+          "correct": true,
+          "at": "2026-12-30T20:36:30.257Z"
+        },
+        "T5A01": {
+          "choice": 0,
+          "correct": false,
+          "at": "2026-12-30T20:40:12.995Z"
+        },
+        "T5A02": {
+          "choice": 1,
+          "correct": true,
+          "at": "2026-12-30T20:41:27.241Z"
+        },
+        "T1C08": {
+          "choice": 2,
+          "correct": true,
+          "at": "2026-12-30T20:42:41.487Z"
+        }
+      },
+      "runId": 2,
+      "practice": [
+        {
+          "runId": 1,
+          "startedAt": "2026-12-30T20:34:01.765Z",
+          "lastAt": "2026-12-30T20:36:30.257Z",
+          "answered": 3,
+          "correct": 2,
+          "total": 11,
+          "order": "shuffled",
+          "scope": "T1A"
+        },
+        {
+          "runId": 2,
+          "startedAt": "2026-12-30T20:40:12.995Z",
+          "lastAt": "2026-12-30T20:41:27.241Z",
+          "answered": 2,
+          "correct": 1,
+          "total": 11,
+          "order": "sequential",
+          "scope": "T5A"
+        }
+      ],
+      "updatedAt": "2026-12-30T20:42:41.487Z",
+      "startedAt": "2026-12-30T20:30:19.027Z"
+    }
+  }
+}

@@ -134,6 +134,7 @@ export interface PoolSession extends RunSettings {
   seed?: number;
   /** oldest first, at most 100 */
   practice: PracticeRecord[];
+  /** when the run last changed; flags have times of their own */
   updatedAt: string;
 }
 

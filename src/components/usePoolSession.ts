@@ -1,7 +1,8 @@
 import { withBase } from '../lib/url';
 import { useEffect, useState } from 'preact/hooks';
+import { tidyHistory } from '../lib/history';
 import { newSession } from '../lib/session';
-import { STORAGE_KEY, browserStorage, openSession, saveSession, type StorageLike } from '../lib/storage';
+import { browserStorage, openSession, saveSession, watchSession, type StorageLike } from '../lib/storage';
 import type { PoolData, PoolId, PoolSession } from '../lib/types';
 
 export interface Loaded {
@@ -30,6 +31,7 @@ export function usePoolSession(poolId: PoolId) {
         setUnsaved(storage === null || !!opened?.unsaved);
         setSession(opened?.session ?? newSession(data.questions));
         setLoaded({ data, storage });
+        void tidyHistory(storage);
       })
       .catch((e: unknown) => setError(e instanceof Error ? e.message : String(e)));
   }, [poolId]);
@@ -45,12 +47,11 @@ export function usePoolSession(poolId: PoolId) {
       setSession(opened.session);
       setSyncs((n) => n + 1);
     };
-    const onStorage = (e: StorageEvent) => e.key === STORAGE_KEY && reread();
     const onShow = (e: PageTransitionEvent) => e.persisted && reread();
-    window.addEventListener('storage', onStorage);
+    const unwatch = watchSession(poolId, reread);
     window.addEventListener('pageshow', onShow);
     return () => {
-      window.removeEventListener('storage', onStorage);
+      unwatch();
       window.removeEventListener('pageshow', onShow);
     };
   }, [loaded]);

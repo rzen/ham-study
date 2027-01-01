@@ -47,8 +47,16 @@ export interface Losses {
   started: boolean;
 }
 
-/** Which kinds of progress in `cur` would be gone with only `inc` left. */
-function losses(cur: PoolSession | undefined, inc: PoolSession | undefined): Losses {
+export interface Discards {
+  got: number;
+  followup: number;
+  runs: number;
+  /** pools whose start date would become later or unknown */
+  started: number;
+}
+
+/** How much progress in `cur` would be gone with only `inc` left. */
+function discarded(cur: PoolSession | undefined, inc: PoolSession | undefined): Discards {
   const gone = Object.entries(cur?.flags ?? {}).filter(([id, mine]) => {
     const theirs = inc && Object.hasOwn(inc.flags, id) ? inc.flags[id] : undefined;
     return !theirs || (theirs.flag !== mine.flag && time(theirs.at) <= time(mine.at));
@@ -62,11 +70,39 @@ function losses(cur: PoolSession | undefined, inc: PoolSession | undefined): Los
   };
   const started = cur?.startedAt;
   return {
-    got: gone.some(([, f]) => f.flag === 'got'),
-    followup: gone.some(([, f]) => f.flag === 'followup'),
-    runs: !(cur?.practice ?? []).every(sameOrLater),
-    started: started !== undefined && !(inc?.startedAt !== undefined && time(inc.startedAt) <= time(started)),
+    got: gone.filter(([, f]) => f.flag === 'got').length,
+    followup: gone.filter(([, f]) => f.flag === 'followup').length,
+    runs: (cur?.practice ?? []).filter((r) => !sameOrLater(r)).length,
+    started: Number(started !== undefined && !(inc?.startedAt !== undefined && time(inc.startedAt) <= time(started))),
   };
+}
+
+/** Which kinds of progress in `cur` would be gone with only `inc` left. */
+function losses(cur: PoolSession | undefined, inc: PoolSession | undefined): Losses {
+  const { got, followup, runs, started } = discarded(cur, inc);
+  return { got: got > 0, followup: followup > 0, runs: runs > 0, started: started > 0 };
+}
+
+/** The same over all pools, counted: what replacing `current` with `incoming` discards. */
+export function countDiscards(current: Store, incoming: Store): Discards {
+  const total: Discards = { got: 0, followup: 0, runs: 0, started: 0 };
+  for (const pool of POOL_IDS) {
+    const d = discarded(current.pools[pool], incoming.pools[pool]);
+    for (const key of ['got', 'followup', 'runs', 'started'] as const) total[key] += d[key];
+  }
+  return total;
+}
+
+/** "42 Know it flags, 7 Need follow-up flags and 3 practice runs", or '' for nothing. */
+export function discardText({ got, followup, runs, started }: Discards): string {
+  const count = (n: number, thing: string) => (n ? [`${n} ${thing}${n === 1 ? '' : 's'}`] : []);
+  const parts = [
+    ...count(got, 'Know it flag'),
+    ...count(followup, 'Need follow-up flag'),
+    ...count(runs, 'practice run'),
+    ...count(started, 'earlier start date'),
+  ];
+  return parts.length > 1 ? `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}` : (parts[0] ?? '');
 }
 
 /** How a file stands to what is in this browser. */
@@ -171,7 +207,7 @@ export interface PoolComparison {
   differences: FlagDifference[];
 }
 
-function tallies(s: PoolSession | undefined): Tallies {
+export function tallies(s: PoolSession | undefined): Tallies {
   const flags = Object.values(s?.flags ?? {});
   return {
     got: flags.filter((f) => f.flag === 'got').length,

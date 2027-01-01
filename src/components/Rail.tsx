@@ -78,7 +78,7 @@ export function Rail(p: Props) {
       <div class="rail-col rail-c">
         <section>
           <h3 class="callsign">Session</h3>
-          <SessionButtons getStore={p.getStore} onLoad={p.onLoad} tidy={p.tidy} onReset={p.onReset} />
+          <SessionButtons poolId={p.poolId} storage={p.storage} getStore={p.getStore} onLoad={p.onLoad} tidy={p.tidy} onReset={p.onReset} />
         </section>
         <section class="theme-row">
           <h3 class="callsign">Reference</h3>
