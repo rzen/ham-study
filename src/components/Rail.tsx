@@ -3,12 +3,15 @@ import type { ElementTally, RunStats, Tally } from '../lib/stats';
 import type { Mode, PoolSession, Question, RunSettings, Subelement } from '../lib/types';
 import { JumpControl, type JumpProps } from './JumpControl';
 import { FilterField, ModeSwitch, OrderField, ProgressChart, ReferenceLayoutSwitch, ScopeField, ShortcutList, useRunDraft } from './options';
+import { RunTime } from './RunTime';
 import { SessionButtons, type SessionProps } from './SessionTools';
 import { StudyHistory } from './StudyHistory';
 import { ThemeToggle } from './ThemeToggle';
+import type { RunClock } from './useRunTimer';
 
 interface Props extends SessionProps {
   session: PoolSession;
+  clock: RunClock;
   stats: RunStats;
   progress: { elements: ElementTally[]; overall: Tally };
   /** subelement of the current question */
@@ -54,6 +57,7 @@ export function Rail(p: Props) {
           </div>
           <ProgressChart {...p.progress} current={p.element} />
           <StudyHistory session={session} liveRun={session.mode === 'practice' ? session.runId : undefined} />
+          <RunTime session={session} clock={p.clock} />
           {session.mode === 'practice' && (
             <p class="progress-line">
               Answered {stats.answered} · Correct {stats.correct} · {stats.percent === null ? '—' : `${stats.percent}%`}

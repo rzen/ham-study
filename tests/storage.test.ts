@@ -1,4 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { addActive } from '../src/lib/runTimer';
 import * as S from '../src/lib/session';
 import { LEGACY_KEY, PARTS, UNREADABLE_KEY, loadStore, migrate, openSession, saveSession, splitSession, workKey, writeStore } from '../src/lib/storage';
 import type { PoolSession, PracticeRecord, Question, Store } from '../src/lib/types';
@@ -33,7 +34,7 @@ describe('parts', () => {
     expect(fields).toEqual({
       flags: ['flags', 'startedAt'],
       practice: ['practice'],
-      run: ['answers', 'filter', 'index', 'mode', 'order', 'queue', 'record', 'runAnswered', 'runId', 'scope', 'seed', 'updatedAt'],
+      run: ['answers', 'filter', 'index', 'mode', 'order', 'queue', 'record', 'runAnswered', 'runId', 'scope', 'seed', 'timer', 'updatedAt'],
     });
     const held = PARTS.flatMap((p) => fields[p]!).filter((f) => f !== 'record');
     expect(held.sort()).toEqual(Object.keys(busy()).sort());
@@ -72,6 +73,8 @@ describe('what a click writes', () => {
     ['an answer: the run', (s) => answer(S.advance(s, when(9)), 9), ['extra:run']],
     ['a mode change: the run', (s) => S.setMode(s, 'study', when(9)), ['extra:run']],
     ['a new run: practice, then the run', (s) => S.startRun(s, questions, all, when(9)), ['extra:practice', 'extra:run']],
+    ['reaching the end, with the times in the practice record: the run', (s) => S.advance(S.advance(s, when(9)), when(10)), ['extra:run']],
+    ['active time, on leaving the page: the run', (s) => addActive(s, 5000), ['extra:run']],
     ['nothing: nothing', (s) => s, []],
   ])('%s', (_, change, expected) => {
     expect(keys(change)).toEqual(expected);

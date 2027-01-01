@@ -1,6 +1,6 @@
 import { MAX_SEED } from './scramble';
 import { MAX_PRACTICE_RECORDS } from './session';
-import { POOL_IDS, type PoolSession, type PracticeRecord, type Store } from './types';
+import { POOL_IDS, type PoolSession, type PracticeRecord, type RunTimer, type Store } from './types';
 
 export const APP_ID = 'ham-study';
 export const MAX_IMPORT_BYTES = 5_000_000;
@@ -38,6 +38,7 @@ const time = (v: unknown, name: string): string => {
 };
 
 const MAX_COUNT = 1_000_000;
+const duration = (v: unknown, name: string): number => int(v, 0, Number.MAX_SAFE_INTEGER, name);
 
 function practice(v: unknown, name: string): PracticeRecord[] {
   if (!Array.isArray(v)) fail(`${name} must be a list`);
@@ -56,8 +57,20 @@ function practice(v: unknown, name: string): PracticeRecord[] {
       total,
       order: oneOf(r.order, ['sequential', 'shuffled'], `${at}.order`),
       scope: str(r.scope, `${at}.scope`),
+      ...(r.elapsedMs === undefined ? {} : { elapsedMs: duration(r.elapsedMs, `${at}.elapsedMs`) }),
+      ...(r.activeMs === undefined ? {} : { activeMs: duration(r.activeMs, `${at}.activeMs`) }),
     };
   });
+}
+
+function timer(v: unknown, name: string): RunTimer {
+  const t = obj(v, name);
+  return {
+    startedAt: time(t.startedAt, `${name}.startedAt`),
+    activeMs: duration(t.activeMs, `${name}.activeMs`),
+    worked: strings(t.worked, `${name}.worked`),
+    ...(t.endedAt === undefined ? {} : { endedAt: time(t.endedAt, `${name}.endedAt`) }),
+  };
 }
 
 function session(v: unknown, name: string): PoolSession {
@@ -80,10 +93,11 @@ function session(v: unknown, name: string): PoolSession {
       correct: typeof a.correct === 'boolean' ? a.correct : fail(`${n}.correct must be true or false`),
       at: str(a.at, `${n}.at`),
     })),
-    // The next four are absent in files saved by earlier versions.
+    // The next five are absent in files saved by earlier versions.
     ...(s.startedAt === undefined ? {} : { startedAt: time(s.startedAt, `${name}.startedAt`) }),
     runId: s.runId === undefined ? 0 : int(s.runId, 0, MAX_COUNT, `${name}.runId`),
     ...(s.seed === undefined ? {} : { seed: int(s.seed, 0, MAX_SEED, `${name}.seed`) }),
+    ...(s.timer === undefined ? {} : { timer: timer(s.timer, `${name}.timer`) }),
     practice: s.practice === undefined ? [] : practice(s.practice, `${name}.practice`),
     updatedAt: str(s.updatedAt, `${name}.updatedAt`),
   };

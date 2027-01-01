@@ -29,13 +29,40 @@ Each field of `PoolSession` is in one part (`splitSession` and `joinParts`):
 - **flags**: `flags`, `startedAt`
 - **practice**: `practice`, except the record of the run in progress
 - **run**: `mode`, `order`, `scope`, `filter`, `queue`, `index`, `runAnswered`,
-  `answers`, `runId`, `seed`, `updatedAt`, and as `record` the practice record of the
+  `answers`, `runId`, `seed`, `timer`, `updatedAt`, and as `record` the practice record of the
   run in progress (`recordAt` is its place in the list, if it is not the last)
 
 So a flag writes only `flags`; Next, Back, an answer or a change of mode writes only
 `run`; starting a new run moves the record over and writes `practice`, then `run`. The
 first answer of all also writes `flags`, for `startedAt`. `updatedAt` is when the run
 last changed: setting a flag leaves it alone.
+
+### The run's timer
+
+`timer` is `{ startedAt, activeMs, worked, endedAt? }` (`RunTimer` in `types.ts`, rules in
+`runTimer.ts`):
+
+- `startedAt`: when the run started. Elapsed time is from then to now.
+- `activeMs`: time with the study page visible, focused, and used in the last 2 minutes
+  (`IDLE_LIMIT_MS`; a key, pointer, touch or scroll). After an idle stretch, the time up to
+  the last input plus those 2 minutes counts, and counting resumes at the next input.
+- `worked`: the questions worked through since `startedAt`, each once: answered in practice
+  mode, or passed with Next in study mode. The average is active time divided by their number.
+- `endedAt`: set while the run is at its end, where both times stand still. Going back
+  from there removes it, and elapsed time is again from `startedAt`.
+
+Every new run gets a new timer. Active time since the last write is only in memory
+(`useRunTimer.ts`); ticking writes nothing. It goes into `activeMs` whenever the run is
+written anyway, and with one write when the page loses focus, is hidden or is left, if there
+is any. A flag does not write the run, so it does not write the time either. Only the tab in
+front counts, so several tabs do not count twice.
+
+At the end of a run that has a practice record, the record gets `elapsedMs` and `activeMs`.
+A further answer in the same run removes them until the end is reached again.
+
+All of this is optional. A run stored without a timer is timed from when the study page
+opens it; one stored at its end stays without. Comparing two sessions to see whether there
+is anything to restore, or to save again, ignores `timer`.
 
 An entry is written only if its text differs from what is stored. If one part is
 damaged the other two are still used.
@@ -127,8 +154,8 @@ it, and the two are merged as in Restore. An old entry that cannot be read is ke
 
 ## Session files
 
-The file format is separate, and has not changed: `{ app, exportedAt, version: 1, pools }`
-with whole sessions. Restore accepts every shape any version of the site has written. One
+The file format is separate from the layout above: `{ app, exportedAt, version: 1, pools }`
+with whole sessions. Fields added since, such as `timer`, are optional. Restore accepts every shape any version of the site has written. One
 file of each is in `tests/fixtures/sessions/`, and `tests/oldSessions.test.ts` restores,
 merges and migrates them all. When the format gains a field, add a fixture of the shape
 before it.

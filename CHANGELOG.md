@@ -1,5 +1,7 @@
 **January 2027**
 
+See how long your current run is taking, how much of that you were actively studying, and your average time per question.
+
 You can now switch between Light and Dark from the bottom of any page, not just the study screen.
 
 **December 2026**

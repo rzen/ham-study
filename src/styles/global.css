@@ -360,6 +360,16 @@
   .rail .btn.primary { background: var(--accent); font-weight: 600; }
   .progress-line { font-family: var(--font-mono); font-size: 0.75rem; }
   .history { margin-top: 0.3rem; font-size: 0.6875rem; line-height: 1.45; color: var(--muted); }
+  /* Always one line, and never wider than the rail, so that nothing moves as it ticks. */
+  .run-time {
+    overflow: hidden;
+    font-size: 0.6875rem;
+    line-height: 1.45;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
   .home-progress .history { margin-top: 0.5rem; font-size: 0.8125rem; }
 
   /* Progress histogram: ten full-height columns, stacked from the bottom. */

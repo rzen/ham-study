@@ -115,6 +115,20 @@ export interface PracticeRecord {
   order: Order;
   /** short label, e.g. "Whole pool", "E5", "Follow-ups" */
   scope: string;
+  /** how long the run took; set when it reached its end, if it was timed */
+  elapsedMs?: number;
+  activeMs?: number;
+}
+
+/** How long the run is taking: see runTimer.ts. */
+export interface RunTimer {
+  startedAt: string;
+  /** time with the study page in front and in use, as last stored */
+  activeMs: number;
+  /** the questions worked through since `startedAt`: answered in practice, or passed with Next in study */
+  worked: string[];
+  /** set while the run is at its end: the times stand still */
+  endedAt?: string;
 }
 
 export interface PoolSession extends RunSettings {
@@ -132,6 +146,8 @@ export interface PoolSession extends RunSettings {
   runId: number;
   /** orders the options in practice; unset in runs saved before there was one */
   seed?: number;
+  /** unset in runs saved before there was one, until the study page opens them */
+  timer?: RunTimer;
   /** oldest first, at most 100 */
   practice: PracticeRecord[];
   /** when the run last changed; flags have times of their own */

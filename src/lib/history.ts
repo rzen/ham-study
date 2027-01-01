@@ -90,7 +90,7 @@ export interface HistoryStore {
   list(): Promise<HistoryEntry[]>;
   /**
    * Resolves once the snapshot is stored, with its id, or with null if it could
-   * not be. A 'save' identical to the newest entry gives that entry's id instead.
+   * not be. A 'save' with the same progress as the newest entry gives that entry's id instead.
    */
   takeSnapshot(snapshot: Snapshot, why: { reason: Reason; detail?: string; at?: Date }): Promise<string | null>;
   /** Null if there is no such entry, or it is damaged; a damaged one is removed. */
@@ -107,8 +107,8 @@ export const clock = (iso: string, locale?: string) =>
 
 export const reasonLabel = ({ reason, detail }: Pick<HistoryEntry, 'reason' | 'detail'>) => LABELS[reason](detail);
 
-/** Two sessions that differ only in when the run last changed are the same. */
-const comparable = (s: PoolSession | undefined) => canonical(s ? { ...s, updatedAt: '' } : null);
+/** Two sessions that differ only in when the run last changed, or how long it took, are the same. */
+const comparable = (s: PoolSession | undefined) => canonical(s ? { ...s, updatedAt: '', timer: undefined } : null);
 
 /** The pools an action turning `before` into `after` overwrites. */
 export const changedPools = (before: Store, after: Store): PoolId[] =>
@@ -160,8 +160,6 @@ export const tidyHistory = (storage: StorageLike | null): Promise<void> =>
     if (storage) reconcileHistory(storage);
   });
 
-const sameRefs = (a: MetaEntry, b: MetaEntry) => canonical([a.scope, a.refs]) === canonical([b.scope, b.refs]);
-
 export function createHistoryStore(storage: StorageLike | null): HistoryStore {
   /** Change the list of entries, then tidy up what that leaves behind. */
   const change = (edit: (entries: MetaEntry[]) => MetaEntry[]) =>
@@ -174,7 +172,7 @@ export function createHistoryStore(storage: StorageLike | null): HistoryStore {
   return {
     list: async () => readMeta(storage).map(({ refs: _, ...entry }) => entry),
 
-    takeSnapshot(snapshot, { reason, detail = '', at = new Date() }) {
+    async takeSnapshot(snapshot, { reason, detail = '', at = new Date() }) {
       const texts = new Map<string, string>();
       const entry: MetaEntry = {
         id: `${at.getTime().toString(36)}-${Math.random().toString(36).slice(2, 10)}`,
@@ -198,13 +196,16 @@ export function createHistoryStore(storage: StorageLike | null): HistoryStore {
         for (const part of PARTS) texts.set(hashes[part], parts[part]);
         entry.refs[pool] = hashes;
       }
+      // By content, not hashes: the run's timer has moved on since the last save.
+      const last = reason === 'save' ? readMeta(storage)[0] : undefined;
+      const saved = last && canonical(last.scope) === canonical(snapshot.scope) ? await this.readSnapshot(last.id) : null;
+      const repeated = saved && !changedPools(saved.store, snapshot.store).length;
       return exclusive(async () => {
         if (!storage) return null;
         const encoded = await Promise.all([...texts].map(async ([hash, text]) => [hash, await encodeBlob(text)] as const));
         // No waiting from here on.
         const newest = readMeta(storage)[0];
-        const repeated = reason === 'save' && newest && sameRefs(newest, entry);
-        const id = repeated ? newest.id : addEntry(storage, entry, new Map(encoded)) ? entry.id : null;
+        const id = repeated && newest?.id === last!.id ? newest.id : addEntry(storage, entry, new Map(encoded)) ? entry.id : null;
         reconcileHistory(storage);
         return id;
       });

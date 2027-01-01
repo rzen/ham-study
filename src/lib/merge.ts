@@ -132,7 +132,10 @@ function mergePractice(cur: PoolSession, inc: PoolSession): Pick<PoolSession, 'p
     const key = runKey(theirs);
     const mine = runs.get(key);
     if (!mine) runs.set(key, theirs);
-    else if (time(theirs.lastAt) > time(mine.lastAt)) runs.set(key, { ...theirs, runId: mine.runId });
+    else if (time(theirs.lastAt) > time(mine.lastAt) || (theirs.lastAt === mine.lastAt && mine.activeMs === undefined && theirs.activeMs !== undefined)) {
+      // At the same answer, only one of them may have gone on to the end and have its times.
+      runs.set(key, { ...theirs, runId: mine.runId });
+    }
   }
 
   const liveRecord = cur.practice.find((r) => r.runId === cur.runId);

@@ -1,4 +1,5 @@
 import { buildQueue, type Rng } from './run';
+import { newTimer, runTimes, withWorked } from './runTimer';
 import { newSeed } from './scramble';
 import type { Flag, Mode, PoolSession, PracticeRecord, Question, RunSettings } from './types';
 
@@ -95,16 +96,18 @@ export function startRun(
   rng?: Rng,
 ): PoolSession {
   const { order, scope, filter } = settings;
+  const queue = buildQueue(questions, { order, scope, filter }, s.flags, rng);
   return {
     ...s,
     order,
     scope: scope === null ? null : [...scope],
     filter,
-    queue: buildQueue(questions, { order, scope, filter }, s.flags, rng),
+    queue,
     index: 0,
     runAnswered: [],
     runId: s.runId + 1,
     seed: newSeed(rng),
+    timer: { ...newTimer(now), ...(queue.length ? {} : { endedAt: iso(now) }) },
     updatedAt: iso(now),
   };
 }
@@ -139,6 +142,7 @@ export function commitAnswer(
     runAnswered: [...s.runAnswered, q.id],
     answers: { ...s.answers, [q.id]: { choice, correct: choice === q.correct, at } },
     startedAt: s.startedAt ?? at,
+    ...(s.timer ? { timer: withWorked(s.timer, q.id) } : {}),
     updatedAt: at,
   };
   const record = practiceRecord(next, questions, at);
@@ -175,7 +179,7 @@ export function setFlag(s: PoolSession, id: string, flag: Flag | null, now = new
 /** Move the run to a question. Unchanged if it is not in the queue. */
 export function jumpTo(s: PoolSession, id: string, now = new Date()): PoolSession {
   const index = s.queue.indexOf(id);
-  return index < 0 || index === s.index ? s : { ...s, index, updatedAt: iso(now) };
+  return index < 0 || index === s.index ? s : { ...s, ...resumed(s), index, updatedAt: iso(now) };
 }
 
 /** A flag button: set this flag, or clear it if it is already set. The run does not move. */
@@ -183,13 +187,40 @@ export function toggleFlag(s: PoolSession, id: string, flag: Flag, now = new Dat
   return setFlag(s, id, s.flags[id]?.flag === flag ? null : flag, now);
 }
 
+/** Away from the end of the run, its timer goes on. */
+function resumed({ timer }: PoolSession): Pick<PoolSession, 'timer'> {
+  if (!timer) return {};
+  const { endedAt: _, ...rest } = timer;
+  return { timer: rest };
+}
+
+/** At the end of the run: stop the timer, and note the times with the practice record, if any. */
+function finish(s: PoolSession, now: Date): PoolSession {
+  if (!s.timer) return s;
+  const timer = { ...s.timer, endedAt: iso(now) };
+  const { elapsed, active } = runTimes(timer, 0, now);
+  return {
+    ...s,
+    timer,
+    // Coming back to the end without another answer does not change the record.
+    practice: s.practice.map((r) =>
+      r.runId === s.runId && r.activeMs === undefined ? { ...r, elapsedMs: elapsed, activeMs: active } : r,
+    ),
+  };
+}
+
 /** "Next": move on, past the last question to the end of the run. Flags are untouched. */
 export function advance(s: PoolSession, now = new Date()): PoolSession {
-  return currentId(s) === undefined ? s : { ...s, index: s.index + 1, updatedAt: iso(now) };
+  const id = currentId(s);
+  if (id === undefined) return s;
+  const next: PoolSession = { ...s, index: s.index + 1, updatedAt: iso(now) };
+  // In practice only an answer counts.
+  if (next.timer && s.mode === 'study') next.timer = withWorked(next.timer, id);
+  return next.index === s.queue.length ? finish(next, now) : next;
 }
 
 export function goBack(s: PoolSession, now = new Date()): PoolSession {
-  return s.index === 0 ? s : { ...s, index: s.index - 1, updatedAt: iso(now) };
+  return s.index === 0 ? s : { ...s, ...resumed(s), index: s.index - 1, updatedAt: iso(now) };
 }
 
 /** Drop anything referring to questions the current pool does not have. */
@@ -211,5 +242,8 @@ export function reconcile(s: PoolSession, questions: readonly Question[]): PoolS
       .map(([id, a]) => [id, { ...a, correct: a.choice === byId.get(id)!.correct }]),
   );
   const runAnswered = [...new Set(s.runAnswered)].filter((id) => Object.hasOwn(answers, id));
-  return upgrade({ ...s, queue, index, flags, answers, runAnswered }, questions);
+  const timer = s.timer && { ...s.timer, worked: [...new Set(s.timer.worked)].filter((id) => byId.has(id)) };
+  // The questions still to come may all be gone.
+  if (timer && index >= queue.length) timer.endedAt ??= s.updatedAt;
+  return upgrade({ ...s, queue, index, flags, answers, runAnswered, ...(timer ? { timer } : {}) }, questions);
 }

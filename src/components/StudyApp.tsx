@@ -5,6 +5,7 @@ import { REFERENCE_LAYOUT_KEY, effectiveReferenceLayout, type ReferenceLayout } 
 import { buildQueue } from '../lib/run';
 import { optionOrder } from '../lib/scramble';
 import * as S from '../lib/session';
+import { ensureTimer } from '../lib/runTimer';
 import { elementStats, runStats } from '../lib/stats';
 import { loadStore, writeStore } from '../lib/storage';
 import type { AnswerRecord, Flag, PoolId, PoolSession, RunSettings, Store } from '../lib/types';
@@ -18,6 +19,7 @@ import type { SessionProps } from './SessionTools';
 import { Summary } from './Summary';
 import { usePoolSession } from './usePoolSession';
 import { useReveal } from './useReveal';
+import { useRunTimer } from './useRunTimer';
 
 function focusKind(target: EventTarget | null): FocusKind {
   if (!(target instanceof HTMLElement)) return 'none';
@@ -50,6 +52,26 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
   const navAnchor = useRef<HTMLDivElement>(null);
   const moved = useRef(false);
 
+  /** Save a change to the run, and with it the active time so far. */
+  const saveRun = (change: (s: PoolSession) => PoolSession): PoolSession | undefined => {
+    if (!session) return undefined;
+    const current = clock.fold(session);
+    const next = change(current);
+    if (next === current) return undefined;
+    save(next);
+    clock.clear();
+    return next;
+  };
+  const clock = useRunTimer(session, () => {
+    if (!session) return;
+    save(clock.fold(session));
+    clock.clear();
+  });
+  // However the session got here: a first visit, or saved before runs were timed.
+  useEffect(() => {
+    setSession((s) => s && ensureTimer(s));
+  }, [session]);
+
   // "?q=E1C09": go there if the run has it, otherwise show it without disturbing the run.
   useEffect(() => {
     if (!loaded || !session) return;
@@ -60,7 +82,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
     history.replaceState(null, '', url.pathname + url.search);
     if (!loaded.data.questions.some((q) => q.id === id)) return;
     moved.current = true;
-    if (session.queue.includes(id)) save(S.jumpTo(session, id));
+    if (session.queue.includes(id)) saveRun((s) => S.jumpTo(s, id));
     else {
       setPeek(id);
       setPeekCommitted(undefined);
@@ -92,27 +114,29 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
   const reveal = useReveal(studying ? (shown?.id ?? null) : null);
   const delayed = studying ? reveal : undefined;
 
-  const update = (next: PoolSession, navigates = false) => {
-    if (!loaded || next === session) return;
-    if (navigates) {
+  const update = (change: (s: PoolSession) => PoolSession, navigates = false) => {
+    const next = saveRun(change);
+    if (next && navigates) {
       setPeek(null);
       moved.current = true;
       setSelection(null);
     }
-    save(next);
+    return next;
   };
 
   const commit = () => {
     if (!session || !shown || selected === null) return;
-    if (!peeked) return update(S.commitAnswer(session, shown, selected, data!.questions));
-    const next = S.peekAnswer(session, peeked, selected);
-    setPeekCommitted(next.answers[peeked.id]);
-    update(next);
+    if (!peeked) return void update((s) => S.commitAnswer(s, shown, selected, data!.questions));
+    const next = update((s) => S.peekAnswer(s, peeked, selected));
+    setPeekCommitted(next?.answers[peeked.id]);
   };
 
-  /** Flag the question on screen. It stays there: Next is what moves on. */
+  /**
+   * Flag the question on screen. It stays there: Next is what moves on. The run is
+   * not written for a flag, so its active time waits.
+   */
   const pressFlag = (flag: Flag) => {
-    if (session && shown) update(S.toggleFlag(session, shown.id, flag));
+    if (session && shown) save(S.toggleFlag(session, shown.id, flag));
   };
 
   /** Move the run's index; nothing else about the run changes. */
@@ -126,7 +150,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
     setPeek(null);
     setSelection(null);
     moved.current = focusQuestion;
-    save(S.jumpTo(session, id));
+    saveRun((s) => S.jumpTo(s, id));
   };
 
   const returnToRun = () => {
@@ -162,9 +186,9 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
         // Looking outside the run: Next and Back both return to it.
         returnToRun();
       } else if (action.type === 'back') {
-        update(S.goBack(session), true);
+        update(S.goBack, true);
       } else {
-        update(S.advance(session), true);
+        update(S.advance, true);
       }
       e.preventDefault();
     };
@@ -177,7 +201,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
 
   const stats = runStats(session);
   const progress = elementStats(data.subelements, data.questions, session);
-  const start = (settings: RunSettings) => update(S.startRun(session, data.questions, settings), true);
+  const start = (settings: RunSettings) => update((s) => S.startRun(s, data.questions, settings), true);
   const followupSettings: RunSettings = { order: session.order, scope: session.scope, filter: 'followup' };
   const followups = buildQueue(data.questions, { ...followupSettings, order: 'sequential' }, session.flags).length;
   const atEnd = session.index >= session.queue.length;
@@ -186,7 +210,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
 
   const currentStore = (): Store => {
     const store = loadStore(loaded.storage);
-    store.pools[poolId] = session;
+    store.pools[poolId] = clock.fold(session);
     return store;
   };
 
@@ -206,15 +230,18 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
       setPeek(null);
       setSelection(null);
       setSession(next);
+      // Either in what was loaded, which was made from `getStore`, or replaced by it.
+      clock.clear();
     },
     // Neither moves focus to the question: the Undo button is back in the rail.
     onReset: () => {
       setPeek(null);
       setSelection(null);
-      save({ ...S.newSession(data.questions), mode: session.mode });
+      save(ensureTimer({ ...S.newSession(data.questions), mode: session.mode }));
+      clock.clear();
     },
   };
-  const changeMode = (mode: PoolSession['mode']) => update(S.setMode(session, mode));
+  const changeMode = (mode: PoolSession['mode']) => update((s) => S.setMode(s, mode));
 
   const changeReferenceLayout = (layout: ReferenceLayout) => {
     setReferenceLayout(layout);
@@ -243,7 +270,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
               type="button"
               class="btn"
               disabled={!peeked && session.index === 0}
-              onClick={() => (peeked ? returnToRun() : update(S.goBack(session), true))}
+              onClick={() => (peeked ? returnToRun() : update(S.goBack, true))}
             >
               <Icon name="back" /> Back
             </button>
@@ -251,7 +278,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
               type="button"
               class="btn"
               disabled={noQuestion}
-              onClick={() => (peeked ? returnToRun() : update(S.advance(session), true))}
+              onClick={() => (peeked ? returnToRun() : update(S.advance, true))}
             >
               Next <Icon name="next" />
             </button>
@@ -353,12 +380,13 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
         <Summary
           stats={stats}
           practice={session.practice.find((r) => r.runId === session.runId)}
+          timer={session.timer}
           followups={followups}
           headingRef={heading}
           onRestart={() => start(session)}
           onFollowups={() => start(followupSettings)}
           onShowAll={() => start({ order: session.order, scope: null, filter: 'all' })}
-          onBack={() => update(S.goBack(session), true)}
+          onBack={() => update(S.goBack, true)}
         />
       )}
     </>
@@ -377,6 +405,7 @@ export default function StudyApp({ poolId }: { poolId: PoolId }) {
         <div class="rail-main">{content}</div>
         <Rail
           session={session}
+          clock={clock}
           stats={stats}
           progress={progress}
           element={element}

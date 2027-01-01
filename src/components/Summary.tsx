@@ -1,12 +1,15 @@
 import type { RefObject } from 'preact';
 import { practiceResult } from '../lib/history';
+import { averageText, formatDuration, runTimes } from '../lib/runTimer';
 import type { RunStats } from '../lib/stats';
-import type { PracticeRecord } from '../lib/types';
+import type { PracticeRecord, RunTimer } from '../lib/types';
 
 interface Props {
   stats: RunStats;
   /** this run's practice record, if anything was answered */
   practice: PracticeRecord | undefined;
+  /** unset if the run ended before runs were timed */
+  timer: RunTimer | undefined;
   /** follow-ups available within the current scope */
   followups: number;
   headingRef: RefObject<HTMLHeadingElement | null>;
@@ -19,6 +22,7 @@ interface Props {
 export function Summary(p: Props) {
   const s = p.stats;
   const empty = s.total === 0;
+  const times = p.timer?.endedAt && runTimes(p.timer, 0, new Date());
   const items = [
     ['Questions', s.total],
     ['Know it', s.got],
@@ -42,6 +46,11 @@ export function Summary(p: Props) {
             </>
           ))}
         </dl>
+      )}
+      {!empty && times && (
+        <p class="mt-3 text-sm text-muted tabular-nums">
+          Run time {formatDuration(times.elapsed)} (active {formatDuration(times.active)}), {averageText(times)} per question
+        </p>
       )}
       <div class="mt-5 flex flex-wrap gap-2">
         {empty ? (
