@@ -1,5 +1,17 @@
 **January 2027**
 
+Take a sample test put together like the real exam, see whether you would have passed, and go straight to studying the questions you missed.
+
+Look back at how long each of your runs took with the new Run history, and see the time you actually spent first, with the total since you started in parentheses.
+
+A new Known issues page lists what on this site still needs checking, with a link on each item to report what you find.
+
+The Light and Dark switch is now a single small button at the bottom of every page, and is no longer in the study options.
+
+The FCC rules page now says plainly that it has all of Part 97 and selected sections of Parts 1 and 15.
+
+The Q-signals card and wall chart now include QSR.
+
 Questions now explain the abbreviations they use, such as FSK or WSJT-X, and a new Glossary page lists them all, with search, filters by topic and license, and a printable version.
 
 See how long your current run is taking, how much of that you were actively studying, and your average time per question.

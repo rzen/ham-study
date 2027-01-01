@@ -83,9 +83,9 @@
       "intro": "The rules themselves. The exams ask about them, and they bind you once you are on the air.",
       "entries": [
         {
-          "name": "Part 97 on this site",
+          "name": "FCC rules on this site",
           "url": "/rules/",
-          "note": "Our own copy of the amateur rules, one page per section, linked from the questions that cite them.",
+          "note": "Our own copy: all of Part 97, and the sections of Parts 1 and 15 that this site cites, linked from the questions.",
           "verified": "2026-12-31"
         },
         {

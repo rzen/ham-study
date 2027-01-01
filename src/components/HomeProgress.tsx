@@ -52,8 +52,12 @@ export default function HomeProgress({ poolId, href, subelements, ids }: Props) 
       <StudyHistory session={session} />
       {session && run && (
         <p class="mt-2 font-mono text-sm text-accent">
-          {session.mode === 'study' ? 'Study' : 'Practice'} ·{' '}
-          {session.index >= run.total ? `run of ${run.total} complete` : `question ${run.position} of ${run.total}`}
+          {session.exam ? 'Sample test' : session.mode === 'study' ? 'Study' : 'Practice'} ·{' '}
+          {session.exam
+            ? session.exam.submittedAt
+              ? 'see the result'
+              : `answered ${Object.keys(session.exam.choices).length} of ${run.total}`
+            : session.index >= run.total ? `run of ${run.total} complete` : `question ${run.position} of ${run.total}`}
         </p>
       )}
     </div>

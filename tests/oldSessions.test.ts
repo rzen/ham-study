@@ -25,7 +25,7 @@ const contentOf = (raw: { pools: Partial<Record<PoolId, OldSession>> }): Store =
 const runs = (s: PoolSession) => s.practice.map((r) => `${r.startedAt} ${r.scope} ${r.answered}/${r.correct}`).sort();
 
 it('covers the shapes', () => {
-  expect(names).toHaveLength(8);
+  expect(names).toHaveLength(10);
 });
 
 describe.each(names)('%s', (name) => {

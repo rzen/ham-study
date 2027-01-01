@@ -40,9 +40,11 @@ Reference cards (117) are attached to questions in all three pools: 393 Technici
 - **Explanations** with memory aids, and the exact FCC rule paragraph quoted where a rule is the answer. Formulas in explanations and on reference cards are typeset (fractions, roots, superscripts) with KaTeX at build time; no maths script runs in the browser. Authoring rules are in [docs/explanation-math.md](docs/explanation-math.md), and `npm run check:math` compares converted formulas with their originals.
 - **Local copy of FCC Part 97**, plus the sections of Parts 1 and 15 that the site cites, linked from questions and explanations, with a link to the official eCFR text.
 - **Undo and history**: replacing, merging or resetting progress first saves a restore point in this browser, so it can be undone on the spot or later from **History** in the rail (up to 20 restore points, each can be restored or downloaded, with storage usage shown). Replace and Reset ask first, and Replace says exactly what would be lost. How progress is stored is described in [docs/storage.md](docs/storage.md).
-- **Options always in view**: a right-hand rail (below the content on smaller screens) holds mode, progress, order, filter, scope, session tools, theme and shortcuts.
+- **Options always in view**: a right-hand rail (below the content on smaller screens) holds mode, progress, order, filter, scope, session tools and shortcuts.
 - **Glossary** (`/glossary/`): every abbreviation used in the questions, with its meaning; searchable, filterable by topic and license class, and printable (also as PDFs). Each question lists the terms it uses under its explanation. Format and matching rules are in [docs/glossary.md](docs/glossary.md); `npm run glossary:candidates` lists abbreviations that have no definition yet.
-- **Run timer**: time since the run started, active time (only while the page is in front and in use) and the average per question, in the Progress section and the end-of-run summary.
+- **Run timer and history**: time spent on the run (only while the page is in front and in use), total time since it started, and the average per question; the newest 200 runs of each pool are kept in Run history with their scope, mode, times and score, and travel with the session file.
+- **Sample test**: one random question from each group, as on the real exam (35/35/50), with no feedback until you submit; scored against the FCC passing score, with a breakdown by subelement and a report of missed questions you can study or flag.
+- **Known issues** (`/review/`): what on the site is uncertain or unverified, grouped by area, each with links to the places affected and a prefilled GitHub issue link. The list is `src/data/review.json`.
 - **Progress chart**: a slim column per subelement showing how much you know and how much needs follow-up, in the study screen and on each license card on the home page, with when you started and how your last practice run went.
 - **Reference cards** (`/reference/`): band plan, formulas, decibels and other background shown under an explanation, with the row the question is about highlighted. Some carry openly licensed photographs, credited under each one. Hidden in practice mode until you commit an answer. The list of cards can be searched by any word on a card and filtered by illustration (drawings, photos, or still wanted), and both are kept in the URL.
 - **Reference cards** below the question and explanation at full width, or beside the question in the explanation pane: choose with **Reference** in the rail.
@@ -60,7 +62,7 @@ Reference cards (117) are attached to questions in all three pools: 393 Technici
 - **End-of-run summary** with one-tap restart or a follow-ups-only run.
 - **Figures** from the pool shown with their questions, tap to enlarge.
 - **Portable progress**: save your session to a JSON file and restore it later. Restoring says what will happen first, and where this browser and the file each have progress of their own, you can merge the two or replace yours.
-- **Keyboard shortcuts**, light and dark themes (follows the system until you choose, in the rail or in the footer of any page), two panes on wide screens and one column on phones.
+- **Keyboard shortcuts**, light and dark themes (follows the system until you choose with the button in the footer of any page), two panes on wide screens and one column on phones.
 
 ## Session files
 

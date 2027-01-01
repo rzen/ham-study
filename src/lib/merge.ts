@@ -1,4 +1,5 @@
 // Combining a restored session file with the progress already in this browser.
+import { mergeRunLogs } from './runLog';
 import { MAX_PRACTICE_RECORDS } from './session';
 import { POOL_IDS, type Flag, type FlagRecord, type PoolId, type PoolSession, type PracticeRecord, type Store } from './types';
 
@@ -15,19 +16,20 @@ const time = (iso: string): number => {
 const runKey = (r: PracticeRecord) => JSON.stringify([r.startedAt, r.order, r.scope]);
 
 const hasData = (s: PoolSession | undefined) =>
-  !!s && (Object.keys(s.flags).length > 0 || s.practice.length > 0 || s.startedAt !== undefined);
+  !!s && (Object.keys(s.flags).length > 0 || s.practice.length > 0 || !!s.runLog?.length || s.startedAt !== undefined);
 
 /** A session nobody has done anything with, such as the one a pool page makes on first visit. */
 const isBlank = (s: PoolSession) =>
-  !hasData(s) && s.index === 0 && s.runAnswered.length === 0 && Object.keys(s.answers).length === 0;
+  !hasData(s) && !s.exam && s.index === 0 && s.runAnswered.length === 0 && Object.keys(s.answers).length === 0;
 
-/** Any flags or practice history, in any pool. */
+/** Any flags, practice history or run history, in any pool. */
 export const hasProgress = (store: Store): boolean =>
-  Object.values(store.pools).some((s) => Object.keys(s.flags).length > 0 || s.practice.length > 0);
+  Object.values(store.pools).some((s) => Object.keys(s.flags).length > 0 || s.practice.length > 0 || !!s.runLog?.length);
 
 /**
  * True when `incoming` holds all the progress `current` does: every flag (or a
- * newer one), every practice run (or a later state of it) and as early a start.
+ * newer one), every practice run and entry of the run history (or a later state of
+ * it) and as early a start.
  */
 export function isSuperset(current: Store, incoming: Store): boolean {
   return POOL_IDS.every((pool) => {
@@ -36,7 +38,7 @@ export function isSuperset(current: Store, incoming: Store): boolean {
     const inc = incoming.pools[pool];
     if (!inc) return false;
     const lost = losses(cur, inc);
-    return !lost.got && !lost.followup && !lost.runs && !lost.started;
+    return !lost.got && !lost.followup && !lost.runs && !lost.log && !lost.started;
   });
 }
 
@@ -44,6 +46,7 @@ export interface Losses {
   got: boolean;
   followup: boolean;
   runs: boolean;
+  log: boolean;
   started: boolean;
 }
 
@@ -51,6 +54,8 @@ export interface Discards {
   got: number;
   followup: number;
   runs: number;
+  /** entries of the run history */
+  log: number;
   /** pools whose start date would become later or unknown */
   started: number;
 }
@@ -68,38 +73,41 @@ function discarded(cur: PoolSession | undefined, inc: PoolSession | undefined): 
     if (theirs.answered === mine.answered && theirs.correct === mine.correct && theirs.total === mine.total) return true;
     return time(theirs.lastAt) > time(mine.lastAt) && theirs.answered >= mine.answered;
   };
+  const ended = new Map(inc?.runLog?.map((r) => [r.startedAt, time(r.endedAt)]));
   const started = cur?.startedAt;
   return {
     got: gone.filter(([, f]) => f.flag === 'got').length,
     followup: gone.filter(([, f]) => f.flag === 'followup').length,
     runs: (cur?.practice ?? []).filter((r) => !sameOrLater(r)).length,
+    log: (cur?.runLog ?? []).filter((r) => !((ended.get(r.startedAt) ?? -Infinity) >= time(r.endedAt))).length,
     started: Number(started !== undefined && !(inc?.startedAt !== undefined && time(inc.startedAt) <= time(started))),
   };
 }
 
 /** Which kinds of progress in `cur` would be gone with only `inc` left. */
 function losses(cur: PoolSession | undefined, inc: PoolSession | undefined): Losses {
-  const { got, followup, runs, started } = discarded(cur, inc);
-  return { got: got > 0, followup: followup > 0, runs: runs > 0, started: started > 0 };
+  const { got, followup, runs, log, started } = discarded(cur, inc);
+  return { got: got > 0, followup: followup > 0, runs: runs > 0, log: log > 0, started: started > 0 };
 }
 
 /** The same over all pools, counted: what replacing `current` with `incoming` discards. */
 export function countDiscards(current: Store, incoming: Store): Discards {
-  const total: Discards = { got: 0, followup: 0, runs: 0, started: 0 };
+  const total: Discards = { got: 0, followup: 0, runs: 0, log: 0, started: 0 };
   for (const pool of POOL_IDS) {
     const d = discarded(current.pools[pool], incoming.pools[pool]);
-    for (const key of ['got', 'followup', 'runs', 'started'] as const) total[key] += d[key];
+    for (const key of ['got', 'followup', 'runs', 'log', 'started'] as const) total[key] += d[key];
   }
   return total;
 }
 
 /** "42 Know it flags, 7 Need follow-up flags and 3 practice runs", or '' for nothing. */
-export function discardText({ got, followup, runs, started }: Discards): string {
+export function discardText({ got, followup, runs, log, started }: Discards): string {
   const count = (n: number, thing: string) => (n ? [`${n} ${thing}${n === 1 ? '' : 's'}`] : []);
   const parts = [
     ...count(got, 'Know it flag'),
     ...count(followup, 'Need follow-up flag'),
     ...count(runs, 'practice run'),
+    ...count(log, 'timed run'),
     ...count(started, 'earlier start date'),
   ];
   return parts.length > 1 ? `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}` : (parts[0] ?? '');
@@ -169,6 +177,7 @@ function mergePool(cur: PoolSession, inc: PoolSession, now: Date): PoolSession {
   return {
     ...cur,
     ...mergePractice(cur, inc),
+    ...mergeRunLogs(cur, inc),
     flags: mergeFlags(cur.flags, inc.flags),
     ...(startedAt === undefined ? {} : { startedAt }),
     updatedAt: now.toISOString(),
@@ -176,8 +185,8 @@ function mergePool(cur: PoolSession, inc: PoolSession, now: Date): PoolSession {
 }
 
 /**
- * Keep both: the newer flag wins (the current one on a tie), practice histories
- * are combined, and the current run stays where it is.
+ * Keep both: the newer flag wins (the current one on a tie), practice and run
+ * histories are combined, and the current run stays where it is.
  */
 export function mergeSessions(current: Store, incoming: Store, now: Date): Store {
   const out: Store = { version: 1, pools: {} };
@@ -194,6 +203,7 @@ export interface Tallies {
   got: number;
   followup: number;
   runs: number;
+  log: number;
   startedAt: string | undefined;
 }
 
@@ -216,6 +226,7 @@ export function tallies(s: PoolSession | undefined): Tallies {
     got: flags.filter((f) => f.flag === 'got').length,
     followup: flags.filter((f) => f.flag === 'followup').length,
     runs: s?.practice.length ?? 0,
+    log: s?.runLog?.length ?? 0,
     startedAt: s?.startedAt,
   };
 }

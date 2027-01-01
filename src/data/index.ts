@@ -4,6 +4,8 @@ import { parseCardTable, type CardTable } from '../lib/cardTable';
 import { sanitizeFigure } from '../lib/figure';
 import { glossaryMatcher, glossaryProblems, glossaryUsage, questionTexts, type GlossaryEntry } from '../lib/glossary';
 import { byTerm } from '../lib/glossaryPage';
+import { checkExam } from '../lib/exam';
+import { writtenExams } from '../lib/licensing';
 import { validateCredit } from '../lib/photos';
 import { renderMath, renderTex } from '../lib/math';
 import { mergeExplanations } from '../lib/pool';
@@ -181,6 +183,8 @@ const usage = glossaryUsage(questionTerms);
 /** Every glossary entry, by term, with the number of questions using it in each pool that does. */
 export const glossary = allTerms.map((entry) => ({ ...entry, pools: usage[entry.id] ?? {} }));
 
+const exams = writtenExams(rules);
+
 const based = <T extends { href: string | null }>(link: T): T =>
   link.href === null ? link : { ...link, href: withBase(link.href) };
 
@@ -198,6 +202,10 @@ export function poolData(id: PoolId): PoolData {
     if (math) explanation.math = math;
     return [questionId, explanation] as const;
   });
+  const exam = exams.find((e) => e.pool === id);
+  if (!exam) throw new Error(`No exam for "${id}"`);
+  // What the sample test relies on.
+  checkExam(pool, exam);
   const cites = new Set(pool.questions.flatMap((q) => q.refs ?? []));
 
   const attached = attachments(id);
@@ -212,6 +220,7 @@ export function poolData(id: PoolId): PoolData {
       glossary.filter((e) => e.pools[id]).map(({ id: key, term, expansion, definition }) => [key, { term, ...(expansion ? { expansion } : {}), definition }]),
     ),
     terms: questionTerms[id],
+    exam: { questions: exam.questions, toPass: exam.toPass },
     explanations: Object.fromEntries(resolved),
     refLinks: Object.fromEntries([...cites].map((cite) => [cite, based(ruleLink(cite, allRules))])),
   };

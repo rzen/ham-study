@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import * as H from '../src/lib/history';
 import { mergeSessions } from '../src/lib/merge';
 import {
-  IDLE_LIMIT_MS, activeMs, addActive, averageText, ensureTimer, formatDuration, newActivity, noteInput, restartActivity, runTimes, setForeground,
+  IDLE_LIMIT_MS, activeMs, addActive, averageText, ensureTimer, formatDuration, newActivity, noteInput, restartActivity, runTimes, setForeground, spokenDuration,
 } from '../src/lib/runTimer';
 import * as S from '../src/lib/session';
 import { loadStore, saveSession } from '../src/lib/storage';
@@ -259,6 +259,9 @@ it('formats times', () => {
   const format = (s: number) => formatDuration(s * SEC);
   expect([0, 46.9, 60, 754, 3599.9, 3600, 3723, 36_000].map(format)).toEqual(['0:00', '0:46', '1:00', '12:34', '59:59', '1:00:00', '1:02:03', '10:00:00']);
   expect(formatDuration(-5)).toBe('0:00');
+  expect([-1, 1, 46, 550, 3601, 90_000].map((s) => spokenDuration(s * SEC))).toEqual([
+    '0 seconds', '1 second', '46 seconds', '9 minutes 10 seconds', '1 hour 1 second', '1 day 1 hour',
+  ]);
   expect(averageText({ elapsed: 0, active: 0, average: null })).toBe('–');
   expect(averageText({ elapsed: 0, active: 9 * MIN, average: 46 * SEC })).toBe('0:46');
 });

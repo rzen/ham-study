@@ -3,8 +3,7 @@
 
 /* Warm paper by day, lit radio dial by night. One accent: amber.
    Each colour is light-dark(day, night): the system decides, unless data-theme
-   on <html> (the Theme switch,
-   in the footer and the rail) says otherwise. */
+   on <html> (the theme button in the footer) says otherwise. */
 :root {
   color-scheme: light dark;
   --paper: light-dark(#f7f3ea, #15130f);
@@ -131,6 +130,10 @@
   }
   .segmented button { display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; min-height: 2.25rem; border-radius: 0.5rem; font-weight: 600; }
   .segmented button[aria-pressed='true'] { background: var(--accent); color: var(--accent-ink); }
+
+  /* Three modes: each as wide as its word needs, so that they fit the rail. */
+  .segmented.modes { grid-template-columns: repeat(3, auto); }
+  .segmented.modes button { padding-inline: 0.25rem; white-space: nowrap; }
 
   /* The reference list's filter: as wide as its labels, wrapping on a phone. */
   .segmented.card-show { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; margin-top: 0.6rem; }
@@ -360,6 +363,9 @@
   .rail .btn.primary { background: var(--accent); font-weight: 600; }
   .progress-line { font-family: var(--font-mono); font-size: 0.75rem; }
   .history { margin-top: 0.3rem; font-size: 0.6875rem; line-height: 1.45; color: var(--muted); }
+  .rail-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; }
+  .run-history-open { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .rail-head .run-history-open { font-size: 0.6875rem; line-height: 1.45; }
   /* Always one line, and never wider than the rail, so that nothing moves as it ticks. */
   .run-time {
     overflow: hidden;
@@ -604,22 +610,37 @@
   .site-footer nav ul { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }
   .site-footer .disclaimer { display: flex; flex-direction: column; gap: 0.6rem; }
   .site-footer .disclaimer p { max-width: 34rem; }
-  .theme-setting { display: flex; align-items: center; gap: 0.5rem; margin-top: auto; }
-  .theme-setting .segmented button { min-height: 1.75rem; padding: 0 0.6rem; }
-  @media (pointer: coarse) { .theme-setting .segmented button { min-height: 2.5rem; } }
-  /* The highlight follows the colour scheme itself, so it is right at first paint, before any script. */
-  .theme-setting .segmented button:first-child { background: light-dark(var(--accent), transparent); color: light-dark(var(--accent-ink), var(--muted)); }
-  .theme-setting .segmented button:last-child { background: light-dark(transparent, var(--accent)); color: light-dark(var(--muted), var(--accent-ink)); }
+  .footer-base { grid-column: 1 / -1; position: relative; text-align: center; padding-top: 0.6rem; border-top: 1px solid var(--line); }
+  /* Out of the flow, at the end of the copyright row, so the text stays centred and the row keeps its height. */
+  .theme-button {
+    position: absolute;
+    right: 0;
+    top: calc(50% + 0.3rem);
+    translate: 0 -50%;
+    display: grid;
+    place-items: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 0.4rem;
+    font-size: 0.875rem;
+  }
+  .theme-button:hover { color: var(--accent); background: var(--accent-soft); }
+  @media (pointer: coarse) { .theme-button { width: 2.5rem; height: 2.5rem; } }
+  /* The icon follows the chosen theme, else the system, so it is right at first paint, before any script. */
+  .theme-button .in-dark, :root[data-theme='dark'] .theme-button .in-light { display: none; }
+  :root[data-theme='dark'] .theme-button .in-dark { display: inline; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) .theme-button .in-light { display: none; }
+    :root:not([data-theme='light']) .theme-button .in-dark { display: inline; }
+  }
   /* It cannot work without scripts, and means nothing on paper. */
-  @media print, (scripting: none) { .theme-setting { display: none; } }
-  .site-footer .copyright { grid-column: 1 / -1; text-align: center; padding-top: 0.6rem; border-top: 1px solid var(--line); }
+  @media print, (scripting: none) { .theme-button { display: none; } }
   @media (min-width: 640px) {
     .site-footer { grid-template-columns: auto minmax(0, 1fr); }
     /* The links run down two columns, filled top to bottom. */
     .site-footer nav ul { display: block; columns: 2; column-gap: 2.5rem; }
     .site-footer nav li { break-inside: avoid; }
     .site-footer .disclaimer { border-left: 1px solid var(--line); padding-left: 2.5rem; }
-    .theme-setting { justify-content: flex-end; }
   }
 
   .prose-page h2 { margin-top: 1.75rem; font-size: 1.125rem; font-weight: 600; }
@@ -921,6 +942,22 @@
   .restore-pool summary { padding: 0.45rem 0; color: var(--accent); font-weight: 600; }
   .restore-list { max-height: 14rem; overflow-y: auto; }
   .restore-list thead th { position: sticky; top: 0; background: var(--surface); }
+  .restore-dialog:has(.run-table) { width: min(52rem, 100vw - 1.5rem); }
+  .run-table { font-size: 0.8125rem; }
+  .run-table td:not(.scope) { white-space: nowrap; }
+  .run-table tbody th::first-letter { text-transform: uppercase; }
+  .run-table .stopped { display: block; font-size: 0.75rem; color: var(--muted); }
+  @media (max-width: 799px) {
+    /* One block per run: when and what, then the figures on lines of their own. */
+    .run-table, .run-table tbody { display: block; }
+    .run-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .run-table tr { display: flex; flex-wrap: wrap; gap: 0.1rem 0.9rem; padding: 0.5rem 0; border-bottom: 1px solid var(--line); }
+    .run-table tbody :is(th, td) { padding: 0; border: 0; }
+    .run-table .scope { flex: 1 1 58%; font-weight: 600; }
+    .run-table .stopped { display: inline; margin-left: 0.4rem; }
+    .run-table td.none { display: none; }
+    .run-table td[data-label]::before { content: attr(data-label) ' ' / ''; color: var(--muted); }
+  }
   .history-usage { font-size: 0.75rem; line-height: 1.45; color: var(--muted); }
   .history-usage dl { display: flex; flex-wrap: wrap; column-gap: 1.25rem; }
   .history-usage dl div { display: flex; flex-wrap: wrap; column-gap: 0.4rem; }
@@ -952,6 +989,58 @@
   @container (min-width: 29rem) {
     .actions { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.4fr) minmax(0, 1.1fr); }
   }
+
+  /* No explanation pane to stay clear of. */
+  .nav-fit:has(.in-test) { max-width: 36rem; }
+  .actions.in-test { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .actions.in-test .btn:last-child { grid-column: 1 / -1; }
+  @container (min-width: 29rem) {
+    .actions.in-test { grid-template-columns: 1fr 1fr 1.6fr; }
+    .actions.in-test .btn:last-child { grid-column: auto; }
+  }
+  .nav-row[hidden] { display: none; }
+
+  /* Sample test */
+  :root[data-testing] .answers-link { display: none; }
+  .study-layout.in-test { max-width: 46rem; }
+  .review-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.25rem, 1fr)); gap: 0.5rem; margin-top: 1.25rem; }
+  .review-grid button { display: block; width: 100%; min-height: 2.75rem; padding: 0.35rem 0.6rem; border: 1px solid var(--line); border-radius: 0.5rem; text-align: left; font-family: var(--font-mono); font-size: 0.8125rem; line-height: 1.4; }
+  .review-grid button:hover { border-color: var(--accent); }
+  .review-grid button.open { border: 2px dashed var(--accent); background: var(--accent-soft); }
+  .review-state { display: block; font-size: 0.75rem; color: var(--muted); }
+  .review-grid .open .review-state { color: var(--ink); font-weight: 700; }
+
+  .exam-score { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.9rem; margin-top: 0.3rem; font-size: 1.6rem; }
+  .exam-verdict { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.05rem 0.7rem; border: 2px solid currentColor; border-radius: 0.5rem; letter-spacing: 0.06em; }
+  .passed .exam-verdict { color: var(--good); background: var(--good-soft); }
+  .failed .exam-verdict { color: var(--bad); background: var(--bad-soft); }
+  .exam-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+  .exam-note { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.75rem; margin-top: 0.6rem; }
+  .exam-note:empty { margin: 0; }
+  .exam-breakdown { margin-top: 0.5rem; }
+  .exam-breakdown li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.15rem 1rem; align-items: baseline; padding: 0.35rem 0; font-size: 0.9375rem; line-height: 1.35; }
+  .breakdown-score { font-family: var(--font-mono); font-size: 0.8125rem; white-space: nowrap; }
+  .breakdown-score strong { margin-right: 0.4rem; color: var(--bad); }
+  .breakdown-bar { grid-column: 1 / -1; height: 0.4rem; border-radius: 2px; background: var(--track); overflow: hidden; }
+  .breakdown-bar i { display: block; height: 100%; background: var(--good); }
+  .weak .breakdown-bar i { background: var(--bad); }
+
+  .report-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem; }
+  .report-item { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+  /* Direct children only: an open explanation has headings and lists of its own. */
+  .report-item > h4 { font-weight: 600; line-height: 1.45; }
+  .report-id { display: block; font-size: 0.875rem; font-weight: 400; }
+  .report-item > dl { display: grid; gap: 0.35rem; margin-top: 0.5rem; }
+  .report-item > dl > div { padding-left: 0.7rem; border-left: 3px solid var(--line); }
+  .report-item > dl > .right { border-color: var(--good); }
+  .report-item > dl > .wrong { border-color: var(--bad); border-left-style: dashed; }
+  .report-item > dl dt { display: flex; align-items: center; gap: 0.3rem; font-size: 0.8125rem; font-weight: 700; }
+  .right > dt { color: var(--good); }
+  .wrong > dt { color: var(--bad); }
+  .report-toggle { min-height: 2.25rem; margin-top: 0.6rem; padding: 0.25rem 0.7rem; font-size: 0.875rem; }
+  @media (pointer: coarse) { .report-toggle { min-height: 2.75rem; } }
+  .report-item .detail-grid { margin-top: 0.75rem; }
+  .study-missed { display: block; font-size: 0.75rem; }
 
   .icon {
     width: 1.1em;
@@ -989,3 +1078,26 @@
 .math-display .katex-display .katex-base { margin-block: 0.15em; }
 .card-formulas dt.math-display { margin-top: 0; }
 .card-formulas:has(.math-display) { row-gap: 0.7rem; }
+
+.print-only { display: none; }
+/* A sample test's report on paper: the score, the breakdown and the questions listed. */
+@media print {
+  .no-print { display: none; }
+  .print-only { display: block; }
+  :root:has(.exam-result) {
+    color-scheme: light !important;
+    --paper: #fff;
+    --surface: #fff;
+    print-color-adjust: exact;
+    main { max-width: none; padding: 0; }
+    main > header a, .rail-main > .run-status, .rail, .site-footer, .exam-actions, .exam-note, .report-toggle, .report-item .detail-grid { display: none; }
+    .rail-layout { display: block; }
+    .exam-result { font-size: 0.875rem; }
+    .exam-score { outline: none; }
+    .panel { padding: 0.5rem 0.75rem; }
+    .exam-breakdown { columns: 2; column-gap: 2rem; }
+    .exam-breakdown li, .report-item { break-inside: avoid; }
+    .report-item { padding: 0.6rem 0; }
+    .report-head { break-after: avoid; }
+  }
+}

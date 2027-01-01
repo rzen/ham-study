@@ -541,9 +541,9 @@ describe('wording', () => {
       general: flagged('E1A01'),
     });
     const lost = countDiscards(current, store({ extra: flagged('E1A01') }));
-    expect(lost).toEqual({ got: 2, followup: 1, runs: 1, started: 1 });
+    expect(lost).toEqual({ got: 2, followup: 1, runs: 1, log: 0, started: 1 });
     expect(discardText(lost)).toBe('2 Know it flags, 1 Need follow-up flag, 1 practice run and 1 earlier start date');
-    expect(discardText({ got: 3, followup: 0, runs: 0, started: 0 })).toBe('3 Know it flags');
+    expect(discardText({ got: 3, followup: 0, runs: 0, log: 0, started: 0 })).toBe('3 Know it flags');
     expect(discardText(countDiscards(current, current))).toBe('');
   });
 

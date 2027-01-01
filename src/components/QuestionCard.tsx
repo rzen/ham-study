@@ -1,6 +1,7 @@
 import type { RefObject } from 'preact';
 import type { Place } from '../lib/pool';
 import type { RevealPhase } from '../lib/reveal';
+import { LETTERS } from '../lib/scramble';
 import type { AnswerRecord, Mode, Question } from '../lib/types';
 import { FigureView } from './FigureView';
 import { Icon } from './Icons';
@@ -16,7 +17,9 @@ interface Props {
   delayed?: RevealPhase | undefined;
   /** committed answer in this run (practice) */
   committed?: AnswerRecord | undefined;
-  /** the pool's option indexes by displayed position (practice); pool order if unset */
+  /** sample test only: it is over, so show what was right */
+  judged?: boolean;
+  /** the pool's option indexes by displayed position (not in study); pool order if unset */
   order?: readonly number[] | undefined;
   /** the pool's index, not the displayed position */
   selected?: number | null;
@@ -25,14 +28,13 @@ interface Props {
   onCommit?: () => void;
 }
 
-const LETTERS = 'ABCD';
-
 export function QuestionCard(p: Props) {
   const { question: q, mode, committed } = p;
   const delayed = mode === 'study' ? p.delayed : undefined;
-  const reveal = mode === 'study' ? delayed !== 'waiting' : committed !== undefined;
-  const yours = mode === 'practice' ? committed?.choice : undefined;
-  const order = (mode === 'practice' && p.order) || q.answers.map((_, i) => i);
+  const judged = mode === 'exam' && !!p.judged;
+  const reveal = mode === 'study' ? delayed !== 'waiting' : committed !== undefined || judged;
+  const yours = judged ? (p.selected ?? undefined) : mode === 'practice' ? committed?.choice : undefined;
+  const order = (mode !== 'study' && p.order) || q.answers.map((_, i) => i);
 
   const stateOf = (i: number) =>
     reveal && i === q.correct ? 'correct' : yours === i ? 'wrong' : !reveal && p.selected === i ? 'selected' : '';
@@ -75,7 +77,7 @@ export function QuestionCard(p: Props) {
       )}
       {q.figure && <FigureView key={q.id} figure={q.figure} />}
 
-      {mode === 'study' ? (
+      {mode === 'study' || judged ? (
         <ol class={`mt-5 space-y-2.5 ${delayed ? 'delayed' : ''}`}>
           {order.map((i, position) => {
             // the highlight fades in on a layer of its own, leaving the text alone
@@ -109,14 +111,16 @@ export function QuestionCard(p: Props) {
           Commit answer
         </button>
       )}
-      <p role="status" aria-live="polite" class={`feedback ${committed ? (committed.correct ? 'good' : 'bad') : ''}`}>
-        {mode === 'practice' && committed && (
-          <>
-            <Icon name={committed.correct ? 'check' : 'cross'} />
-            {committed.correct ? 'Correct.' : `Incorrect. The answer is ${LETTERS[order.indexOf(q.correct)]}.`}
-          </>
-        )}
-      </p>
+      {mode !== 'exam' && (
+        <p role="status" aria-live="polite" class={`feedback ${committed ? (committed.correct ? 'good' : 'bad') : ''}`}>
+          {mode === 'practice' && committed && (
+            <>
+              <Icon name={committed.correct ? 'check' : 'cross'} />
+              {committed.correct ? 'Correct.' : `Incorrect. The answer is ${LETTERS[order.indexOf(q.correct)]}.`}
+            </>
+          )}
+        </p>
+      )}
     </article>
   );
 }

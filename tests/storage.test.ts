@@ -1,4 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { logRuns } from '../src/lib/runLog';
 import { addActive } from '../src/lib/runTimer';
 import * as S from '../src/lib/session';
 import { LEGACY_KEY, PARTS, UNREADABLE_KEY, loadStore, migrate, openSession, saveSession, splitSession, workKey, writeStore } from '../src/lib/storage';
@@ -16,6 +17,10 @@ const answer = (s: PoolSession, n: number) => S.commitAnswer(s, questions.find((
 const busy = (): PoolSession => {
   let s = answer(S.setMode(fresh(), 'practice', when(1)), 2);
   s = answer(S.advance(S.startRun(s, questions, all, when(3), () => 0.5), when(4)), 5);
+  s.runLog = [{
+    startedAt: when(1).toISOString(), endedAt: when(3).toISOString(), scope: 'Whole pool',
+    total: 3, worked: 1, answered: 1, correct: 1, activeMs: 9000, elapsedMs: 120_000, finished: false,
+  }];
   return S.setFlag(S.setFlag(s, 'E1B01', 'got', when(6)), 'E1A01', 'followup', when(7));
 };
 const store = (pools: Store['pools']): Store => ({ version: 1, pools });
@@ -33,7 +38,7 @@ describe('parts', () => {
     const fields = Object.fromEntries(PARTS.map((p) => [p, Object.keys(JSON.parse(texts[p]))]));
     expect(fields).toEqual({
       flags: ['flags', 'startedAt'],
-      practice: ['practice'],
+      practice: ['practice', 'runLog'],
       run: ['answers', 'filter', 'index', 'mode', 'order', 'queue', 'record', 'runAnswered', 'runId', 'scope', 'seed', 'timer', 'updatedAt'],
     });
     const held = PARTS.flatMap((p) => fields[p]!).filter((f) => f !== 'record');
@@ -74,6 +79,7 @@ describe('what a click writes', () => {
     ['a mode change: the run', (s) => S.setMode(s, 'study', when(9)), ['extra:run']],
     ['a new run: practice, then the run', (s) => S.startRun(s, questions, all, when(9)), ['extra:practice', 'extra:run']],
     ['reaching the end, with the times in the practice record: the run', (s) => S.advance(S.advance(s, when(9)), when(10)), ['extra:run']],
+    ['ending a run that goes in the run history: practice, then the run', (s) => logRuns(s, S.advance(S.advance(s, when(9)), when(10)), questions), ['extra:practice', 'extra:run']],
     ['active time, on leaving the page: the run', (s) => addActive(s, 5000), ['extra:run']],
     ['nothing: nothing', (s) => s, []],
   ])('%s', (_, change, expected) => {
@@ -117,7 +123,7 @@ describe('damage and interruption', () => {
     const m = memory();
     writeStore(m, store({ general: fresh(), extra: fresh() }));
     const before = contents(m);
-    m.quota = used(m) + 250;
+    m.quota = used(m) + 450;
     m.log = [];
     expect(writeStore(m, store({ extra: busy() }))).toBe(false);
     expect(m.log.length).toBeGreaterThan(0);

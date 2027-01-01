@@ -29,6 +29,8 @@ export function JumpControl({ session, questions, subelements, onJump }: JumpPro
   };
   useEffect(restore, [position, queue]);
 
+  // A submitted sample test is locked: nowhere to go.
+  if (session.exam?.submittedAt) return <p class="jump">Sample test complete</p>;
   if (!total) return <p class="jump">Run of 0 complete</p>;
 
   const submit = (input: HTMLInputElement) => {
@@ -42,11 +44,11 @@ export function JumpControl({ session, questions, subelements, onJump }: JumpPro
     onJump(result.index, true);
   };
 
-  const label = session.order === 'shuffled' ? 'Section, goes to the first in this run' : 'Section';
+  const label = session.order === 'shuffled' && !session.exam ? 'Section, goes to the first in this run' : 'Section';
 
   return (
     <div class="jump">
-      {atEnd && <span class="w-full">Run of {total} complete</span>}
+      {atEnd && <span class="w-full">{session.exam ? 'Reviewing your answers' : `Run of ${total} complete`}</span>}
       <label class="jump-position">
         Question{' '}
         <input

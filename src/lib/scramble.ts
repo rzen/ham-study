@@ -1,8 +1,11 @@
-// The order a practice run shows each question's options in. An order lists the
+// The order a practice run or a sample test shows each question's options in. An order lists the
 // pool's option indexes by displayed position; answers are always recorded and
 // judged by those indexes, never by position.
 import { shuffle, type Rng } from './run';
 import type { Question } from './types';
+
+/** by displayed position */
+export const LETTERS = 'ABCD';
 
 export const MAX_SEED = 0xffffffff;
 

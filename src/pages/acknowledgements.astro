@@ -49,9 +49,9 @@ const photos = Object.entries(photoCredits).map(([name, entry]) => ({
     </ul>
 
     <h2>Regulations</h2>
-    <p>47 CFR Part {rules.part} is from the Electronic Code of Federal Regulations (ecfr.gov). It is a work of the US government and in the public domain. The <a class="link" href={withBase('/rules/')}>local copy</a> is a snapshot as of {longDate(rules.asOf)}; the official current text is on <a class="link" href={`https://www.ecfr.gov/current/title-47/part-${rules.part}`} target="_blank" rel="noopener noreferrer">eCFR</a>.</p>
-    <p>From the same source, this site has single sections of other parts that its explanations cite:</p>
+    <p>The <a class="link" href={withBase('/rules/')}>FCC rules on this site</a> are from the <a class="link" href="https://www.ecfr.gov/current/title-47" target="_blank" rel="noopener noreferrer">Electronic Code of Federal Regulations</a> (eCFR), which has the official current text. They are a work of the US government and in the public domain. This site has a snapshot of:</p>
     <ul>
+      <li><a class="link" href={withBase('/rules/#part-97')}>47 CFR Part {rules.part}</a>, complete, as of {longDate(rules.asOf)}</li>
       {partialRules.map((p) => (
         <li>
           47 CFR Part {p.part} (selected sections), as of {longDate(p.asOf)}:{' '}

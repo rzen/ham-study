@@ -24,12 +24,14 @@ export function useRunDraft(current: RunSettings, run: unknown) {
   return { draft, setDraft, revert, dirty: !sameSettings(draft, current) };
 }
 
+const MODES: [Mode, string][] = [['study', 'Study'], ['practice', 'Practice'], ['exam', 'Sample test']];
+
 export function ModeSwitch({ mode, onChange }: { mode: Mode; onChange: (mode: Mode) => void }) {
   return (
-    <div class="segmented" role="group" aria-label="Mode">
-      {(['study', 'practice'] as const).map((m) => (
+    <div class="segmented modes" role="group" aria-label="Mode">
+      {MODES.map(([m, text]) => (
         <button key={m} type="button" aria-pressed={mode === m} onClick={() => onChange(m)}>
-          {m === 'study' ? 'Study' : 'Practice'}
+          {text}
         </button>
       ))}
     </div>
@@ -175,9 +177,17 @@ const SHORTCUTS: [string[], string][] = [
   [['J'], 'jump'],
 ];
 
-export const ShortcutList = () => (
+/** In a sample test nothing is committed, and nothing flagged. */
+const TEST_SHORTCUTS: typeof SHORTCUTS = [
+  [['1–4', 'A–D'], 'answer'],
+  [['N', '→', 'Enter'], 'next'],
+  [['←'], 'back'],
+  [['J'], 'jump'],
+];
+
+export const ShortcutList = ({ test = false }: { test?: boolean }) => (
   <dl class="shortcuts">
-    {SHORTCUTS.map(([keys, what]) => (
+    {(test ? TEST_SHORTCUTS : SHORTCUTS).map(([keys, what]) => (
       <div key={what}>
         <dt>{keys.map((k) => <kbd key={k}>{k}</kbd>)}</dt>
         <dd>{what}</dd>

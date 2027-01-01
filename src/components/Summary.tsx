@@ -2,7 +2,8 @@ import type { RefObject } from 'preact';
 import { practiceResult } from '../lib/history';
 import { averageText, formatDuration, runTimes } from '../lib/runTimer';
 import type { RunStats } from '../lib/stats';
-import type { PracticeRecord, RunTimer } from '../lib/types';
+import type { PracticeRecord, RunLogEntry, RunTimer } from '../lib/types';
+import { RunHistory } from './RunHistory';
 
 interface Props {
   stats: RunStats;
@@ -10,9 +11,11 @@ interface Props {
   practice: PracticeRecord | undefined;
   /** unset if the run ended before runs were timed */
   timer: RunTimer | undefined;
+  runLog: RunLogEntry[] | undefined;
   /** follow-ups available within the current scope */
   followups: number;
   headingRef: RefObject<HTMLHeadingElement | null>;
+  onStudyMissed: (run: RunLogEntry) => void;
   onRestart: () => void;
   onFollowups: () => void;
   onShowAll: () => void;
@@ -49,7 +52,8 @@ export function Summary(p: Props) {
       )}
       {!empty && times && (
         <p class="mt-3 text-sm text-muted tabular-nums">
-          Run time {formatDuration(times.elapsed)} (active {formatDuration(times.active)}), {averageText(times)} per question
+          Run time {formatDuration(times.active)} ({formatDuration(times.elapsed)} since start)
+          {times.average !== null && `, ${averageText(times)} per question`} · <RunHistory log={p.runLog} onStudyMissed={p.onStudyMissed} />
         </p>
       )}
       <div class="mt-5 flex flex-wrap gap-2">

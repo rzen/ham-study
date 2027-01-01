@@ -1,0 +1,77 @@
+---
+import data from '../data/review.json';
+import Base from '../layouts/Base.astro';
+import { longDate } from '../lib/pool';
+import { NEW_ISSUE_URL, REVIEW_AREAS, REVIEW_STATUSES, lastAdded, reportUrl, validateReview, type ReviewArea, type ReviewItem } from '../lib/review';
+import { withBase } from '../lib/url';
+
+const items = validateReview(data as ReviewItem[]);
+const groups = (Object.keys(REVIEW_AREAS) as ReviewArea[])
+  .map((area) => ({ area, title: REVIEW_AREAS[area], items: items.filter((i) => i.area === area) }))
+  .filter((g) => g.items.length);
+const external = { class: 'link', target: '_blank', rel: 'noopener noreferrer' };
+---
+
+<Base title="Known issues · Ham Study">
+  <a class="callsign hover:underline" href={withBase('/')}>&larr; Ham Study</a>
+  <h1 class="mt-3 text-2xl font-semibold tracking-tight">Known issues</h1>
+  <p class="mt-2 text-muted">The explanations, reference cards and glossary are study aids that have not been reviewed by a subject expert. This is what we already know is uncertain.</p>
+  <p class="mt-2 text-sm text-muted">{items.length} open {items.length === 1 ? 'item' : 'items'} · last updated {longDate(lastAdded(items))}</p>
+
+  <section class="panel help mt-4" aria-labelledby="help">
+    <h2 id="help" class="text-lg font-semibold">How to help</h2>
+    <p>If you hold a license or know the subject, checking one item and telling us is the most useful thing you can do. “Report on this” opens a GitHub issue with the title filled in (you need a GitHub account). Please include:</p>
+    <ul>
+      <li>the question id or the page,</li>
+      <li>what is wrong, or that it is right as it is,</li>
+      <li>a source we can check.</li>
+    </ul>
+    <p>Found something that is not on the list? <a {...external} href={NEW_ISSUE_URL}>Open an issue</a>. The <a class="link" href={withBase('/contribute/')}>Contribute page</a> says how to send a fix yourself.</p>
+  </section>
+
+  <nav class="groups" aria-label="Areas">
+    {groups.map((g) => (<a class="link" href={`#${g.area}`}>{g.title} <span class="count">{g.items.length}</span></a>))}
+  </nav>
+
+  {groups.map((g) => (
+    <section class="group" aria-labelledby={g.area}>
+      <h2 id={g.area} class="text-lg font-semibold">{g.title} <span class="count">{g.items.length}</span></h2>
+      <ul class="panel items">
+        {g.items.map((item) => (
+          <li id={item.id}>
+            <h3>{item.title}</h3>
+            <p>{item.detail}</p>
+            <p class="where">{item.where.map(({ label, href }) => (<a class="link" href={withBase(href)}>{label}</a>))}</p>
+            <p class="foot">
+              <span>{REVIEW_STATUSES[item.status]}</span>
+              <a {...external} href={reportUrl(item)}>Report on this<span class="sr-only">: {item.title} (opens GitHub)</span></a>
+            </p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>
+
+<style>
+  .help p, .help ul { margin-top: 0.5rem; }
+  .help ul { padding-left: 1.25rem; list-style: disc; }
+  .groups { display: flex; flex-wrap: wrap; gap: 0.15rem 1.1rem; margin-top: 1.25rem; }
+  .groups a { padding-block: 0.2rem; }
+  .count { font-family: var(--font-mono); font-size: 0.75rem; font-weight: 400; color: var(--muted); }
+  .group { margin-top: 1.5rem; }
+  .group h2 { scroll-margin-top: 1rem; }
+  .items { margin-top: 0.5rem; padding-block: 0; }
+  .items li { padding-block: 0.75rem; scroll-margin-top: 1rem; }
+  .items li + li { border-top: 1px solid var(--line); }
+  .items li:target { background: var(--accent-soft); box-shadow: 0 0 0 0.5rem var(--accent-soft); }
+  .items h3 { font-weight: 600; line-height: 1.4; }
+  .items p { margin-top: 0.25rem; line-height: 1.5; }
+  .where { display: flex; flex-wrap: wrap; gap: 0.1rem 0.9rem; font-size: 0.875rem; }
+  .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.1rem 1rem; font-size: 0.875rem; color: var(--muted); }
+  @media print {
+    .groups, .foot a { display: none; }
+    .items li { break-inside: avoid; }
+    .group h2 { break-after: avoid; }
+  }
+</style>

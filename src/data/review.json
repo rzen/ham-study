@@ -1,0 +1,356 @@
+[
+  {
+    "id": "winlink-rms",
+    "area": "explanations",
+    "title": "What the letters RMS stand for in Winlink",
+    "detail": "The explanation of G2E13 follows the question and expands RMS as “Remote Message Server”. Winlink itself is thought to say “Radio Mail Server”, which we have not confirmed.",
+    "where": [
+      { "label": "G2E13", "href": "/general/?q=G2E13" },
+      { "label": "RMS", "href": "/glossary/#rms" }
+    ],
+    "status": "needs-source",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "hand-held-exemption",
+    "area": "explanations",
+    "title": "The May 3, 2021 exemption for hand-held radios",
+    "detail": "The exam answer to E0A09 is that hand-held transceivers sold before May 3, 2021 are exempt from RF exposure evaluation. The explanation and the card repeat this, but we have not found the FCC text that says it.",
+    "where": [
+      { "label": "E0A09", "href": "/extra/?q=E0A09" },
+      { "label": "RF exposure card", "href": "/reference/rf-exposure-limits/" }
+    ],
+    "status": "needs-source",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "exam-wording",
+    "area": "explanations",
+    "title": "Explanations that qualify the exam’s own answer",
+    "detail": "These explanations say that the exam’s answer is a simplification, or that practice differs from it. A second opinion on each would help.",
+    "where": [
+      { "label": "G2E12", "href": "/general/?q=G2E12" },
+      { "label": "E2E07", "href": "/extra/?q=E2E07" },
+      { "label": "E3C12", "href": "/extra/?q=E3C12" },
+      { "label": "E4E14", "href": "/extra/?q=E4E14" },
+      { "label": "E6D11", "href": "/extra/?q=E6D11" },
+      { "label": "E6F09", "href": "/extra/?q=E6F09" },
+      { "label": "E8B08", "href": "/extra/?q=E8B08" }
+    ],
+    "status": "open",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "cards-without-sources",
+    "area": "cards",
+    "title": "Most reference cards do not name a source",
+    "detail": "Most of the cards, such as the two linked here, list no source for their facts. A source for any card is welcome, above all for numbers that do not come from an exam question.",
+    "where": [
+      { "label": "Coax and connectors", "href": "/reference/coax-and-connectors/" },
+      { "label": "Special-purpose antennas", "href": "/reference/special-purpose-antennas/" },
+      { "label": "All cards", "href": "/reference/" }
+    ],
+    "status": "needs-source",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "digital-mode-widths",
+    "area": "cards",
+    "title": "Signal widths of VARA, PACTOR IV, MFSK16 and MT63",
+    "detail": "The card gives VARA on HF as 0.5 to 2.75 kHz, PACTOR IV as 2.4 kHz, MFSK16 as 300 Hz and MT63 as 0.5, 1 or 2 kHz. Its only listed source covers the WSJT-X modes, not these.",
+    "where": [
+      { "label": "Digital modes compared", "href": "/reference/digital-mode-comparison/" }
+    ],
+    "status": "needs-source",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "sos-entry",
+    "area": "cards",
+    "title": "The SOS row on the codes card and chart",
+    "detail": "It reads “Distress; for real emergencies only”. We have not matched that wording to any of the sources the card lists.",
+    "where": [
+      { "label": "Prosigns and codes", "href": "/reference/cw-codes-and-phonetics/" },
+      { "label": "Codes wall chart", "href": "/charts/codes/" }
+    ],
+    "status": "needs-source",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "screwdriver-drawing",
+    "area": "cards",
+    "title": "The drawing of the screwdriver antenna is schematic",
+    "detail": "It shows the idea of a motor moving a coil past contacts at the top of a tube, not how a real antenna is built, and it is not to scale. Someone who owns one could say whether it misleads.",
+    "where": [
+      { "label": "Special-purpose antennas", "href": "/reference/special-purpose-antennas/" }
+    ],
+    "status": "open",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "near-equivalent-photos",
+    "area": "cards",
+    "title": "Two photographs show a near equivalent",
+    "detail": "The ground rod photo shows a cross-shaped stake with green and yellow wire, as used in Europe, not the round rod usual in the US. The SO-239 photo shows a double-socket adapter, not a chassis socket. Better freely licensed photos are welcome.",
+    "where": [
+      { "label": "Grounding and surge", "href": "/reference/grounding-and-surge/" },
+      { "label": "Coax and connectors", "href": "/reference/coax-and-connectors/" }
+    ],
+    "status": "open",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "expansions-unchecked",
+    "area": "glossary",
+    "title": "Most expansions have not been checked against a source",
+    "detail": "The glossary says what the letters of each abbreviation stand for. Only a minority were looked up, mostly in search results and not in the original document.",
+    "where": [
+      { "label": "Glossary", "href": "/glossary/" }
+    ],
+    "status": "needs-source",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "eirp-wording",
+    "area": "glossary",
+    "title": "EIRP is spelled out in several ways",
+    "detail": "The glossary and the explanation of E1A07 have the FCC’s “equivalent isotropically radiated power”; the Extra exam frequencies chart has “equivalent isotropic radiated power”. The exam questions themselves use both “equivalent isotropic” (E1A07, E1A09) and “effective isotropic” (E9A07).",
+    "where": [
+      { "label": "EIRP", "href": "/glossary/#eirp" },
+      { "label": "E1A07", "href": "/extra/?q=E1A07" },
+      { "label": "E1A09", "href": "/extra/?q=E1A09" },
+      { "label": "E9A07", "href": "/extra/?q=E9A07" },
+      { "label": "Extra exam frequencies", "href": "/charts/extra/" },
+      { "label": "§ 97.313(f)", "href": "/rules/97.313/#p-f" }
+    ],
+    "status": "open",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "disputed-expansions",
+    "area": "glossary",
+    "title": "C4FM, AMTOR, BNC, HEO and NOTAM",
+    "detail": "C4FM is given as “compatible” or “continuous” 4-level FM; AMTOR as “teleprinting” or “telex”; HEO as “highly elliptical”, “high elliptical” or “high Earth” orbit. Whose names BNC honors is disputed, and the FAA has changed the meaning of NOTAM twice since 2021.",
+    "where": [
+      { "label": "C4FM", "href": "/glossary/#c4fm" },
+      { "label": "AMTOR", "href": "/glossary/#amtor" },
+      { "label": "BNC", "href": "/glossary/#bnc" },
+      { "label": "HEO", "href": "/glossary/#heo" },
+      { "label": "NOTAM", "href": "/glossary/#notam" }
+    ],
+    "status": "disputed",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "mode-names",
+    "area": "glossary",
+    "title": "Names of the weak-signal modes, MFSK32, VIS and VOX",
+    "detail": "We read FT4 and FT8 as “Franke-Taylor design” and JT65 and JT9 as “Joe Taylor”, each with its number of tones. MFSK32 is described as 16 tones at 31.25 baud, not 32 tones. The wording for VIS and VOX also varies.",
+    "where": [
+      { "label": "FT4", "href": "/glossary/#ft4" },
+      { "label": "FT8", "href": "/glossary/#ft8" },
+      { "label": "JT65", "href": "/glossary/#jt65" },
+      { "label": "JT9", "href": "/glossary/#jt9" },
+      { "label": "MFSK32", "href": "/glossary/#mfsk32" },
+      { "label": "VIS", "href": "/glossary/#vis" },
+      { "label": "VOX", "href": "/glossary/#vox" }
+    ],
+    "status": "needs-source",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "s-parameter-names",
+    "area": "glossary",
+    "title": "How the S-parameters are spelled out",
+    "detail": "S11, S12, S21 and S22 are expanded as “Scattering parameter, port 2 from port 1” and so on. That is our own wording for the two digits, not a quotation.",
+    "where": [
+      { "label": "S11", "href": "/glossary/#s11" },
+      { "label": "S12", "href": "/glossary/#s12" },
+      { "label": "S21", "href": "/glossary/#s21" },
+      { "label": "S22", "href": "/glossary/#s22" }
+    ],
+    "status": "needs-source",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "no-expansion",
+    "area": "glossary",
+    "title": "Entries without an expansion",
+    "detail": "These say what the thing is, but not what the letters stand for, either because we found no reliable source or because they may stand for nothing.",
+    "where": [
+      { "label": "PRB-1", "href": "/glossary/#prb-1" },
+      { "label": "PACTOR", "href": "/glossary/#pactor" },
+      { "label": "Q65", "href": "/glossary/#q65" },
+      { "label": "FST4", "href": "/glossary/#fst4" },
+      { "label": "MT63", "href": "/glossary/#mt63" },
+      { "label": "VARA", "href": "/glossary/#vara" },
+      { "label": "RG-58", "href": "/glossary/#rg-58" },
+      { "label": "RG-213", "href": "/glossary/#rg-213" },
+      { "label": "PL-259", "href": "/glossary/#pl-259" },
+      { "label": "AG", "href": "/glossary/#ag" }
+    ],
+    "status": "needs-source",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "terms-without-entry",
+    "area": "glossary",
+    "title": "Four terms have no entry yet",
+    "detail": "FIGS and LTRS (the Baudot shift characters), RRR (a wrong answer, “Repeat Request Rate”) and TO-220 (a transistor package) appear in one question each and are not in the glossary.",
+    "where": [
+      { "label": "E8D10", "href": "/extra/?q=E8D10" },
+      { "label": "E8D08", "href": "/extra/?q=E8D08" },
+      { "label": "E6E09", "href": "/extra/?q=E6E09" }
+    ],
+    "status": "open",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "g1d04-citation",
+    "area": "rules-data",
+    "title": "The rule cited for G1D04",
+    "detail": "The question data cites “97.509(3)(i)(c)”, which does not exist. We read it as § 97.509(b)(3)(i), the license a Technician examiner needs, and § 97.509(c), observing the exam. This is the least certain of our readings.",
+    "where": [
+      { "label": "G1D04", "href": "/general/?q=G1D04" },
+      { "label": "§ 97.509(b)(3)(i)", "href": "/rules/97.509/#p-b-3-i" },
+      { "label": "§ 97.509(c)", "href": "/rules/97.509/#p-c" }
+    ],
+    "status": "open",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "misprinted-citations",
+    "area": "rules-data",
+    "title": "Five more citations corrected by hand",
+    "detail": "The question data has citations that do not exist as written. We read 97.21(a)(b) as 97.21(b), 97.111(5)(b) as 97.111(b)(5), 97.113(5)(b) as 97.113(b), and the two that start 1.1307(1)(b) as 1.1307(b).",
+    "where": [
+      { "label": "T1C09", "href": "/technician/?q=T1C09" },
+      { "label": "T1D09", "href": "/technician/?q=T1D09" },
+      { "label": "G1B05", "href": "/general/?q=G1B05" },
+      { "label": "G0A06", "href": "/general/?q=G0A06" },
+      { "label": "G0A12", "href": "/general/?q=G0A12" }
+    ],
+    "status": "open",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "quoted-paragraphs",
+    "area": "rules-data",
+    "title": "Which paragraph eight explanations quote",
+    "detail": "Each quotes one paragraph we picked from a longer section: 1.1310(a), (d)(4) or (e)(1), 1.931(b)(2), 1.949(a) or 15.5(b). Is it the right one? The list in 1.931(b)(2), for one, does not mention experiments, which is the exam’s answer to E1F06.",
+    "where": [
+      { "label": "E0A03", "href": "/extra/?q=E0A03" },
+      { "label": "E0A06", "href": "/extra/?q=E0A06" },
+      { "label": "E0A08", "href": "/extra/?q=E0A08" },
+      { "label": "E1F06", "href": "/extra/?q=E1F06" },
+      { "label": "G0A04", "href": "/general/?q=G0A04" },
+      { "label": "T0C02", "href": "/technician/?q=T0C02" },
+      { "label": "T1C07", "href": "/technician/?q=T1C07" },
+      { "label": "T7B08", "href": "/technician/?q=T7B08" }
+    ],
+    "status": "open",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "typed-formulas",
+    "area": "rules-data",
+    "title": "Two formulas in § 1.1307(b)(3) were typed by hand",
+    "detail": "In the official text they are pictures. Please compare ours with the printed formulas, which are linked under each.",
+    "where": [
+      { "label": "§ 1.1307(b)(3)(i)(B)", "href": "/rules/1.1307/#p-b-3-i-B" },
+      { "label": "§ 1.1307(b)(3)(ii)(B)", "href": "/rules/1.1307/#p-b-3-ii-B" }
+    ],
+    "status": "open",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "pending-amendments",
+    "area": "rules-data",
+    "title": "Published amendments that are not in force yet",
+    "detail": "The FCC has published changes to §§ 1.1307, 1.949, 15.5 and 97.13 and delayed them indefinitely. Our copy has the text now in force and must be updated when they take effect. The change to § 1.1307(b)(5) touches the paragraph quoted for E0A04.",
+    "where": [
+      { "label": "§ 1.1307(b)(5)", "href": "/rules/1.1307/#p-b-5-i" },
+      { "label": "§ 1.949", "href": "/rules/1.949/" },
+      { "label": "§ 15.5", "href": "/rules/15.5/" },
+      { "label": "§ 97.13", "href": "/rules/97.13/" },
+      { "label": "E0A04", "href": "/extra/?q=E0A04" }
+    ],
+    "status": "open",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "utc-name",
+    "area": "charts",
+    "title": "Two names for the UTC that must be notified",
+    "detail": "§ 97.303(g)(2) says Utilities Telecom Council; the exam questions say Utilities Technology Council, reported to be its name today. The band maps use the first, the Extra exam frequencies chart the second, and the explanation of E1C07 mentions both.",
+    "where": [
+      { "label": "Band map", "href": "/charts/bands/" },
+      { "label": "Extra exam frequencies", "href": "/charts/extra/" },
+      { "label": "E1C03", "href": "/extra/?q=E1C03" },
+      { "label": "E1C07", "href": "/extra/?q=E1C07" },
+      { "label": "UTC", "href": "/glossary/#utc" },
+      { "label": "§ 97.303(g)(2)", "href": "/rules/97.303/#p-g-2" }
+    ],
+    "status": "needs-source",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "space-station-bands",
+    "area": "charts",
+    "title": "HF bands with space station frequencies",
+    "detail": "The exam’s answer to E1D07 is 40, 20, 15 and 10 meters. § 97.207(c) also lists 17 and 12 meters, and only parts of 40 and 20. The Extra chart gives the exam’s answer and notes the two extra bands; tell us if that could mislead.",
+    "where": [
+      { "label": "Extra exam frequencies", "href": "/charts/extra/" },
+      { "label": "E1D07", "href": "/extra/?q=E1D07" },
+      { "label": "§ 97.207(c)", "href": "/rules/97.207/#p-c" }
+    ],
+    "status": "open",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "upgrade-fee",
+    "area": "site",
+    "title": "Whether an upgrade stays free of the FCC fee",
+    "detail": "The licensing page says, citing ARRL, that upgrades are free of the FCC application fee. A new fee schedule takes effect on January 27, 2027, with one line for “New license, modification”, and we have not confirmed that upgrades stay free under it.",
+    "where": [
+      { "label": "Licensing basics", "href": "/licensing/" }
+    ],
+    "status": "needs-source",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "browsers-untested",
+    "area": "site",
+    "title": "Safari, Firefox, phones and screen readers",
+    "detail": "The site has been tested only in Chrome on a computer. Least certain elsewhere: moving progress saved by an older version, compressed restore points, the run timer and printing the glossary.",
+    "where": [
+      { "label": "Study page", "href": "/technician/" },
+      { "label": "Glossary", "href": "/glossary/" }
+    ],
+    "status": "untested",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "safari-storage",
+    "area": "site",
+    "title": "Safari may erase saved progress",
+    "detail": "Safari can delete what a site has stored after seven days of use without a visit to that site, and your progress and history are stored that way. We have not tested it. Until then, use Save on the study page to keep a copy in a file.",
+    "where": [
+      { "label": "Study page", "href": "/technician/" }
+    ],
+    "status": "untested",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "general-pool-expiry",
+    "area": "site",
+    "title": "The General question pool expires on June 30, 2027",
+    "detail": "Exams after that date use a new pool, which this site does not have yet.",
+    "where": [
+      { "label": "General", "href": "/general/" },
+      { "label": "Licensing basics", "href": "/licensing/" }
+    ],
+    "status": "open",
+    "added": "2027-01-01"
+  }
+]

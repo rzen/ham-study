@@ -1,6 +1,7 @@
+import { MAX_RUN_LOG } from './runLog';
 import { MAX_SEED } from './scramble';
 import { MAX_PRACTICE_RECORDS } from './session';
-import { POOL_IDS, type PoolSession, type PracticeRecord, type RunTimer, type Store } from './types';
+import { POOL_IDS, type ExamRun, type PoolSession, type PracticeRecord, type RunLogEntry, type RunTimer, type Store } from './types';
 
 export const APP_ID = 'ham-study';
 export const MAX_IMPORT_BYTES = 5_000_000;
@@ -47,7 +48,8 @@ function practice(v: unknown, name: string): PracticeRecord[] {
     const at = `${name}[${i}]`;
     const r = obj(entry, at);
     const total = int(r.total, 1, MAX_COUNT, `${at}.total`);
-    const answered = int(r.answered, 1, total, `${at}.answered`);
+    // A sample test may be submitted without an answer.
+    const answered = int(r.answered, r.toPass === undefined ? 1 : 0, total, `${at}.answered`);
     return {
       runId: int(r.runId, 0, MAX_COUNT, `${at}.runId`),
       startedAt: time(r.startedAt, `${at}.startedAt`),
@@ -55,10 +57,36 @@ function practice(v: unknown, name: string): PracticeRecord[] {
       answered,
       correct: int(r.correct, 0, answered, `${at}.correct`),
       total,
+      ...(r.toPass === undefined ? {} : { toPass: int(r.toPass, 1, MAX_COUNT, `${at}.toPass`) }),
       order: oneOf(r.order, ['sequential', 'shuffled'], `${at}.order`),
       scope: str(r.scope, `${at}.scope`),
       ...(r.elapsedMs === undefined ? {} : { elapsedMs: duration(r.elapsedMs, `${at}.elapsedMs`) }),
       ...(r.activeMs === undefined ? {} : { activeMs: duration(r.activeMs, `${at}.activeMs`) }),
+    };
+  });
+}
+
+function runLog(v: unknown, name: string): RunLogEntry[] {
+  if (!Array.isArray(v)) fail(`${name} must be a list`);
+  return (v as unknown[]).slice(-MAX_RUN_LOG).map((entry, i) => {
+    const at = `${name}[${i}]`;
+    const r = obj(entry, at);
+    const total = int(r.total, 1, MAX_COUNT, `${at}.total`);
+    const worked = int(r.worked, 1, total, `${at}.worked`);
+    const answered = int(r.answered, 0, worked, `${at}.answered`);
+    return {
+      startedAt: time(r.startedAt, `${at}.startedAt`),
+      endedAt: time(r.endedAt, `${at}.endedAt`),
+      scope: str(r.scope, `${at}.scope`),
+      total,
+      worked,
+      answered,
+      correct: int(r.correct, 0, answered, `${at}.correct`),
+      activeMs: duration(r.activeMs, `${at}.activeMs`),
+      elapsedMs: duration(r.elapsedMs, `${at}.elapsedMs`),
+      finished: typeof r.finished === 'boolean' ? r.finished : fail(`${at}.finished must be true or false`),
+      ...(r.toPass === undefined ? {} : { toPass: int(r.toPass, 1, MAX_COUNT, `${at}.toPass`) }),
+      ...(r.missed === undefined ? {} : { missed: strings(r.missed, `${at}.missed`) }),
     };
   });
 }
@@ -73,11 +101,28 @@ function timer(v: unknown, name: string): RunTimer {
   };
 }
 
+function exam(v: unknown, name: string): ExamRun {
+  const e = obj(v, name);
+  return {
+    toPass: int(e.toPass, 1, MAX_COUNT, `${name}.toPass`),
+    choices: Object.fromEntries(
+      Object.entries(obj(e.choices, `${name}.choices`))
+        .filter(([id]) => id !== '__proto__')
+        .map(([id, c]) => [id, int(c, 0, 3, `${name}.choices.${id}`)]),
+    ),
+    ...(e.submittedAt === undefined ? {} : { submittedAt: time(e.submittedAt, `${name}.submittedAt`) }),
+  };
+}
+
 function session(v: unknown, name: string): PoolSession {
   const s = obj(v, name);
   const queue = strings(s.queue, `${name}.queue`);
+  const mode = oneOf(s.mode, ['study', 'practice', 'exam'], `${name}.mode`);
+  if ((mode === 'exam') !== (s.exam !== undefined)) fail(`${name}.exam does not go with its mode`);
   return {
-    mode: oneOf(s.mode, ['study', 'practice'], `${name}.mode`),
+    mode,
+    ...(s.exam === undefined ? {} : { exam: exam(s.exam, `${name}.exam`) }),
+    ...(s.title === undefined ? {} : { title: str(s.title, `${name}.title`) }),
     order: oneOf(s.order, ['sequential', 'shuffled'], `${name}.order`),
     scope: s.scope === null ? null : strings(s.scope, `${name}.scope`),
     filter: oneOf(s.filter, ['all', 'exclude-got', 'followup'], `${name}.filter`),
@@ -93,12 +138,13 @@ function session(v: unknown, name: string): PoolSession {
       correct: typeof a.correct === 'boolean' ? a.correct : fail(`${n}.correct must be true or false`),
       at: str(a.at, `${n}.at`),
     })),
-    // The next five are absent in files saved by earlier versions.
+    // The next six are absent in files saved by earlier versions.
     ...(s.startedAt === undefined ? {} : { startedAt: time(s.startedAt, `${name}.startedAt`) }),
     runId: s.runId === undefined ? 0 : int(s.runId, 0, MAX_COUNT, `${name}.runId`),
     ...(s.seed === undefined ? {} : { seed: int(s.seed, 0, MAX_SEED, `${name}.seed`) }),
     ...(s.timer === undefined ? {} : { timer: timer(s.timer, `${name}.timer`) }),
     practice: s.practice === undefined ? [] : practice(s.practice, `${name}.practice`),
+    ...(s.runLog === undefined ? {} : { runLog: runLog(s.runLog, `${name}.runLog`) }),
     updatedAt: str(s.updatedAt, `${name}.updatedAt`),
   };
 }

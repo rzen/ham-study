@@ -91,4 +91,12 @@ export function formatDuration(ms: number): string {
   return hours ? `${hours}:${two(minutes)}:${two(seconds)}` : `${minutes}:${two(seconds)}`;
 }
 
+/** "9 minutes 10 seconds", "1 hour 1 second", "4 days 14 hours" */
+export function spokenDuration(ms: number): string {
+  const s = Math.max(0, Math.floor(ms / 1000));
+  const parts: [number, string][] = [[Math.floor(s / 86_400), 'day'], [Math.floor(s / 3600) % 24, 'hour']];
+  if (s < 86_400) parts.push([Math.floor(s / 60) % 60, 'minute'], [s % 60, 'second']);
+  return parts.flatMap(([n, unit]) => (n ? [`${n} ${unit}${n === 1 ? '' : 's'}`] : [])).join(' ') || '0 seconds';
+}
+
 export const averageText = ({ average }: RunTimes) => (average === null ? '–' : formatDuration(average));

@@ -1,12 +1,13 @@
 import type { ReferenceLayout } from '../lib/referenceLayout';
 import type { ElementTally, RunStats, Tally } from '../lib/stats';
-import type { Mode, PoolSession, Question, RunSettings, Subelement } from '../lib/types';
+import type { Mode, PoolSession, Question, RunLogEntry, RunSettings, Subelement } from '../lib/types';
+import { takingTest } from '../lib/exam';
 import { JumpControl, type JumpProps } from './JumpControl';
 import { FilterField, ModeSwitch, OrderField, ProgressChart, ReferenceLayoutSwitch, ScopeField, ShortcutList, useRunDraft } from './options';
+import { RunHistory } from './RunHistory';
 import { RunTime } from './RunTime';
 import { SessionButtons, type SessionProps } from './SessionTools';
 import { StudyHistory } from './StudyHistory';
-import { ThemeToggle } from './ThemeToggle';
 import type { RunClock } from './useRunTimer';
 
 interface Props extends SessionProps {
@@ -22,6 +23,7 @@ interface Props extends SessionProps {
   referenceLayout: ReferenceLayout;
   onReferenceLayout: (layout: ReferenceLayout) => void;
   onStart: (settings: RunSettings) => void;
+  onStudyMissed: (run: RunLogEntry) => void;
   onJump: JumpProps['onJump'];
 }
 
@@ -41,6 +43,7 @@ function releasePointerFocus(e: MouseEvent) {
 
 export function Rail(p: Props) {
   const { session, stats } = p;
+  const testing = takingTest(session);
   const { draft, setDraft, revert, dirty } = useRunDraft(session, session.queue);
   return (
     <aside class="rail" aria-label="Options" data-options onClick={releasePointerFocus}>
@@ -51,7 +54,10 @@ export function Rail(p: Props) {
           <ModeSwitch mode={session.mode} onChange={p.onMode} />
         </section>
         <section>
-          <h3 class="callsign">Progress</h3>
+          <div class="rail-head">
+            <h3 class="callsign">Progress</h3>
+            <RunHistory log={session.runLog} onStudyMissed={p.onStudyMissed} />
+          </div>
           <div class="progress-line">
             <JumpControl session={session} questions={p.questions} subelements={p.subelements} onJump={p.onJump} />
           </div>
@@ -63,14 +69,31 @@ export function Rail(p: Props) {
               Answered {stats.answered} · Correct {stats.correct} · {stats.percent === null ? '—' : `${stats.percent}%`}
             </p>
           )}
+          {testing && <p class="progress-line">Answered {Object.keys(session.exam!.choices).length} of {session.queue.length}</p>}
         </section>
-        <OrderField draft={draft} onChange={setDraft} />
-        <FilterField draft={draft} onChange={setDraft} />
+        {!session.exam && (
+          <>
+            <OrderField draft={draft} onChange={setDraft} />
+            <FilterField draft={draft} onChange={setDraft} />
+          </>
+        )}
       </div>
       <div class="rail-col rail-b">
-        <ScopeField draft={draft} onChange={setDraft} subelements={p.subelements} questions={p.questions} />
+        {session.exam ? (
+          <p class="text-muted">Order, filter and scope do not apply to a sample test: it has one question from each group of the pool.</p>
+        ) : (
+          <ScopeField draft={draft} onChange={setDraft} subelements={p.subelements} questions={p.questions} />
+        )}
       </div>
-      {dirty && (
+      {!dirty && session.title !== undefined && (
+        <div class="pending">
+          <p>This run: {session.title}</p>
+          <div class="mt-1.5">
+            <button type="button" class="btn" onClick={() => p.onStart(draft)}>Start a run with the options above</button>
+          </div>
+        </div>
+      )}
+      {dirty && !session.exam && (
         <div class="pending">
           <p role="status">Changes apply to a new run.</p>
           <div class="mt-1.5 flex flex-wrap gap-2">
@@ -82,20 +105,20 @@ export function Rail(p: Props) {
       <div class="rail-col rail-c">
         <section>
           <h3 class="callsign">Session</h3>
-          <SessionButtons poolId={p.poolId} storage={p.storage} getStore={p.getStore} onLoad={p.onLoad} tidy={p.tidy} onReset={p.onReset} />
+          <SessionButtons poolId={p.poolId} storage={p.storage} getStore={p.getStore} onLoad={p.onLoad} tidy={p.tidy} onReset={p.onReset} askRef={p.askRef} />
         </section>
-        <section class="theme-row">
-          <h3 class="callsign">Reference</h3>
-          <ReferenceLayoutSwitch layout={p.referenceLayout} onChange={p.onReferenceLayout} />
-        </section>
-        <section class="theme-row">
-          <h3 class="callsign">Theme</h3>
-          <ThemeToggle />
-        </section>
-        <section>
-          <h3 class="callsign">Keyboard</h3>
-          <ShortcutList />
-        </section>
+        {!session.exam && (
+          <section class="theme-row">
+            <h3 class="callsign">Reference</h3>
+            <ReferenceLayoutSwitch layout={p.referenceLayout} onChange={p.onReferenceLayout} />
+          </section>
+        )}
+        {(!session.exam || testing) && (
+          <section>
+            <h3 class="callsign">Keyboard</h3>
+            <ShortcutList test={testing} />
+          </section>
+        )}
       </div>
     </aside>
   );

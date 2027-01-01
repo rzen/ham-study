@@ -8,7 +8,7 @@ points and, through them, the blobs in use.
 | Key | Value | Content-addressed |
 |---|---|---|
 | `ham-study:work:<pool>:flags` | `{ flags, startedAt? }` | no |
-| `ham-study:work:<pool>:practice` | `{ practice }`: earlier runs' records | no |
+| `ham-study:work:<pool>:practice` | `{ practice, runLog? }`: earlier runs' records, and the run history | no |
 | `ham-study:work:<pool>:run` | the run in progress, see below | no |
 | `ham-study:cas:<hash>` | one part, as it was at some restore point | yes |
 | `ham-study:meta` | `{ v: 1, history: [...] }`, newest first | no |
@@ -27,15 +27,38 @@ nowhere else.
 Each field of `PoolSession` is in one part (`splitSession` and `joinParts`):
 
 - **flags**: `flags`, `startedAt`
-- **practice**: `practice`, except the record of the run in progress
-- **run**: `mode`, `order`, `scope`, `filter`, `queue`, `index`, `runAnswered`,
+- **practice**: `runLog`, and `practice` except the record of the run in progress
+- **run**: `mode`, `exam`, `title`, `order`, `scope`, `filter`, `queue`, `index`, `runAnswered`,
   `answers`, `runId`, `seed`, `timer`, `updatedAt`, and as `record` the practice record of the
   run in progress (`recordAt` is its place in the list, if it is not the last)
 
 So a flag writes only `flags`; Next, Back, an answer or a change of mode writes only
-`run`; starting a new run moves the record over and writes `practice`, then `run`. The
+`run`; starting a new run moves the record over and writes `practice`, then `run`, and so does
+reaching the end of one, for the run history. The
 first answer of all also writes `flags`, for `startedAt`. `updatedAt` is when the run
 last changed: setting a flag leaves it alone.
+
+### A sample test, and a run of picked questions
+
+With `mode: 'exam'` the run is a sample test, and has `exam` (`ExamRun` in `types.ts`, rules in
+`exam.ts`): `{ toPass, choices, submittedAt? }`. Neither comes without the other.
+
+- `queue` is the sample: one question from each group, in pool order. `seed` orders the options,
+  as in practice.
+- `order`, `scope` and `filter` are left from the run before. They do not apply to the test, and
+  are used again by the run after it.
+- `choices` has the answers, as pool option indexes. Until the test is submitted they are nowhere
+  else: `answers`, `runAnswered` and the practice records do not change, so nothing shows a result.
+  Each answer writes only `run` (the first of all also `flags`, for `startedAt`).
+- `index` equal to the queue's length is the review before submitting. It is not the end of the
+  run: the timer goes on.
+- Submitting sets `submittedAt`, writes the choices to `answers` and `runAnswered`, makes the
+  practice record (with `toPass`, and the scope "Sample test"), sets `worked` to the whole queue and ends the timer. After
+  that nothing in the run changes. The result is worked out from `exam` when shown, until another
+  run replaces this one.
+
+`title` names a run whose questions were picked instead of chosen by the run settings, such as
+"Missed in sample test (8)". Its questions are only in `queue`, and a restart uses them again.
 
 ### The run's timer
 
@@ -47,7 +70,7 @@ last changed: setting a flag leaves it alone.
   (`IDLE_LIMIT_MS`; a key, pointer, touch or scroll). After an idle stretch, the time up to
   the last input plus those 2 minutes counts, and counting resumes at the next input.
 - `worked`: the questions worked through since `startedAt`, each once: answered in practice
-  mode, or passed with Next in study mode. The average is active time divided by their number.
+  mode or a sample test, or passed with Next in study mode. The average is active time divided by their number.
 - `endedAt`: set while the run is at its end, where both times stand still. Going back
   from there removes it, and elapsed time is again from `startedAt`.
 
@@ -59,6 +82,25 @@ front counts, so several tabs do not count twice.
 
 At the end of a run that has a practice record, the record gets `elapsedMs` and `activeMs`.
 A further answer in the same run removes them until the end is reached again.
+
+### The run history
+
+`runLog` has one entry for each run that has ended (`RunLogEntry` in `types.ts`, rules in
+`runLog.ts`), oldest first, the newest 200: `startedAt`, `endedAt`, `scope` (a label made at that
+moment), `total`, `worked`, `answered`, `correct`, `activeMs`, `elapsedMs` and `finished`. The mode
+follows from `answered` and `worked`, except that an entry with `toPass` is a sample test. Once
+submitted, that has `missed` too: the ids of the questions missed or not answered, to study them later.
+One abandoned has no `missed`, and `answered` 0, since it was never judged.
+
+- It is written when a run reaches its end, or is replaced by another run before that
+  (`finished: false`), and at no other time. A run with no question worked is left out.
+- `startedAt` identifies the run, also across browsers, where `runId` does not. A run reopened
+  with Back and ended again replaces its entry. If it is replaced instead, with nothing more
+  worked, the entry stays as it was.
+- Merge keeps the entries of both, and of the same run the one that ended later.
+- Reset erases it with the rest of the pool's progress; the restore point has it.
+
+The times in a practice record are older than this, and stay as they are.
 
 All of this is optional. A run stored without a timer is timed from when the study page
 opens it; one stored at its end stays without. Comparing two sessions to see whether there
@@ -155,7 +197,7 @@ it, and the two are merged as in Restore. An old entry that cannot be read is ke
 ## Session files
 
 The file format is separate from the layout above: `{ app, exportedAt, version: 1, pools }`
-with whole sessions. Fields added since, such as `timer`, are optional. Restore accepts every shape any version of the site has written. One
+with whole sessions. Fields added since, such as `timer`, `runLog`, `exam` and `title`, are optional. Restore accepts every shape any version of the site has written. One
 file of each is in `tests/fixtures/sessions/`, and `tests/oldSessions.test.ts` restores,
 merges and migrates them all. When the format gains a field, add a fixture of the shape
 before it.

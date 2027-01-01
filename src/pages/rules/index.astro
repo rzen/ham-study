@@ -3,6 +3,7 @@ import { withBase } from '../../lib/url';
 import { partialRules, rules } from '../../data';
 import Base from '../../layouts/Base.astro';
 import { sectionHref } from '../../lib/cite';
+import { longDate } from '../../lib/pool';
 import type { Rules } from '../../lib/rules';
 
 const appendices = rules.sections.filter((s) => !s.subpart);
@@ -12,10 +13,10 @@ const inSubpart = (part: Rules, id: string) => part.sections.filter((s) => s.sub
 <Base title="FCC rules · Ham Study">
   <a class="callsign hover:underline" href={withBase('/')}>&larr; Ham Study</a>
   <h1 class="mt-3 text-2xl font-semibold tracking-tight">FCC rules</h1>
-  <p class="mt-2 text-muted">Local copies from Title 47 of the Code of Federal Regulations (CFR): all of Part 97, the amateur radio rules, and the few sections of <a class="link" href="#part-1">Part 1</a> and <a class="link" href="#part-15">Part 15</a> that this site cites.</p>
+  <p class="mt-2 text-muted">This site's copy of the rules, from Title 47 of the Code of Federal Regulations (CFR): all of <a class="link" href="#part-97">Part 97</a>, the amateur radio rules, as of {longDate(rules.asOf)}, plus the sections that this site cites of {partialRules.map((p, i) => (<>{i > 0 && ' and '}<a class="link" href={`#part-${p.part}`}>Part {p.part}</a> (as of {longDate(p.asOf)})</>))}.</p>
 
   <h2 id="part-97" class="mt-6 text-xl font-semibold tracking-tight">47 CFR Part 97: Amateur Radio Service</h2>
-  <p class="mt-2 text-muted">Complete, current as of {rules.asOf}. The official, up-to-date text is at <a class="link" href="https://www.ecfr.gov/current/title-47/part-97">eCFR</a>.</p>
+  <p class="mt-2 text-muted">Complete, as of {longDate(rules.asOf)}. The official, up-to-date text is at <a class="link" href="https://www.ecfr.gov/current/title-47/part-97">eCFR</a>.</p>
   {
     rules.subparts.map((subpart) => (
       <section class="mt-6">
@@ -40,7 +41,7 @@ const inSubpart = (part: Rules, id: string) => part.sections.filter((s) => s.sub
     partialRules.map((part) => (
       <section class="mt-10 border-t border-line pt-6">
         <h2 id={`part-${part.part}`} class="text-xl font-semibold tracking-tight">47 CFR Part {part.part} (selected sections): {part.title}</h2>
-        <p class="mt-2 text-muted">Not the whole part: {part.partial}, current as of {part.asOf}. The complete part is at <a class="link" href={`https://www.ecfr.gov/current/title-47/part-${part.part}`}>eCFR</a>.</p>
+        <p class="mt-2 text-muted">Not the whole part: {part.partial}, as of {longDate(part.asOf)}. The complete part is at <a class="link" href={`https://www.ecfr.gov/current/title-47/part-${part.part}`}>eCFR</a>.</p>
         {part.subparts.map((subpart) => (
           <div class="mt-4">
             <h3 class="callsign">

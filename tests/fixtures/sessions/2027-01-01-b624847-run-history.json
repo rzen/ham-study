@@ -1,0 +1,384 @@
+{
+  "app": "ham-study",
+  "exportedAt": "2027-01-01T15:31:36.000Z",
+  "version": 1,
+  "pools": {
+    "technician": {
+      "mode": "study",
+      "order": "sequential",
+      "scope": [
+        "T5A"
+      ],
+      "filter": "followup",
+      "queue": [
+        "T5A02"
+      ],
+      "index": 0,
+      "runAnswered": [],
+      "flags": {
+        "T5A02": {
+          "flag": "followup",
+          "at": "2027-01-01T15:09:00.000Z"
+        },
+        "T5A03": {
+          "flag": "got",
+          "at": "2027-01-01T15:09:20.000Z"
+        }
+      },
+      "answers": {
+        "T5A01": {
+          "choice": 0,
+          "correct": false,
+          "at": "2027-01-01T15:10:20.000Z"
+        },
+        "T5B13": {
+          "choice": 2,
+          "correct": true,
+          "at": "2027-01-01T15:10:42.000Z"
+        },
+        "T5A02": {
+          "choice": 1,
+          "correct": true,
+          "at": "2027-01-01T15:11:04.000Z"
+        },
+        "T5A03": {
+          "choice": 0,
+          "correct": false,
+          "at": "2027-01-01T15:11:26.000Z"
+        },
+        "T5B11": {
+          "choice": 0,
+          "correct": true,
+          "at": "2027-01-01T15:11:48.000Z"
+        },
+        "T5A04": {
+          "choice": 2,
+          "correct": true,
+          "at": "2027-01-01T15:12:10.000Z"
+        },
+        "T5B08": {
+          "choice": 2,
+          "correct": false,
+          "at": "2027-01-01T15:12:32.000Z"
+        },
+        "T5A05": {
+          "choice": 0,
+          "correct": true,
+          "at": "2027-01-01T15:12:54.000Z"
+        },
+        "T5A06": {
+          "choice": 0,
+          "correct": true,
+          "at": "2027-01-01T15:13:16.000Z"
+        },
+        "T5B06": {
+          "choice": 0,
+          "correct": false,
+          "at": "2027-01-01T15:13:38.000Z"
+        },
+        "T5A07": {
+          "choice": 1,
+          "correct": true,
+          "at": "2027-01-01T15:14:00.000Z"
+        },
+        "T5B09": {
+          "choice": 1,
+          "correct": true,
+          "at": "2027-01-01T15:14:22.000Z"
+        },
+        "T5A08": {
+          "choice": 2,
+          "correct": false,
+          "at": "2027-01-01T15:14:44.000Z"
+        },
+        "T5A09": {
+          "choice": 2,
+          "correct": true,
+          "at": "2027-01-01T15:15:06.000Z"
+        },
+        "T5B05": {
+          "choice": 1,
+          "correct": true,
+          "at": "2027-01-01T15:15:28.000Z"
+        },
+        "T5A10": {
+          "choice": 3,
+          "correct": false,
+          "at": "2027-01-01T15:15:50.000Z"
+        },
+        "T5B07": {
+          "choice": 2,
+          "correct": true,
+          "at": "2027-01-01T15:16:12.000Z"
+        },
+        "T5A11": {
+          "choice": 3,
+          "correct": true,
+          "at": "2027-01-01T15:16:34.000Z"
+        },
+        "T5B01": {
+          "choice": 3,
+          "correct": false,
+          "at": "2027-01-01T15:16:56.000Z"
+        },
+        "T5B10": {
+          "choice": 2,
+          "correct": true,
+          "at": "2027-01-01T15:17:18.000Z"
+        },
+        "T5B02": {
+          "choice": 0,
+          "correct": true,
+          "at": "2027-01-01T15:17:40.000Z"
+        },
+        "T5B12": {
+          "choice": 0,
+          "correct": false,
+          "at": "2027-01-01T15:18:02.000Z"
+        },
+        "T5B03": {
+          "choice": 2,
+          "correct": true,
+          "at": "2027-01-01T15:18:24.000Z"
+        },
+        "T5B04": {
+          "choice": 0,
+          "correct": true,
+          "at": "2027-01-01T15:18:46.000Z"
+        },
+        "T1A01": {
+          "choice": 2,
+          "correct": true,
+          "at": "2027-01-01T15:19:28.000Z"
+        }
+      },
+      "runId": 4,
+      "seed": 858993459,
+      "practice": [
+        {
+          "runId": 2,
+          "startedAt": "2027-01-01T15:10:20.000Z",
+          "lastAt": "2027-01-01T15:18:46.000Z",
+          "answered": 24,
+          "correct": 16,
+          "total": 24,
+          "order": "shuffled",
+          "scope": "T5A, T5B",
+          "elapsedMs": 720000,
+          "activeMs": 720000
+        },
+        {
+          "runId": 3,
+          "startedAt": "2027-01-01T15:19:28.000Z",
+          "lastAt": "2027-01-01T15:19:28.000Z",
+          "answered": 1,
+          "correct": 1,
+          "total": 408,
+          "order": "sequential",
+          "scope": "Whole pool"
+        }
+      ],
+      "updatedAt": "2027-01-01T15:20:11.000Z",
+      "timer": {
+        "startedAt": "2027-01-01T15:20:11.000Z",
+        "activeMs": 0,
+        "worked": []
+      },
+      "runLog": [
+        {
+          "startedAt": "2027-01-01T15:00:40.000Z",
+          "endedAt": "2027-01-01T15:08:40.000Z",
+          "scope": "T5A, T5B",
+          "total": 24,
+          "worked": 24,
+          "answered": 0,
+          "correct": 0,
+          "activeMs": 360000,
+          "elapsedMs": 480000,
+          "finished": true
+        },
+        {
+          "startedAt": "2027-01-01T15:10:00.000Z",
+          "endedAt": "2027-01-01T15:18:48.000Z",
+          "scope": "T5A, T5B",
+          "total": 24,
+          "worked": 24,
+          "answered": 24,
+          "correct": 16,
+          "activeMs": 720000,
+          "elapsedMs": 720000,
+          "finished": true
+        },
+        {
+          "startedAt": "2027-01-01T15:19:08.000Z",
+          "endedAt": "2027-01-01T15:20:11.000Z",
+          "scope": "Whole pool · hide Know it",
+          "total": 408,
+          "worked": 1,
+          "answered": 1,
+          "correct": 1,
+          "activeMs": 45000,
+          "elapsedMs": 63000,
+          "finished": false
+        }
+      ],
+      "startedAt": "2027-01-01T15:09:00.000Z"
+    },
+    "extra": {
+      "mode": "study",
+      "order": "sequential",
+      "scope": [
+        "E9H"
+      ],
+      "filter": "followup",
+      "queue": [
+        "E9H02"
+      ],
+      "index": 0,
+      "runAnswered": [],
+      "flags": {
+        "E9H02": {
+          "flag": "followup",
+          "at": "2027-01-01T15:24:51.000Z"
+        },
+        "E9H03": {
+          "flag": "got",
+          "at": "2027-01-01T15:25:11.000Z"
+        }
+      },
+      "answers": {
+        "E9H01": {
+          "choice": 0,
+          "correct": false,
+          "at": "2027-01-01T15:26:11.000Z"
+        },
+        "E9H10": {
+          "choice": 2,
+          "correct": true,
+          "at": "2027-01-01T15:26:33.000Z"
+        },
+        "E9H02": {
+          "choice": 0,
+          "correct": true,
+          "at": "2027-01-01T15:26:55.000Z"
+        },
+        "E9H03": {
+          "choice": 0,
+          "correct": false,
+          "at": "2027-01-01T15:27:17.000Z"
+        },
+        "E9H09": {
+          "choice": 0,
+          "correct": true,
+          "at": "2027-01-01T15:27:39.000Z"
+        },
+        "E9H04": {
+          "choice": 1,
+          "correct": true,
+          "at": "2027-01-01T15:28:01.000Z"
+        },
+        "E9H08": {
+          "choice": 1,
+          "correct": false,
+          "at": "2027-01-01T15:28:23.000Z"
+        },
+        "E9H05": {
+          "choice": 0,
+          "correct": true,
+          "at": "2027-01-01T15:28:45.000Z"
+        },
+        "E9H06": {
+          "choice": 3,
+          "correct": true,
+          "at": "2027-01-01T15:29:07.000Z"
+        },
+        "E9H11": {
+          "choice": 2,
+          "correct": false,
+          "at": "2027-01-01T15:29:29.000Z"
+        },
+        "E9H07": {
+          "choice": 1,
+          "correct": true,
+          "at": "2027-01-01T15:29:51.000Z"
+        },
+        "E1A01": {
+          "choice": 3,
+          "correct": true,
+          "at": "2027-01-01T15:30:33.000Z"
+        }
+      },
+      "runId": 4,
+      "seed": 858993459,
+      "practice": [
+        {
+          "runId": 2,
+          "startedAt": "2027-01-01T15:26:11.000Z",
+          "lastAt": "2027-01-01T15:29:51.000Z",
+          "answered": 11,
+          "correct": 7,
+          "total": 11,
+          "order": "shuffled",
+          "scope": "E9H",
+          "elapsedMs": 330000,
+          "activeMs": 330000
+        },
+        {
+          "runId": 3,
+          "startedAt": "2027-01-01T15:30:33.000Z",
+          "lastAt": "2027-01-01T15:30:33.000Z",
+          "answered": 1,
+          "correct": 1,
+          "total": 598,
+          "order": "sequential",
+          "scope": "Whole pool"
+        }
+      ],
+      "updatedAt": "2027-01-01T15:31:16.000Z",
+      "timer": {
+        "startedAt": "2027-01-01T15:31:16.000Z",
+        "activeMs": 0,
+        "worked": []
+      },
+      "runLog": [
+        {
+          "startedAt": "2027-01-01T15:20:51.000Z",
+          "endedAt": "2027-01-01T15:24:31.000Z",
+          "scope": "E9H",
+          "total": 11,
+          "worked": 11,
+          "answered": 0,
+          "correct": 0,
+          "activeMs": 165000,
+          "elapsedMs": 220000,
+          "finished": true
+        },
+        {
+          "startedAt": "2027-01-01T15:25:51.000Z",
+          "endedAt": "2027-01-01T15:29:53.000Z",
+          "scope": "E9H",
+          "total": 11,
+          "worked": 11,
+          "answered": 11,
+          "correct": 7,
+          "activeMs": 330000,
+          "elapsedMs": 330000,
+          "finished": true
+        },
+        {
+          "startedAt": "2027-01-01T15:30:13.000Z",
+          "endedAt": "2027-01-01T15:31:16.000Z",
+          "scope": "Whole pool · hide Know it",
+          "total": 598,
+          "worked": 1,
+          "answered": 1,
+          "correct": 1,
+          "activeMs": 45000,
+          "elapsedMs": 63000,
+          "finished": false
+        }
+      ],
+      "startedAt": "2027-01-01T15:24:51.000Z"
+    }
+  }
+}

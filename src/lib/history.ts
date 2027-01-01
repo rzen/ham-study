@@ -2,6 +2,7 @@
 // practice go" and "how long ago". Then session history: copies of the progress an
 // action is about to overwrite, kept in this browser so that it can be undone.
 import { canonical, encodeBlob, getBlob, hashOf, type StorageLike } from './cas';
+import { percent } from './exam';
 import { tallies } from './merge';
 import {
   META_KEY,
@@ -59,6 +60,13 @@ export function practiceResult({ correct, answered, total }: PracticeRecord): st
     : `${correct} of ${answered} answered correct ${percent} · ${total} in run`;
 }
 
+/** "27 of 35, passed" */
+export const testResult = ({ correct, total, toPass = 0 }: Pick<PracticeRecord, 'correct' | 'total' | 'toPass'>): string =>
+  `${correct} of ${total}, ${correct >= toPass ? 'passed' : 'failed'}`;
+
+/** "27 of 35 (77%)" */
+export const scoreText = (correct: number, total: number): string => `${correct} of ${total} (${percent(correct, total)}%)`;
+
 export const POOL_NAMES: Record<PoolId, string> = { technician: 'Technician', general: 'General', extra: 'Extra' };
 
 const LABELS: Record<Reason, (detail: string) => string> = {
@@ -68,6 +76,7 @@ const LABELS: Record<Reason, (detail: string) => string> = {
   reset: (pool: string) => `Before reset (${pool})`,
   history: (at: string) => `Before going back to ${Number.isNaN(Date.parse(at)) ? 'an earlier point' : clock(at)}`,
   undo: () => 'Before undo',
+  flag: () => 'Before flagging missed questions',
   save: (file: string) => `Saved to file ${file}`,
 };
 

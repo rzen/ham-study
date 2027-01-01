@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
-import { averageText, formatDuration, runTimes } from '../lib/runTimer';
+import { averageText, formatDuration, runTimes, spokenDuration } from '../lib/runTimer';
 import type { PoolSession } from '../lib/types';
 import type { RunClock } from './useRunTimer';
 
@@ -36,14 +36,16 @@ export function RunTime({ session, clock }: { session: PoolSession; clock: RunCl
 
   if (!timer || !session.queue.length) return null;
   const times = runTimes(timer, clock.unsaved(), new Date());
-  const [elapsed, active, average] = [formatDuration(times.elapsed), formatDuration(times.active), averageText(times)];
+  const spoken = `Time spent on this run: ${spokenDuration(times.active)}; ${spokenDuration(times.elapsed)} since it started; ${
+    times.average === null ? 'no average per question yet' : `average ${spokenDuration(times.average)} per question`
+  }`;
   return (
-    <p class="run-time" title="Time since this run started. Active time counts only while this page is in front and in use; the average is active time per question.">
+    <p class="run-time" title={`${spoken}. Time counts only while this page is in front and in use.`}>
       {/* "per question" would not fit the narrow rail once the times pass an hour. */}
-      <span aria-hidden="true">Run {elapsed} · active {active} · avg {average}</span>
-      <span class="sr-only">
-        Time in this run: {elapsed}. Active time: {active}. {times.average === null ? 'No average per question yet.' : `Average active time per question: ${average}.`}
+      <span aria-hidden="true">
+        Run {formatDuration(times.active)} ({formatDuration(times.elapsed)}) · avg {averageText(times)}
       </span>
+      <span class="sr-only">{spoken}.</span>
     </p>
   );
 }

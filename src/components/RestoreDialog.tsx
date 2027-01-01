@@ -13,6 +13,7 @@ const ROWS: [string, keyof Losses, (t: Tallies) => string | number][] = [
   ['Know it', 'got', (t) => t.got],
   ['Need follow-up', 'followup', (t) => t.followup],
   ['Practice runs', 'runs', (t) => t.runs],
+  ['Timed runs', 'log', (t) => t.log],
   ['Started', 'started', (t) => day(t.startedAt)],
 ];
 
@@ -80,8 +81,8 @@ const VIEWS: Record<RestoreKind, View> = {
       <>
         <p>This browser already has progress that the file does not contain.</p>
         <p>
-          <strong>Merge</strong> keeps both: for each question the most recently set flag wins, practice history is
-          combined, and your place in the current run stays where it is. <strong>Replace</strong> discards this
+          <strong>Merge</strong> keeps both: for each question the most recently set flag wins, practice and run
+          history are combined, and your place in the current run stays where it is. <strong>Replace</strong> discards this
           browser's progress and uses the file.
         </p>
         <p class="text-muted">A flag you cleared after saving the file will come back when merging, {CLEARED}</p>

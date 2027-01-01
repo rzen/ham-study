@@ -93,9 +93,12 @@ export interface PoolData extends Pool {
   glossary: Record<string, Omit<GlossaryTerm, 'id'>>;
   /** question id -> glossary ids, in order of first appearance; questions without any are left out */
   terms: Record<string, string[]>;
+  /** the real exam's size and passing score, from § 97.503 */
+  exam: { questions: number; toPass: number };
 }
 
-export type Mode = 'study' | 'practice';
+/** exam: a sample test, see exam.ts */
+export type Mode = 'study' | 'practice' | 'exam';
 export type Order = 'sequential' | 'shuffled';
 export type Filter = 'all' | 'exclude-got' | 'followup';
 export type Flag = 'got' | 'followup';
@@ -110,7 +113,7 @@ export interface RunSettings {
 export interface FlagRecord { flag: Flag; at: string }
 export interface AnswerRecord { choice: number; correct: boolean; at: string }
 
-/** The answers committed in practice mode within one run. */
+/** The answers committed in practice mode within one run, or a submitted sample test. */
 export interface PracticeRecord {
   runId: number;
   startedAt: string;
@@ -119,6 +122,8 @@ export interface PracticeRecord {
   correct: number;
   /** questions in the run */
   total: number;
+  /** only on a sample test: the right answers it took to pass */
+  toPass?: number;
   order: Order;
   /** short label, e.g. "Whole pool", "E5", "Follow-ups" */
   scope: string;
@@ -132,18 +137,56 @@ export interface RunTimer {
   startedAt: string;
   /** time with the study page in front and in use, as last stored */
   activeMs: number;
-  /** the questions worked through since `startedAt`: answered in practice, or passed with Next in study */
+  /** the questions worked through since `startedAt`: answered, or in study mode passed with Next */
   worked: string[];
   /** set while the run is at its end: the times stand still */
   endedAt?: string;
 }
 
+/** One run as listed in the run history: see runLog.ts. */
+export interface RunLogEntry {
+  /** tells the runs apart: a run keeps it, and runId only counts within one browser */
+  startedAt: string;
+  endedAt: string;
+  /** label made when the run ended, e.g. "T5", "T5A, T5B · only Need follow-up", "Missed in sample test (8)" */
+  scope: string;
+  /** questions in the run */
+  total: number;
+  /** questions worked through, at least one */
+  worked: number;
+  /** of those, answered in practice mode; the others were studied */
+  answered: number;
+  correct: number;
+  activeMs: number;
+  elapsedMs: number;
+  /** reached its end, rather than being replaced by another run */
+  finished: boolean;
+  /** only on a sample test: the right answers it took to pass */
+  toPass?: number;
+  /** only on a submitted sample test: the ids of the questions missed or not answered */
+  missed?: string[];
+}
+
+/** What a run has besides its questions if it is a sample test: see exam.ts. */
+export interface ExamRun {
+  /** right answers needed, as the rules were when it started */
+  toPass: number;
+  /** question id -> the pool's option index; only what is answered */
+  choices: Record<string, number>;
+  /** unset while the test is being taken */
+  submittedAt?: string;
+}
+
 export interface PoolSession extends RunSettings {
   mode: Mode;
+  /** set exactly when `mode` is 'exam'; the run settings do not apply then */
+  exam?: ExamRun;
+  /** names a run whose questions were picked, rather than chosen by the run settings */
+  title?: string;
   queue: string[];
-  /** 0..queue.length; queue.length means the end-of-run summary */
+  /** 0..queue.length; queue.length means the end-of-run summary, or a sample test's review or result */
   index: number;
-  /** ids committed in practice mode during the current run (these are locked) */
+  /** ids committed in practice mode during the current run, or in a submitted test (these are locked) */
   runAnswered: string[];
   flags: Record<string, FlagRecord>;
   answers: Record<string, AnswerRecord>;
@@ -151,12 +194,14 @@ export interface PoolSession extends RunSettings {
   startedAt?: string;
   /** counts the runs, to tell their practice records apart */
   runId: number;
-  /** orders the options in practice; unset in runs saved before there was one */
+  /** orders the options in practice and in a sample test; unset in runs saved before there was one */
   seed?: number;
   /** unset in runs saved before there was one, until the study page opens them */
   timer?: RunTimer;
   /** oldest first, at most 100 */
   practice: PracticeRecord[];
+  /** the runs that have ended, oldest first, at most 200; unset until there is one */
+  runLog?: RunLogEntry[];
   /** when the run last changed; flags have times of their own */
   updatedAt: string;
 }

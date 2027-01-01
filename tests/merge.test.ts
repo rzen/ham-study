@@ -115,7 +115,7 @@ describe('classifyRestore', () => {
   it('tells what replacing would discard', () => {
     const incoming = file({ flags: { E1A01: got(2) }, practice: [run(5)] });
     const [extra] = compareSessions(more, incoming, mergeSessions(more, incoming, now));
-    expect(extra!.lost).toEqual({ got: false, followup: true, runs: true, started: false });
+    expect(extra!.lost).toEqual({ got: false, followup: true, runs: true, log: false, started: false });
   });
 });
 
@@ -209,9 +209,9 @@ describe('compareSessions', () => {
     const incoming = store(pool({ flags: { E1A01: got(1), E1A02: follow(4), E1B01: follow(5) } }), pool());
     const [extra, ...rest] = compareSessions(current, incoming, mergeSessions(current, incoming, now));
     expect(rest).toEqual([]);
-    expect(extra!.totals.current).toEqual({ got: 2, followup: 0, runs: 1, startedAt: at(2) });
-    expect(extra!.totals.incoming).toEqual({ got: 1, followup: 2, runs: 0, startedAt: undefined });
-    expect(extra!.totals.merged).toEqual({ got: 1, followup: 2, runs: 1, startedAt: at(2) });
+    expect(extra!.totals.current).toEqual({ got: 2, followup: 0, runs: 1, log: 0, startedAt: at(2) });
+    expect(extra!.totals.incoming).toEqual({ got: 1, followup: 2, runs: 0, log: 0, startedAt: undefined });
+    expect(extra!.totals.merged).toEqual({ got: 1, followup: 2, runs: 1, log: 0, startedAt: at(2) });
     expect(extra!.differences).toEqual([
       { id: 'E1A02', current: undefined, incoming: 'followup', merged: 'followup' },
       { id: 'E1B01', current: 'got', incoming: 'followup', merged: 'followup' },

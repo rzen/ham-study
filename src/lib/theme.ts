@@ -8,7 +8,7 @@ export const THEME_KEY = 'ham-study:theme';
 export const effectiveTheme = (chosen: string | undefined, systemDark: boolean): Theme =>
   chosen === 'light' || chosen === 'dark' ? chosen : systemDark ? 'dark' : 'light';
 
-// The browser half, shared by the two switches: the rail's and the footer's.
+// The browser half, used by the footer's theme button.
 // The theme in effect is data-theme on <html> (put there before paint by the
 // script in Base.astro, which also follows other tabs), else the system's.
 

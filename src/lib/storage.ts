@@ -51,13 +51,13 @@ const sameRun = (a: RunMarks, b: RunMarks) =>
  * the run: cut off in between, the record is in both, and joining drops one.
  */
 export function splitSession(s: PoolSession): Record<Part, string> {
-  const { flags, startedAt, practice, ...run } = s;
+  const { flags, startedAt, practice, runLog, ...run } = s;
   const at = practice.findIndex((r) => r.runId === s.runId);
   const record = practice[at];
   const others = record ? practice.filter((r) => !sameRun(r, record)) : practice;
   return {
     flags: canonical({ flags, startedAt }),
-    practice: canonical({ practice: others }),
+    practice: canonical({ practice: others, runLog }),
     // Its place among the others, where it is not simply the latest.
     run: canonical({ ...run, record, recordAt: record && at < others.length ? at : undefined }),
   };
@@ -73,12 +73,13 @@ const BLANK_RUN = {
 function joinParts(pool: PoolId, parts: RawParts): PoolSession | null {
   const { record, recordAt, ...run } = isObj(parts.run) ? parts.run : { ...BLANK_RUN, record: undefined, recordAt: undefined };
   const { flags, startedAt } = isObj(parts.flags) ? parts.flags : { flags: {}, startedAt: undefined };
+  const { runLog } = isObj(parts.practice) ? parts.practice : { runLog: undefined };
   let practice: unknown = isObj(parts.practice) ? parts.practice.practice : [];
   if (isObj(record) && Array.isArray(practice)) {
     practice = practice.filter((r) => !(isObj(r) && sameRun(r, record)));
     (practice as unknown[]).splice(typeof recordAt === 'number' ? recordAt : Infinity, 0, record);
   }
-  const valid = validateStore({ version: 1, pools: { [pool]: { ...run, flags, startedAt, practice } } });
+  const valid = validateStore({ version: 1, pools: { [pool]: { ...run, flags, startedAt, practice, runLog } } });
   return valid.ok ? valid.value.pools[pool]! : null;
 }
 
@@ -206,13 +207,14 @@ export const saveSession = (storage: StorageLike | null, pool: PoolId, session: 
 export function openSession(storage: StorageLike | null, pool: PoolId, questions: readonly Question[]) {
   const stored = read(storage, pool);
   if (!stored) return undefined;
-  const { flags, practice, startedAt } = stored.session;
+  const { flags, practice, runLog, startedAt } = stored.session;
   const usable: PoolSession = stored.hasRun
     ? stored.session
     : {
         ...newSession(questions),
         flags,
         practice,
+        ...(runLog === undefined ? {} : { runLog }),
         ...(startedAt === undefined ? {} : { startedAt }),
         runId: Math.max(-1, ...practice.map((r) => r.runId)) + 1,
       };
@@ -236,11 +238,11 @@ export const MAX_ENTRIES = 20;
 /**
  * Characters of the blobs in use, as stored, keys included. Browsers allow about
  * 5 million in all, or half that if they count two bytes for each, and the working
- * entries need up to 250,000.
+ * entries need up to 400,000.
  */
 export const MAX_HISTORY_SIZE = 750_000;
 
-export const REASONS = ['replace', 'restore', 'merge', 'reset', 'history', 'undo', 'save'] as const;
+export const REASONS = ['replace', 'restore', 'merge', 'reset', 'history', 'undo', 'save', 'flag'] as const;
 export type Reason = (typeof REASONS)[number];
 export interface Counts { got: number; followup: number; runs: number }
 

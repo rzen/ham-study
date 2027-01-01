@@ -1,3 +1,4 @@
+import type { ComponentChildren, RefObject } from 'preact';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { classifyRestore, compareSessions, countDiscards, discardText, mergeSessions } from '../lib/merge';
 import {
@@ -27,10 +28,12 @@ export interface SessionProps {
   /** drops what a restored file says about questions this pool does not have */
   tidy: (store: Store) => Store;
   onReset: () => void;
+  /** receives the way for other parts of the page to ask for an action with a restore point */
+  askRef?: RefObject<((ask: Ask) => void) | null>;
 }
 
 /** Something that overwrites progress. */
-interface Action {
+export interface Action {
   reason: Reason;
   detail?: string;
   /** the button that does it, e.g. "Replace" */
@@ -42,26 +45,34 @@ interface Action {
   next: (current: Store) => Store;
   /** unset: load what `next` returns */
   apply?: () => void;
+  /** tells of it elsewhere than in the status line here; `kept`: it can also be undone from History */
+  onDone?: (undo: () => void, kept: boolean) => void;
+  /** the same for its undoing */
+  onUndone?: () => void;
 }
+
+/** A question with an action as the answer. */
+export interface Ask { title: string; body: ComponentChildren; action: Action }
 
 interface SessionFile { incoming: Store; fileName: string; savedAt: string | undefined }
 
 type View =
   | ({ type: 'file'; confirming: boolean } & SessionFile)
   | { type: 'reset' }
+  | ({ type: 'ask' } & Ask)
   | { type: 'history'; focusId?: string; damaged?: boolean }
   | { type: 'point'; entry: HistoryEntry; snapshot: Snapshot }
   | { type: 'clear' }
   /** the restore point could not be stored; `back` is where the question came from */
   | { type: 'unprotected'; action: Action; back: View | null };
 
-const ASSURANCE = <p>A restore point is saved first, so you can undo this right away, or later from History.</p>;
+export const ASSURANCE = <p>A restore point is saved first, so you can undo this right away, or later from History.</p>;
 
 function Discards({ current, next, place }: { current: Store; next: Store; place: string }) {
   const discards = countDiscards(current, next);
   const text = discardText(discards);
   const one = Object.values(discards).reduce((a, b) => a + b, 0) === 1;
-  if (!text) return <p>No flags or practice history would be lost.</p>;
+  if (!text) return <p>No flags, practice or run history would be lost.</p>;
   return <p>This discards <strong>{text}</strong> that {one ? 'is' : 'are'} not in {place}.</p>;
 }
 
@@ -84,6 +95,7 @@ export function SessionButtons(props: SessionProps) {
   /** the props as they are now, for use after waiting */
   const live = useRef(props);
   live.current = props;
+  if (props.askRef) props.askRef.current = (ask) => setView({ type: 'ask', ...ask });
   const history = useMemo(() => createHistoryStore(storage), [storage]);
 
   /** a remark that changes nothing about what can be undone */
@@ -182,14 +194,18 @@ export function SessionButtons(props: SessionProps) {
         const kept = id !== null && (await history.list()).some((e) => e.id === id);
         close(() => {
           setNote(null);
+          if (action.onDone) {
+            setResult(null);
+            return action.onDone(() => undo(before, action.onUndone), kept);
+          }
           setResult((last) => ({ n: (last?.n ?? 0) + 1, text: action.done, before, kept }));
         });
         return;
       }
     });
 
-  const undo = (before: Snapshot) =>
-    run({ reason: 'undo', verb: 'Undo', done: 'Undone.', next: (current) => applySnapshot(current, before) });
+  const undo = (before: Snapshot, onDone?: Action['onDone']) =>
+    run({ reason: 'undo', verb: 'Undo', done: 'Undone.', next: (current) => applySnapshot(current, before), ...(onDone ? { onDone } : {}) });
 
   /** Read an entry's snapshot; a damaged one is gone from the list afterwards. */
   const open = (entry: HistoryEntry, use: (snapshot: Snapshot) => void) =>
@@ -298,7 +314,7 @@ export function SessionButtons(props: SessionProps) {
           ) : (
             <>
               <p>
-                Flags, practice history, answers and the current run for <strong>{names}</strong> go back to how they
+                Flags, practice and run history, answers and the current run for <strong>{names}</strong> go back to how they
                 were then.{changes.length < 3 && ' Nothing else changes.'}
               </p>
               <Discards current={current} next={next} place="the restore point" />
@@ -337,7 +353,7 @@ export function SessionButtons(props: SessionProps) {
           title: `Reset ${POOL_NAMES[poolId]} progress?`,
           body: (
             <>
-              <p>Reset all progress for this pool? Flags, answers and the current run are erased.</p>
+              <p>Reset all progress for this pool? Flags, answers, run history and the current run are erased.</p>
               {ASSURANCE}
             </>
           ),
@@ -357,6 +373,16 @@ export function SessionButtons(props: SessionProps) {
                 }),
             },
             { label: 'Cancel', focus: true, onClick: () => close() },
+          ],
+        };
+      case 'ask':
+        return {
+          step: 'ask',
+          title: v.title,
+          body: v.body,
+          buttons: [
+            { label: v.action.verb, style: 'primary', onClick: () => run(v.action) },
+            { label: 'Cancel', onClick: () => close() },
           ],
         };
       case 'history':

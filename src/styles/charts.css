@@ -255,6 +255,10 @@ i.cw { background: var(--cw); }
 .signal .dot { font-size: 9pt; line-height: 1; }
 .signal:not(.common) .code { font-weight: 400; }
 .signal.common { background: #f7ead0; }
+/* the Q signals are a full page: less air around the rows and between the columns, the type unchanged */
+.q-signals .signal { grid-template-columns: 22pt 7pt 1fr auto; padding: 0.6pt 0; }
+.q-signals .signals > div:first-child { padding-right: 5pt; }
+.q-signals .signals > div:last-child { padding-left: 5pt; }
 
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18pt; }
 .panel-box { padding: 5pt 0 9pt; border-top: 1pt solid var(--ink); }
